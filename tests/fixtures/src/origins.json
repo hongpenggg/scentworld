@@ -1,0 +1,62 @@
+[
+ {
+  "note": "Jasmine",
+  "rank": 1,
+  "catalogueCount": 17,
+  "intro": "A short route for tests.",
+  "stops": [
+   {
+    "place": "Grasse",
+    "country": "France",
+    "lat": 43.66,
+    "lng": 6.92,
+    "role": "extracted",
+    "text": "Blooms are processed here.",
+    "basis": "documented",
+    "src": [
+     "example-material"
+    ]
+   },
+   {
+    "place": "Cairo",
+    "country": "Egypt",
+    "lat": 30.04,
+    "lng": 31.24,
+    "role": "grown",
+    "text": "Fields near the delta.",
+    "basis": "editorial",
+    "src": []
+   }
+  ]
+ },
+ {
+  "note": "Amber",
+  "rank": 2,
+  "catalogueCount": 16,
+  "intro": "A short route for tests.",
+  "stops": [
+   {
+    "place": "Grasse",
+    "country": "France",
+    "lat": 43.66,
+    "lng": 6.92,
+    "role": "extracted",
+    "text": "Blooms are processed here.",
+    "basis": "documented",
+    "src": [
+     "example-material"
+    ]
+   },
+   {
+    "place": "Cairo",
+    "country": "Egypt",
+    "lat": 30.04,
+    "lng": 31.24,
+    "role": "grown",
+    "text": "Fields near the delta.",
+    "basis": "editorial",
+    "src": []
+   }
+  ]
+ }
+]

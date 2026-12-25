@@ -1,0 +1,225 @@
+[
+ {
+  "id": "istanbul-spice-bazaar",
+  "name": "Spice Bazaar",
+  "city": "Istanbul",
+  "country": "Türkiye",
+  "iso2": "TR",
+  "lat": 41.0165,
+  "lng": 28.9706,
+  "tz": "Europe/Istanbul",
+  "tier": 1,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Saffron",
+    "note": "Saffron",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Coffee",
+    "note": "Coffee",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Leather",
+    "note": "Leather",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "PLACEHOLDER story for layout work only.",
+  "storyBasis": "editorial",
+  "sources": []
+ },
+ {
+  "id": "istanbul-galata-bridge",
+  "name": "Galata Bridge",
+  "city": "Istanbul",
+  "country": "Türkiye",
+  "iso2": "TR",
+  "lat": 41.02,
+  "lng": 28.973,
+  "tz": "Europe/Istanbul",
+  "tier": 1,
+  "layers": [
+   "urban",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Sea air",
+    "note": "Sea Salt",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Grilled fish",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Coffee",
+    "note": "Coffee",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "PLACEHOLDER story for layout work only.",
+  "storyBasis": "editorial",
+  "sources": []
+ },
+ {
+  "id": "tokyo-shinjuku-gyoen",
+  "name": "Shinjuku Gyoen",
+  "city": "Tokyo",
+  "country": "Japan",
+  "iso2": "JP",
+  "lat": 35.6852,
+  "lng": 139.71,
+  "tz": "Asia/Tokyo",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Cut grass",
+    "note": "Cut Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Cedar",
+    "note": "Cedar",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Wet earth",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     1,
+     2
+    ]
+   }
+  ],
+  "story": "PLACEHOLDER story for layout work only.",
+  "storyBasis": "editorial",
+  "sources": []
+ },
+ {
+  "id": "sao-paulo-mercadao",
+  "name": "Mercado Municipal",
+  "city": "São Paulo",
+  "country": "Brazil",
+  "iso2": "BR",
+  "lat": -23.5418,
+  "lng": -46.6295,
+  "tz": "America/Sao_Paulo",
+  "tier": 1,
+  "layers": [
+   "food",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Mango",
+    "note": "Mango",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Coffee",
+    "note": "Coffee",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Cured fish",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "PLACEHOLDER story for layout work only.",
+  "storyBasis": "editorial",
+  "sources": []
+ }
+]

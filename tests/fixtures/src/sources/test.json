@@ -1,0 +1,17 @@
+{
+ "example-market": {
+  "title": "Example market guide",
+  "publisher": "Example",
+  "url": "https://example.com/market",
+  "kind": "travel",
+  "year": 2024,
+  "verified": "page"
+ },
+ "example-material": {
+  "title": "Example material sheet",
+  "publisher": "Example",
+  "url": "https://example.com/material",
+  "kind": "reference",
+  "verified": "search"
+ }
+}

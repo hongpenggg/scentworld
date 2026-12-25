@@ -1,0 +1,16 @@
+[
+ {
+  "id": "istanbul",
+  "city": "Istanbul",
+  "country": "Türkiye",
+  "placeId": "istanbul-spice-bazaar",
+  "title": "PLACEHOLDER",
+  "text": "PLACEHOLDER postcard text.",
+  "notes": [
+   "Saffron",
+   "Coffee"
+  ],
+  "basis": "editorial",
+  "src": []
+ }
+]

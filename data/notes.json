@@ -1,0 +1,146 @@
+[
+ {
+  "id": "sandalwood",
+  "name": "Sandalwood",
+  "family": "Woody",
+  "material": "both",
+  "summary": "PLACEHOLDER profile for layout work only.",
+  "fields": {
+   "botanical": {
+    "value": "PLACEHOLDER",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "creamy",
+     "warm"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "origins": {
+    "value": [
+     "India",
+     "Australia"
+    ],
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "bergamot",
+  "name": "Bergamot",
+  "family": "Citrus",
+  "material": "both",
+  "summary": "PLACEHOLDER profile for layout work only.",
+  "fields": {
+   "botanical": {
+    "value": "PLACEHOLDER",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "creamy",
+     "warm"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "origins": {
+    "value": [
+     "India",
+     "Australia"
+    ],
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "jasmine",
+  "name": "Jasmine",
+  "family": "Floral",
+  "material": "both",
+  "summary": "PLACEHOLDER profile for layout work only.",
+  "fields": {
+   "botanical": {
+    "value": "PLACEHOLDER",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "creamy",
+     "warm"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "origins": {
+    "value": [
+     "India",
+     "Australia"
+    ],
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ }
+]

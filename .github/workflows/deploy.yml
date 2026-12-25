@@ -25,12 +25,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Inject API Key
-        run: |
-          # Replace placeholder in gemini.html with actual API key from secrets
-          sed -i 's|%%VITE_OPENROUTER_API_KEY%%|${{ secrets.VITE_OPENROUTER_API_KEY }}|g' gemini.html
-          echo "✅ API key injected successfully"
-
       - name: Setup Pages
         uses: actions/configure-pages@v4
 

@@ -126,7 +126,7 @@
     ]
    }
   ],
-  "story": "A century-old teahouse in People's Park, where an afternoon can go by over a covered cup that is topped up again and again.",
+  "story": "Tea is the point of a visit to Heming, a long-running teahouse in People's Park, and jasmine is an easy order.",
   "storyBasis": "inferred",
   "sources": [
    "t2a-trip-chengdu-teahouses"
@@ -782,7 +782,7 @@
     ]
    }
   ],
-  "story": "Thousands of osmanthus trees, some more than a century old, grow around this village in the western hills.",
+  "story": "Thousands of osmanthus trees, some more than a century old, grow around this Hangzhou village.",
   "storyBasis": "inferred",
   "sources": [
    "t2a-hangzhou-manjuelong"
@@ -855,7 +855,7 @@
     ]
    }
   ],
-  "story": "The village that gave Longjing its name sits among tea terraces; the leaves are finished by hand in hot pans.",
+  "story": "Longjing tea takes its name from this village on the edge of Hangzhou.",
   "storyBasis": "inferred",
   "sources": [
    "t2a-lonelyplanet-longjing"
@@ -1850,7 +1850,7 @@
     ]
    }
   ],
-  "story": "Camphor trees said to be a thousand years old shade the gravel approaches of one of Japan's great shrines.",
+  "story": "Camphor trees said to be a thousand years old stand in the grounds of this long-venerated shrine.",
   "storyBasis": "inferred",
   "sources": [
    "t2a-jal-atsuta"
@@ -1944,7 +1944,7 @@
     "note": "Spices",
     "basis": "inferred",
     "sources": [
-     "t2a-wikipedia-oriental-plaza"
+     "t2a-saho-oriental-plaza"
     ],
     "day": [
      0,
@@ -1993,7 +1993,8 @@
   "story": "Fordsburg's shopping centre gathers spice merchants, fabric sellers and small eateries in one place.",
   "storyBasis": "inferred",
   "sources": [
-   "t2a-wikipedia-oriental-plaza"
+   "t2a-wikipedia-oriental-plaza",
+   "t2a-saho-oriental-plaza"
   ]
  },
  {
@@ -2130,7 +2131,7 @@
     ]
    }
   ],
-  "story": "In the old streets by the river, cooks stir vats of red chili oil while visitors stop to watch.",
+  "story": "In the old streets of Ciqikou, a cook stirs red chili oil with a large scoop while visitors stop to watch.",
   "storyBasis": "inferred",
   "sources": [
    "t2a-cq-ciqikou"
@@ -2189,7 +2190,7 @@
     ]
    }
   ],
-  "story": "Across the Yangtze from the centre, the hill garden sets aside a whole area for wintersweet, which flowers in the cold months.",
+  "story": "The botanical garden on Nanshan has an area planted with wintersweet, whose scent visitors notice in the cold months.",
   "storyBasis": "documented",
   "sources": [
    "t2a-ichongqing-wintersweet"
@@ -2264,7 +2265,7 @@
     ]
    }
   ],
-  "story": "Signs in Chinese and Korean run along Xita, known for table grills and stalls of pickled vegetables.",
+  "story": "Xita is the city's Korean quarter, where barbecue sizzles and pickled vegetables are sold at market.",
   "storyBasis": "inferred",
   "sources": [
    "t2a-chinadaily-xita"
@@ -2406,7 +2407,7 @@
     ]
    }
   ],
-  "story": "Carpets, cloaks and incense are traded in this old market near Al Masmak, with burners held out to passers-by.",
+  "story": "Carpets, cloaks, perfumes and incense are traded in Riyadh's old market, where a seller may hold out a burner.",
   "storyBasis": "inferred",
   "sources": [
    "t2a-lorient-alzal"
@@ -2482,7 +2483,7 @@
     ]
    }
   ],
-  "story": "Facing the mud-brick district of At-Turaif, visitors have been taught how Najdi coffee is made and spiced.",
+  "story": "Across the valley from At-Turaif, visitors have been greeted with Najdi coffee and shown how it is spiced.",
   "storyBasis": "inferred",
   "sources": [
    "t2a-arabnews-diriyah-coffee"
@@ -2504,12 +2505,24 @@
   ],
   "smells": [
    {
-    "label": "Spices and dry goods",
-    "note": "Spices",
+    "label": "Grocery counters",
+    "note": null,
     "basis": "inferred",
     "sources": [
      "t2a-wikipedia-chauta"
     ],
+    "day": [
+     0,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Spice shops",
+    "note": "Spices",
+    "basis": "editorial",
+    "sources": [],
     "day": [
      0,
      3,
@@ -2554,7 +2567,7 @@
     ]
    }
   ],
-  "story": "One of Surat's oldest markets, Chauta began serving temple visitors and now sells household goods and groceries.",
+  "story": "Shops grew up around a temple here in the early 1700s, selling utensils, clothes, cosmetics and groceries to women who came to worship.",
   "storyBasis": "inferred",
   "sources": [
    "t2a-wikipedia-chauta"
@@ -2577,10 +2590,10 @@
   "smells": [
    {
     "label": "Perfume oils",
-    "note": "Musk",
+    "note": null,
     "basis": "inferred",
     "sources": [
-     "t2a-roughguides-surabaya"
+     "t2a-arrivalguides-ampel"
     ],
     "day": [
      0,
@@ -2594,7 +2607,7 @@
     "note": "Date",
     "basis": "inferred",
     "sources": [
-     "t2a-roughguides-surabaya"
+     "t2a-arrivalguides-ampel"
     ],
     "day": [
      1,
@@ -2628,10 +2641,10 @@
     ]
    }
   ],
-  "story": "Lanes around the Ampel mosque sell dates, prayer goods and small bottles of perfume to pilgrims.",
+  "story": "In the Arab quarter, stalls around Pasar Ampel sell dates, perfumes, prayer mats and caps.",
   "storyBasis": "inferred",
   "sources": [
-   "t2a-roughguides-surabaya"
+   "t2a-arrivalguides-ampel"
   ]
  },
  {
@@ -2650,11 +2663,11 @@
   ],
   "smells": [
    {
-    "label": "Onions and shallots",
+    "label": "Onions and garlic",
     "note": null,
-    "basis": "inferred",
+    "basis": "documented",
     "sources": [
-     "t2a-lonelyplanet-pabean"
+     "t2a-whiteboard-pabean"
     ],
     "day": [
      2,
@@ -2666,10 +2679,8 @@
    {
     "label": "Sacks of spices",
     "note": "Spices",
-    "basis": "inferred",
-    "sources": [
-     "t2a-lonelyplanet-pabean"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      3,
@@ -2704,9 +2715,10 @@
     ]
    }
   ],
-  "story": "An old trading hall in the port side of town where onions and spices move by day and fish from late afternoon.",
+  "story": "Dating to 1899, Pabean trades onions and garlic, and from late afternoon part of it turns over to freshly caught fish.",
   "storyBasis": "inferred",
   "sources": [
+   "t2a-whiteboard-pabean",
    "t2a-lonelyplanet-pabean"
   ]
  },
@@ -2766,7 +2778,7 @@
     ]
    }
   ],
-  "story": "A colonial-era compound tells the story of kretek, Indonesia's clove cigarette, with rolling still done by hand.",
+  "story": "A museum here tells the story of kretek, Indonesia's clove cigarette, and shows how it is rolled.",
   "storyBasis": "inferred",
   "sources": [
    "t2a-lonelyplanet-sampoerna"
@@ -3082,14 +3094,14 @@
     ]
    },
    {
-    "label": "Fruit trees",
-    "note": "Mango",
+    "label": "Lime groves",
+    "note": "Lime",
     "basis": "inferred",
     "sources": [
      "t2a-wikipedia-tuti"
     ],
     "day": [
-     1,
+     2,
      2,
      2,
      1
@@ -3450,7 +3462,7 @@
     ]
    }
   ],
-  "story": "North of the Mapocho, the city's big produce market is at its best in the morning, when stalls are piled highest.",
+  "story": "Cilantro and strawberries make themselves known among the stalls of Santiago's big produce market.",
   "storyBasis": "documented",
   "sources": [
    "t2a-biobio-lavega"
@@ -3510,7 +3522,7 @@
     ]
    }
   ],
-  "story": "One of the city's oldest coffee roasters, where beans are roasted on the premises and cups are taken standing.",
+  "story": "Tomoca is one of the city's long-standing coffee names, and it roasts its own beans on the premises.",
   "storyBasis": "inferred",
   "sources": [
    "t2a-tripmasters-addis"
@@ -3584,7 +3596,7 @@
     ]
    }
   ],
-  "story": "Merkato spreads across a whole district, with separate streets for coffee, spices, produce and scrap metal work.",
+  "story": "Merkato covers a large district, where coffee merchants, spice sellers and fruit traders work its narrow streets.",
   "storyBasis": "inferred",
   "sources": [
    "t2a-lonelyplanet-merkato"
@@ -3645,7 +3657,7 @@
     ]
    }
   ],
-  "story": "Down a quiet passage off the Calle Arenal area, cups of thick chocolate arrive with crisp fried churros.",
+  "story": "In a quiet passage away from the city noise, this long-running chocolate house serves crisp churros with cups of chocolate.",
   "storyBasis": "inferred",
   "sources": [
    "t2a-independiente-sangines"
@@ -3704,7 +3716,7 @@
     ]
    }
   ],
-  "story": "A formal rose garden on the western slope of the city, planted with many varieties and judged each spring.",
+  "story": "A rose garden within the Parque del Oeste, planted with hundreds of varieties.",
   "storyBasis": "inferred",
   "sources": [
    "t2a-esmadrid-rosaleda"
@@ -3851,7 +3863,7 @@
     ]
    }
   ],
-  "story": "Boxes of vegetables and fresh and dried chiles spill across this long-standing produce market north of downtown.",
+  "story": "Crates of vegetables and fresh and dried chiles fill the daily produce market on Airline Drive.",
   "storyBasis": "inferred",
   "sources": [
    "t2a-houstonia-markets"
@@ -3913,7 +3925,7 @@
     ]
    }
   ],
-  "story": "Cobbles and European facades lead toward the Songhua River, past shops selling smoked red sausage and big round loaves.",
+  "story": "Harbin's best-known walking street, where visitors pick up smoked red sausage and big round loaves of bread.",
   "storyBasis": "inferred",
   "sources": [
    "t2a-trip-harbin-food"
@@ -4105,7 +4117,7 @@
     ]
    }
   ],
-  "story": "Named gardens, a rose garden among them, run down toward White Rock Lake.",
+  "story": "A rose garden is among the named gardens at this Dallas arboretum.",
   "storyBasis": "inferred",
   "sources": [
    "t2a-dallas-arboretum"
@@ -4167,7 +4179,7 @@
     ]
    }
   ],
-  "story": "A brick market hall in the old town, where counters of cheese, bakers and butchers draw a queue at weekends.",
+  "story": "Roast chickens and peameal bacon sandwiches keep this historic market hall busy, with bakers and coffee sellers alongside.",
   "storyBasis": "inferred",
   "sources": [
    "t2a-torontolife-stlawrence"
@@ -4291,7 +4303,7 @@
     ]
    }
   ],
-  "story": "Walk-up coffee windows, cigar rollers and domino tables give Southwest Eighth Street its daily rhythm.",
+  "story": "Cigar rollers and strong sweet coffee give Southwest Eighth Street, the spine of Little Havana, its reputation.",
   "storyBasis": "documented",
   "sources": [
    "t2a-timeout-calle-ocho"
@@ -4497,7 +4509,7 @@
     ]
    }
   ],
-  "story": "On Sundays the avenue closes to cars for a craft fair with its own food sections.",
+  "story": "On Sunday mornings a very large craft fair with its own food sections fills Avenida Afonso Pena.",
   "storyBasis": "inferred",
   "sources": [
    "t2a-pbh-feira"
@@ -4632,10 +4644,161 @@
     ]
    }
   ],
-  "story": "Near the golden dome of Sultan Mosque, small shops carry on a perfume trade tied to Arab merchants.",
+  "story": "Small shops in this old quarter carry on a perfume trade tied to its Arab merchant families.",
   "storyBasis": "inferred",
   "sources": [
    "t2a-fodors-kampong-glam"
+  ]
+ },
+ {
+  "id": "surat-dumas-beach",
+  "name": "Dumas Beach",
+  "city": "Surat",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 21.07917,
+  "lng": 72.71528,
+  "tz": "Asia/Kolkata",
+  "tier": 2,
+  "layers": [
+   "nature",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Frying bhajiya",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t2a-wikipedia-dumas"
+    ],
+    "day": [
+     0,
+     1,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Corn on charcoal",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t2a-wikipedia-dumas"
+    ],
+    "day": [
+     0,
+     1,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Sea air",
+    "note": "Sea Salt",
+    "basis": "inferred",
+    "sources": [
+     "t2a-wikipedia-dumas"
+    ],
+    "day": [
+     3,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Damp sand",
+    "note": "Sand",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Stalls along the promenade by the Arabian Sea fry bhajiya and roast sweet corn over charcoal.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t2a-wikipedia-dumas"
+  ]
+ },
+ {
+  "id": "dongguan-dalingshan-incense-trees",
+  "name": "Guanxiang incense tree park, Dalingshan",
+  "city": "Dongguan",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 22.89997,
+  "lng": 113.84222,
+  "tz": "Asia/Shanghai",
+  "tier": 2,
+  "layers": [
+   "nature",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Agarwood resin and wood",
+    "note": "Agarwood",
+    "basis": "inferred",
+    "sources": [
+     "t2a-dongguantoday-dalingshan"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Incense tree in flower",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t2a-dongguantoday-flowers"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Red soil after rain",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Hillside leaves",
+    "note": "Green Leaves",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Dalingshan is a main growing area for Guanxiang, the incense tree whose resinous wood is Dongguan's agarwood.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t2a-dongguantoday-dalingshan",
+   "t2a-dongguantoday-flowers"
   ]
  }
 ]

@@ -47,7 +47,7 @@ export function placeView(ctx, place) {
       }) : null,
       el('a', { class: 'btn', href: `#explore/compare/${place.id}`, text: 'Compare with another place' })),
     el('ul', { class: 'at-smells' }, smells.map((s) => s.node)),
-    el('p', { class: 'at-small', text: 'Strength through the day is a modelled estimate, not a measurement.' }),
+    el('p', { class: 'at-small', text: 'Strength through the day is a modelled estimate, not a measurement. The pin is approximate.' }),
     nearby.length ? el('section', {},
       el('h3', { text: `Also in ${place.city}` }),
       el('ul', { class: 'at-nearby' }, nearby.map((p) => el('li', {},

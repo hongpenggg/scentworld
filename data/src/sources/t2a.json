@@ -67,7 +67,7 @@
   "publisher": "Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Manek_Chowk_(Ahmedabad)",
   "kind": "reference",
-  "verified": "search"
+  "verified": "page"
  },
  "t2a-hangzhou-manjuelong": {
   "title": "Hangzhou news report on Manjuelong osmanthus (2024)",
@@ -186,7 +186,7 @@
   "publisher": "Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Oriental_Plaza",
   "kind": "reference",
-  "verified": "search"
+  "verified": "page"
  },
  "t2a-cq-ciqikou": {
   "title": "Discover local food",
@@ -228,7 +228,7 @@
   "publisher": "Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Chauta_Bazaar",
   "kind": "reference",
-  "verified": "search"
+  "verified": "page"
  },
  "t2a-lonelyplanet-pabean": {
   "title": "Pasar Pabean",
@@ -241,13 +241,6 @@
   "title": "House of Sampoerna",
   "publisher": "Lonely Planet",
   "url": "https://www.lonelyplanet.com/indonesia/surabaya/attractions/house-of-sampoerna/a/poi-sig/1189671/356572",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-roughguides-surabaya": {
-  "title": "Surabaya, Indonesia",
-  "publisher": "Rough Guides",
-  "url": "https://www.roughguides.com/indonesia/java/surabaya/",
   "kind": "travel",
   "verified": "search"
  },
@@ -284,7 +277,7 @@
   "publisher": "Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Tuti_Island",
   "kind": "reference",
-  "verified": "search"
+  "verified": "page"
  },
  "t2a-lonelyplanet-omdurman": {
   "title": "Omdurman Souq",
@@ -446,5 +439,47 @@
   "url": "https://www.fodors.com/world/asia/singapore/places/kampong-glam/things-to-do/shopping",
   "kind": "travel",
   "verified": "search"
+ },
+ "t2a-arrivalguides-ampel": {
+  "title": "Pasar Ampel",
+  "publisher": "ArrivalGuides",
+  "url": "https://www.arrivalguides.com/en/Travelguide/SURABAYA/shopping/pasar-ampel-105173",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2a-whiteboard-pabean": {
+  "title": "The Scent of Surabaya's Arab Village",
+  "publisher": "Whiteboard Journal",
+  "url": "https://whiteboardjournal.com/focus/living/the-scent-of-surabayas-arab-village/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2a-saho-oriental-plaza": {
+  "title": "Oriental Plaza, Fordsburg, Johannesburg",
+  "publisher": "South African History Online",
+  "url": "https://sahistory.org.za/place/oriental-plaza-fordsburg-johannesburg",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "t2a-dongguantoday-dalingshan": {
+  "title": "Guanxiang culture in Dalingshan, applying for agricultural heritage status",
+  "publisher": "Dongguan Today",
+  "url": "https://www.dongguantoday.com/news/dongguan/202407/t20240711_16359980.shtml",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2a-dongguantoday-flowers": {
+  "title": "Appreciate Guanxiang flowers in bloom",
+  "publisher": "Dongguan Today",
+  "url": "https://www.dongguantoday.com/city/attractions/202104/t20210422_16171003.shtml",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2a-wikipedia-dumas": {
+  "title": "Dumas Beach",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Dumas_Beach",
+  "kind": "reference",
+  "verified": "page"
  }
 }

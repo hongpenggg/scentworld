@@ -132,7 +132,7 @@ Motion: one opening move (the Earth turns to face the visitor's time zone). Ever
 Accessibility: WCAG AA contrast; every place reachable from a searchable list, which is also the fallback without WebGL; visible focus; no zoom lock.
 
 ## Constraints
-- Static files served from the repo root on Vercel and GitHub Pages (so use relative URLs). No npm script called `build` and no folder called `public`: Vercel would change how it serves the site.
+- Static files served from the repo root on Vercel (use relative URLs, so copies on other hosts work too). No npm script called `build` and no folder called `public`: Vercel would change how it serves the site.
 - CSP: scripts from `'self'` only. No inline scripts or inline handlers, no CDN.
 - The first view of Compose must not download three.js, and music never downloads until asked for.
 - All data-derived text goes in with `textContent`.

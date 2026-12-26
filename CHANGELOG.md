@@ -2,7 +2,7 @@
 
 All notable changes to ScentWorld will be documented in this file.
 
-## [3.0.0] - Unreleased
+## [3.0.0] - 2026-12-26
 
 ### Added
 - **Explore**: a 3D globe of places and their smells, with five scent layers, a time-of-day slider, place comparison, ingredient origin tours and scent postcards. A list view covers devices without WebGL.
@@ -19,6 +19,7 @@ All notable changes to ScentWorld will be documented in this file.
 ### Removed
 - `v2.html`, `oldpage.html` and `assets/perfume-enhancements.js`. Their features live in the new app.
 - Tailwind's CDN build and all other third-party scripts.
+- The GitHub Pages deployment. The site is served from Vercel, where the AI features and security headers work.
 
 ### Security
 - `api/openrouter.ts` accepted any prompt and model, so anyone could spend the site's OpenRouter credit. It now accepts only the two composer tasks.
@@ -209,6 +210,9 @@ If you were using the old Gemini API version:
 - Saved compositions (if any) will work with new scenes
 
 #### GitHub Pages Deployment
+
+**No longer applies. Do not set up this secret: it made the key public.**
+
 - **Action Required:** Set up `VITE_OPENROUTER_API_KEY` secret
 - See [SETUP.md](SETUP.md) for instructions
 - Without this, AI features won't work on deployed site

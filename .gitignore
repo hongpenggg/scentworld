@@ -50,3 +50,7 @@ coverage/
 
 # Patch files
 *.patch
+
+# Playwright
+test-results/
+playwright-report/

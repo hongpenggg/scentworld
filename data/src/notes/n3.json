@@ -1,0 +1,3664 @@
+[
+ {
+  "id": "bergamot",
+  "name": "Bergamot",
+  "family": "Citrus",
+  "material": "natural",
+  "summary": "Oil pressed from the rind of a sour citrus, the bergamot orange, grown mainly on the coast of Reggio Calabria. Sweet, light citrus with a floral side.",
+  "fields": {
+   "character": {
+    "value": [
+     "citrus",
+     "sweet",
+     "floral",
+     "fresh"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Citrus bergamia (Rutaceae), a probable lemon and bitter orange hybrid",
+    "basis": "sourced",
+    "src": [
+     "n3-bergamot-orange"
+    ]
+   },
+   "extraction": {
+    "value": "Cold-pressed from the rind",
+    "basis": "sourced",
+    "src": [
+     "n3-bergamot-essential-oil"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Limonene",
+     "Linalyl acetate",
+     "Linalool",
+     "gamma-Terpinene",
+     "Bergapten"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-bergamot-essential-oil"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Italy (Reggio Calabria)",
+     "Southern France",
+     "Ivory Coast"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-bergamot-orange"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "restricted",
+    "detail": "The IFRA library lists a restriction for expressed bergamot oil. It also has a standard for citrus and other furocoumarin-containing oils.",
+    "src": [
+     "n3-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Citrus Aurantium Bergamia Peel Oil",
+     "Limonene",
+     "Linalyl Acetate"
+    ],
+    "src": [
+     "n3-eu1545",
+     "n3-bergamot-essential-oil"
+    ]
+   }
+  }
+ },
+ {
+  "id": "lemon",
+  "name": "Lemon",
+  "family": "Citrus",
+  "material": "natural",
+  "summary": "Oil from the zest of the lemon: sharp, clean and bright, one of the most familiar openings in perfume.",
+  "fields": {
+   "character": {
+    "value": [
+     "sharp",
+     "zesty",
+     "fresh",
+     "clean"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Citrus limon (Rutaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-lemon"
+    ]
+   },
+   "extraction": {
+    "value": "Oil taken from cells in the peel",
+    "basis": "sourced",
+    "src": [
+     "n3-lemon"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Limonene",
+     "Citral"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-limonene",
+     "n3-citral"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Northeastern India (probable origin)"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-lemon"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "restricted",
+    "detail": "The IFRA library lists a restriction for cold-pressed lemon oil, and one for citral, a lemon constituent. It also has a standard for citrus and other furocoumarin-containing oils.",
+    "src": [
+     "n3-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Citrus Limon Peel Oil",
+     "Limonene"
+    ],
+    "src": [
+     "n3-eu1545",
+     "n3-limonene"
+    ]
+   }
+  }
+ },
+ {
+  "id": "lime",
+  "name": "Lime",
+  "family": "Citrus",
+  "material": "natural",
+  "summary": "Zesty and tart. Unlike most citrus oils, lime oil is usually steam distilled, which changes how it smells compared with pressed peel.",
+  "fields": {
+   "character": {
+    "value": [
+     "tart",
+     "zesty",
+     "green",
+     "fresh"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Several Citrus species and hybrids (Rutaceae), such as Persian lime, Citrus x latifolia",
+    "basis": "sourced",
+    "src": [
+     "n3-lime-fruit"
+    ]
+   },
+   "extraction": {
+    "value": "Usually steam distilled; most other citrus oils are cold-pressed",
+    "basis": "sourced",
+    "src": [
+     "n3-lime-fruit"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Tropical Southeast Asia",
+     "South China"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-lime-fruit"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "restricted",
+    "detail": "The IFRA library lists a restriction for expressed lime oil. It also has a standard for citrus and other furocoumarin-containing oils.",
+    "src": [
+     "n3-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Limonene"
+    ],
+    "src": [
+     "n3-eu1545",
+     "n3-limonene"
+    ]
+   }
+  }
+ },
+ {
+  "id": "orange",
+  "name": "Orange",
+  "family": "Citrus",
+  "material": "natural",
+  "summary": "Sweet orange oil, a by-product of juice making. Juicy, sweet and mostly d-limonene.",
+  "fields": {
+   "character": {
+    "value": [
+     "sweet",
+     "juicy",
+     "bright"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Citrus sinensis (Rutaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-orange-oil"
+    ]
+   },
+   "extraction": {
+    "value": "Cold-pressed by centrifuge during orange juice production",
+    "basis": "sourced",
+    "src": [
+     "n3-orange-oil"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "d-Limonene (over 90%)"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-orange-oil"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard names this oil. The library has a general one for citrus and other oils containing furocoumarins, which may apply.",
+    "src": [
+     "n3-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Citrus Sinensis Peel Oil",
+     "Limonene"
+    ],
+    "src": [
+     "n3-eu1545",
+     "n3-orange-oil"
+    ]
+   }
+  }
+ },
+ {
+  "id": "grapefruit",
+  "name": "Grapefruit",
+  "family": "Citrus",
+  "material": "natural",
+  "summary": "Tart and slightly bitter citrus. Nootkatone and a sulphur compound, grapefruit mercaptan, help give it away.",
+  "fields": {
+   "character": {
+    "value": [
+     "tart",
+     "bitter",
+     "juicy",
+     "fresh"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Citrus x paradisi (Rutaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-grapefruit"
+    ]
+   },
+   "extraction": {
+    "value": "Cold-pressed (expressed) from the peel, as is usual for citrus oils",
+    "basis": "sourced",
+    "src": [
+     "n3-lime-fruit"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Nootkatone",
+     "Grapefruit mercaptan",
+     "Limonene"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-nootkatone",
+     "n3-grapefruit",
+     "n3-limonene"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Barbados, 18th century"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-grapefruit"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "restricted",
+    "detail": "The IFRA library lists a restriction for expressed grapefruit oil, and a specification for nootkatone. It also has a standard for citrus and other furocoumarin-containing oils.",
+    "src": [
+     "n3-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Limonene"
+    ],
+    "src": [
+     "n3-eu1545",
+     "n3-limonene"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mandarin",
+  "name": "Mandarin",
+  "family": "Citrus",
+  "material": "natural",
+  "summary": "Peel oil of the small, flat mandarin. Softer than orange, with floral and bitter orange shades.",
+  "fields": {
+   "character": {
+    "value": [
+     "citrus",
+     "floral",
+     "bitter orange",
+     "aldehydic"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-mandarin-orange"
+    ]
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Citrus reticulata (Rutaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-mandarin-orange"
+    ]
+   },
+   "extraction": {
+    "value": "Oil expressed from the peel",
+    "basis": "sourced",
+    "src": [
+     "n3-mandarin-orange"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Limonene"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-limonene"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard names this oil. The library has a general one for citrus and other oils containing furocoumarins, which may apply.",
+    "src": [
+     "n3-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Limonene"
+    ],
+    "src": [
+     "n3-eu1545",
+     "n3-limonene"
+    ]
+   }
+  }
+ },
+ {
+  "id": "tangerine",
+  "name": "Tangerine",
+  "family": "Citrus",
+  "material": "natural",
+  "summary": "A deeper orange relative of the mandarin, named after Tangier. Sweet, bright peel.",
+  "fields": {
+   "character": {
+    "value": [
+     "sweet",
+     "tangy",
+     "bright"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Citrus x tangerina, often treated as a variety of Citrus reticulata (Rutaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-tangerine"
+    ]
+   },
+   "extraction": {
+    "value": "Cold-pressed (expressed) from the peel, as is usual for citrus oils",
+    "basis": "sourced",
+    "src": [
+     "n3-lime-fruit"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Name first used for fruit shipped from Tangier, Morocco"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-tangerine"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard names this oil. The library has a general one for citrus and other oils containing furocoumarins, which may apply.",
+    "src": [
+     "n3-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Limonene"
+    ],
+    "src": [
+     "n3-eu1545",
+     "n3-limonene"
+    ]
+   }
+  }
+ },
+ {
+  "id": "yuzu",
+  "name": "Yuzu",
+  "family": "Citrus",
+  "material": "natural",
+  "summary": "A very aromatic East Asian citrus used much like lemon in Japan. Tart and fragrant peel.",
+  "fields": {
+   "character": {
+    "value": [
+     "tart",
+     "fragrant",
+     "green",
+     "floral"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Citrus x junos (Rutaceae), a hybrid of a mandarin and the ichang papeda",
+    "basis": "sourced",
+    "src": [
+     "n3-yuzu"
+    ]
+   },
+   "extraction": {
+    "value": "Cold-pressed (expressed) from the peel, as is usual for citrus oils",
+    "basis": "sourced",
+    "src": [
+     "n3-lime-fruit"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Yuzunone",
+     "Limonene"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-yuzu",
+     "n3-limonene"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Central China and Tibet",
+     "Japan"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-yuzu"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard names this oil. The library has a general one for citrus and other oils containing furocoumarins, which may apply.",
+    "src": [
+     "n3-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Limonene"
+    ],
+    "src": [
+     "n3-eu1545",
+     "n3-limonene"
+    ]
+   }
+  }
+ },
+ {
+  "id": "pomelo",
+  "name": "Pomelo",
+  "family": "Citrus",
+  "material": "accord",
+  "summary": "The large, mild citrus of Southeast Asia. In perfume it is usually a soft, watery grapefruit accord.",
+  "fields": {
+   "character": {
+    "value": [
+     "mild",
+     "juicy",
+     "fresh"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Citrus maxima (Rutaceae), a non-hybrid species",
+    "basis": "sourced",
+    "src": [
+     "n3-pomelo"
+    ]
+   },
+   "extraction": {
+    "value": "Usually rebuilt from citrus oils and aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   },
+   "origins": {
+    "value": [
+     "Southeast Asia",
+     "Malaysia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-pomelo"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "citron",
+  "name": "Citron",
+  "family": "Citrus",
+  "material": "natural",
+  "summary": "An old, thick-rinded citrus prized more for its powerful smell than its flesh.",
+  "fields": {
+   "character": {
+    "value": [
+     "zesty",
+     "rich",
+     "fresh"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Citrus medica (Rutaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-citron"
+    ]
+   },
+   "extraction": {
+    "value": "Cold-pressed (expressed) from the peel, as is usual for citrus oils",
+    "basis": "sourced",
+    "src": [
+     "n3-lime-fruit"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Southeast foothills of the Himalayas (thought to be native)"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-citron"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard names this oil. The library has a general one for citrus and other oils containing furocoumarins, which may apply.",
+    "src": [
+     "n3-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Limonene"
+    ],
+    "src": [
+     "n3-eu1545",
+     "n3-limonene"
+    ]
+   }
+  }
+ },
+ {
+  "id": "blood-orange",
+  "name": "Blood Orange",
+  "family": "Citrus",
+  "material": "natural",
+  "summary": "Red-fleshed orange with a stronger aroma than an ordinary one. Tarocco, Moro and Sanguinello are the main types.",
+  "fields": {
+   "character": {
+    "value": [
+     "sweet",
+     "tangy",
+     "berry-like"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Citrus x sinensis cultivars (Rutaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-blood-orange",
+     "n3-orange-oil"
+    ]
+   },
+   "extraction": {
+    "value": "Cold-pressed (expressed) from the peel, as is usual for citrus oils",
+    "basis": "sourced",
+    "src": [
+     "n3-lime-fruit"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Italy (Sicily)",
+     "Spain",
+     "Southern Mediterranean"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-blood-orange"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard names this oil. The library has a general one for citrus and other oils containing furocoumarins, which may apply.",
+    "src": [
+     "n3-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Citrus Sinensis Peel Oil",
+     "Limonene"
+    ],
+    "src": [
+     "n3-eu1545",
+     "n3-limonene",
+     "n3-blood-orange"
+    ]
+   }
+  }
+ },
+ {
+  "id": "bitter-orange",
+  "name": "Bitter Orange",
+  "family": "Citrus",
+  "material": "natural",
+  "summary": "Peel oil of the bitter orange, drier and greener than sweet orange. The same tree gives neroli and petitgrain.",
+  "fields": {
+   "character": {
+    "value": [
+     "bitter",
+     "zesty",
+     "dry",
+     "green"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Citrus x aurantium (Rutaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-bitter-orange"
+    ]
+   },
+   "extraction": {
+    "value": "Essential oil taken from the peel of unripe bitter oranges",
+    "basis": "sourced",
+    "src": [
+     "n3-bitter-orange"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Southeast Asia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-bitter-orange"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "restricted",
+    "detail": "The IFRA library lists a restriction for expressed bitter orange peel oil. It also has a standard for citrus and other furocoumarin-containing oils.",
+    "src": [
+     "n3-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Citrus Aurantium Amara Peel Oil",
+     "Limonene"
+    ],
+    "src": [
+     "n3-eu1545",
+     "n3-limonene"
+    ]
+   }
+  }
+ },
+ {
+  "id": "petitgrain",
+  "name": "Petitgrain",
+  "family": "Citrus",
+  "material": "natural",
+  "summary": "Distilled from bitter orange leaves and twigs. Woody, green orange, common in colognes.",
+  "fields": {
+   "character": {
+    "value": [
+     "green",
+     "woody",
+     "orange"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-petitgrain"
+    ]
+   },
+   "volatility": {
+    "value": "Moderate, shows in the heart",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Citrus aurantium ssp. amara (Rutaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-petitgrain"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of leaves and green twigs",
+    "basis": "sourced",
+    "src": [
+     "n3-petitgrain"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Linalyl acetate",
+     "Linalool",
+     "beta-Pinene",
+     "alpha-Terpineol",
+     "Geranyl acetate"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-petitgrain"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Paraguay",
+     "France"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-petitgrain"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard names this oil. The library has a general one for citrus and other oils containing furocoumarins, which may apply.",
+    "src": [
+     "n3-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Linalyl Acetate"
+    ],
+    "src": [
+     "n3-eu1545",
+     "n3-petitgrain"
+    ]
+   }
+  }
+ },
+ {
+  "id": "lemongrass",
+  "name": "Lemongrass",
+  "family": "Citrus",
+  "material": "natural",
+  "summary": "A tropical grass whose oil is mostly citral: strong, grassy lemon.",
+  "fields": {
+   "character": {
+    "value": [
+     "lemony",
+     "grassy",
+     "green",
+     "sharp"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Cymbopogon citratus (Poaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-cymbopogon-citratus"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of the leaves",
+    "basis": "estimate",
+    "src": []
+   },
+   "molecules": {
+    "value": [
+     "Citral (65 to 85%)",
+     "Myrcene",
+     "Citronellal",
+     "Geraniol",
+     "Linalool"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-cymbopogon-citratus"
+    ]
+   },
+   "origins": {
+    "value": [
+     "South Asia",
+     "Maritime Southeast Asia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-cymbopogon-citratus"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "The IFRA library lists a restriction for citral, which makes up most of lemongrass oil.",
+    "src": [
+     "n3-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Lemongrass Oil",
+     "Citral"
+    ],
+    "src": [
+     "n3-eu1545",
+     "n3-cymbopogon-citratus"
+    ]
+   }
+  }
+ },
+ {
+  "id": "lemon-verbena",
+  "name": "Lemon Verbena",
+  "family": "Citrus",
+  "material": "both",
+  "summary": "A South American shrub with leaves that smell strongly of lemon. Its true oil is prohibited in EU cosmetics, so the note is often rebuilt.",
+  "fields": {
+   "character": {
+    "value": [
+     "lemony",
+     "green",
+     "herbal"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Aloysia citrodora (Verbenaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-aloysia-citrodora"
+    ]
+   },
+   "extraction": {
+    "value": "Leaves were historically steam distilled; an absolute is also made",
+    "basis": "sourced",
+    "src": [
+     "n3-aloysia-citrodora"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Citral (30 to 35%)",
+     "Nerol",
+     "Geraniol"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-aloysia-citrodora"
+    ]
+   },
+   "origins": {
+    "value": [
+     "South America"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-aloysia-citrodora"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "listed",
+    "detail": "The IFRA library lists a standard for verbena oil and absolute (Lippia citriodora); the index leaves its type blank. In the EU, verbena oils other than the absolute are prohibited as fragrance ingredients.",
+    "src": [
+     "n3-ifra",
+     "n3-aloysia-citrodora"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Verbena absolute",
+     "Citral"
+    ],
+    "src": [
+     "n3-eu1545",
+     "n3-aloysia-citrodora"
+    ]
+   }
+  }
+ },
+ {
+  "id": "kumquat",
+  "name": "Kumquat",
+  "family": "Citrus",
+  "material": "both",
+  "summary": "A tiny citrus eaten peel and all. The peel carries most of the aroma: sweet rind over sour flesh.",
+  "fields": {
+   "character": {
+    "value": [
+     "zesty",
+     "tart",
+     "sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Citrus japonica (Rutaceae), also classed as Fortunella",
+    "basis": "sourced",
+    "src": [
+     "n3-kumquat"
+    ]
+   },
+   "extraction": {
+    "value": "Peel oil exists; often rebuilt as an accord",
+    "basis": "estimate",
+    "src": []
+   },
+   "molecules": {
+    "value": [
+     "Limonene (about 93% of peel oil)",
+     "Carbonyl compounds"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-kumquat"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Southern China"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-kumquat"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard names this oil. The library has a general one for citrus and other oils containing furocoumarins, which may apply.",
+    "src": [
+     "n3-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Limonene"
+    ],
+    "src": [
+     "n3-eu1545",
+     "n3-kumquat"
+    ]
+   }
+  }
+ },
+ {
+  "id": "clementine",
+  "name": "Clementine",
+  "family": "Citrus",
+  "material": "natural",
+  "summary": "A mandarin and sweet orange hybrid first propagated in Algeria. Sweet with an intense peel aroma.",
+  "fields": {
+   "character": {
+    "value": [
+     "sweet",
+     "juicy",
+     "zesty"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Citrus x clementina (Rutaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-clementine"
+    ]
+   },
+   "extraction": {
+    "value": "Cold-pressed (expressed) from the peel, as is usual for citrus oils",
+    "basis": "sourced",
+    "src": [
+     "n3-lime-fruit"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Limonene",
+     "Myrcene",
+     "Linalool",
+     "alpha-Pinene"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-clementine"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Algeria"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-clementine"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard names this oil. The library has a general one for citrus and other oils containing furocoumarins, which may apply.",
+    "src": [
+     "n3-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Limonene"
+    ],
+    "src": [
+     "n3-eu1545",
+     "n3-clementine"
+    ]
+   }
+  }
+ },
+ {
+  "id": "calamansi",
+  "name": "Calamansi",
+  "family": "Citrus",
+  "material": "accord",
+  "summary": "A small, very sour Philippine citrus. Perfumers usually recreate it: between lime and mandarin.",
+  "fields": {
+   "character": {
+    "value": [
+     "sour",
+     "zesty",
+     "green"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Citrus x microcarpa (Rutaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-calamansi"
+    ]
+   },
+   "extraction": {
+    "value": "Usually rebuilt from citrus oils and aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   },
+   "origins": {
+    "value": [
+     "Philippines",
+     "Parts of Indonesia and Malaysia",
+     "Southern China"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-calamansi"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "apple",
+  "name": "Apple",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "Perfumers recreate apple from esters and green notes for a crisp or ripe effect.",
+  "fields": {
+   "character": {
+    "value": [
+     "crisp",
+     "green",
+     "juicy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Malus domestica (Rosaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-apple"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Ethyl butyrate",
+     "Ethyl 2-methylpropionate",
+     "2-Methylbutanal",
+     "Ethyl acetate"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-apple"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Central Asia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-apple"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "peach",
+  "name": "Peach",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "A recreated note: soft, velvety and lactonic. A ripe peach gives off more than a hundred volatile compounds.",
+  "fields": {
+   "character": {
+    "value": [
+     "velvety",
+     "creamy",
+     "juicy",
+     "sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, shows in the heart",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Prunus persica (Rosaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-peach"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "gamma-Undecalactone",
+     "gamma-Decalactone"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "origins": {
+    "value": [
+     "China"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-peach"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "pear",
+  "name": "Pear",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "Built from esters such as ethyl decadienoate, known as pear ester. Juicy and light.",
+  "fields": {
+   "character": {
+    "value": [
+     "juicy",
+     "watery",
+     "sweet",
+     "green"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Pyrus species (Rosaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-pear"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Ethyl decadienoate",
+     "Isoamyl acetate"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-ethyl-decadienoate",
+     "n3-isoamyl-acetate"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Central Asia",
+     "East Asia",
+     "Europe"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-pear"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "plum",
+  "name": "Plum",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "A recreated dark fruit note, jammy and rich, often set in the heart of a scent.",
+  "fields": {
+   "character": {
+    "value": [
+     "jammy",
+     "dark",
+     "sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, shows in the heart",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Prunus domestica, Prunus salicina and other plums (Rosaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-plum"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Europe",
+     "Caucasus",
+     "China"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-plum"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "apricot",
+  "name": "Apricot",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "A recreated note, velvety and sweet, halfway between peach and dried fruit.",
+  "fields": {
+   "character": {
+    "value": [
+     "velvety",
+     "sweet",
+     "tart"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, shows in the heart",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Prunus armeniaca (Rosaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-apricot"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Central Asia",
+     "China"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-apricot"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "fig",
+  "name": "Fig",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "Milky, green fig is an accord. The leaf absolute is prohibited by IFRA, so perfumers rebuild the leaf and fruit.",
+  "fields": {
+   "character": {
+    "value": [
+     "milky",
+     "green",
+     "woody",
+     "sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, shows in the heart",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Ficus carica (Moraceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-fig"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Mediterranean region",
+     "Western and southern Asia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-fig"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard covers the fruit. The library does prohibit fig leaf absolute, so fig accords are built without it.",
+    "src": [
+     "n3-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "cherry",
+  "name": "Cherry",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "A recreated note, usually leaning on almond-like benzaldehyde with sweet red fruit around it.",
+  "fields": {
+   "character": {
+    "value": [
+     "almond-like",
+     "sweet",
+     "tart"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, shows in the heart",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Prunus avium (sweet) and Prunus cerasus (sour), Rosaceae",
+    "basis": "sourced",
+    "src": [
+     "n3-cherry"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Benzaldehyde"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "origins": {
+    "value": [
+     "Europe",
+     "Western Asia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-cherry"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord; formula varies by supplier. Benzaldehyde, often used in cherry accords, has an IFRA restriction.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "strawberry",
+  "name": "Strawberry",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "Perfumers recreate the jammy, sweet smell with aroma chemicals; furaneol is one of the fruit's own.",
+  "fields": {
+   "character": {
+    "value": [
+     "jammy",
+     "sweet",
+     "juicy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Fragaria x ananassa (Rosaceae)",
+    "basis": "estimate",
+    "src": []
+   },
+   "molecules": {
+    "value": [
+     "Furaneol"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-strawberry"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "raspberry",
+  "name": "Raspberry",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "Rebuilt around raspberry ketone, the main aroma compound of red raspberries, which the fruit holds in only tiny amounts.",
+  "fields": {
+   "character": {
+    "value": [
+     "tart",
+     "jammy",
+     "sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, shows in the heart",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Rubus idaeus (Rosaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-raspberry"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Raspberry ketone"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-raspberry-ketone"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord; formula varies by supplier. Raspberry ketone, 4-(4-hydroxyphenyl)butan-2-one, has an IFRA restriction.",
+    "src": [
+     "n3-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "blackberry",
+  "name": "Blackberry",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "A recreated dark berry note, tart and winey with a leafy edge.",
+  "fields": {
+   "character": {
+    "value": [
+     "dark",
+     "tart",
+     "jammy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, shows in the heart",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Rubus species (Rosaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-blackberry"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "blueberry",
+  "name": "Blueberry",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "A recreated note: soft, sweet and faintly floral berry.",
+  "fields": {
+   "character": {
+    "value": [
+     "sweet",
+     "soft",
+     "fruity"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Vaccinium species (Ericaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-blueberry"
+    ]
+   },
+   "origins": {
+    "value": [
+     "North America (commercial species)"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-blueberry"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "blackcurrant",
+  "name": "Blackcurrant",
+  "family": "Fruit",
+  "material": "both",
+  "summary": "Buds of the blackcurrant are distilled for perfume: sharp, green and catty. The berry effect is often built as an accord.",
+  "fields": {
+   "character": {
+    "value": [
+     "tart",
+     "green",
+     "fruity",
+     "catty"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Ribes nigrum (Grossulariaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-blackcurrant"
+    ]
+   },
+   "extraction": {
+    "value": "Essential oil distilled from unopened buds",
+    "basis": "sourced",
+    "src": [
+     "n3-blackcurrant"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Northern and central Europe",
+     "Northern Asia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-blackcurrant"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n3-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "redcurrant",
+  "name": "Redcurrant",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "A recreated note, bright and sharply tart with little sweetness.",
+  "fields": {
+   "character": {
+    "value": [
+     "tart",
+     "bright",
+     "fresh"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Ribes rubrum (Grossulariaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-redcurrant"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Western Europe"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-redcurrant"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "gooseberry",
+  "name": "Gooseberry",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "A recreated note: tart, green, slightly winey.",
+  "fields": {
+   "character": {
+    "value": [
+     "tart",
+     "green",
+     "juicy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Ribes uva-crispa (Grossulariaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-gooseberry"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "grape",
+  "name": "Grape",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "A recreated note. Methyl anthranilate gives the familiar Concord grape smell.",
+  "fields": {
+   "character": {
+    "value": [
+     "sweet",
+     "musky",
+     "fruity"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Vitis vinifera and Vitis labrusca (Vitaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-grape"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Methyl anthranilate"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-methyl-anthranilate"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Mediterranean and Central Asia",
+     "Eastern North America"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-grape"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "melon",
+  "name": "Melon",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "Perfumers recreate melon as a watery, sweet and slightly green note.",
+  "fields": {
+   "character": {
+    "value": [
+     "watery",
+     "sweet",
+     "green"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Cucumis melo (Cucurbitaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-melon"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "watermelon",
+  "name": "Watermelon",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "A recreated note, often using Calone, a synthetic with a watery, ozonic smell nicknamed watermelon ketone.",
+  "fields": {
+   "character": {
+    "value": [
+     "watery",
+     "ozonic",
+     "sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Citrullus lanatus (Cucurbitaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-watermelon"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Calone"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-calone"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Sudan (domestication)"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-watermelon"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "mango",
+  "name": "Mango",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "A recreated tropical note: sweet and juicy with the resinous edge of ripe mango skin.",
+  "fields": {
+   "character": {
+    "value": [
+     "tropical",
+     "sweet",
+     "resinous",
+     "juicy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, shows in the heart",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Mangifera indica (Anacardiaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-mango"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Northeastern India to Myanmar"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-mango"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "papaya",
+  "name": "Papaya",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "A recreated tropical note, soft, sweet and slightly musky.",
+  "fields": {
+   "character": {
+    "value": [
+     "soft",
+     "sweet",
+     "tropical"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Carica papaya (Caricaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-papaya"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Southern Mexico",
+     "Central America"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-papaya"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "passionfruit",
+  "name": "Passionfruit",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "A tropical note, tangy and heady, mostly built by perfumers.",
+  "fields": {
+   "character": {
+    "value": [
+     "tangy",
+     "tropical",
+     "sharp"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Passiflora edulis (Passifloraceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-passion-fruit"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Southern Brazil",
+     "Paraguay",
+     "Northern Argentina"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-passion-fruit"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "lychee",
+  "name": "Lychee",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "A recreated note with a rose-like, juicy sweetness; rose oxide and geraniol are among the fruit's own aroma compounds.",
+  "fields": {
+   "character": {
+    "value": [
+     "rosy",
+     "juicy",
+     "sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Litchi chinensis (Sapindaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-lychee"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "cis-Rose oxide",
+     "Linalool",
+     "Geraniol",
+     "Furaneol"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-lychee"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "guava",
+  "name": "Guava",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "A recreated tropical note; the ripe fruit smells a little like lemon rind, but softer.",
+  "fields": {
+   "character": {
+    "value": [
+     "tropical",
+     "sweet",
+     "citrus-tinged"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Psidium guajava (Myrtaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-guava"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Mexico",
+     "Central America",
+     "Northern South America",
+     "Caribbean"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-guava"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "pomegranate",
+  "name": "Pomegranate",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "Perfumers recreate pomegranate as a tart, juicy red-fruit accord.",
+  "fields": {
+   "character": {
+    "value": [
+     "tart",
+     "red fruit",
+     "juicy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Punica granatum (Lythraceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-pomegranate"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Iran and neighbouring regions"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-pomegranate"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "persimmon",
+  "name": "Persimmon",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "A recreated note: honeyed, soft orange fruit.",
+  "fields": {
+   "character": {
+    "value": [
+     "honeyed",
+     "soft",
+     "sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, shows in the heart",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Diospyros species (Ebenaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-persimmon"
+    ]
+   },
+   "origins": {
+    "value": [
+     "China",
+     "Northeast India",
+     "Northern Indochina"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-persimmon"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "quince",
+  "name": "Quince",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "The hard golden fruit is strongly aromatic, but perfume versions are accords of apple, pear and floral notes.",
+  "fields": {
+   "character": {
+    "value": [
+     "fragrant",
+     "tart",
+     "floral"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, shows in the heart",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Cydonia oblonga (Rosaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-quince"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Hyrcanian forests south of the Caspian Sea"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-quince"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "coconut",
+  "name": "Coconut",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "Creamy, sweet coconut is usually made with lactones rather than taken from the fruit.",
+  "fields": {
+   "character": {
+    "value": [
+     "creamy",
+     "milky",
+     "sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, shows in the heart",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Cocos nucifera (Arecaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-coconut"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "gamma-Nonalactone"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "origins": {
+    "value": [
+     "Southeast Asia",
+     "New Guinea",
+     "Southwestern Pacific"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-coconut"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "date",
+  "name": "Date",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "A recreated dried-fruit note: brown sugar, caramel and soft wood.",
+  "fields": {
+   "character": {
+    "value": [
+     "syrupy",
+     "caramel",
+     "dried fruit"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "botanical": {
+    "value": "Phoenix dactylifera (Arecaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-date-palm"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Gulf States and Iraq to Pakistan and India"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-date-palm"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "banana",
+  "name": "Banana",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "Built around isoamyl acetate, the main aroma compound of fresh bananas.",
+  "fields": {
+   "character": {
+    "value": [
+     "sweet",
+     "creamy",
+     "estery"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Musa species (Musaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-banana"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Isoamyl acetate",
+     "Butyl acetate",
+     "Isobutyl acetate"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-banana"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Tropical Indomalaya and Australia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-banana"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "pineapple",
+  "name": "Pineapple",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "A recreated note, often built with allyl hexanoate. Sweet, sharp and tropical.",
+  "fields": {
+   "character": {
+    "value": [
+     "tangy",
+     "sweet",
+     "tropical"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Ananas comosus (Bromeliaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-pineapple"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Allyl hexanoate"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-allyl-hexanoate"
+    ]
+   },
+   "origins": {
+    "value": [
+     "South America"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-pineapple"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord; formula varies by supplier. The IFRA library has a specification for allyl esters, a class that includes allyl hexanoate.",
+    "src": [
+     "n3-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "kiwi",
+  "name": "Kiwi",
+  "family": "Fruit",
+  "material": "accord",
+  "summary": "A recreated note: green, tart and juicy.",
+  "fields": {
+   "character": {
+    "value": [
+     "green",
+     "tart",
+     "juicy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Actinidia deliciosa and related species (Actinidiaceae)",
+    "basis": "sourced",
+    "src": [
+     "n3-kiwifruit"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Central and eastern China"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-kiwifruit"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated by perfumers with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "rum",
+  "name": "Rum",
+  "family": "Boozy",
+  "material": "accord",
+  "summary": "A boozy accord after the sugarcane spirit: molasses, brown sugar and barrel wood.",
+  "fields": {
+   "character": {
+    "value": [
+     "sweet",
+     "molasses",
+     "warm",
+     "boozy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, shows in the heart",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Made from sugarcane molasses or juice",
+    "basis": "sourced",
+    "src": [
+     "n3-rum"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Caribbean, 17th century"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-rum"
+    ]
+   },
+   "extraction": {
+    "value": "Usually an accord built to evoke the drink",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "whiskey",
+  "name": "Whiskey",
+  "family": "Boozy",
+  "material": "accord",
+  "summary": "Accord of grain spirit aged in oak, often charred: woody, warm, sometimes smoky.",
+  "fields": {
+   "character": {
+    "value": [
+     "oaky",
+     "warm",
+     "smoky",
+     "boozy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "botanical": {
+    "value": "Made from fermented grain and aged in wooden casks, often charred white oak",
+    "basis": "sourced",
+    "src": [
+     "n3-whisky"
+    ]
+   },
+   "extraction": {
+    "value": "Usually an accord built to evoke the drink",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "cognac",
+  "name": "Cognac",
+  "family": "Boozy",
+  "material": "accord",
+  "summary": "Accord after the French brandy, twice distilled from grape wine and aged in oak.",
+  "fields": {
+   "character": {
+    "value": [
+     "winey",
+     "oaky",
+     "dried fruit",
+     "warm"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, shows in the heart",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Distilled wine aged in French oak",
+    "basis": "sourced",
+    "src": [
+     "n3-cognac"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Cognac region, France"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-cognac"
+    ]
+   },
+   "extraction": {
+    "value": "Usually an accord built to evoke the drink",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "brandy",
+  "name": "Brandy",
+  "family": "Boozy",
+  "material": "accord",
+  "summary": "A warm accord of distilled wine or fruit: dried fruit, caramel and wood.",
+  "fields": {
+   "character": {
+    "value": [
+     "fruity",
+     "warm",
+     "woody"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, shows in the heart",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Distilled from wine, pomace or other fruit",
+    "basis": "sourced",
+    "src": [
+     "n3-brandy"
+    ]
+   },
+   "extraction": {
+    "value": "Usually an accord built to evoke the drink",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "wine",
+  "name": "Wine",
+  "family": "Boozy",
+  "material": "accord",
+  "summary": "A winey accord: red fruit, tannin and a little cellar oak.",
+  "fields": {
+   "character": {
+    "value": [
+     "fruity",
+     "tart",
+     "tannic"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, shows in the heart",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Usually Vitis vinifera grapes",
+    "basis": "sourced",
+    "src": [
+     "n3-wine"
+    ]
+   },
+   "extraction": {
+    "value": "Usually an accord built to evoke the drink",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "champagne",
+  "name": "Champagne",
+  "family": "Boozy",
+  "material": "accord",
+  "summary": "A sparkling accord suggesting the French wine whose bubbles come from a second fermentation in the bottle.",
+  "fields": {
+   "character": {
+    "value": [
+     "effervescent",
+     "crisp",
+     "fruity",
+     "yeasty"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Sparkling wine with a second fermentation in bottle",
+    "basis": "sourced",
+    "src": [
+     "n3-champagne"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Champagne region, France"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-champagne"
+    ]
+   },
+   "extraction": {
+    "value": "Usually an accord built to evoke the drink",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "sake",
+  "name": "Sake",
+  "family": "Boozy",
+  "material": "accord",
+  "summary": "Accord after Japan's rice brew, where yeast makes fruity esters that recall banana and apple.",
+  "fields": {
+   "character": {
+    "value": [
+     "ricey",
+     "fruity",
+     "clean"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Brewed from rice with koji and yeast",
+    "basis": "sourced",
+    "src": [
+     "n3-sake"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Ethyl caproate",
+     "Isoamyl acetate"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-sake"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Japan"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-sake"
+    ]
+   },
+   "extraction": {
+    "value": "Usually an accord built to evoke the drink",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "beer",
+  "name": "Beer",
+  "family": "Boozy",
+  "material": "accord",
+  "summary": "A rare, playful accord: malted grain, yeast and hops.",
+  "fields": {
+   "character": {
+    "value": [
+     "malty",
+     "yeasty",
+     "bitter",
+     "green"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, shows in the heart",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Brewed from cereal, mostly malted barley, with hops",
+    "basis": "sourced",
+    "src": [
+     "n3-beer"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Western Iran: barley beer evidence about 3500 to 3100 BC"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-beer"
+    ]
+   },
+   "extraction": {
+    "value": "Usually an accord built to evoke the drink",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "absinthe",
+  "name": "Absinthe",
+  "family": "Boozy",
+  "material": "accord",
+  "summary": "Anise, fennel and wormwood: the green herbal accord of the spirit.",
+  "fields": {
+   "character": {
+    "value": [
+     "anisic",
+     "herbal",
+     "green",
+     "bitter"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, shows in the heart",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Flavoured with Artemisia absinthium, green anise and sweet fennel",
+    "basis": "sourced",
+    "src": [
+     "n3-absinthe"
+    ]
+   },
+   "extraction": {
+    "value": "Usually an accord built to evoke the drink",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord; formula varies by supplier. Thujone, a wormwood constituent, has an IFRA restriction.",
+    "src": [
+     "n3-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "gin",
+  "name": "Gin",
+  "family": "Boozy",
+  "material": "accord",
+  "summary": "Juniper first, coriander second: the dry, sparkling accord of the spirit.",
+  "fields": {
+   "character": {
+    "value": [
+     "juniper",
+     "dry",
+     "spicy",
+     "fresh"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, gone within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Flavoured mainly with juniper berries and coriander",
+    "basis": "sourced",
+    "src": [
+     "n3-gin"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Dutch and Flemish juniper spirits, 17th century",
+     "England"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n3-gin"
+    ]
+   },
+   "extraction": {
+    "value": "Usually an accord built to evoke the drink",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Usually an accord; the formula varies by supplier, so no single material was checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ }
+]

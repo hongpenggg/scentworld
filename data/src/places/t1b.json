@@ -1,0 +1,3828 @@
+[
+ {
+  "id": "karachi-empress-market",
+  "name": "Empress Market",
+  "city": "Karachi",
+  "country": "Pakistan",
+  "iso2": "PK",
+  "lat": 24.8625,
+  "lng": 67.02944,
+  "tz": "Asia/Karachi",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Ground spices at the stalls",
+    "note": "Spices",
+    "basis": "documented",
+    "sources": [
+     "t1b-dawn-empress"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Turmeric, chilli and cumin heaps",
+    "note": "Turmeric",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Loose tea",
+    "note": "Black Tea",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Dried fruit",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Built in the British era in the Saddar quarter, Empress Market is Karachi's oldest market, and spice sellers still trade under its roof.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-wikipedia-empress",
+   "t1b-dawn-empress"
+  ]
+ },
+ {
+  "id": "karachi-burns-road",
+  "name": "Burns Road food street",
+  "city": "Karachi",
+  "country": "Pakistan",
+  "iso2": "PK",
+  "lat": 24.8567,
+  "lng": 67.0162,
+  "tz": "Asia/Karachi",
+  "tier": 1,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Seekh kebabs over open flame",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-dawn-burns"
+    ],
+    "day": [
+     0,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Smoke from sizzling karahi pans",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1b-dawn-burns"
+    ],
+    "day": [
+     0,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Frying puri at breakfast",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "label": "Sweet shop syrup",
+    "note": "Caramel",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-burns"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Officially Muhammad Bin Qasim Road, this food street is known for restaurants and vendors, many of the older kitchens dating from the 1940s.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-burns",
+   "t1b-dawn-burns"
+  ]
+ },
+ {
+  "id": "karachi-fish-harbour",
+  "name": "Karachi Fish Harbour",
+  "city": "Karachi",
+  "country": "Pakistan",
+  "iso2": "PK",
+  "lat": 24.848,
+  "lng": 66.975,
+  "tz": "Asia/Karachi",
+  "tier": 1,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Fresh catch on the jetty",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1b-dawn-harbour"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Salt water around the boats",
+    "note": "Sea Water",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-fishharbour"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Shrimp at the auction halls",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-dawn-harbour"
+    ],
+    "day": [
+     3,
+     2,
+     0,
+     0
+    ]
+   }
+  ],
+  "story": "Most of Pakistan's fish and seafood catch passes through this harbour in Keamari, where boats unload and auctions set prices.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-wikipedia-fishharbour",
+   "t1b-dawn-harbour"
+  ]
+ },
+ {
+  "id": "karachi-ghazi-shrine",
+  "name": "Shrine of Abdullah Shah Ghazi",
+  "city": "Karachi",
+  "country": "Pakistan",
+  "iso2": "PK",
+  "lat": 24.812,
+  "lng": 67.03,
+  "tz": "Asia/Karachi",
+  "tier": 1,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Incense by the tomb",
+    "note": "Incense",
+    "basis": "documented",
+    "sources": [
+     "t1b-dawn-ghazi"
+    ],
+    "day": [
+     1,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Rose petals and garlands",
+    "note": "Rose",
+    "basis": "documented",
+    "sources": [
+     "t1b-dawn-ghazi"
+    ],
+    "day": [
+     1,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Humid sea air on the hillock",
+    "note": "Sea Salt",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-clifton"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Devotees climb to the tomb of the eighth-century Sufi Abdullah Shah Ghazi in seaside Clifton, filing past the grave with flowers in hand.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-dawn-ghazi",
+   "t1b-wikipedia-clifton"
+  ]
+ },
+ {
+  "id": "karachi-frere-hall",
+  "name": "Frere Hall gardens",
+  "city": "Karachi",
+  "country": "Pakistan",
+  "iso2": "PK",
+  "lat": 24.8475,
+  "lng": 67.0328,
+  "tz": "Asia/Karachi",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Lawn after watering",
+    "note": "Cut Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Old books in the library",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-frere"
+    ],
+    "day": [
+     0,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Leafy shade",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-frere"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Completed in 1865 as a town hall, Frere Hall now holds a library and exhibitions, with gardens on either side that once carried royal names.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-frere"
+  ]
+ },
+ {
+  "id": "karachi-clifton-shore",
+  "name": "Clifton seashore",
+  "city": "Karachi",
+  "country": "Pakistan",
+  "iso2": "PK",
+  "lat": 24.817,
+  "lng": 67.033,
+  "tz": "Asia/Karachi",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Sea breeze off the Arabian Sea",
+    "note": "Ocean Breeze",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-clifton"
+    ],
+    "day": [
+     2,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Wet sand",
+    "note": "Sand",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-clifton"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Corn roasting on carts",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     1,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "Before British rule this stretch of shore was known locally as the place of winds, and Clifton grew up beside it into a seaside district.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-wikipedia-clifton"
+  ]
+ },
+ {
+  "id": "mumbai-crawford-market",
+  "name": "Crawford Market",
+  "city": "Mumbai",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 18.947414,
+  "lng": 72.83471,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Ripe mangoes in season",
+    "note": "Mango",
+    "basis": "documented",
+    "sources": [
+     "t1b-indagare-crawford"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Whole and ground spices",
+    "note": "Spices",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fresh vegetables and herbs",
+    "note": "Green Leaves",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Finished in 1869, this South Mumbai market hall is officially the Mahatma Jyotiba Phule Mandai, though most people use the older name.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-crawford",
+   "t1b-indagare-crawford"
+  ],
+  "season": "Mangoes peak April to June"
+ },
+ {
+  "id": "mumbai-sassoon-dock",
+  "name": "Sassoon Dock",
+  "city": "Mumbai",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 18.9116139,
+  "lng": 72.8261417,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Fish landing before breakfast",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1b-goya-sassoon"
+    ],
+    "day": [
+     3,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Salt harbour water",
+    "note": "Sea Water",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-sassoon"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Diesel from the boats",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Ice and pomfret in baskets",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-sassoon"
+    ],
+    "day": [
+     3,
+     1,
+     0,
+     0
+    ]
+   }
+  ],
+  "story": "Opened in 1875 in Colaba, Sassoon Dock was the first wet dock built in Bombay. Fishing boats still land pomfret and mackerel here.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-sassoon",
+   "t1b-goya-sassoon"
+  ]
+ },
+ {
+  "id": "mumbai-marine-drive",
+  "name": "Marine Drive",
+  "city": "Mumbai",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 18.944,
+  "lng": 72.823,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Sea salt on the wind",
+    "note": "Sea Salt",
+    "basis": "documented",
+    "sources": [
+     "t1b-wtravel-monsoon"
+    ],
+    "day": [
+     2,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "First rain on warm paving",
+    "note": "Rain",
+    "basis": "documented",
+    "sources": [
+     "t1b-wtravel-monsoon"
+    ],
+    "day": [
+     1,
+     1,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Bhel puri at Chowpatty",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-marine"
+    ],
+    "day": [
+     0,
+     1,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "A curving promenade built in 1940 and lined with palms runs for about three kilometres, ending near Chowpatty Beach.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-marine",
+   "t1b-wtravel-monsoon"
+  ],
+  "season": "Monsoon, June to September"
+ },
+ {
+  "id": "mumbai-dadar-flower-market",
+  "name": "Dadar Flower Market",
+  "city": "Mumbai",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 19.0185,
+  "lng": 72.842,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Marigold garlands",
+    "note": "Marigold",
+    "basis": "inferred",
+    "sources": [
+     "t1b-lonelyplanet-dadar"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Mogra jasmine",
+    "note": "Jasmine",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fresh roses",
+    "note": "Rose",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Just outside Dadar station, wholesale flower sellers line the access lanes, supplying garlands and loose blooms to the city.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-lonelyplanet-dadar",
+   "t1b-wikipedia-dadar"
+  ]
+ },
+ {
+  "id": "mumbai-haji-ali",
+  "name": "Haji Ali Dargah",
+  "city": "Mumbai",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 18.985,
+  "lng": 72.81,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Sea air on the causeway",
+    "note": "Ocean Breeze",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-hajiali"
+    ],
+    "day": [
+     2,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Rose offerings",
+    "note": "Rose",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Incense sticks",
+    "note": "Incense",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "This Sufi shrine stands on an islet off Worli. A narrow causeway leads to it and can be walked at low tide.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-wikipedia-hajiali"
+  ]
+ },
+ {
+  "id": "mumbai-banganga-tank",
+  "name": "Banganga Tank",
+  "city": "Mumbai",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 18.9468833,
+  "lng": 72.7935917,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Still tank water on stone",
+    "note": "Mineral Water",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-banganga"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Temple incense",
+    "note": "Incense",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Flower offerings",
+    "note": "Marigold",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Stone steps surround this old temple tank on Malabar Hill, part of the Walkeshwar temple complex and rebuilt in 1715.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-banganga"
+  ]
+ },
+ {
+  "id": "sao-paulo-mercadao",
+  "name": "Mercado Municipal (Mercadão)",
+  "city": "São Paulo",
+  "country": "Brazil",
+  "iso2": "BR",
+  "lat": -23.54167,
+  "lng": -46.62917,
+  "tz": "America/Sao_Paulo",
+  "tier": 1,
+  "layers": [
+   "food",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Ripe fruit",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1b-globalcomment-mercadao"
+    ],
+    "day": [
+     3,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Sharp spices on the stands",
+    "note": "Spices",
+    "basis": "documented",
+    "sources": [
+     "t1b-globalcomment-mercadao"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Smoked cured meats",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1b-globalcomment-mercadao"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Opened in January 1933 as a wholesale and retail post, the Mercadão still sells fruit, vegetables, cereals, meats and spices under one roof.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-mercadao",
+   "t1b-globalcomment-mercadao"
+  ]
+ },
+ {
+  "id": "sao-paulo-ibirapuera",
+  "name": "Ibirapuera Park",
+  "city": "São Paulo",
+  "country": "Brazil",
+  "iso2": "BR",
+  "lat": -23.58833,
+  "lng": -46.65889,
+  "tz": "America/Sao_Paulo",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Lake water",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Eucalyptus stands",
+    "note": "Eucalyptus",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Grass after rain",
+    "note": "Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Covering about 158 hectares, Ibirapuera was the first park built at a metropolitan scale in São Paulo and is heavily visited.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-ibirapuera"
+  ]
+ },
+ {
+  "id": "sao-paulo-liberdade",
+  "name": "Liberdade weekend fair",
+  "city": "São Paulo",
+  "country": "Brazil",
+  "iso2": "BR",
+  "lat": -23.5677778,
+  "lng": -46.6294444,
+  "tz": "America/Sao_Paulo",
+  "tier": 1,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Yakisoba on the griddle",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-liberdadefair"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Fried gyoza",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-liberdadefair"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Cut flowers at stalls",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Ginger and soy from kitchens",
+    "note": "Ginger",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Japanese immigrants began settling here in 1912, and Chinese and Korean neighbours followed. Fair booths sell yakisoba and gyoza.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-liberdade",
+   "t1b-wikipedia-liberdadefair"
+  ],
+  "season": "Weekends"
+ },
+ {
+  "id": "sao-paulo-botanical-garden",
+  "name": "Botanical Garden of São Paulo",
+  "city": "São Paulo",
+  "country": "Brazil",
+  "iso2": "BR",
+  "lat": -23.63889,
+  "lng": -46.62028,
+  "tz": "America/Sao_Paulo",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Orchid house",
+    "note": "Orchid",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-jardimbot"
+    ],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Atlantic Forest after rain",
+    "note": "Wet Earth",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-jardimbot"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Water lily lake",
+    "note": "Water Lily",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-jardimbot"
+    ],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Land set aside to protect the sources of the Ipiranga stream now holds greenhouses, an orchid house and a lake of water lilies among remnant Atlantic Forest.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-jardimbot"
+  ]
+ },
+ {
+  "id": "sao-paulo-jardim-da-luz",
+  "name": "Jardim da Luz",
+  "city": "São Paulo",
+  "country": "Brazil",
+  "iso2": "BR",
+  "lat": -23.533,
+  "lng": -46.635,
+  "tz": "America/Sao_Paulo",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Old trees giving shade",
+    "note": "Tree Bark",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Damp soil in the beds",
+    "note": "Soil",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Popcorn from a cart",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     3,
+     0
+    ]
+   }
+  ],
+  "story": "Laid out from 1798 as a botanical garden, the Jardim da Luz only became a public park in 1938, after a spell as open pasture.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-jardimluz"
+  ]
+ },
+ {
+  "id": "sao-paulo-ceagesp-flower-fair",
+  "name": "CEAGESP flower fair",
+  "city": "São Paulo",
+  "country": "Brazil",
+  "iso2": "BR",
+  "lat": -23.5368,
+  "lng": -46.7362,
+  "tz": "America/Sao_Paulo",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Cut flowers by the armful",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-cultivar-ceagesp"
+    ],
+    "day": [
+     3,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "label": "Potted herbs and seedlings",
+    "note": "Basil",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "label": "Damp potting soil",
+    "note": "Soil",
+    "basis": "inferred",
+    "sources": [
+     "t1b-cultivar-ceagesp"
+    ],
+    "day": [
+     3,
+     0,
+     0,
+     2
+    ]
+   }
+  ],
+  "story": "Growers from Holambra, Mogi das Cruzes and other towns bring flowers, plants and seedlings to this wholesale fair in Vila Leopoldina.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-cultivar-ceagesp"
+  ],
+  "season": "Twice a week, overnight"
+ },
+ {
+  "id": "bangkok-pak-khlong-talat",
+  "name": "Pak Khlong Talat flower market",
+  "city": "Bangkok",
+  "country": "Thailand",
+  "iso2": "TH",
+  "lat": 13.741778,
+  "lng": 100.496306,
+  "tz": "Asia/Bangkok",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Jasmine for garlands",
+    "note": "Jasmine",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-pakkhlong"
+    ],
+    "day": [
+     3,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "label": "Marigold sacks",
+    "note": "Marigold",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-pakkhlong"
+    ],
+    "day": [
+     3,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "label": "Roses and orchids",
+    "note": "Rose",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-pakkhlong"
+    ],
+    "day": [
+     3,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "label": "Fresh produce",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-pakkhlong"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     2
+    ]
+   }
+  ],
+  "story": "Once a floating market and later a fish market, this riverside site became Bangkok's main flower market. It runs all day and is busiest before dawn.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-pakkhlong"
+  ]
+ },
+ {
+  "id": "bangkok-yaowarat",
+  "name": "Yaowarat Road",
+  "city": "Bangkok",
+  "country": "Thailand",
+  "iso2": "TH",
+  "lat": 13.741136,
+  "lng": 100.508305,
+  "tz": "Asia/Bangkok",
+  "tier": 1,
+  "layers": [
+   "food",
+   "culture",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Chestnuts roasting in a wok",
+    "note": "Chestnut",
+    "basis": "documented",
+    "sources": [
+     "t1b-malaymail-yaowarat"
+    ],
+    "day": [
+     0,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Spices and dried herbs in the lanes",
+    "note": "Spices",
+    "basis": "documented",
+    "sources": [
+     "t1b-khaosod-yaowarat"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fish from market alleys",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1b-khaosod-yaowarat"
+    ],
+    "day": [
+     2,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "The main artery of Bangkok's Chinatown runs through Samphanthawong district, a district of shops, markets and food.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-wikipedia-yaowarat",
+   "t1b-malaymail-yaowarat",
+   "t1b-khaosod-yaowarat"
+  ],
+  "season": "Chestnut stalls in the cooler months"
+ },
+ {
+  "id": "bangkok-wat-pho",
+  "name": "Wat Pho",
+  "city": "Bangkok",
+  "country": "Thailand",
+  "iso2": "TH",
+  "lat": 13.74639,
+  "lng": 100.49361,
+  "tz": "Asia/Bangkok",
+  "tier": 1,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Herbs at the massage school",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-watpho"
+    ],
+    "day": [
+     0,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Temple incense",
+    "note": "Incense",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Lotus offerings",
+    "note": "Lotus",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Stone slabs at Wat Pho record medicine, history and more, and the temple is known as the birthplace of traditional Thai massage, still taught here.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-watpho"
+  ]
+ },
+ {
+  "id": "bangkok-or-tor-kor",
+  "name": "Or Tor Kor Market",
+  "city": "Bangkok",
+  "country": "Thailand",
+  "iso2": "TH",
+  "lat": 13.7971,
+  "lng": 100.5475,
+  "tz": "Asia/Bangkok",
+  "tier": 1,
+  "layers": [
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Ripe durian",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-migrationology-ortorkor"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Curry pastes in mounds",
+    "note": "Chili",
+    "basis": "inferred",
+    "sources": [
+     "t1b-migrationology-ortorkor"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Mangoes and tropical fruit",
+    "note": "Mango",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Opposite the Chatuchak weekend market, Or Tor Kor was set up through the national farmers' marketing organisation and sells fresh produce and prepared food.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-wikipedia-ortorkor",
+   "t1b-migrationology-ortorkor"
+  ]
+ },
+ {
+  "id": "bangkok-lumphini-park",
+  "name": "Lumphini Park",
+  "city": "Bangkok",
+  "country": "Thailand",
+  "iso2": "TH",
+  "lat": 13.73056,
+  "lng": 100.54167,
+  "tz": "Asia/Bangkok",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Grass in early light",
+    "note": "Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Lake water",
+    "note": "Mineral Water",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-lumphini"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Blossom under the trees",
+    "note": "Frangipani",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "A rare large open space in central Bangkok, Lumphini gives its 57 hectares to trees, playgrounds and an artificial lake.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-lumphini"
+  ]
+ },
+ {
+  "id": "bangkok-chatuchak-plants",
+  "name": "Chatuchak Market garden section",
+  "city": "Bangkok",
+  "country": "Thailand",
+  "iso2": "TH",
+  "lat": 13.80083,
+  "lng": 100.55139,
+  "tz": "Asia/Bangkok",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Potting soil and compost",
+    "note": "Soil",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Leafy nursery plants",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-chatuchak"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Food stalls between the lanes",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-chatuchak"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Chatuchak is divided into 27 sections, and plant and gardening sellers have their own among the ceramics, antiques and food.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-chatuchak"
+  ]
+ },
+ {
+  "id": "mexico-city-mercado-jamaica",
+  "name": "Mercado de Jamaica",
+  "city": "Mexico City",
+  "country": "Mexico",
+  "iso2": "MX",
+  "lat": 19.4080944,
+  "lng": -99.1228583,
+  "tz": "America/Mexico_City",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Cut roses by the truckload",
+    "note": "Rose",
+    "basis": "documented",
+    "sources": [
+     "t1b-aaa-jamaica"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Lilies",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1b-aaa-jamaica"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Flower arrangements and potted plants",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-jamaica"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "More than a thousand stalls deal in cut flowers, arrangements and ornamental plants at this market opposite the Jamaica metro station.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-jamaica",
+   "t1b-aaa-jamaica"
+  ]
+ },
+ {
+  "id": "mexico-city-mercado-sonora",
+  "name": "Mercado de Sonora",
+  "city": "Mexico City",
+  "country": "Mexico",
+  "iso2": "MX",
+  "lat": 19.4222083,
+  "lng": -99.1246833,
+  "tz": "America/Mexico_City",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Aromatic lotions and soaps",
+    "note": "Soapy Notes",
+    "basis": "documented",
+    "sources": [
+     "t1b-wikipedia-sonora"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Dried medicinal herbs",
+    "note": "Sage",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-sonora"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Copal resin",
+    "note": "Copal",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Clay pots and jars",
+    "note": "Clay",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-sonora"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Set up by the city in 1957 in the Merced Balbuena neighbourhood, Sonora is known for medicinal plants, ritual goods and pottery for the kitchen.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-sonora"
+  ]
+ },
+ {
+  "id": "mexico-city-la-merced",
+  "name": "La Merced Market",
+  "city": "Mexico City",
+  "country": "Mexico",
+  "iso2": "MX",
+  "lat": 19.4259222,
+  "lng": -99.1240583,
+  "tz": "America/Mexico_City",
+  "tier": 1,
+  "layers": [
+   "food",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Dried and fresh chilies",
+    "note": "Chili",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-merced"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Epazote bundles",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-merced"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Quesadillas on the comal",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-merced"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "East of the Zócalo, several large buildings make up the city's biggest traditional food market, with cactus pads, peppers and cooked food for sale.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-merced"
+  ]
+ },
+ {
+  "id": "mexico-city-xochimilco",
+  "name": "Xochimilco canals",
+  "city": "Mexico City",
+  "country": "Mexico",
+  "iso2": "MX",
+  "lat": 19.275,
+  "lng": -99.13889,
+  "tz": "America/Mexico_City",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Canal water and reeds",
+    "note": "River Water",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-xochimilco"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Flowers grown on chinampas",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-xochimilco"
+    ],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Wet garden soil",
+    "note": "Wet Earth",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-xochimilco"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Food cooked on passing boats",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "The borough's Nahuatl name means flower field, after the blooms and crops raised on the chinampas, garden plots built among the canals.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-xochimilco"
+  ]
+ },
+ {
+  "id": "mexico-city-chapultepec",
+  "name": "Chapultepec Forest",
+  "city": "Mexico City",
+  "country": "Mexico",
+  "iso2": "MX",
+  "lat": 19.41306,
+  "lng": -99.19778,
+  "tz": "America/Mexico_City",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Old trees on the hill",
+    "note": "Tree Bark",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-chapultepec"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Lake water",
+    "note": "Mineral Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fruit dusted with chilli",
+    "note": "Chili",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     3,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "One of the largest city parks in Mexico, Chapultepec surrounds a rocky hill where rulers kept gardens long before the castle museum.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-chapultepec"
+  ]
+ },
+ {
+  "id": "mexico-city-viveros",
+  "name": "Viveros de Coyoacán",
+  "city": "Mexico City",
+  "country": "Mexico",
+  "iso2": "MX",
+  "lat": 19.3543917,
+  "lng": -99.1720389,
+  "tz": "America/Mexico_City",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Pine needles",
+    "note": "Pine",
+    "basis": "inferred",
+    "sources": [
+     "t1b-cdmx-viveros"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Eucalyptus along the paths",
+    "note": "Eucalyptus",
+    "basis": "inferred",
+    "sources": [
+     "t1b-cdmx-viveros"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Nursery soil",
+    "note": "Soil",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-viveros"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "A working tree nursery doubles as a park in Coyoacán, with young oaks and other saplings raised there.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-wikipedia-viveros",
+   "t1b-cdmx-viveros"
+  ]
+ },
+ {
+  "id": "beijing-temple-of-heaven",
+  "name": "Temple of Heaven park",
+  "city": "Beijing",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 39.8822,
+  "lng": 116.4066,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Old cypresses",
+    "note": "Cypress",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Spring lilacs",
+    "note": "Lilac",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Dry stone and dust in the sun",
+    "note": "Mineral Notes",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Built in 1420 under the Yongle Emperor, this complex of ritual buildings sits inside a wide park in the south of central Beijing.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-tiantan"
+  ]
+ },
+ {
+  "id": "beijing-yonghe-temple",
+  "name": "Yonghe Temple (Lama Temple)",
+  "city": "Beijing",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 39.94694,
+  "lng": 116.41111,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Incense on the approach",
+    "note": "Incense",
+    "basis": "documented",
+    "sources": [
+     "t1b-beijinger-yonghe"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Sandalwood smoke from vendors' sticks",
+    "note": "Sandalwood",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Old timber halls",
+    "note": "Dry Wood",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Begun in 1694 and once a prince's residence, this compound became a lamasery in 1744 under the Qianlong Emperor.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-yonghe",
+   "t1b-beijinger-yonghe"
+  ]
+ },
+ {
+  "id": "beijing-jingshan-park",
+  "name": "Jingshan Park",
+  "city": "Beijing",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 39.92361,
+  "lng": 116.39056,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Tree peonies in bloom",
+    "note": "Peony",
+    "basis": "inferred",
+    "sources": [
+     "t1b-beijinggov-jingshan"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Pine on the hill",
+    "note": "Pine",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Spring blossom",
+    "note": "Peach Blossom",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "This hill park lies just north of the Forbidden City, across the street from its Gate of Divine Might. In late spring its peony beds come into bloom.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-wikipedia-jingshan",
+   "t1b-beijinggov-jingshan"
+  ],
+  "season": "Peonies mid April to May"
+ },
+ {
+  "id": "beijing-maliandao-tea-street",
+  "name": "Maliandao Tea Street",
+  "city": "Beijing",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 39.887,
+  "lng": 116.322,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Tea from the open shops",
+    "note": "Green Tea",
+    "basis": "documented",
+    "sources": [
+     "t1b-dmt-maliandao"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Jasmine tea",
+    "note": "Jasmine",
+    "basis": "inferred",
+    "sources": [
+     "t1b-chinadaily-maliandao"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Roasted oolong",
+    "note": "Oolong Tea",
+    "basis": "inferred",
+    "sources": [
+     "t1b-chinadaily-maliandao"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Near Beijing West station, tea merchants fill whole malls and a long street with leaf from across China.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-chinadaily-maliandao",
+   "t1b-dmt-maliandao"
+  ]
+ },
+ {
+  "id": "beijing-niujie",
+  "name": "Niujie",
+  "city": "Beijing",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 39.88639,
+  "lng": 116.36333,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Sesame paste pastries",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-national-niujie"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Lamb hot pot",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-national-niujie"
+    ],
+    "day": [
+     0,
+     1,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Fresh flatbread",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "This neighbourhood in Xicheng has Beijing's largest concentration of Muslim residents, with halal butchers and restaurants serving the area.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-niujie",
+   "t1b-national-niujie"
+  ]
+ },
+ {
+  "id": "beijing-liulichang",
+  "name": "Liulichang antiques street",
+  "city": "Beijing",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 39.8952417,
+  "lng": 116.3863667,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Ink sticks and ink",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-beijinggov-liulichang"
+    ],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Rice paper in stacks",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-beijinggov-liulichang"
+    ],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Old books and wood cabinets",
+    "note": "Dry Wood",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Named after a glazed tile works of the Ming era, this street now deals in books, calligraphy, paintings and antiques.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-liulichang",
+   "t1b-beijinggov-liulichang"
+  ]
+ },
+ {
+  "id": "lahore-anarkali-bazaar",
+  "name": "Anarkali Bazaar",
+  "city": "Lahore",
+  "country": "Pakistan",
+  "iso2": "PK",
+  "lat": 31.56667,
+  "lng": 74.31611,
+  "tz": "Asia/Karachi",
+  "tier": 1,
+  "layers": [
+   "urban",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Traditional food counters",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-tribune-anarkali"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Attar perfume",
+    "note": "Oud",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "New cloth and leather shoes",
+    "note": "Leather",
+    "basis": "inferred",
+    "sources": [
+     "t1b-tribune-anarkali"
+    ],
+    "day": [
+     0,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "One side of Anarkali is known for dresses, shoes and bangles, the older side for traditional food. The bazaar lies south of the Walled City.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-wikipedia-anarkali",
+   "t1b-tribune-anarkali"
+  ]
+ },
+ {
+  "id": "lahore-akbari-mandi",
+  "name": "Akbari Mandi spice market",
+  "city": "Lahore",
+  "country": "Pakistan",
+  "iso2": "PK",
+  "lat": 31.5822,
+  "lng": 74.3258,
+  "tz": "Asia/Karachi",
+  "tier": 1,
+  "layers": [
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Strong spice scent near Delhi Gate",
+    "note": "Spices",
+    "basis": "documented",
+    "sources": [
+     "t1b-tribune-akbari"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Red chilli",
+    "note": "Chili",
+    "basis": "inferred",
+    "sources": [
+     "t1b-tribune-akbari"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Dried herbs and dried fruit",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-tribune-akbari"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Just inside the Delhi Gate of the Walled City, wholesalers deal in spices, herbs and dried fruit, a trade tied to this spot for centuries.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-tribune-akbari",
+   "t1b-wikipedia-delhigate"
+  ]
+ },
+ {
+  "id": "lahore-fort-road-food-street",
+  "name": "Fort Road Food Street",
+  "city": "Lahore",
+  "country": "Pakistan",
+  "iso2": "PK",
+  "lat": 31.5866,
+  "lng": 74.3123,
+  "tz": "Asia/Karachi",
+  "tier": 1,
+  "layers": [
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Charcoal barbecue",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     0,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Karahi with ginger and chilli",
+    "note": "Ginger",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Cardamom milk tea",
+    "note": "Cardamom",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     1,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Restaurants in old buildings beside the Walled City serve Lahori cooking with a view across to the Badshahi Mosque.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-fortroad"
+  ]
+ },
+ {
+  "id": "lahore-shalimar-gardens",
+  "name": "Shalimar Gardens",
+  "city": "Lahore",
+  "country": "Pakistan",
+  "iso2": "PK",
+  "lat": 31.58583,
+  "lng": 74.38194,
+  "tz": "Asia/Karachi",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Cypress lining the walks",
+    "note": "Cypress",
+    "basis": "inferred",
+    "sources": [
+     "t1b-dawnherald-shalimar"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fragrant herbs and flowers",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-dawnherald-shalimar"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fruit trees in blossom",
+    "note": "Apple Blossom",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Water in the marble pools",
+    "note": "Mineral Water",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-shalimar"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Work on these Mughal gardens began in 1641 under Shah Jahan. Hundreds of fountains were designed to feed their marble pools.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-shalimar",
+   "t1b-dawnherald-shalimar"
+  ]
+ },
+ {
+  "id": "lahore-data-darbar",
+  "name": "Data Darbar",
+  "city": "Lahore",
+  "country": "Pakistan",
+  "iso2": "PK",
+  "lat": 31.57898,
+  "lng": 74.30474,
+  "tz": "Asia/Karachi",
+  "tier": 1,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Rose water and petals",
+    "note": "Rose",
+    "basis": "inferred",
+    "sources": [
+     "t1b-dawn-datarose"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Incense sticks",
+    "note": "Incense",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Rice from the free kitchen",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "The shrine of Ali al-Hujwiri, known as Data Ganj Baksh, draws very large crowds, above all for the annual Urs commemoration.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-databar",
+   "t1b-dawn-datarose"
+  ]
+ },
+ {
+  "id": "lahore-bagh-e-jinnah",
+  "name": "Bagh-e-Jinnah",
+  "city": "Lahore",
+  "country": "Pakistan",
+  "iso2": "PK",
+  "lat": 31.5537,
+  "lng": 74.3313,
+  "tz": "Asia/Karachi",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Chrysanthemum displays",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-jinnah"
+    ],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Palms and shrubs after watering",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-jinnah"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Lawns",
+    "note": "Cut Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Formerly Lawrence Gardens and planned on the model of Kew, this park holds a botanical collection, a library and chrysanthemum shows.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-jinnah"
+  ]
+ },
+ {
+  "id": "istanbul-spice-bazaar",
+  "name": "Spice Bazaar",
+  "city": "Istanbul",
+  "country": "Türkiye",
+  "iso2": "TR",
+  "lat": 41.01639,
+  "lng": 28.97056,
+  "tz": "Europe/Istanbul",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Spices heaped on the counters",
+    "note": "Spices",
+    "basis": "documented",
+    "sources": [
+     "t1b-advantour-spice"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Teas",
+    "note": "Black Tea",
+    "basis": "documented",
+    "sources": [
+     "t1b-advantour-spice"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Lokum and other sweets",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1b-advantour-spice"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Rents from the shops of this covered bazaar in Eminönü once supported the New Mosque next door, and it has long been the city's centre for spice.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-spicebazaar",
+   "t1b-advantour-spice"
+  ]
+ },
+ {
+  "id": "istanbul-kurukahveci",
+  "name": "Kurukahveci Mehmet Efendi",
+  "city": "Istanbul",
+  "country": "Türkiye",
+  "iso2": "TR",
+  "lat": 41.0171,
+  "lng": 28.9701,
+  "tz": "Europe/Istanbul",
+  "tier": 1,
+  "layers": [
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Freshly roasted and ground coffee",
+    "note": "Coffee",
+    "basis": "documented",
+    "sources": [
+     "t1b-timeout-kurukahveci"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Paper wrappers",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Cardamom and spice from the bazaar",
+    "note": "Cardamom",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Staff at this Tahmis Street counter hand packets of coffee to a queue that forms beside the Spice Bazaar, a family trade dating from 1871.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-timeout-kurukahveci"
+  ]
+ },
+ {
+  "id": "istanbul-galata-bridge",
+  "name": "Galata Bridge and Eminönü quay",
+  "city": "Istanbul",
+  "country": "Türkiye",
+  "iso2": "TR",
+  "lat": 41.02,
+  "lng": 28.97306,
+  "tz": "Europe/Istanbul",
+  "tier": 1,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Grilled mackerel in bread",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-dailysabah-balik"
+    ],
+    "day": [
+     0,
+     3,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Golden Horn water",
+    "note": "Sea Water",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-galata"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Raw onion",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Anglers line the upper deck of the bridge over the Golden Horn while restaurants work underneath and boats pass to and fro.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-wikipedia-galata",
+   "t1b-dailysabah-balik"
+  ]
+ },
+ {
+  "id": "istanbul-gulhane-park",
+  "name": "Gülhane Park",
+  "city": "Istanbul",
+  "country": "Türkiye",
+  "iso2": "TR",
+  "lat": 41.0127,
+  "lng": 28.9805,
+  "tz": "Europe/Istanbul",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Spring roses",
+    "note": "Rose",
+    "basis": "inferred",
+    "sources": [
+     "t1b-goturkiye-gulhane"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Tulip beds in April",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t1b-goturkiye-gulhane"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Old trees",
+    "note": "Tree Bark",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-gulhane"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Its name means rose house. Once part of the grounds of Topkapı Palace, the park opened to the public in 1912 and keeps trees from the 1800s.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-gulhane",
+   "t1b-goturkiye-gulhane"
+  ]
+ },
+ {
+  "id": "istanbul-sahaflar",
+  "name": "Sahaflar Çarşısı book bazaar",
+  "city": "Istanbul",
+  "country": "Türkiye",
+  "iso2": "TR",
+  "lat": 41.0107,
+  "lng": 28.9652,
+  "tz": "Europe/Istanbul",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Old paper",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-ktb-sahaflar"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Leather bindings",
+    "note": "Leather",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Tea glasses between stalls",
+    "note": "Black Tea",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Booksellers gathered in this courtyard near Beyazıt Square from the 1890s, and the bazaar was rebuilt for the book trade after a fire in 1950.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-ktb-sahaflar",
+   "t1b-wikipedia-beyazit"
+  ]
+ },
+ {
+  "id": "istanbul-emirgan-park",
+  "name": "Emirgan Park",
+  "city": "Istanbul",
+  "country": "Türkiye",
+  "iso2": "TR",
+  "lat": 41.10833,
+  "lng": 29.0525,
+  "tz": "Europe/Istanbul",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Pines of several kinds",
+    "note": "Pine",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-emirgan"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Cedar",
+    "note": "Cedar",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-emirgan"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Bosphorus breeze",
+    "note": "Ocean Breeze",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "On the European shore of the Bosphorus, Emirgan holds rare trees, two ponds and old pavilions, and it is closely tied to the tulip and its festival.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-emirgan"
+  ]
+ },
+ {
+  "id": "moscow-danilovsky-market",
+  "name": "Danilovsky Market",
+  "city": "Moscow",
+  "country": "Russia",
+  "iso2": "RU",
+  "lat": 55.7124,
+  "lng": 37.6217,
+  "tz": "Europe/Moscow",
+  "tier": 1,
+  "layers": [
+   "food",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Central Asian spices",
+    "note": "Spices",
+    "basis": "inferred",
+    "sources": [
+     "t1b-fodors-danilovsky"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Pickles in barrels",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-fodors-danilovsky"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Dried fruit",
+    "note": "Apricot",
+    "basis": "inferred",
+    "sources": [
+     "t1b-fodors-danilovsky"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Under a large round roof, stallholders sell meat, pickles, spices and dried fruit.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-fodors-danilovsky"
+  ]
+ },
+ {
+  "id": "moscow-aptekarsky-ogorod",
+  "name": "Aptekarsky Ogorod botanical garden",
+  "city": "Moscow",
+  "country": "Russia",
+  "iso2": "RU",
+  "lat": 55.7772,
+  "lng": 37.6345,
+  "tz": "Europe/Moscow",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Peonies in early summer",
+    "note": "Peony",
+    "basis": "inferred",
+    "sources": [
+     "t1b-moscowtimes-aptekarsky"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Lilac",
+    "note": "Lilac",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Warm glasshouse soil",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Founded in 1706 to grow medicinal plants, the university's old garden in Meshchansky district now draws visitors for its seasonal flower shows.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-moscowtimes-aptekarsky",
+   "t1b-wikipedia-meshchansky"
+  ],
+  "season": "Late spring and early summer"
+ },
+ {
+  "id": "moscow-sanduny",
+  "name": "Sanduny bathhouse",
+  "city": "Moscow",
+  "country": "Russia",
+  "iso2": "RU",
+  "lat": 55.76417,
+  "lng": 37.62139,
+  "tz": "Europe/Moscow",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Birch switches in the steam room",
+    "note": "Birch",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Wet hot wood",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Soap",
+    "note": "Soapy Notes",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "First opened in 1808 and named after their founder, Sila Sandunov, these baths on Neglinnaya Street are an architectural landmark of central Moscow.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-sanduny"
+  ]
+ },
+ {
+  "id": "moscow-kolomenskoye",
+  "name": "Kolomenskoye orchards",
+  "city": "Moscow",
+  "country": "Russia",
+  "iso2": "RU",
+  "lat": 55.66944,
+  "lng": 37.66889,
+  "tz": "Europe/Moscow",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Apple blossom",
+    "note": "Apple Blossom",
+    "basis": "inferred",
+    "sources": [
+     "t1b-discovermoscow-bloom"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Old oaks",
+    "note": "Oak",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-kolomenskoye"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "River air",
+    "note": "River Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "A former royal estate overlooking the steep banks of the Moskva River keeps an old oak grove and apple orchards that flower in spring.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-wikipedia-kolomenskoye",
+   "t1b-discovermoscow-bloom"
+  ],
+  "season": "Apple blossom in May"
+ },
+ {
+  "id": "moscow-gorky-park",
+  "name": "Gorky Park and Neskuchny Garden",
+  "city": "Moscow",
+  "country": "Russia",
+  "iso2": "RU",
+  "lat": 55.72833,
+  "lng": 37.6,
+  "tz": "Europe/Moscow",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Lawns and flower beds",
+    "note": "Cut Grass",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-gorky"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Woodland paths",
+    "note": "Moss",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "River breeze",
+    "note": "River Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "The park joins the old Neskuchny Garden, which dates from the 1750s, with later grounds along the Moscow River.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-gorky"
+  ]
+ },
+ {
+  "id": "moscow-christ-saviour",
+  "name": "Cathedral of Christ the Saviour",
+  "city": "Moscow",
+  "country": "Russia",
+  "iso2": "RU",
+  "lat": 55.74444,
+  "lng": 37.60556,
+  "tz": "Europe/Moscow",
+  "tier": 1,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Frankincense during services",
+    "note": "Frankincense",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Beeswax candles",
+    "note": "Beeswax",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "River air on the footbridge",
+    "note": "River Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Rebuilt on the bank of the Moscow River and consecrated in 2000, the cathedral is often viewed from the bridge over the water.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-christ"
+  ]
+ },
+ {
+  "id": "hcmc-ben-thanh-market",
+  "name": "Bến Thành Market",
+  "city": "Ho Chi Minh City",
+  "country": "Vietnam",
+  "iso2": "VN",
+  "lat": 10.7725207,
+  "lng": 106.698019,
+  "tz": "Asia/Ho_Chi_Minh",
+  "tier": 1,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Fish and squid",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1b-afar-benthanh"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Coffee beans",
+    "note": "Coffee",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-benthanh"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Roasted peanuts and candied fruit",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-benthanh"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "A central landmark of the old city centre, Bến Thành sells coffee, dried seafood and sweets to shoppers and visitors.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-wikipedia-benthanh",
+   "t1b-afar-benthanh"
+  ]
+ },
+ {
+  "id": "hcmc-binh-tay-market",
+  "name": "Bình Tây Market",
+  "city": "Ho Chi Minh City",
+  "country": "Vietnam",
+  "iso2": "VN",
+  "lat": 10.749375,
+  "lng": 106.651078,
+  "tz": "Asia/Ho_Chi_Minh",
+  "tier": 1,
+  "layers": [
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Dried shrimp and squid",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1b-vna-binhtay"
+    ],
+    "day": [
+     3,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Star anise and dried spices",
+    "note": "Star Anise",
+    "basis": "inferred",
+    "sources": [
+     "t1b-vna-binhtay"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Seaweed",
+    "note": "Seaweed",
+    "basis": "inferred",
+    "sources": [
+     "t1b-vna-binhtay"
+    ],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Finished around 1930 with Chinese-style architecture, Bình Tây is a great trading hall of Chợ Lớn where goods are sold in bulk.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-wikipedia-binhtay",
+   "t1b-vna-binhtay"
+  ]
+ },
+ {
+  "id": "hcmc-jade-emperor-pagoda",
+  "name": "Jade Emperor Pagoda",
+  "city": "Ho Chi Minh City",
+  "country": "Vietnam",
+  "iso2": "VN",
+  "lat": 10.7917111,
+  "lng": 106.6978889,
+  "tz": "Asia/Ho_Chi_Minh",
+  "tier": 1,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Heavy incense smoke",
+    "note": "Incense",
+    "basis": "documented",
+    "sources": [
+     "t1b-frommers-jade"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Carved wood halls",
+    "note": "Dry Wood",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fruit offerings",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "This Taoist pagoda is filled with carved figures and remains a working place of worship.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-wikipedia-jade",
+   "t1b-frommers-jade"
+  ]
+ },
+ {
+  "id": "hcmc-ho-thi-ky-flower-market",
+  "name": "Hồ Thị Kỷ flower market",
+  "city": "Ho Chi Minh City",
+  "country": "Vietnam",
+  "iso2": "VN",
+  "lat": 10.7643,
+  "lng": 106.6755,
+  "tz": "Asia/Ho_Chi_Minh",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Lilies, roses and orchids at night",
+    "note": "Rose",
+    "basis": "documented",
+    "sources": [
+     "t1b-vnanet-hothiky"
+    ],
+    "day": [
+     2,
+     1,
+     1,
+     3
+    ]
+   },
+   {
+    "label": "Steaming dumplings",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1b-vnanet-hothiky"
+    ],
+    "day": [
+     1,
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "label": "Pressed sugar cane juice",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1b-vnanet-hothiky"
+    ],
+    "day": [
+     0,
+     1,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Trucks bring flowers from Đà Lạt, the Mekong region and as far as Hanoi to this lane market, which is at its busiest overnight.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-vnanet-hothiky"
+  ]
+ },
+ {
+  "id": "hcmc-saigon-zoo-gardens",
+  "name": "Saigon Zoo and Botanical Gardens",
+  "city": "Ho Chi Minh City",
+  "country": "Vietnam",
+  "iso2": "VN",
+  "lat": 10.78806,
+  "lng": 106.70472,
+  "tz": "Asia/Ho_Chi_Minh",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Large old trees",
+    "note": "Tree Bark",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-saigonzoo"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Orchid collection",
+    "note": "Orchid",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Wet earth after afternoon rain",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     3,
+     1
+    ]
+   }
+  ],
+  "story": "Animals share these 20 hectares at the edge of District 1 with a long-established plant collection.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1b-wikipedia-saigonzoo"
+  ]
+ },
+ {
+  "id": "hcmc-thien-hau-temple",
+  "name": "Thiên Hậu Temple, Chợ Lớn",
+  "city": "Ho Chi Minh City",
+  "country": "Vietnam",
+  "iso2": "VN",
+  "lat": 10.7529111,
+  "lng": 106.6611722,
+  "tz": "Asia/Ho_Chi_Minh",
+  "tier": 1,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Incense in the open courtyard",
+    "note": "Incense",
+    "basis": "inferred",
+    "sources": [
+     "t1b-wikipedia-thienhau"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fresh flowers at the altar",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Tea offerings",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Dedicated to the sea goddess Mazu, this temple has porcelain dioramas along its roofs that you see from the open parts of the courtyard.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1b-wikipedia-thienhau"
+  ]
+ }
+]

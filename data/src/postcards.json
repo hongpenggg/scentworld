@@ -1,0 +1,278 @@
+[
+  {
+    "id": "postcard-tokyo",
+    "city": "Tokyo",
+    "country": "Japan",
+    "placeId": "tokyo-sensoji",
+    "title": "Incense Before Old Paper",
+    "text": "At Senso-ji you pull smoke from the great burner over yourself. Over in Jimbocho the bargain books sit out on open shelves, smelling of old paper, and out at Meiji Shrine it is all cypress and evergreen.",
+    "notes": [
+      "Incense",
+      "Hinoki",
+      "Green Leaves"
+    ],
+    "basis": "inferred",
+    "src": [
+      "t1a-gotokyo-sensoji",
+      "t1a-atlasobscura-jimbocho",
+      "t1a-wiki-meiji"
+    ]
+  },
+  {
+    "id": "postcard-istanbul",
+    "city": "Istanbul",
+    "country": "Türkiye",
+    "placeId": "istanbul-spice-bazaar",
+    "title": "A Queue for Coffee",
+    "text": "I followed the smell of roasting coffee and found people queuing at a counter for paper packets of it. Next door the Spice Bazaar piles up spices, black tea and lokum.",
+    "notes": [
+      "Coffee",
+      "Spices",
+      "Black Tea"
+    ],
+    "basis": "documented",
+    "src": [
+      "t1b-timeout-kurukahveci",
+      "t1b-advantour-spice"
+    ]
+  },
+  {
+    "id": "postcard-mexico-city",
+    "city": "Mexico City",
+    "country": "Mexico",
+    "placeId": "mexico-city-mercado-jamaica",
+    "title": "Roses by the Truckload",
+    "text": "You smell Mercado de Jamaica as cut roses arriving by the truckload, then lilies. At Sonora, a market for medicinal plants and ritual goods, it turns to scented soaps, dried sage and the clay of cooking pots.",
+    "notes": [
+      "Rose",
+      "Soapy Notes",
+      "Sage",
+      "Clay"
+    ],
+    "basis": "inferred",
+    "src": [
+      "t1b-aaa-jamaica",
+      "t1b-wikipedia-sonora"
+    ]
+  },
+  {
+    "id": "postcard-mumbai",
+    "city": "Mumbai",
+    "country": "India",
+    "placeId": "mumbai-marine-drive",
+    "title": "Rain on Warm Paving",
+    "text": "The first rain hit warm paving on Marine Drive today and I stopped walking just to smell it, with sea salt on the wind. In mango season, Crawford Market smells ripe enough to send me back twice.",
+    "notes": [
+      "Rain",
+      "Sea Salt",
+      "Mango"
+    ],
+    "basis": "documented",
+    "src": [
+      "t1b-wtravel-monsoon",
+      "t1b-indagare-crawford"
+    ]
+  },
+  {
+    "id": "postcard-bangkok",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "placeId": "bangkok-yaowarat",
+    "title": "Chestnuts in the Wok",
+    "text": "In Chinatown the first thing that got me was chestnuts turning in a wok, well before I saw them. Down the lanes it changes to dried herbs and spices, and then, abruptly, fish.",
+    "notes": [
+      "Chestnut",
+      "Spices",
+      "Marine Notes"
+    ],
+    "basis": "documented",
+    "src": [
+      "t1b-malaymail-yaowarat",
+      "t1b-khaosod-yaowarat"
+    ]
+  },
+  {
+    "id": "postcard-new-york",
+    "city": "New York City",
+    "country": "United States",
+    "placeId": "new-york-coney-island",
+    "title": "Sunscreen and Candy Apples",
+    "text": "Ride the subway to the very end and Coney Island smells of salt breeze, sunscreen and candy apples, all at once. Then go to West 28th Street, where hyacinths and wisteria cuttings crowd the pavement.",
+    "notes": [
+      "Sea Salt",
+      "Caramel",
+      "Hyacinth",
+      "Wisteria"
+    ],
+    "basis": "documented",
+    "src": [
+      "t1c-tastingtable-coney",
+      "t1c-bloomberg-flower-district"
+    ]
+  },
+  {
+    "id": "postcard-singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "placeId": "singapore-botanic-gardens",
+    "title": "Orchids in the Mist",
+    "text": "The mist house at the Botanic Gardens keeps a few orchids that really are fragrant. From there it is ginger plants, then a patch of rainforest older than the gardens themselves.",
+    "notes": [
+      "Orchid",
+      "Ginger",
+      "Green Leaves"
+    ],
+    "basis": "inferred",
+    "src": [
+      "t2a-wikipedia-sg-botanic"
+    ]
+  },
+  {
+    "id": "postcard-havana",
+    "city": "Havana",
+    "country": "Cuba",
+    "placeId": "havana-habana-1791",
+    "title": "Cologne on Mercaderes Street",
+    "text": "In an old mansion they blend me a cologne to order while petals dry at the back, orange blossom and rose. Afterwards I walked to the Malecón, where hundreds sit on the sea wall breathing in the ocean.",
+    "notes": [
+      "Orange Blossom",
+      "Rose",
+      "Ocean Breeze"
+    ],
+    "basis": "inferred",
+    "src": [
+      "t2c-oncuba-perfume",
+      "t2c-fodors-1791",
+      "t2c-oncuba-malecon"
+    ]
+  },
+  {
+    "id": "postcard-marrakesh",
+    "city": "Marrakesh",
+    "country": "Morocco",
+    "placeId": "marrakesh-rahba-kedima",
+    "title": "Black Soap and Spice",
+    "text": "I came to the square for spices and ended up sniffing soap. Between the dried herbs at Rahba Kedima sit black soap and ghassoul clay, and it all gets into your sleeve.",
+    "notes": [
+      "Spices",
+      "Soapy Notes",
+      "Clay"
+    ],
+    "basis": "inferred",
+    "src": [
+      "t3c-afar-spice-market",
+      "t3c-mwn-rahba-kedima"
+    ]
+  },
+  {
+    "id": "postcard-grasse",
+    "city": "Grasse",
+    "country": "France",
+    "placeId": "grasse-flower-fields",
+    "title": "Jasmine Gathered at Dawn",
+    "text": "You would have to get up early: here the jasmine is gathered at dawn, and May rose is picked for the perfume works. Funny to think the trade grew up beside tanners and glove makers.",
+    "notes": [
+      "Jasmine",
+      "Rose",
+      "Leather"
+    ],
+    "basis": "inferred",
+    "src": [
+      "t3a-npr-grasse",
+      "t3a-wp-grasse"
+    ]
+  },
+  {
+    "id": "postcard-lisbon",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "placeId": "lisbon-manteigaria",
+    "title": "Tarts Behind the Glass",
+    "text": "You can watch the custard tarts go from dough to pastry on Rua do Loreto, so the smell arrives with a view: warm custard, cinnamon, espresso. I meant to have one.",
+    "notes": [
+      "Custard",
+      "Cinnamon",
+      "Coffee"
+    ],
+    "basis": "inferred",
+    "src": [
+      "t2c-afar-manteigaria"
+    ]
+  },
+  {
+    "id": "postcard-addis-ababa",
+    "city": "Addis Ababa",
+    "country": "Ethiopia",
+    "placeId": "addis-ababa-tomoca",
+    "title": "Beans Roasting On Site",
+    "text": "Tomoca roasts its own beans on the premises, so your coffee announces itself before you sit down. In Merkato I smelled it again, still green, a few narrow streets from sacks of red berbere spice.",
+    "notes": [
+      "Coffee",
+      "Spices",
+      "Chili"
+    ],
+    "basis": "inferred",
+    "src": [
+      "t2a-tripmasters-addis",
+      "t2a-lonelyplanet-merkato"
+    ]
+  },
+  {
+    "id": "postcard-sao-paulo",
+    "city": "São Paulo",
+    "country": "Brazil",
+    "placeId": "sao-paulo-mercadao",
+    "title": "Fruit and Smoked Meat",
+    "text": "At the Mercadão your nose gets pulled three ways: ripe fruit, sharp spices and smoked cured meats. I walked it off at the Botanical Garden, between the orchid house and what is left of the Atlantic Forest.",
+    "notes": [
+      "Spices",
+      "Orchid",
+      "Wet Earth"
+    ],
+    "basis": "inferred",
+    "src": [
+      "t1b-globalcomment-mercadao",
+      "t1b-wikipedia-jardimbot"
+    ]
+  },
+  {
+    "id": "postcard-lagos",
+    "city": "Lagos",
+    "country": "Nigeria",
+    "placeId": "lagos-balogun-market",
+    "title": "Cinnamon Beside New Cloth",
+    "text": "Balogun Market hands you cinnamon, turmeric and pepper soup spice, then the smell of new cloth. Out at Tarkwa Bay it is just sea air, fish on the grill and fresh coconut.",
+    "notes": [
+      "Cinnamon",
+      "Turmeric",
+      "Sea Salt",
+      "Coconut"
+    ],
+    "basis": "inferred",
+    "src": [
+      "t1c-googlearts-balogun",
+      "t1c-wikipedia-balogun",
+      "t1c-wikipedia-tarkwa",
+      "t1c-discoverlagos-tarkwa"
+    ]
+  },
+  {
+    "id": "postcard-osaka",
+    "city": "Osaka",
+    "country": "Japan",
+    "placeId": "osaka-tsuruhashi",
+    "title": "Smoke at the Station",
+    "text": "Step off the train at Tsuruhashi and the yakiniku grills have already found you, sometimes before the ticket gates. In spring I trade the charcoal smoke for plum blossom by the castle, then roses at Nakanoshima.",
+    "notes": [
+      "Rose",
+      "Plum"
+    ],
+    "basis": "inferred",
+    "src": [
+      "t1c-japantimes-tsuruhashi",
+      "t1c-wikipedia-tsuruhashi",
+      "t1c-japantimes-nakanoshima",
+      "t1c-japanguide-ume"
+    ]
+  }
+]

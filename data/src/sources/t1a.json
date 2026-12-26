@@ -1,0 +1,486 @@
+{
+ "t1a-wiki-glodok": {
+  "title": "Glodok",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Glodok",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-jakpost-chinese-medicine": {
+  "title": "a peek chinese medicine and cures",
+  "publisher": "The Jakarta Post",
+  "url": "https://www.thejakartapost.com/news/2012/12/02/a-peek-chinese-medicine-and-cures.html",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2012
+ },
+ "t1a-wiki-sunda-kelapa": {
+  "title": "Sunda Kelapa",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Sunda_Kelapa",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-muara-angke": {
+  "title": "Muara Angke",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Muara_Angke",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-ragunan": {
+  "title": "Ragunan Zoo",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ragunan_Zoo",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-jakpost-rawa-belong": {
+  "title": "jakpost guide to rawa belong",
+  "publisher": "The Jakarta Post",
+  "url": "https://www.thejakartapost.com/travel/2017/06/02/jakpost-guide-to-rawa-belong.html",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2017
+ },
+ "t1a-jakpost-tuberose": {
+  "title": "West Jakarta flower sellers Garuda statue breaks record",
+  "publisher": "The Jakarta Post",
+  "url": "https://www.thejakartapost.com/news/2018/08/30/west-jakarta-flower-sellers-garuda-statue-breaks-record.html",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2018
+ },
+ "t1a-wiki-setu-babakan": {
+  "title": "Setu Babakan",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Setu_Babakan",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-chawkbazar": {
+  "title": "Chawkbazar Iftar Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Chawkbazar_Iftar_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-karwan": {
+  "title": "Karwan Bazar",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Karwan_Bazar",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-baldha": {
+  "title": "Baldha Garden",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Baldha_Garden",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-dhakeshwari": {
+  "title": "Dhakeshwari Temple",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Dhakeshwari_Temple",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-sadarghat": {
+  "title": "Sadarghat",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Sadarghat",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-dailystar-chawkbazar": {
+  "title": "Chawkbazar air full of iftar aroma",
+  "publisher": "The Daily Star",
+  "url": "https://www.thedailystar.net/news-detail-53745?amp",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1a-ann-dhaka-flowers": {
+  "title": "Valentine's and Falgun shifts Dhaka's flower markets into overdrive before the city wakes",
+  "publisher": "Asia News Network",
+  "url": "https://asianews.network/valentines-and-falgun-shifts-dhakas-flower-markets-into-overdrive-before-the-city-wakes/",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2025
+ },
+ "t1a-gotokyo-sensoji": {
+  "title": "Sensoji Temple (Asakusa Kannon) - facts & travel tips",
+  "publisher": "GO TOKYO",
+  "url": "https://www.gotokyo.org/en/spot/15/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1a-atlasobscura-jimbocho": {
+  "title": "Jimbocho Book Town in Tokyo",
+  "publisher": "Atlas Obscura",
+  "url": "https://www.atlasobscura.com/places/jimbocho-book-town",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1a-wiki-jimbocho": {
+  "title": "Kanda-Jinbocho",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kanda-Jinb%C5%8Dch%C5%8D",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-meiji": {
+  "title": "Meiji Shrine",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Meiji_Shrine",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-gyoen": {
+  "title": "Shinjuku Gyo-en",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Shinjuku_Gyo-en",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-toyosu": {
+  "title": "Toyosu Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Toyosu_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-gotokyo-tsukiji": {
+  "title": "Tsukiji Outer Market",
+  "publisher": "GO TOKYO",
+  "url": "https://www.gotokyo.org/en/spot/65/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1a-wiki-khari": {
+  "title": "Khari Baoli",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Khari_Baoli",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-homegrown-khari": {
+  "title": "Where The Air Is Thick With Chilli: Inside The 400-Year-Old Market That Feeds Delhi",
+  "publisher": "Homegrown",
+  "url": "https://homegrown.co.in/homegrown-voices/where-the-air-is-thick-with-chilli-inside-the-400-year-old-market-that-feeds-delhi",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1a-homegrown-johrimal": {
+  "title": "The Scent Of Rain And Flowers In Delhi's 200-Year-Old Perfumery",
+  "publisher": "Homegrown",
+  "url": "https://homegrown.co.in/article/802821/the-scent-of-rain-and-flowers-in-delhis-200-year-old-perfumery",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1a-wiki-nizamuddin": {
+  "title": "Nizamuddin Dargah",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nizamuddin_Dargah",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-lodhi": {
+  "title": "Lodi Gardens",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lodhi_Gardens",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-paranthe": {
+  "title": "Gali Paranthe Wali",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Gali_Paranthe_Wali",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-quint-ghazipur": {
+  "title": "The morning rush at Delhi's Ghazipur flower market",
+  "publisher": "The Quint",
+  "url": "https://www.thequint.com/amp/story/photos/the-morning-rush-at-delhis-ghazipur-flower-market",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1a-wiki-citygod": {
+  "title": "City God Temple of Shanghai",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/City_God_Temple_of_Shanghai",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-jingan": {
+  "title": "Jing'an Temple",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jing%27an_Temple",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-longhua": {
+  "title": "Longhua Temple",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Longhua_Temple",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-guilin": {
+  "title": "Guilin Park",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Guilin_Park",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-starbucks-shanghai": {
+  "title": "Top 10 things to know about the Starbucks Shanghai Roastery",
+  "publisher": "Starbucks Stories",
+  "url": "https://stories.starbucks.com/stories/2017/top-10-things-to-know-about-the-starbucks-reserve-roastery-shanghai/",
+  "kind": "brand",
+  "verified": "search",
+  "year": 2017
+ },
+ "t1a-shanghaigov-osmanthus": {
+  "title": "Popular spots to view osmanthus flowers",
+  "publisher": "Shanghai Municipal Government",
+  "url": "https://english.shanghai.gov.cn/en-CityTour/20241012/d16e922011a9404fae8d4b78f7fa2b2e.html",
+  "kind": "official",
+  "verified": "search",
+  "year": 2024
+ },
+ "t1a-wiki-bund": {
+  "title": "The Bund",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/The_Bund",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-banyan": {
+  "title": "Temple of the Six Banyan Trees",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Temple_of_the_Six_Banyan_Trees",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-shamian": {
+  "title": "Shamian Island",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Shamian_Island",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-yuexiu": {
+  "title": "Yuexiu Hill",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Yuexiu_Park",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-chen": {
+  "title": "Chen Clan Ancestral Hall",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Chen_Clan_Ancestral_Hall",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-gzgov-fangcun": {
+  "title": "Fangcun Tea Markets",
+  "publisher": "Guangzhou Municipal Government",
+  "url": "https://www.gz.gov.cn/guangzhouinternational/visitors/whattodo/shopping/characteristicstreets/content/post_2998280.html",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1a-lonelyplanet-qingping": {
+  "title": "Qingping Chinese Medicine Market",
+  "publisher": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/china/guangzhou/attractions/qingping-chinese-medicine-market/a/poi-sig/1537024/355940",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1a-wiki-khan": {
+  "title": "Khan el-Khalili",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-accor-khan": {
+  "title": "Khan el-Khalili Bazaar: Where Cairo's History and Colours Collide",
+  "publisher": "Accor",
+  "url": "https://all.accor.com/a/en/limitless/thematics/shopping/khan-el-khalili-cairo.html",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1a-wiki-azhar": {
+  "title": "Al-Azhar Park",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Al-Azhar_Park",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-hanging": {
+  "title": "Hanging Church",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Hanging_Church",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-orman": {
+  "title": "Orman Garden",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Orman_Garden",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-dangwa": {
+  "title": "Dangwa flower market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Dangwa_flower_market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-rizal": {
+  "title": "Rizal Park",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Rizal_Park",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-divisoria": {
+  "title": "Divisoria",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Divisoria",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-binondo": {
+  "title": "Binondo",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Binondo",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-sanagustin": {
+  "title": "San Agustin Church (Manila)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/San_Agustin_Church_(Manila)",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-mtbeacon-quiapo": {
+  "title": "Quiapo In My Mind: Of Faith, Folklore, and Food",
+  "publisher": "Mountain Beacon (Rappler)",
+  "url": "https://mtbeacon.rappler.com/397/quiapo-in-my-mind-of-faith-folklore-and-food/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1a-gna-mullick": {
+  "title": "The Mullick Ghat Flower Market: Kolkata's destination for blooms and fragrances",
+  "publisher": "Ghana News Agency",
+  "url": "https://gna.org.gh/2024/07/the-mullick-ghat-flower-market-kolkatas-destination-for-blooms-and-fragrances/",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2024
+ },
+ "t1a-dailystar-boipara": {
+  "title": "boi para rain and the smell old books",
+  "publisher": "The Daily Star",
+  "url": "https://www.thedailystar.net/shout/news/boi-para-rain-and-the-smell-old-books-3124866",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1a-wiki-kumortuli": {
+  "title": "Kumortuli",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kumortuli",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-newmarket": {
+  "title": "New Market, Kolkata",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/New_Market,_Kolkata",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-tiretta": {
+  "title": "Tiretta Bazaar",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Tiretta_Bazaar",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-kalighat": {
+  "title": "Kalighat Kali Temple",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kalighat_Kali_Temple",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-koreaherald-gyeongdong": {
+  "title": "Traditional medicine's healing legacy lives on at Jegi-dong",
+  "publisher": "The Korea Herald",
+  "url": "https://www.koreaherald.com/article/3246089",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1a-koreatimes-gwangjang": {
+  "title": "Gwangjang Market: Seoul's quirky foodie paradise",
+  "publisher": "The Korea Times",
+  "url": "https://www.koreatimes.co.kr/lifestyle/travel-food/20130214/gwangjang-market-seouls-quirky-foodie-paradise",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2013
+ },
+ "t1a-wiki-noryangjin": {
+  "title": "Noryangjin Fisheries Wholesale Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Noryangjin_Fisheries_Wholesale_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-jogyesa": {
+  "title": "Jogyesa",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jogyesa",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-insadong": {
+  "title": "Insa-dong",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Insa-dong",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-namsan": {
+  "title": "Namsan (Seoul)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Namsan_(Seoul)",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-muizz": {
+  "title": "Muizz Street",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Muizz_Street",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-roda": {
+  "title": "Roda Island",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Roda_Island",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-collegestreet": {
+  "title": "College Street (Kolkata)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/College_Street_(Kolkata)",
+  "kind": "reference",
+  "verified": "page"
+ }
+}

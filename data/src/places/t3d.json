@@ -1,0 +1,3570 @@
+[
+ {
+  "id": "socotra-dragons-blood",
+  "name": "Dragon's blood forest",
+  "city": "Socotra",
+  "country": "Yemen",
+  "iso2": "YE",
+  "lat": 12.51,
+  "lng": 53.92,
+  "tz": "Asia/Aden",
+  "tier": 3,
+  "layers": [
+   "nature",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Dragon's blood resin",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-socotra"
+    ],
+    "day": [
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Sea air off the island",
+    "note": "Sea Salt",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Sun-warmed rock and dry scrub",
+    "note": "Dry Wood",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Umbrella-shaped dragon's blood trees, found only on Socotra, give a red resin. One forest of them remains on the island, and the trees in it average about 300 years old.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-wiki-socotra"
+  ]
+ },
+ {
+  "id": "muscat-muttrah-souq",
+  "name": "Muttrah Souq",
+  "city": "Muscat",
+  "country": "Oman",
+  "iso2": "OM",
+  "lat": 23.617,
+  "lng": 58.567,
+  "tz": "Asia/Muscat",
+  "tier": 3,
+  "layers": [
+   "culture",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Frankincense",
+    "note": "Frankincense",
+    "basis": "documented",
+    "sources": [
+     "t3d-wiki-muttrah"
+    ],
+    "day": [
+     1,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Perfume oils",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3d-wiki-muttrah"
+    ],
+    "day": [
+     1,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Fresh jasmine",
+    "note": "Jasmine",
+    "basis": "documented",
+    "sources": [
+     "t3d-wiki-muttrah"
+    ],
+    "day": [
+     1,
+     1,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Spices",
+    "note": "Spices",
+    "basis": "documented",
+    "sources": [
+     "t3d-wiki-muttrah"
+    ],
+    "day": [
+     1,
+     2,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "The main lane of the souq sells household goods and clothes. Deeper in, the smells of frankincense, perfume oil, jasmine and spice mix, and side alleys lead to Omani silver and embroidered caps.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-wiki-muttrah"
+  ]
+ },
+ {
+  "id": "doha-souq-waqif",
+  "name": "Souq Waqif",
+  "city": "Doha",
+  "country": "Qatar",
+  "iso2": "QA",
+  "lat": 25.28738,
+  "lng": 51.53321,
+  "tz": "Asia/Qatar",
+  "tier": 3,
+  "layers": [
+   "culture",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Arabic perfumes from the shops",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-waqif"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Oud smoke from doorways",
+    "note": "Oud",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Coffee with cardamom",
+    "note": "Cardamom",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "Among the lanes of Souq Waqif are shops for Arabic fragrances, gold, clothing and souvenirs, many of them family run, alongside a boutique hotel.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-wiki-waqif"
+  ]
+ },
+ {
+  "id": "manama-souq",
+  "name": "Manama Souq",
+  "city": "Manama",
+  "country": "Bahrain",
+  "iso2": "BH",
+  "lat": 26.22787,
+  "lng": 50.58565,
+  "tz": "Asia/Bahrain",
+  "tier": 3,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Sacks of spices",
+    "note": "Spices",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-manama-souq"
+    ],
+    "day": [
+     1,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Sweets on the stalls",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Incense at shop fronts",
+    "note": "Incense",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     1,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "Sellers of spices and sweets keep shop in the lanes of the old souq in Manama.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-wiki-manama-souq"
+  ]
+ },
+ {
+  "id": "kuwait-souq-mubarakiya",
+  "name": "Souq Al-Mubarakiya",
+  "city": "Kuwait City",
+  "country": "Kuwait",
+  "iso2": "KW",
+  "lat": 29.367,
+  "lng": 47.97429,
+  "tz": "Asia/Kuwait",
+  "tier": 3,
+  "layers": [
+   "culture",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Oud and musk perfumes",
+    "note": "Oud",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-mubarakiya"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Spices",
+    "note": "Spices",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-mubarakiya"
+    ],
+    "day": [
+     1,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Dates and honey",
+    "note": "Date",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-mubarakiya"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fish stalls",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-mubarakiya"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Carpets and antiques share the old market with musk, oud, dates, honey and fresh fish. Two small museums, one of them the first pharmacy in Kuwait, sit among the stalls.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-wiki-mubarakiya"
+  ]
+ },
+ {
+  "id": "amman-downtown",
+  "name": "Downtown Amman",
+  "city": "Amman",
+  "country": "Jordan",
+  "iso2": "JO",
+  "lat": 31.95522,
+  "lng": 35.94503,
+  "tz": "Asia/Amman",
+  "tier": 3,
+  "layers": [
+   "urban",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Coffee",
+    "note": "Coffee",
+    "basis": "documented",
+    "sources": [
+     "t3d-yahoo-amman"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Cardamom",
+    "note": "Cardamom",
+    "basis": "documented",
+    "sources": [
+     "t3d-yahoo-amman"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Frying falafel",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Amman was built across seven hills, and a walk up and down them downtown comes with coffee and cardamom along the way.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-yahoo-amman"
+  ]
+ },
+ {
+  "id": "tripoli-soap-works",
+  "name": "Sad-Ein soap works",
+  "city": "Tripoli",
+  "country": "Lebanon",
+  "iso2": "LB",
+  "lat": 34.43352,
+  "lng": 35.84415,
+  "tz": "Asia/Beirut",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Laurel soap",
+    "note": "Bay Leaf",
+    "basis": "documented",
+    "sources": [
+     "t3d-lorient-soap"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Lavender and jasmine soaps",
+    "note": "Lavender",
+    "basis": "inferred",
+    "sources": [
+     "t3d-lorient-soap"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Oud-scented bars",
+    "note": "Oud",
+    "basis": "inferred",
+    "sources": [
+     "t3d-lorient-soap"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Wood fire under the cauldron",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3d-lorient-soap"
+    ],
+    "day": [
+     2,
+     3,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Soap made with olive and palm oil cooks in a large cast-iron cauldron over firewood, in a sandstone building with Ottoman arches that the family firm has used since the 1890s.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-lorient-soap"
+  ]
+ },
+ {
+  "id": "jerusalem-mahane-yehuda",
+  "name": "Mahane Yehuda Market",
+  "city": "Jerusalem",
+  "country": "Israel",
+  "iso2": "IL",
+  "lat": 31.78556,
+  "lng": 35.21222,
+  "tz": "Asia/Jerusalem",
+  "tier": 3,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Fresh bread",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3d-afar-mahane"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Za'atar and olive oil",
+    "note": "Thyme",
+    "basis": "inferred",
+    "sources": [
+     "t3d-afar-mahane"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Ground spices",
+    "note": "Spices",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     3,
+     1
+    ]
+   }
+  ],
+  "story": "On Eitz HaChaim Street a bakery stall sells pita topped with olive oil and za'atar, bagels and taboon bread to shoppers who follow their noses to it.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-afar-mahane"
+  ]
+ },
+ {
+  "id": "jericho-oasis-groves",
+  "name": "Jericho oasis groves",
+  "city": "Jericho",
+  "country": "Palestine",
+  "iso2": "PS",
+  "lat": 31.85611,
+  "lng": 35.46,
+  "tz": "Asia/Hebron",
+  "tier": 3,
+  "layers": [
+   "nature",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Ripe dates",
+    "note": "Date",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-jericho",
+     "t3d-visitpalestine-jericho"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Citrus groves",
+    "note": "Orange",
+    "basis": "inferred",
+    "sources": [
+     "t3d-visitpalestine-jericho"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Bananas",
+    "note": "Banana",
+    "basis": "inferred",
+    "sources": [
+     "t3d-visitpalestine-jericho"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Flowers in the gardens",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Date palms, citrus and banana fields fill the oasis. A geographer writing in 985 praised its water and noted bananas, dates and fragrant flowers there.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-visitpalestine-jericho",
+   "t3d-wiki-jericho"
+  ]
+ },
+ {
+  "id": "almaty-green-bazaar",
+  "name": "Green Bazaar",
+  "city": "Almaty",
+  "country": "Kazakhstan",
+  "iso2": "KZ",
+  "lat": 43.25249,
+  "lng": 76.9115,
+  "tz": "Asia/Almaty",
+  "tier": 3,
+  "layers": [
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Cut flowers",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3d-atlasobscura-greenbazaar"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Spices",
+    "note": "Spices",
+    "basis": "documented",
+    "sources": [
+     "t3d-atlasobscura-greenbazaar"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Fresh produce",
+    "note": "Apple",
+    "basis": "documented",
+    "sources": [
+     "t3d-atlasobscura-greenbazaar"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Dried apricots and raisins",
+    "note": "Apricot",
+    "basis": "inferred",
+    "sources": [
+     "t3d-atlasobscura-greenbazaar"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Dried apricots, raisins, figs and nuts lie in trays at the Green Bazaar, near stalls of flowers and spices.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-atlasobscura-greenbazaar"
+  ]
+ },
+ {
+  "id": "bishkek-osh-bazaar",
+  "name": "Osh Bazaar",
+  "city": "Bishkek",
+  "country": "Kyrgyzstan",
+  "iso2": "KG",
+  "lat": 42.875,
+  "lng": 74.57,
+  "tz": "Asia/Bishkek",
+  "tier": 3,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Tandoor flatbread",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3d-centralasia-bishkek"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Sacks of spice",
+    "note": "Spices",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Dried fruit",
+    "note": "Apricot",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Lipeshka, the round Kyrgyz flatbread baked in a tandoor, is one of the things a visitor can smell inside the bazaars of Bishkek.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-centralasia-bishkek"
+  ]
+ },
+ {
+  "id": "khujand-panjshanbe",
+  "name": "Panjshanbe Bazaar",
+  "city": "Khujand",
+  "country": "Tajikistan",
+  "iso2": "TJ",
+  "lat": 40.28256,
+  "lng": 69.62216,
+  "tz": "Asia/Dushanbe",
+  "tier": 3,
+  "layers": [
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Spices",
+    "note": "Spices",
+    "basis": "documented",
+    "sources": [
+     "t3d-advantour-tajikistan"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Freshly baked flatbread",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3d-advantour-tajikistan"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Ripe melon",
+    "note": "Melon",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "The covered bazaar in central Khujand sells spices and flatbread just out of the oven, and one tour company calls it the largest market in Tajikistan.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-advantour-tajikistan"
+  ]
+ },
+ {
+  "id": "ashgabat-russian-bazaar",
+  "name": "Russian Bazaar",
+  "city": "Ashgabat",
+  "country": "Turkmenistan",
+  "iso2": "TM",
+  "lat": 37.9375,
+  "lng": 58.38,
+  "tz": "Asia/Ashgabat",
+  "tier": 3,
+  "layers": [
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Melons",
+    "note": "Melon",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Cumin and coriander",
+    "note": "Cumin",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Fruit and vegetable stalls",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3d-orexca-bazaar"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "The Russian Bazaar is a produce market in central Ashgabat.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-orexca-bazaar"
+  ]
+ },
+ {
+  "id": "paro-taktsang",
+  "name": "Paro Taktsang",
+  "city": "Paro",
+  "country": "Bhutan",
+  "iso2": "BT",
+  "lat": 27.49191,
+  "lng": 89.36346,
+  "tz": "Asia/Thimphu",
+  "tier": 3,
+  "layers": [
+   "culture",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Juniper incense",
+    "note": "Juniper",
+    "basis": "inferred",
+    "sources": [
+     "t3d-national-bhutan-incense",
+     "t3d-wiki-taktsang"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Butter lamps",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Mountain pine",
+    "note": "Pine",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "The temple on the cliff above the Paro valley was built in 1692. Juniper boughs are among the many plants that go into Bhutanese incense.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-national-bhutan-incense",
+   "t3d-wiki-taktsang"
+  ]
+ },
+ {
+  "id": "koggala-cinnamon-island",
+  "name": "Koggala Lake cinnamon islets",
+  "city": "Galle",
+  "country": "Sri Lanka",
+  "iso2": "LK",
+  "lat": 6.0,
+  "lng": 80.333,
+  "tz": "Asia/Colombo",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Freshly peeled cinnamon bark",
+    "note": "Cinnamon",
+    "basis": "inferred",
+    "sources": [
+     "t3d-jetwing-koggala"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Still lake water",
+    "note": "River Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Wet green leaves",
+    "note": "Green Leaves",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Cinnamon plantations grow on islets in Koggala Lagoon, where farmers show visitors how the bark is peeled.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-jetwing-koggala"
+  ]
+ },
+ {
+  "id": "male-fish-market",
+  "name": "Malé Fish Market",
+  "city": "Malé",
+  "country": "Maldives",
+  "iso2": "MV",
+  "lat": 4.17521,
+  "lng": 73.50916,
+  "tz": "Indian/Maldives",
+  "tier": 3,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Fresh tuna off the boats",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3d-lonelyplanet-male-fish"
+    ],
+    "day": [
+     2,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Sea water at the harbour",
+    "note": "Sea Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Smoked dried fish",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Very large tuna, along with octopus and grouper, can be seen at the Malé fish market.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-lonelyplanet-male-fish"
+  ]
+ },
+ {
+  "id": "ulaanbaatar-gandan",
+  "name": "Gandan Monastery",
+  "city": "Ulaanbaatar",
+  "country": "Mongolia",
+  "iso2": "MN",
+  "lat": 47.92306,
+  "lng": 106.895,
+  "tz": "Asia/Ulaanbaatar",
+  "tier": 3,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Burning juniper",
+    "note": "Juniper",
+    "basis": "documented",
+    "sources": [
+     "t3d-gogo-gandan"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Incense",
+    "note": "Incense",
+    "basis": "inferred",
+    "sources": [
+     "t3d-gogo-gandan"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Butter lamps",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Morning prayers at Gandan come with the smell of juniper.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-gogo-gandan"
+  ]
+ },
+ {
+  "id": "kampot-pepper-farms",
+  "name": "Kampot pepper farms",
+  "city": "Kampot",
+  "country": "Cambodia",
+  "iso2": "KH",
+  "lat": 10.6104,
+  "lng": 104.1815,
+  "tz": "Asia/Phnom_Penh",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Fresh green peppercorns",
+    "note": "Black Pepper",
+    "basis": "inferred",
+    "sources": [
+     "t3d-npr-kampot"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Drying pepper",
+    "note": "Black Pepper",
+    "basis": "inferred",
+    "sources": [
+     "t3d-npr-kampot"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Damp red earth",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Farmers around Kampot grow a pepper that nearly vanished during the Khmer Rouge years and has since made a comeback.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-npr-kampot"
+  ]
+ },
+ {
+  "id": "luang-prabang-alms-morning",
+  "name": "Old town at alms time",
+  "city": "Luang Prabang",
+  "country": "Laos",
+  "iso2": "LA",
+  "lat": 19.89,
+  "lng": 102.13472,
+  "tz": "Asia/Vientiane",
+  "tier": 3,
+  "layers": [
+   "culture",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Steamed sticky rice",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3d-afar-lp-market"
+    ],
+    "day": [
+     3,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Morning market produce",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t3d-afar-lp-market"
+    ],
+    "day": [
+     3,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "label": "Temple incense",
+    "note": "Incense",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Frangipani in temple yards",
+    "note": "Frangipani",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "story": "At sunrise monks walk in procession through the streets and residents offer them alms. The old town has more than 30 Buddhist temples.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-afar-lp-market"
+  ]
+ },
+ {
+  "id": "brunei-tamu-kianggeh",
+  "name": "Tamu Kianggeh",
+  "city": "Bandar Seri Begawan",
+  "country": "Brunei",
+  "iso2": "BN",
+  "lat": 4.89035,
+  "lng": 114.94006,
+  "tz": "Asia/Brunei",
+  "tier": 3,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Salted fish",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3d-fmt-kianggeh"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Small local limes",
+    "note": "Calamansi",
+    "basis": "inferred",
+    "sources": [
+     "t3d-fmt-kianggeh"
+    ],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Chillies",
+    "note": "Chili",
+    "basis": "inferred",
+    "sources": [
+     "t3d-fmt-kianggeh"
+    ],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Tamu Kianggeh is a long-standing market in Bandar Seri Begawan where salted fish, fruit, rice, musk limes and chillies are sold.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-fmt-kianggeh"
+  ]
+ },
+ {
+  "id": "aileu-coffee-hills",
+  "name": "Aileu coffee hills",
+  "city": "Aileu",
+  "country": "Timor-Leste",
+  "iso2": "TL",
+  "lat": -8.72806,
+  "lng": 125.56639,
+  "tz": "Asia/Dili",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Coffee drying",
+    "note": "Coffee",
+    "basis": "inferred",
+    "sources": [
+     "t3d-timorleste-coffee"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Ripe coffee cherries",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3d-timorleste-coffee"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Cool mountain soil",
+    "note": "Soil",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Coffee grows in the highlands of Timor-Leste, where it overtook sandalwood as a major export.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-timorleste-coffee"
+  ],
+  "season": "Harvest months in the middle of the year"
+ },
+ {
+  "id": "rotorua-government-gardens",
+  "name": "Government Gardens",
+  "city": "Rotorua",
+  "country": "New Zealand",
+  "iso2": "NZ",
+  "lat": -38.13778,
+  "lng": 176.25139,
+  "tz": "Pacific/Auckland",
+  "tier": 3,
+  "layers": [
+   "nature",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Sulphur from geothermal ground",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3d-wiki-rotorua"
+    ],
+    "day": [
+     3,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Garden roses",
+    "note": "Rose",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Cut lawns",
+    "note": "Cut Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Deposits at Sulphur Point, on the southern edge of the Government Gardens, make the smell that earned Rotorua the nickname Sulphur City especially strong nearby.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-wiki-rotorua"
+  ]
+ },
+ {
+  "id": "goroka-coffee-highlands",
+  "name": "Goroka coffee town",
+  "city": "Goroka",
+  "region": "Eastern Highlands",
+  "country": "Papua New Guinea",
+  "iso2": "PG",
+  "lat": -6.083,
+  "lng": 145.383,
+  "tz": "Pacific/Port_Moresby",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Coffee",
+    "note": "Coffee",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-goroka"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Ginger from the gardens",
+    "note": "Ginger",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-goroka"
+    ],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Pineapples from nearby Bena Bena",
+    "note": "Pineapple",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-goroka"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Coffee is a common cash crop around this highland town, which hosts a coffee festival each May with tastings and barista contests.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-wiki-goroka"
+  ]
+ },
+ {
+  "id": "suva-municipal-market",
+  "name": "Suva Municipal Market",
+  "city": "Suva",
+  "country": "Fiji",
+  "iso2": "FJ",
+  "lat": -18.13683,
+  "lng": 178.42531,
+  "tz": "Pacific/Fiji",
+  "tier": 3,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Kava root",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3d-fijitraveller-suva"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Indian spices",
+    "note": "Spices",
+    "basis": "inferred",
+    "sources": [
+     "t3d-fijitraveller-suva"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Scented coconut oil",
+    "note": "Coconut",
+    "basis": "inferred",
+    "sources": [
+     "t3d-fijitraveller-suva"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Upstairs in the dry section of the market, stalls sell kava and Indian spices, with coconut oil and handmade soap among the goods.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-fijitraveller-suva"
+  ]
+ },
+ {
+  "id": "honiara-central-market",
+  "name": "Honiara Central Market",
+  "city": "Honiara",
+  "country": "Solomon Islands",
+  "iso2": "SB",
+  "lat": -9.43194,
+  "lng": 159.95556,
+  "tz": "Pacific/Guadalcanal",
+  "tier": 3,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Cut tropical flowers",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-honiara-market"
+    ],
+    "day": [
+     2,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Fish landed at the market",
+    "note": "Sea Water",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-honiara-market"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Fresh coconut",
+    "note": "Coconut",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-honiara-market"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Since 2006 the city council has kept space in the Central Market for flowers and pot plants all year, beside fish, fruit, coconut oil and shell money.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-wiki-honiara-market"
+  ]
+ },
+ {
+  "id": "port-vila-market",
+  "name": "Port Vila Market",
+  "city": "Port Vila",
+  "country": "Vanuatu",
+  "iso2": "VU",
+  "lat": -17.733,
+  "lng": 168.317,
+  "tz": "Pacific/Efate",
+  "tier": 3,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Flowers",
+    "note": "Frangipani",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Vegetables and island greens",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-portvila-market"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Firewood bundles",
+    "note": "Dry Wood",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-portvila-market"
+    ],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Women in colourful Mother Hubbard dresses look after the vegetables, flowers, firewood and woodcarvings on sale here.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-wiki-portvila-market"
+  ]
+ },
+ {
+  "id": "apia-maketi-fou",
+  "name": "Maketi Fou",
+  "city": "Apia",
+  "country": "Samoa",
+  "iso2": "WS",
+  "lat": -13.833,
+  "lng": -171.75,
+  "tz": "Pacific/Apia",
+  "tier": 3,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Ripe papaya",
+    "note": "Papaya",
+    "basis": "inferred",
+    "sources": [
+     "t3d-lonelyplanet-maketi"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Small sweet bananas",
+    "note": "Banana",
+    "basis": "inferred",
+    "sources": [
+     "t3d-lonelyplanet-maketi"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fried food from the stalls",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Koko Samoa",
+    "note": "Cocoa",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "The new market stands inland at Fugalei, better sheltered from cyclones, and sells fruit such as papaya and little ladyfinger bananas.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-lonelyplanet-maketi"
+  ]
+ },
+ {
+  "id": "nukualofa-talamahu",
+  "name": "Talamahu Market",
+  "city": "Nukuʻalofa",
+  "country": "Tonga",
+  "iso2": "TO",
+  "lat": -21.136,
+  "lng": -175.201,
+  "tz": "Pacific/Tongatapu",
+  "tier": 3,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Fresh produce",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t3d-lonelyplanet-talamahu"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Coconut oil",
+    "note": "Coconut",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Flower garlands",
+    "note": "Frangipani",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Talamahu is the main market of the capital, with produce below and handicrafts upstairs.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-lonelyplanet-talamahu"
+  ]
+ },
+ {
+  "id": "betio-tarawa",
+  "name": "Betio shore",
+  "city": "Tarawa",
+  "country": "Kiribati",
+  "iso2": "KI",
+  "lat": 1.35,
+  "lng": 172.93333,
+  "tz": "Pacific/Tarawa",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Copra and coconut oil",
+    "note": "Coconut",
+    "basis": "inferred",
+    "sources": [
+     "t3d-worldbank-kiribati"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Lagoon and ocean air",
+    "note": "Sea Salt",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Fish grilled at dusk",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     1,
+     3,
+     1
+    ]
+   }
+  ],
+  "story": "Betio sits on Tarawa atoll, in a country where copra, the dried coconut meat pressed for oil, is a mainstay of island income.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-worldbank-kiribati"
+  ]
+ },
+ {
+  "id": "funafuti-lagoon",
+  "name": "Funafuti lagoon shore",
+  "city": "Funafuti",
+  "country": "Tuvalu",
+  "iso2": "TV",
+  "lat": -8.52425,
+  "lng": 179.19417,
+  "tz": "Pacific/Funafuti",
+  "tier": 3,
+  "layers": [
+   "nature",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Salt air from the lagoon",
+    "note": "Sea Salt",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-funafuti"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Pandanus weaving",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Coconut",
+    "note": "Coconut",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "A narrow ring of land, at most about 400 metres wide, encircles the large lagoon called Te Namo.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-wiki-funafuti"
+  ]
+ },
+ {
+  "id": "nauru-buada-lagoon",
+  "name": "Buada Lagoon gardens",
+  "city": "Buada",
+  "country": "Nauru",
+  "iso2": "NR",
+  "lat": -0.53528,
+  "lng": 166.92222,
+  "tz": "Pacific/Nauru",
+  "tier": 3,
+  "layers": [
+   "nature",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Ripe guava",
+    "note": "Guava",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-buada"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Banana plots",
+    "note": "Banana",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-buada"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Mango trees",
+    "note": "Mango",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-buada"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Coconut palms",
+    "note": "Coconut",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-buada"
+    ],
+    "day": [
+     1,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Households around the inland lagoon grow pandan, breadfruit, banana, mango, guava and soursop on small plots, with cabbage and bitter melon.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-wiki-buada"
+  ]
+ },
+ {
+  "id": "kolonia-sakau",
+  "name": "Kolonia town",
+  "city": "Kolonia",
+  "region": "Pohnpei",
+  "country": "Micronesia",
+  "iso2": "FM",
+  "lat": 6.96389,
+  "lng": 158.20806,
+  "tz": "Pacific/Pohnpei",
+  "tier": 3,
+  "layers": [
+   "culture",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Pounded sakau root",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-kava"
+    ],
+    "day": [
+     0,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Rain on tropical green",
+    "note": "Rain",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Fresh fish",
+    "note": "Sea Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Sakau is the Pohnpei name for kava, a drink made from a plant of the pepper family.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-wiki-kava"
+  ]
+ },
+ {
+  "id": "majuro-tobolar",
+  "name": "Tobolar copra mill",
+  "city": "Majuro",
+  "country": "Marshall Islands",
+  "iso2": "MH",
+  "lat": 7.08971,
+  "lng": 171.38027,
+  "tz": "Pacific/Majuro",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Copra being pressed",
+    "note": "Coconut",
+    "basis": "inferred",
+    "sources": [
+     "t3d-rnz-copra",
+     "t3d-wiki-majuro"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Coconut oil soap",
+    "note": "Soapy Notes",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Ocean breeze",
+    "note": "Ocean Breeze",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Copra has shaped Majuro since trading stations for it opened in the 1870s, and the Tobolar plant turns it into coconut oil.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-rnz-copra",
+   "t3d-wiki-majuro"
+  ]
+ },
+ {
+  "id": "koror-coconut-oil",
+  "name": "Koror farmers' market",
+  "city": "Koror",
+  "country": "Palau",
+  "iso2": "PW",
+  "lat": 7.34222,
+  "lng": 134.47722,
+  "tz": "Pacific/Palau",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Handmade coconut oil",
+    "note": "Coconut",
+    "basis": "inferred",
+    "sources": [
+     "t3d-pristine-palau-oil"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Plumeria",
+    "note": "Plumeria",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "label": "Sea air",
+    "note": "Sea Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Coconut oil made by hand is a household staple in Palau, sold in local shops and at the farmers' market in Koror.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-pristine-palau-oil"
+  ]
+ },
+ {
+  "id": "salalah-al-husn-souq",
+  "name": "Al Husn Souq",
+  "city": "Salalah",
+  "region": "Dhofar",
+  "country": "Oman",
+  "iso2": "OM",
+  "lat": 17.01505,
+  "lng": 54.09237,
+  "tz": "Asia/Muscat",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Burning frankincense",
+    "note": "Frankincense",
+    "basis": "documented",
+    "sources": [
+     "t3d-lonelyplanet-alhusn",
+     "t3d-afar-salalah"
+    ],
+    "day": [
+     1,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Perfume blends",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Monsoon drizzle",
+    "note": "Rain",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Stalls sell resin, incense and perfume, and the smoke of frankincense hangs about the souq.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-afar-salalah",
+   "t3d-lonelyplanet-alhusn"
+  ]
+ },
+ {
+  "id": "taif-rose-farms",
+  "name": "Taif rose farms",
+  "city": "Taif",
+  "country": "Saudi Arabia",
+  "iso2": "SA",
+  "lat": 21.27028,
+  "lng": 40.41583,
+  "tz": "Asia/Riyadh",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Small pink roses",
+    "note": "Rose",
+    "basis": "documented",
+    "sources": [
+     "t3d-wiki-taif"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Rose water from the stills",
+    "note": "Rose",
+    "basis": "inferred",
+    "sources": [
+     "t3d-aramcoworld-taif",
+     "t3d-wiki-taif"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Cool highland soil",
+    "note": "Soil",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Fields of small, fragrant pink roses in the hills around Taif are distilled into a costly rose oil.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-aramcoworld-taif",
+   "t3d-wiki-taif"
+  ],
+  "season": "Spring, around April"
+ },
+ {
+  "id": "ghamsar-golabgiri",
+  "name": "Ghamsar rosewater villages",
+  "city": "Kashan",
+  "country": "Iran",
+  "iso2": "IR",
+  "lat": 33.75139,
+  "lng": 51.4325,
+  "tz": "Asia/Tehran",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Damask roses",
+    "note": "Rose",
+    "basis": "documented",
+    "sources": [
+     "t3d-tehrantimes-rosewater"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Simmering rosewater",
+    "note": "Rose",
+    "basis": "inferred",
+    "sources": [
+     "t3d-tehrantimes-rosewater"
+    ],
+    "day": [
+     3,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Wood smoke under the pots",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "During the spring rosewater festival, petals are simmered and distilled in Ghamsar and neighbouring villages near Kashan.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-tehrantimes-rosewater"
+  ],
+  "season": "May and June"
+ },
+ {
+  "id": "isparta-rose-valley",
+  "name": "Isparta rose fields",
+  "city": "Isparta",
+  "country": "Türkiye",
+  "iso2": "TR",
+  "lat": 37.76444,
+  "lng": 30.55222,
+  "tz": "Europe/Istanbul",
+  "tier": 3,
+  "layers": [
+   "nature",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Roses at first light",
+    "note": "Rose",
+    "basis": "documented",
+    "sources": [
+     "t3d-dailysabah-isparta"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Copper cauldrons of rose water",
+    "note": "Rose",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Lavender fields",
+    "note": "Lavender",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Growers in the Isparta countryside pick roses by hand around sunrise for the oil distilleries, and the scented fields draw visitors.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-dailysabah-isparta"
+  ],
+  "season": "Late May and June"
+ },
+ {
+  "id": "kannauj-attar-distilleries",
+  "name": "Attar distilleries",
+  "city": "Kannauj",
+  "region": "Uttar Pradesh",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 27.05643,
+  "lng": 79.91898,
+  "tz": "Asia/Kolkata",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Flower attar from copper stills",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3d-wiki-kannauj"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Mitti attar, like rain on dry earth",
+    "note": "Wet Earth",
+    "basis": "documented",
+    "sources": [
+     "t3d-outlook-mitti"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Rose water",
+    "note": "Rose",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-kannauj"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Tobacco in the market",
+    "note": "Tobacco",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-kannauj"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Called India's perfume capital, Kannauj has distilled scents for centuries and trades in perfume, tobacco and rose water.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-outlook-mitti",
+   "t3d-wiki-kannauj"
+  ]
+ },
+ {
+  "id": "mysuru-devaraja-market",
+  "name": "Devaraja Market",
+  "city": "Mysuru",
+  "region": "Karnataka",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 12.3111,
+  "lng": 76.652,
+  "tz": "Asia/Kolkata",
+  "tier": 3,
+  "layers": [
+   "culture",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Sandalwood goods",
+    "note": "Sandalwood",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-devaraja"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Incense sticks",
+    "note": "Incense",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-devaraja"
+    ],
+    "day": [
+     2,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Flower stalls",
+    "note": "Jasmine",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-devaraja"
+    ],
+    "day": [
+     3,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Spices",
+    "note": "Spices",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-devaraja"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "On Sayaji Rao Road, stalls of flowers, fruit and bright cones of kumkum powder stand near sellers of sandalwood, essential oils and incense.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-wiki-devaraja"
+  ]
+ },
+ {
+  "id": "madurai-flower-market",
+  "name": "Mattuthavani flower market",
+  "city": "Madurai",
+  "region": "Tamil Nadu",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 9.945,
+  "lng": 78.1557,
+  "tz": "Asia/Kolkata",
+  "tier": 3,
+  "layers": [
+   "nature",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Madurai jasmine",
+    "note": "Jasmine",
+    "basis": "documented",
+    "sources": [
+     "t3d-bstandard-madurai"
+    ],
+    "day": [
+     3,
+     1,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Sacks of damp buds",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Marigold garlands",
+    "note": "Marigold",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Before daylight the heaps of white jasmine buds make the floor look snowed over, and the air is heavy and sweet.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-bstandard-madurai"
+  ]
+ },
+ {
+  "id": "kumily-spice-hills",
+  "name": "Cardamom Hills spice gardens",
+  "city": "Kumily",
+  "region": "Kerala",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 9.61667,
+  "lng": 77.15,
+  "tz": "Asia/Kolkata",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Cardamom",
+    "note": "Cardamom",
+    "basis": "inferred",
+    "sources": [
+     "t3d-keralatourism-kumily"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Pepper vines",
+    "note": "Black Pepper",
+    "basis": "inferred",
+    "sources": [
+     "t3d-keralatourism-kumily"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Cinnamon bark",
+    "note": "Cinnamon",
+    "basis": "inferred",
+    "sources": [
+     "t3d-keralatourism-kumily"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Clove",
+    "note": "Clove",
+    "basis": "inferred",
+    "sources": [
+     "t3d-keralatourism-kumily"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Cool, high country near Periyar, where settlers began growing cardamom, tea and rubber in the early twentieth century and visitors now walk the spice plantations.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-keralatourism-kumily"
+  ]
+ },
+ {
+  "id": "darjeeling-happy-valley",
+  "name": "Happy Valley Tea Estate",
+  "city": "Darjeeling",
+  "region": "West Bengal",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 27.0521,
+  "lng": 88.25867,
+  "tz": "Asia/Kolkata",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Freshly brewed tea",
+    "note": "Black Tea",
+    "basis": "documented",
+    "sources": [
+     "t3d-incredibleindia-happyvalley"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Withering leaves",
+    "note": "Green Tea",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Hill mist on wet leaves",
+    "note": "Green Leaves",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "A tea garden just outside town where, in the plucking season, visitors can see the factory at work and are met by the aroma of fresh tea.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-incredibleindia-happyvalley"
+  ],
+  "season": "March to November"
+ },
+ {
+  "id": "uji-byodoin-omotesando",
+  "name": "Byodoin Omotesando",
+  "city": "Uji",
+  "region": "Kyoto Prefecture",
+  "country": "Japan",
+  "iso2": "JP",
+  "lat": 34.89044,
+  "lng": 135.80325,
+  "tz": "Asia/Tokyo",
+  "tier": 3,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Tea from the old shops",
+    "note": "Green Tea",
+    "basis": "documented",
+    "sources": [
+     "t3d-gltjp-omotesando"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Roasting hojicha",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Uji River air",
+    "note": "River Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Long-established tea merchants line both sides of the approach to Byodoin temple and scent it with their tea.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-gltjp-omotesando"
+  ]
+ },
+ {
+  "id": "nakafurano-farm-tomita",
+  "name": "Farm Tomita",
+  "city": "Nakafurano",
+  "region": "Hokkaido",
+  "country": "Japan",
+  "iso2": "JP",
+  "lat": 43.41944,
+  "lng": 142.42778,
+  "tz": "Asia/Tokyo",
+  "tier": 3,
+  "layers": [
+   "nature",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Lavender in bloom",
+    "note": "Lavender",
+    "basis": "documented",
+    "sources": [
+     "t3d-nippon-nakafurano"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Lavender oil distilling",
+    "note": "Lavender",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Summer grass",
+    "note": "Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "In summer the lavender fields at Nakafurano, in the Furano area, are visited for their scent as well as their colour.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-nippon-nakafurano"
+  ],
+  "season": "July"
+ },
+ {
+  "id": "yuasa-soy-sauce-town",
+  "name": "Old soy sauce quarter",
+  "city": "Yuasa",
+  "region": "Wakayama",
+  "country": "Japan",
+  "iso2": "JP",
+  "lat": 34.033,
+  "lng": 135.183,
+  "tz": "Asia/Tokyo",
+  "tier": 3,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Soy sauce brewing",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3d-jnto-yuasa"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Old wooden vats",
+    "note": "Dry Wood",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Canal water",
+    "note": "River Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Narrow streets and quiet canals in the town that is traditionally called the birthplace of Japanese soy sauce.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-jnto-yuasa"
+  ]
+ },
+ {
+  "id": "kusatsu-yubatake",
+  "name": "Yubatake",
+  "city": "Kusatsu",
+  "region": "Gunma",
+  "country": "Japan",
+  "iso2": "JP",
+  "lat": 36.62069,
+  "lng": 138.59608,
+  "tz": "Asia/Tokyo",
+  "tier": 3,
+  "layers": [
+   "nature",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Sulphur from the hot spring channels",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3d-mlit-kusatsu"
+    ],
+    "day": [
+     3,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Steam on cold air",
+    "note": "Mineral Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "label": "Cedar and pine hills",
+    "note": "Pine",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "The hot spring water here is strongly acidic, with a pH of about 2, and carries sulphur, aluminium sulphate and chloride.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-mlit-kusatsu"
+  ]
+ },
+ {
+  "id": "awaji-ei-incense",
+  "name": "Ei incense district",
+  "city": "Awaji",
+  "region": "Hyogo",
+  "country": "Japan",
+  "iso2": "JP",
+  "lat": 34.433,
+  "lng": 134.917,
+  "tz": "Asia/Tokyo",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Incense on the sea breeze",
+    "note": "Incense",
+    "basis": "documented",
+    "sources": [
+     "t3d-hyogo-ei"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Sandalwood powder",
+    "note": "Sandalwood",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Salt air",
+    "note": "Sea Salt",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Makers in Ei dry their incense using the steady winds off the Seto Inland Sea, and the scent travels with the breeze through the streets.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-hyogo-ei"
+  ]
+ },
+ {
+  "id": "guilin-osmanthus",
+  "name": "Osmanthus streets",
+  "city": "Guilin",
+  "region": "Guangxi",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 25.28022,
+  "lng": 110.29639,
+  "tz": "Asia/Shanghai",
+  "tier": 3,
+  "layers": [
+   "nature",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Sweet osmanthus blossom",
+    "note": "Osmanthus",
+    "basis": "documented",
+    "sources": [
+     "t3d-chinadaily-guilin"
+    ],
+    "day": [
+     2,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Autumn rain",
+    "note": "Rain",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Li River air",
+    "note": "River Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Autumn brings more than 200,000 osmanthus trees into flower, and after rain the fallen blossom and its fragrance draw people out to look.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-chinadaily-guilin"
+  ],
+  "season": "Autumn"
+ },
+ {
+  "id": "hue-thuy-xuan-incense",
+  "name": "Thuy Xuan incense village",
+  "city": "Huế",
+  "country": "Vietnam",
+  "iso2": "VN",
+  "lat": 16.4639,
+  "lng": 107.5867,
+  "tz": "Asia/Ho_Chi_Minh",
+  "tier": 3,
+  "layers": [
+   "culture",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Agarwood incense",
+    "note": "Agarwood",
+    "basis": "inferred",
+    "sources": [
+     "t3d-vntourism-thuyxuan"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Cinnamon sticks drying",
+    "note": "Cinnamon",
+    "basis": "inferred",
+    "sources": [
+     "t3d-vntourism-thuyxuan"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Star anise and clove paste",
+    "note": "Star Anise",
+    "basis": "inferred",
+    "sources": [
+     "t3d-vntourism-thuyxuan"
+    ],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Workshops about 7 km from central Huế make incense with cinnamon, agarwood and other scents, a craft said to go back to the Nguyen dynasty, when the village supplied the royal court.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-vntourism-thuyxuan"
+  ]
+ },
+ {
+  "id": "phu-quoc-fish-sauce-barrels",
+  "name": "Fish sauce barrel houses",
+  "city": "Phu Quoc",
+  "country": "Vietnam",
+  "iso2": "VN",
+  "lat": 10.233,
+  "lng": 103.95,
+  "tz": "Asia/Ho_Chi_Minh",
+  "tier": 3,
+  "layers": [
+   "food",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Fermenting anchovy",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3d-localvietnam-fishsauce"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Wooden barrels",
+    "note": "Dry Wood",
+    "basis": "inferred",
+    "sources": [
+     "t3d-localvietnam-fishsauce"
+    ],
+    "day": [
+     1,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Sea salt",
+    "note": "Sea Salt",
+    "basis": "inferred",
+    "sources": [
+     "t3d-localvietnam-fishsauce"
+    ],
+    "day": [
+     1,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Anchovies and salt sit for months in rows of huge wooden barrels that stand well above head height.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-localvietnam-fishsauce"
+  ]
+ },
+ {
+  "id": "banda-neira-spice-port",
+  "name": "Banda Neira harbour",
+  "city": "Banda Neira",
+  "region": "Maluku",
+  "country": "Indonesia",
+  "iso2": "ID",
+  "lat": -4.5175,
+  "lng": 129.9025,
+  "tz": "Asia/Jayapura",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Nutmeg on the air",
+    "note": "Nutmeg",
+    "basis": "documented",
+    "sources": [
+     "t3d-afar-banda"
+    ],
+    "day": [
+     2,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Spice smokehouses",
+    "note": "Spices",
+    "basis": "inferred",
+    "sources": [
+     "t3d-afar-banda"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fish market",
+    "note": "Sea Water",
+    "basis": "inferred",
+    "sources": [
+     "t3d-afar-banda"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Old mansions, boat-building huts and spice smokehouses line the streets behind the sheltered harbour of a port once fought over for nutmeg.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-afar-banda",
+   "t3d-wiki-bandaneira"
+  ]
+ },
+ {
+  "id": "jeju-seogwipo-orchards",
+  "name": "Seogwipo mandarin orchards",
+  "city": "Seogwipo",
+  "region": "Jeju",
+  "country": "South Korea",
+  "iso2": "KR",
+  "lat": 33.249722,
+  "lng": 126.56,
+  "tz": "Asia/Seoul",
+  "tier": 3,
+  "layers": [
+   "nature",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Mandarin blossom",
+    "note": "Orange Blossom",
+    "basis": "inferred",
+    "sources": [
+     "t3d-visitjeju-spring"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Ripe mandarins",
+    "note": "Mandarin",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Sea breeze",
+    "note": "Ocean Breeze",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "In May small white flowers open across the citrus orchards on the south side of Jeju, where some cafés set tables among the trees.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-visitjeju-spring"
+  ],
+  "season": "May"
+ },
+ {
+  "id": "bridestowe-lavender",
+  "name": "Bridestowe Lavender Estate",
+  "city": "Nabowla",
+  "region": "Tasmania",
+  "country": "Australia",
+  "iso2": "AU",
+  "lat": -41.13355,
+  "lng": 147.35181,
+  "tz": "Australia/Hobart",
+  "tier": 3,
+  "layers": [
+   "nature",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Lavender in bloom",
+    "note": "Lavender",
+    "basis": "inferred",
+    "sources": [
+     "t3d-discovertas-bridestowe"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Oil from the distillery",
+    "note": "Lavender",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Dry summer paddocks",
+    "note": "Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Long rows of lavender in north-east Tasmania turn purple over the southern summer, when the farm also distils its oil.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3d-discovertas-bridestowe"
+  ],
+  "season": "December and January"
+ },
+ {
+  "id": "blue-mountains-eucalypt",
+  "name": "Blue Mountains eucalypt forest",
+  "city": "Katoomba",
+  "region": "New South Wales",
+  "country": "Australia",
+  "iso2": "AU",
+  "lat": -33.71,
+  "lng": 150.31,
+  "tz": "Australia/Sydney",
+  "tier": 3,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Eucalyptus",
+    "note": "Eucalyptus",
+    "basis": "inferred",
+    "sources": [
+     "t3d-wiki-bluemountains"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Damp fern gullies",
+    "note": "Fern",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Sandstone after rain",
+    "note": "Rain",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Eucalypts cover the sandstone plateau, and the compounds their leaves release in quantity may help make the blue haze that names the range.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3d-wiki-bluemountains"
+  ]
+ }
+]

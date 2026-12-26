@@ -1,0 +1,394 @@
+{
+ "n4-ifra-library": {
+  "title": "IFRA Standards Library",
+  "publisher": "IFRA",
+  "url": "https://ifrafragrance.org/standards-library",
+  "kind": "official",
+  "verified": "page"
+ },
+ "n4-eurlex-2023-1545": {
+  "title": "Commission Regulation (EU) 2023/1545",
+  "publisher": "EUR-Lex",
+  "url": "https://eur-lex.europa.eu/eli/reg/2023/1545/oj",
+  "kind": "official",
+  "verified": "page"
+ },
+ "n4-lightyears-piver-trefle": {
+  "title": "Lightyears Collection: L.T. Piver Trefle Incarnat",
+  "publisher": "Perfume Projects",
+  "url": "https://perfumeprojects.com/museum/bottles/Piver_trefle.shtml",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "n4-dsm-firmenich-rhubofix": {
+  "title": "Rhubofix (ingredient page)",
+  "publisher": "dsm-firmenich",
+  "url": "https://studio.dsm-firmenich.com/product/rhubofixr-pe-978880",
+  "kind": "brand",
+  "verified": "search"
+ },
+ "n4-wikipedia-green-tea": {
+  "title": "Green tea",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Green_tea",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-black-tea": {
+  "title": "Black tea",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Black_tea",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-white-tea": {
+  "title": "White tea",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/White_tea",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-oolong": {
+  "title": "Oolong",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Oolong",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-yerba-mate": {
+  "title": "Yerba mate",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Yerba_mate",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-peppermint": {
+  "title": "Peppermint",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Peppermint",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-spearmint": {
+  "title": "Spearmint",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Spearmint",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-basil": {
+  "title": "Basil",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Basil",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-salvia-officinalis": {
+  "title": "Salvia officinalis",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Salvia_officinalis",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-rosemary": {
+  "title": "Rosemary",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Rosemary",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-thyme": {
+  "title": "Thyme",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Thyme",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-tarragon": {
+  "title": "Tarragon",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Tarragon",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-laurus-nobilis": {
+  "title": "Laurus nobilis",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Laurus_nobilis",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-bay-leaf": {
+  "title": "Bay leaf",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bay_leaf",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-eucalyptus-oil": {
+  "title": "Eucalyptus oil",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Eucalyptus_oil",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-galbanum": {
+  "title": "Galbanum",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Galbanum",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-viola-odorata": {
+  "title": "Viola odorata",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Viola_odorata",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-cucumber": {
+  "title": "Cucumber",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cucumber",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-common-fig": {
+  "title": "Common fig",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Common_fig",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-blackcurrant": {
+  "title": "Blackcurrant",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Blackcurrant",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-pelargonium-graveolens": {
+  "title": "Pelargonium graveolens",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pelargonium_graveolens",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-hedera-helix": {
+  "title": "Hedera helix",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Hedera_helix",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-fougere": {
+  "title": "Fougère",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Fougère",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-cis-3-hexen-1-ol": {
+  "title": "Cis-3-Hexen-1-ol",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cis-3-Hexen-1-ol",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-smell-of-freshly-cut-grass": {
+  "title": "Smell of freshly cut grass",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Smell_of_freshly_cut_grass",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-green-leaf-volatiles": {
+  "title": "Green leaf volatiles",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Green_leaf_volatiles",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-trifolium": {
+  "title": "Trifolium",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Trifolium",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-artemisia-absinthium": {
+  "title": "Artemisia absinthium",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Artemisia_absinthium",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-angelica-archangelica": {
+  "title": "Angelica archangelica",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Angelica_archangelica",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-celery": {
+  "title": "Celery",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Celery",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-rhubarb": {
+  "title": "Rhubarb",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Rhubarb",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-manzanate": {
+  "title": "Manzanate",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Manzanate",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-cinnamon": {
+  "title": "Cinnamon",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cinnamon",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-cardamom": {
+  "title": "Cardamom",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cardamom",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-clove": {
+  "title": "Clove",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Clove",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-nutmeg": {
+  "title": "Nutmeg",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nutmeg",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-ginger": {
+  "title": "Ginger",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ginger",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-black-pepper": {
+  "title": "Black pepper",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Black_pepper",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-pink-peppercorn": {
+  "title": "Pink peppercorn",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pink_peppercorn",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-sichuan-pepper": {
+  "title": "Sichuan pepper",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Sichuan_pepper",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-allspice": {
+  "title": "Allspice",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Allspice",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-illicium-verum": {
+  "title": "Illicium verum",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Illicium_verum",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-coriander": {
+  "title": "Coriander",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Coriander",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-cumin": {
+  "title": "Cumin",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cumin",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-turmeric": {
+  "title": "Turmeric",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Turmeric",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-paprika": {
+  "title": "Paprika",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Paprika",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-chili-pepper": {
+  "title": "Chili pepper",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Chili_pepper",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-fennel": {
+  "title": "Fennel",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Fennel",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-caraway": {
+  "title": "Caraway",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Caraway",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-juniper-berry": {
+  "title": "Juniper berry",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Juniper_berry",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-tamarind": {
+  "title": "Tamarind",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Tamarind",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n4-wikipedia-cassia": {
+  "title": "Cinnamomum cassia",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cinnamomum_cassia",
+  "kind": "reference",
+  "verified": "page"
+ }
+}

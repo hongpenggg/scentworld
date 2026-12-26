@@ -1,0 +1,3363 @@
+[
+ {
+  "id": "rose",
+  "name": "Rose",
+  "family": "Floral",
+  "material": "both",
+  "summary": "Distilled as rose otto or solvent-extracted as rose absolute. Damask and centifolia roses are the classic sources.",
+  "fields": {
+   "character": {
+    "value": [
+     "rosy",
+     "honeyed",
+     "fresh",
+     "spicy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Rosa × damascena and Rosa × centifolia (Rosaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-rose"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation gives rose otto; solvent extraction gives rose absolute; CO2 extraction is also used. Flowers are picked by hand before sunrise.",
+    "basis": "sourced",
+    "src": [
+     "n1-rose"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Citronellol",
+     "Geraniol",
+     "Phenylethyl alcohol",
+     "beta-Damascenone",
+     "beta-Ionone"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-rose",
+     "n1-ionone"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Bulgaria",
+     "Turkey",
+     "Saudi Arabia (Taif)"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-rose"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "No standard for rose oil itself was found, but the library restricts constituents such as rose ketones, methyl eugenol and citronellol.",
+    "src": [
+     "n1-ifra",
+     "n1-rose"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Rose Flower Oil/Extract",
+     "Citronellol"
+    ],
+    "src": [
+     "n1-eu1545",
+     "n1-rose"
+    ]
+   }
+  }
+ },
+ {
+  "id": "jasmine",
+  "name": "Jasmine",
+  "family": "Floral",
+  "material": "natural",
+  "summary": "White flowers, mostly solvent-extracted because the scent is delicate. An Egyptian village grows much of the perfume trade's supply.",
+  "fields": {
+   "character": {
+    "value": [
+     "rich white floral",
+     "sweet",
+     "indolic",
+     "fruity"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Jasminum grandiflorum (Oleaceae); Jasminum sambac is also used",
+    "basis": "sourced",
+    "src": [
+     "n1-grandiflorum",
+     "n1-jasminum"
+    ]
+   },
+   "extraction": {
+    "value": "Solvent extraction to a concrete, then an alcohol wash to the absolute",
+    "basis": "estimate",
+    "src": []
+   },
+   "molecules": {
+    "value": [
+     "Benzyl acetate",
+     "Benzyl benzoate",
+     "Linalool",
+     "Eugenol",
+     "Methyl jasmonate"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-grandiflorum",
+     "n1-jasminum"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Egypt (Shubra Beloula)",
+     "Native to tropical and warm temperate Asia, Africa and Oceania"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-jasminum"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "restricted",
+    "detail": "The library lists restrictions for jasmine absolute, both grandiflorum and sambac.",
+    "src": [
+     "n1-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Jasmine Oil/Extract"
+    ],
+    "src": [
+     "n1-eu1545"
+    ]
+   }
+  }
+ },
+ {
+  "id": "lavender",
+  "name": "Lavender",
+  "family": "Floral",
+  "material": "natural",
+  "summary": "Steam-distilled from the flowering spikes. Bulgaria, France and China lead production of the oil.",
+  "fields": {
+   "character": {
+    "value": [
+     "herbal",
+     "fresh",
+     "floral",
+     "camphor edge"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High to moderate, opens and then softens",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Lavandula angustifolia (Lamiaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-angustifolia"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of the flower spikes, harvested roughly late June to August",
+    "basis": "sourced",
+    "src": [
+     "n1-lavender"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Linalool",
+     "Linalyl acetate"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-lavender"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Bulgaria",
+     "France",
+     "China"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-lavender"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "No standard for lavender oil was found. The library lists a specification for linalool, one of its main constituents.",
+    "src": [
+     "n1-ifra",
+     "n1-lavender"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Lavandula Oil/Extract"
+    ],
+    "src": [
+     "n1-eu1545"
+    ]
+   }
+  }
+ },
+ {
+  "id": "ylang-ylang",
+  "name": "Ylang Ylang",
+  "family": "Floral",
+  "material": "natural",
+  "summary": "Oil distilled from the yellow flowers of a tropical tree, sold in grades from Extra to Third by when it comes off the still.",
+  "fields": {
+   "character": {
+    "value": [
+     "heady",
+     "creamy",
+     "sweet",
+     "banana-like"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Cananga odorata (Annonaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-ylang"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of the flowers, collected in fractions graded Extra, 1, 2 and 3",
+    "basis": "sourced",
+    "src": [
+     "n1-ylang"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Linalool",
+     "Germacrene",
+     "Caryophyllene",
+     "(E,E)-alpha-Farnesene"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-ylang"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Comoros",
+     "Madagascar",
+     "Native from Indochina to northeastern Australia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-ylang"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "restricted",
+    "detail": "The library lists a restriction for ylang ylang extracts.",
+    "src": [
+     "n1-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Cananga Odorata Oil/Extract"
+    ],
+    "src": [
+     "n1-eu1545"
+    ]
+   }
+  }
+ },
+ {
+  "id": "tuberose",
+  "name": "Tuberose",
+  "family": "Floral",
+  "material": "natural",
+  "summary": "A night-scented white flower first domesticated in Mexico, rich and creamy in perfume.",
+  "fields": {
+   "character": {
+    "value": [
+     "creamy",
+     "narcotic",
+     "white floral",
+     "slightly green"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Polianthes tuberosa, also called Agave amica (Asparagaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-tuberose"
+    ]
+   },
+   "extraction": {
+    "value": "Today mostly solvent extraction to an absolute; enfleurage was the older method",
+    "basis": "estimate",
+    "src": []
+   },
+   "origins": {
+    "value": [
+     "Native to central and southern Mexico",
+     "Now grown in many tropical and temperate countries"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-tuberose"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n1-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "iris",
+  "name": "Iris",
+  "family": "Floral",
+  "material": "both",
+  "summary": "The perfume material comes from the dried root of iris, not the flower, and smells powdery, like violets.",
+  "fields": {
+   "character": {
+    "value": [
+     "powdery",
+     "violet-like",
+     "buttery",
+     "woody"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "botanical": {
+    "value": "Iris germanica and Iris pallida (Iridaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-orris"
+    ]
+   },
+   "extraction": {
+    "value": "The roots are dried, then distilled or extracted to give orris butter",
+    "basis": "sourced",
+    "src": [
+     "n1-orris"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Irones"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-orris"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n1-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "violet",
+  "name": "Violet",
+  "family": "Floral",
+  "material": "both",
+  "summary": "Violet flower scent is mostly recreated with ionones. The leaf does give a green absolute used in perfume.",
+  "fields": {
+   "character": {
+    "value": [
+     "powdery",
+     "sweet",
+     "green",
+     "candied"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Viola odorata (Violaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-violet"
+    ]
+   },
+   "extraction": {
+    "value": "Flower effect built from alpha- and beta-ionone; violet leaf absolute is extracted from the leaves",
+    "basis": "sourced",
+    "src": [
+     "n1-ionone",
+     "n1-violet"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "alpha-Ionone",
+     "beta-Ionone"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-ionone"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Native to Europe, northwest Africa and western Asia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-violet"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n1-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "lily-of-the-valley",
+  "name": "Lily-of-the-valley",
+  "family": "Floral",
+  "material": "synthetic",
+  "summary": "Muguet. The plant yields no usable aromatic extract for standard perfumery, so the scent is rebuilt from aroma chemicals.",
+  "fields": {
+   "character": {
+    "value": [
+     "green",
+     "dewy",
+     "clean",
+     "fresh floral"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Convallaria majalis (Asparagaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-muguet"
+    ]
+   },
+   "extraction": {
+    "value": "No aromatic extract is produced from the plant; perfumes imitate it",
+    "basis": "sourced",
+    "src": [
+     "n1-muguet"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Bourgeonal"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-muguet"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material. Common muguet materials such as hydroxycitronellal have their own IFRA standards.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  },
+  "aliases": [
+   "Muguet"
+  ]
+ },
+ {
+  "id": "gardenia",
+  "name": "Gardenia",
+  "family": "Floral",
+  "material": "accord",
+  "summary": "A strongly scented white flower that perfumers usually recreate as an accord.",
+  "fields": {
+   "character": {
+    "value": [
+     "creamy",
+     "white floral",
+     "coconut-like",
+     "mushroom-green"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Gardenia species (Rubiaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-gardenia"
+    ]
+   },
+   "extraction": {
+    "value": "Usually a reconstruction, with no dependable commercial oil",
+    "basis": "sourced",
+    "src": [
+     "n1-delacourte-silent"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "freesia",
+  "name": "Freesia",
+  "family": "Floral",
+  "material": "accord",
+  "summary": "The flower's scent cannot be solvent-extracted. Perfumers rebuild it, helped by analysis of the air around live blooms.",
+  "fields": {
+   "character": {
+    "value": [
+     "fresh",
+     "peppery",
+     "fruity",
+     "clean"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, noticed in the opening",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Freesia species (Iridaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-freesia"
+    ]
+   },
+   "extraction": {
+    "value": "Cannot be extracted with a solvent; recreated from headspace analysis and aroma chemicals",
+    "basis": "sourced",
+    "src": [
+     "n1-freesia"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Native to eastern and southern Africa, mostly the Cape"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-freesia"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "magnolia",
+  "name": "Magnolia",
+  "family": "Floral",
+  "material": "both",
+  "summary": "Magnolia notes range from lemony garden blooms to champaca, a richly scented Asian relative used for essential oil.",
+  "fields": {
+   "character": {
+    "value": [
+     "lemony",
+     "creamy",
+     "fruity",
+     "tea-like"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Magnolia species, including Magnolia champaca and Magnolia × alba (Magnoliaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-magnolia",
+     "n1-champaca"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Champaca is native to South and Southeast Asia and southern China"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-champaca"
+    ]
+   },
+   "sustainability": {
+    "value": "Magnolia champaca is listed as Least Concern by the IUCN (2014 assessment).",
+    "basis": "sourced",
+    "src": [
+     "n1-champaca"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n1-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "osmanthus",
+  "name": "Osmanthus",
+  "family": "Floral",
+  "material": "natural",
+  "summary": "Tiny autumn flowers whose Chinese-made absolute smells of apricot and leather.",
+  "fields": {
+   "character": {
+    "value": [
+     "apricot",
+     "leather",
+     "tea-like",
+     "sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Osmanthus fragrans (Oleaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-osmanthus"
+    ]
+   },
+   "extraction": {
+    "value": "Solvent extraction of the flowers to an absolute",
+    "basis": "sourced",
+    "src": [
+     "n1-firmenich-osmanthus"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Ionones"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-ionone"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Native from the Himalayas through China to Japan and Southeast Asia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-osmanthus"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n1-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  },
+  "aliases": [
+   "Sweet osmanthus"
+  ]
+ },
+ {
+  "id": "peony",
+  "name": "Peony",
+  "family": "Floral",
+  "material": "accord",
+  "summary": "A garden flower whose perfume note is built by the perfumer, usually somewhere between rose and fresh green fruit.",
+  "fields": {
+   "character": {
+    "value": [
+     "fresh",
+     "rosy",
+     "dewy",
+     "light"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Paeonia species (Paeoniaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-peony"
+    ]
+   },
+   "extraction": {
+    "value": "Treated in perfumery as a flower that must be reconstructed",
+    "basis": "sourced",
+    "src": [
+     "n1-delacourte-silent"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Native to Asia, Europe and western North America"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-peony"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "lilac",
+  "name": "Lilac",
+  "family": "Floral",
+  "material": "accord",
+  "summary": "Spring blossom from the Balkans. Its scent resists normal extraction, so perfumers build it as an accord.",
+  "fields": {
+   "character": {
+    "value": [
+     "sweet",
+     "powdery",
+     "green",
+     "almond-like"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Syringa vulgaris (Oleaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-lilac"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated as an accord",
+    "basis": "sourced",
+    "src": [
+     "n1-delacourte-silent"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Native to the Balkan Peninsula"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-lilac"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "carnation",
+  "name": "Carnation",
+  "family": "Floral",
+  "material": "accord",
+  "summary": "Clove pink: a spicy floral smelling of clove, cinnamon and nutmeg, often rebuilt with clove-like materials.",
+  "fields": {
+   "character": {
+    "value": [
+     "spicy",
+     "clove-like",
+     "sweet"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-carnation"
+    ]
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Dianthus caryophyllus (Caryophyllaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-carnation"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Native to the Mediterranean region"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-carnation"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material. Eugenol, a clove-smelling material, has its own IFRA standard.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "heliotrope",
+  "name": "Heliotrope",
+  "family": "Floral",
+  "material": "accord",
+  "summary": "A purple flower with a vanilla-like smell, usually evoked with heliotropin, a molecule that smells of vanilla and cherry.",
+  "fields": {
+   "character": {
+    "value": [
+     "vanilla-like",
+     "almond",
+     "powdery",
+     "cherry"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "botanical": {
+    "value": "Heliotropium arborescens (Heliotropiaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-heliotrope"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Piperonal (heliotropin)"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-piperonal"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Native to Bolivia, Colombia and Peru"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-heliotrope"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "orange-blossom",
+  "name": "Orange Blossom",
+  "family": "Floral",
+  "material": "natural",
+  "summary": "Flowers of the bitter orange. Distillation also yields orange flower water, used in Mediterranean sweets.",
+  "fields": {
+   "character": {
+    "value": [
+     "warm",
+     "honeyed",
+     "sweet white floral",
+     "slightly green"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Citrus × aurantium subsp. amara (Rutaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-neroli"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation gives neroli oil and orange flower water; absolute is made by solvent extraction",
+    "basis": "sourced",
+    "src": [
+     "n1-neroli",
+     "n1-ofw"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Linalool",
+     "Limonene",
+     "Geraniol",
+     "Farnesol",
+     "Citral"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-neroli"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Tunisia",
+     "Morocco",
+     "Egypt"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-neroli"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "No standard for the flower extract itself was found. The library restricts citral, a constituent of the blossom oil.",
+    "src": [
+     "n1-ifra",
+     "n1-neroli"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Citrus Aurantium Flower Oil"
+    ],
+    "src": [
+     "n1-eu1545",
+     "n1-neroli"
+    ]
+   }
+  }
+ },
+ {
+  "id": "neroli",
+  "name": "Neroli",
+  "family": "Floral",
+  "material": "natural",
+  "summary": "Essential oil steam-distilled from bitter orange blossom: honeyed, green and a little metallic, lighter than orange blossom absolute.",
+  "fields": {
+   "character": {
+    "value": [
+     "honeyed",
+     "green",
+     "spicy",
+     "metallic"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-neroli"
+    ]
+   },
+   "volatility": {
+    "value": "High, noticed in the opening",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Citrus × aurantium subsp. amara (Rutaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-neroli"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of the blossoms",
+    "basis": "sourced",
+    "src": [
+     "n1-neroli"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Linalool",
+     "Limonene",
+     "Geraniol",
+     "Farnesol",
+     "Citral"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-neroli"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Tunisia",
+     "Morocco",
+     "Egypt"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-neroli"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "No standard for neroli oil itself was found. The library restricts citral, one of its constituents.",
+    "src": [
+     "n1-ifra",
+     "n1-neroli"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Citrus Aurantium Flower Oil"
+    ],
+    "src": [
+     "n1-eu1545",
+     "n1-neroli"
+    ]
+   }
+  }
+ },
+ {
+  "id": "chamomile",
+  "name": "Chamomile",
+  "family": "Floral",
+  "material": "natural",
+  "summary": "Daisy-like herbs with an apple-like smell. German chamomile oil is deep blue from chamazulene.",
+  "fields": {
+   "character": {
+    "value": [
+     "apple-like",
+     "herbaceous",
+     "sweet",
+     "hay"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Matricaria chamomilla (German) and Chamaemelum nobile (Roman), Asteraceae",
+    "basis": "sourced",
+    "src": [
+     "n1-matricaria",
+     "n1-roman"
+    ]
+   },
+   "extraction": {
+    "value": "Distillation, mostly of fresh flower buds and stalks",
+    "basis": "sourced",
+    "src": [
+     "n1-matricaria"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Bisabolol",
+     "Chamazulene",
+     "Farnesene"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-matricaria"
+    ]
+   },
+   "origins": {
+    "value": [
+     "German chamomile: southern and eastern Europe",
+     "Roman chamomile: western Europe and northwestern Africa"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-matricaria",
+     "n1-roman"
+    ]
+   },
+   "sustainability": {
+    "value": "Roman chamomile is listed as Least Concern by the IUCN.",
+    "basis": "sourced",
+    "src": [
+     "n1-roman"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n1-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "geranium",
+  "name": "Geranium",
+  "family": "Floral",
+  "material": "natural",
+  "summary": "Oil distilled from the leaves of rose-scented pelargoniums, not true geraniums or the flowers. Rosy, minty and green.",
+  "fields": {
+   "character": {
+    "value": [
+     "rosy",
+     "minty",
+     "green",
+     "citrus"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Pelargonium graveolens and related cultivars (Geraniaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-geranium"
+    ]
+   },
+   "extraction": {
+    "value": "The foliage is distilled",
+    "basis": "sourced",
+    "src": [
+     "n1-geraniumoil"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Citronellol",
+     "Geraniol",
+     "Nerol"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-geraniumoil"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Native to South Africa, Zimbabwe and Mozambique"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-geranium"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "No standard for geranium oil itself was found. The library restricts geraniol and citronellol, its main constituents.",
+    "src": [
+     "n1-ifra",
+     "n1-geraniumoil"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Pelargonium Graveolens Flower Oil",
+     "Citronellol"
+    ],
+    "src": [
+     "n1-eu1545",
+     "n1-geraniumoil"
+    ]
+   }
+  }
+ },
+ {
+  "id": "honeysuckle",
+  "name": "Honeysuckle",
+  "family": "Floral",
+  "material": "accord",
+  "summary": "A sweet, nectar-rich climber. Natural absolute is very scarce, so the note is mostly built from aroma chemicals.",
+  "fields": {
+   "character": {
+    "value": [
+     "nectar",
+     "honeyed",
+     "fresh",
+     "green"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Lonicera species (Caprifoliaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-honeysuckle"
+    ]
+   },
+   "extraction": {
+    "value": "Extraction yields very little; perfumers mostly recreate it",
+    "basis": "sourced",
+    "src": [
+     "n1-parfumo-honeysuckle"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "mimosa",
+  "name": "Mimosa",
+  "family": "Floral",
+  "material": "natural",
+  "summary": "Fluffy yellow wattle blossom from Australia, extracted in the Grasse tradition into a soft, powdery absolute.",
+  "fields": {
+   "character": {
+    "value": [
+     "powdery",
+     "honeyed",
+     "green",
+     "almond"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Acacia dealbata (Fabaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-mimosa"
+    ]
+   },
+   "extraction": {
+    "value": "Volatile solvent extraction to a concrete, then purification to the absolute",
+    "basis": "sourced",
+    "src": [
+     "n1-firmenich-mimosa"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Native to southeastern Australia",
+     "Extracted in the Grasse region, France"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-mimosa",
+     "n1-firmenich-mimosa"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n1-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "narcissus",
+  "name": "Narcissus",
+  "family": "Floral",
+  "material": "natural",
+  "summary": "Poet's daffodil, grown in the Netherlands and southern France for an absolute likened to jasmine plus hyacinth.",
+  "fields": {
+   "character": {
+    "value": [
+     "jasmine-like",
+     "hyacinth-like",
+     "heady"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-narcissus"
+    ]
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Narcissus poeticus (Amaryllidaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-narcissus"
+    ]
+   },
+   "extraction": {
+    "value": "Processed to a floral concrete or absolute",
+    "basis": "sourced",
+    "src": [
+     "n1-narcissus"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Netherlands",
+     "Southern France"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-narcissus"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n1-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Narcissus Extract"
+    ],
+    "src": [
+     "n1-eu1545"
+    ]
+   }
+  }
+ },
+ {
+  "id": "hyacinth",
+  "name": "Hyacinth",
+  "family": "Floral",
+  "material": "both",
+  "summary": "An intensely scented spring bulb. Perfume versions lean green and watery and are often built with phenylacetaldehyde.",
+  "fields": {
+   "character": {
+    "value": [
+     "green",
+     "watery",
+     "heady",
+     "honeyed"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Hyacinthus orientalis (Asparagaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-hyacinth"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Phenylacetaldehyde"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-phenyl"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Native to Turkey, Syria, Lebanon and northern Israel",
+     "Grown in France for perfumery and widely in the Netherlands"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-hyacinth"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material. Phenylacetaldehyde, often used to build it, has an IFRA restriction.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "lotus",
+  "name": "Lotus",
+  "family": "Floral",
+  "material": "both",
+  "summary": "The sacred lotus. A scarce solvent-extracted absolute exists, but many lotus notes are aquatic floral accords.",
+  "fields": {
+   "character": {
+    "value": [
+     "honeyed",
+     "creamy",
+     "earthy",
+     "watery"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Nelumbo nucifera (Nelumbonaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-nelumbo"
+    ]
+   },
+   "extraction": {
+    "value": "Solvent extraction to a concrete, then alcohol washing to an absolute",
+    "basis": "sourced",
+    "src": [
+     "n1-premierepeau-lotus"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n1-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "water-lily",
+  "name": "Water Lily",
+  "family": "Floral",
+  "material": "accord",
+  "summary": "Unrelated to lotus despite the look. Blue water lily was used in scent in antiquity; today the note is mostly an aquatic floral accord.",
+  "fields": {
+   "character": {
+    "value": [
+     "watery",
+     "cool",
+     "light floral",
+     "melon-like"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Nymphaea species (Nymphaeaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-nymphaea"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Blue water lily is native along the Nile and in central, East and southern Africa"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-nymphaea"
+    ]
+   },
+   "sustainability": {
+    "value": "Blue water lily has become rare along the Nile; the South African National Biodiversity Institute rates it Least Concern.",
+    "basis": "sourced",
+    "src": [
+     "n1-nymphaea"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "frangipani",
+  "name": "Frangipani",
+  "family": "Floral",
+  "material": "both",
+  "summary": "Another name for plumeria: a tropical blossom smelling of jasmine, citrus, peach and coconut, strongest at night.",
+  "fields": {
+   "character": {
+    "value": [
+     "jasmine-like",
+     "citrus",
+     "peach",
+     "coconut"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-plumeria"
+    ]
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Plumeria species (Apocynaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-plumeria"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Native to Mexico, Central America, the Caribbean and northwestern South America"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-plumeria"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n1-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  },
+  "aliases": [
+   "Plumeria"
+  ]
+ },
+ {
+  "id": "plumeria",
+  "name": "Plumeria",
+  "family": "Floral",
+  "material": "both",
+  "summary": "The frangipani tree, native to the American tropics. Its night scent also gives its name to some champa incense.",
+  "fields": {
+   "character": {
+    "value": [
+     "creamy",
+     "jasmine-like",
+     "vanilla",
+     "fruity"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-plumeria"
+    ]
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Plumeria species (Apocynaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-plumeria"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Native to Mexico, Central America, the Caribbean and northwestern South America"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-plumeria"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n1-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  },
+  "aliases": [
+   "Frangipani"
+  ]
+ },
+ {
+  "id": "wisteria",
+  "name": "Wisteria",
+  "family": "Floral",
+  "material": "accord",
+  "summary": "Hanging violet blossom. Perfumers recreate the scent as an accord.",
+  "fields": {
+   "character": {
+    "value": [
+     "sweet",
+     "powdery",
+     "lilac-like",
+     "grapey"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Wisteria species (Fabaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-wisteria"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated, as one of the flowers that are not usefully extracted",
+    "basis": "sourced",
+    "src": [
+     "n1-delacourte-silent"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Native to China, Japan and the eastern United States"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-wisteria"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "begonia",
+  "name": "Begonia",
+  "family": "Floral",
+  "material": "accord",
+  "summary": "A fantasy floral. Begonias are not a perfume raw material, so the note is whatever fresh petal accord the perfumer composes.",
+  "fields": {
+   "character": {
+    "value": [
+     "fresh",
+     "light floral",
+     "green"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Begonia species (Begoniaceae)",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "wild-cyclamen",
+  "name": "Wild Cyclamen",
+  "family": "Floral",
+  "material": "accord",
+  "summary": "Cyclamen smells faintly of lily-of-the-valley and rose. The perfume note is an accord with a clean, watercolour feel.",
+  "fields": {
+   "character": {
+    "value": [
+     "clean",
+     "watery",
+     "muguet-like",
+     "rosy"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-cyclamen"
+    ]
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Cyclamen species (Primulaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-cyclamen"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Native to Europe and the Mediterranean east to the Caucasus"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-cyclamen"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "clary-sage",
+  "name": "Clary Sage",
+  "family": "Floral",
+  "material": "natural",
+  "summary": "A Mediterranean sage distilled for an oil that is herbal, tea-like and dry, also used to flavour vermouth.",
+  "fields": {
+   "character": {
+    "value": [
+     "fresh herbal",
+     "tea-like",
+     "dry",
+     "spicy"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-clary"
+    ]
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Salvia sclarea (Lamiaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-clary"
+    ]
+   },
+   "extraction": {
+    "value": "Distillation",
+    "basis": "sourced",
+    "src": [
+     "n1-clary"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Native to the northern Mediterranean, parts of North Africa and Central Asia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-clary"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n1-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "marigold",
+  "name": "Marigold",
+  "family": "Floral",
+  "material": "natural",
+  "summary": "Perfume's marigold is tagetes oil, from Tagetes minuta of South America, not the Calendula pot marigold.",
+  "fields": {
+   "character": {
+    "value": [
+     "herbal",
+     "fruity",
+     "green apple",
+     "pungent"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Tagetes minuta (Asteraceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-tagetes"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Native to southern South America",
+     "Commonly cultivated in South Africa"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-tagetes"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "restricted",
+    "detail": "The library prohibits Tagetes erecta oil and restricts, with a specification, Tagetes patula and Tagetes minuta oil and absolute.",
+    "src": [
+     "n1-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  },
+  "aliases": [
+   "Tagetes"
+  ]
+ },
+ {
+  "id": "saffron",
+  "name": "Saffron",
+  "family": "Floral",
+  "material": "both",
+  "summary": "Dried crocus stigmas with a hay, honey and metallic smell, carried largely by safranal. Very costly, so often rebuilt synthetically.",
+  "fields": {
+   "character": {
+    "value": [
+     "hay-like",
+     "metallic honey",
+     "grassy",
+     "leathery"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-saffron"
+    ]
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Crocus sativus (Iridaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-saffron"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Safranal",
+     "Picrocrocin"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-saffron"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Iran",
+     "India",
+     "Spain"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-saffron"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n1-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "immortelle",
+  "name": "Immortelle",
+  "family": "Floral",
+  "material": "natural",
+  "summary": "Everlasting flower of dry Mediterranean ground, smelling resinous and bitter-sweet, often compared to curry.",
+  "fields": {
+   "character": {
+    "value": [
+     "resinous",
+     "bitter",
+     "curry-like",
+     "sage-like"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-helichrysum"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "botanical": {
+    "value": "Helichrysum italicum (Asteraceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-helichrysum"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Dry rocky and sandy ground around the Mediterranean"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-helichrysum"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n1-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  },
+  "aliases": [
+   "Helichrysum"
+  ]
+ },
+ {
+  "id": "peach-blossom",
+  "name": "Peach Blossom",
+  "family": "Floral",
+  "material": "accord",
+  "summary": "A fantasy blossom accord: soft pink floral with a hint of the fruit. No extract of peach flowers is in normal use.",
+  "fields": {
+   "character": {
+    "value": [
+     "soft",
+     "fruity",
+     "sweet",
+     "light floral"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Prunus persica (Rosaceae)",
+    "basis": "estimate",
+    "src": []
+   },
+   "origins": {
+    "value": [
+     "Peach was first domesticated in China"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-peach"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "cherry-blossom",
+  "name": "Cherry Blossom",
+  "family": "Floral",
+  "material": "accord",
+  "summary": "Sakura smells faintly of vanilla and almond, mostly from coumarin. Perfume versions are accords.",
+  "fields": {
+   "character": {
+    "value": [
+     "vanilla-like",
+     "soft",
+     "sweet"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-cherry"
+    ]
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Prunus species, such as Prunus speciosa (Rosaceae)",
+    "basis": "estimate",
+    "src": []
+   },
+   "molecules": {
+    "value": [
+     "Coumarin"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-cherry"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material. Coumarin has its own IFRA standard.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  },
+  "aliases": [
+   "Sakura"
+  ]
+ },
+ {
+  "id": "apple-blossom",
+  "name": "Apple Blossom",
+  "family": "Floral",
+  "material": "accord",
+  "summary": "A spring accord of pale blossom and green fruit. Apple flowers are not extracted for perfume in normal practice.",
+  "fields": {
+   "character": {
+    "value": [
+     "fresh",
+     "green",
+     "fruity",
+     "rosy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, noticed in the opening",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "botanical": {
+    "value": "Malus domestica (Rosaceae)",
+    "basis": "estimate",
+    "src": []
+   },
+   "origins": {
+    "value": [
+     "Apple trees originated in Central Asia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-apple"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "tiare-flower",
+  "name": "Tiare Flower",
+  "family": "Floral",
+  "material": "both",
+  "summary": "Tahitian gardenia, soaked in coconut oil to make monoï. True extracts are costly, so most perfume tiare is an accord.",
+  "fields": {
+   "character": {
+    "value": [
+     "creamy",
+     "white floral",
+     "coconut",
+     "warm"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Gardenia taitensis (Rubiaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-tiare"
+    ]
+   },
+   "extraction": {
+    "value": "Flowers infused in coconut oil give monoï; used directly only in niche perfumery because of cost",
+    "basis": "sourced",
+    "src": [
+     "n1-tiare"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Native to the South Pacific; central to Tahitian monoï"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-tiare"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n1-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  },
+  "aliases": [
+   "Tiaré",
+   "Tahitian gardenia"
+  ]
+ },
+ {
+  "id": "orris-root",
+  "name": "Orris Root",
+  "family": "Floral",
+  "material": "natural",
+  "summary": "Rhizome of iris, dried and then distilled into orris butter, one of the costliest materials in perfume.",
+  "fields": {
+   "character": {
+    "value": [
+     "violet-like",
+     "powdery",
+     "tenacious"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-orris"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "botanical": {
+    "value": "Iris germanica and Iris pallida (Iridaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-orris"
+    ]
+   },
+   "extraction": {
+    "value": "Dried roots distilled; one ton of root gives about two kilos of essential oil",
+    "basis": "sourced",
+    "src": [
+     "n1-orris"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Irones"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-orris"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n1-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  },
+  "aliases": [
+   "Iris root"
+  ]
+ },
+ {
+  "id": "white-rose",
+  "name": "White Rose",
+  "family": "Floral",
+  "material": "accord",
+  "summary": "Usually a perfumer's idea of a paler, fresher rose, though Rosa alba, long grown for its sweet scent, also gives an extract.",
+  "fields": {
+   "character": {
+    "value": [
+     "fresh",
+     "rosy",
+     "clean",
+     "green"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Rosa × alba (Rosaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-alba"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Cultivated in Europe since ancient times"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-alba"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material. A natural Rosa alba extract is a different material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "orchid",
+  "name": "Orchid",
+  "family": "Floral",
+  "material": "accord",
+  "summary": "Most orchid notes are invented accords; the orchid that perfume really uses is vanilla, for its cured pods.",
+  "fields": {
+   "character": {
+    "value": [
+     "creamy",
+     "powdery",
+     "sweet",
+     "floral"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Orchidaceae family",
+    "basis": "sourced",
+    "src": [
+     "n1-orchid"
+    ]
+   },
+   "extraction": {
+    "value": "Vanilla pods are used in perfume; orchid flower notes are otherwise composed",
+    "basis": "sourced",
+    "src": [
+     "n1-orchid",
+     "n1-scentbird-blackorchid"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "black-orchid",
+  "name": "Black Orchid",
+  "family": "Floral",
+  "material": "accord",
+  "summary": "A fantasy note popularised by Tom Ford, composed rather than extracted: dark, sweet and spicy.",
+  "fields": {
+   "character": {
+    "value": [
+     "dark",
+     "sweet",
+     "spicy",
+     "chocolate-like"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Imagined by the brand and its perfumers, not made from an orchid essence",
+    "basis": "sourced",
+    "src": [
+     "n1-scentbird-blackorchid"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "hawthorn",
+  "name": "Hawthorn",
+  "family": "Floral",
+  "material": "accord",
+  "summary": "May blossom, sweet with a fishy edge from trimethylamine. Perfume versions are accords.",
+  "fields": {
+   "character": {
+    "value": [
+     "sweet",
+     "almond",
+     "animalic",
+     "green"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Crataegus monogyna (Rosaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-hawthorn"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Native to Europe, northwest Africa and western Asia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-hawthorn"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "tobacco-flower",
+  "name": "Tobacco Flower",
+  "family": "Floral",
+  "material": "accord",
+  "summary": "Nicotiana blooms release a sweet scent at dusk. Perfumers mostly build it, and it is not the cured tobacco leaf.",
+  "fields": {
+   "character": {
+    "value": [
+     "sweet",
+     "jasmine-like",
+     "honeyed",
+     "hay"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Nicotiana alata (Solanaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-nicotiana"
+    ]
+   },
+   "extraction": {
+    "value": "Natural absolute is rare; mostly recreated as an accord",
+    "basis": "sourced",
+    "src": [
+     "n1-premierepeau-tobacco"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  },
+  "aliases": [
+   "Tobacco blossom"
+  ]
+ },
+ {
+  "id": "sea-water",
+  "name": "Sea Water",
+  "family": "Aquatic",
+  "material": "accord",
+  "summary": "A marine accord. Real sea air owes part of its smell to dimethyl sulfide from plankton, but perfume builds a cleaner version.",
+  "fields": {
+   "character": {
+    "value": [
+     "salty",
+     "watery",
+     "fresh",
+     "mineral"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, noticed in the opening",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "Calone (marine effect)",
+     "Dimethyl sulfide (in natural sea air)"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-calone",
+     "n1-dms"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "ocean-breeze",
+  "name": "Ocean Breeze",
+  "family": "Aquatic",
+  "material": "accord",
+  "summary": "A marine fantasy accord that took off in the 1990s, often built around Calone, a molecule smelling of sea air and melon.",
+  "fields": {
+   "character": {
+    "value": [
+     "airy",
+     "fresh",
+     "melon",
+     "ozonic"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, noticed in the opening",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "Calone"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-calone"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Calone was discovered at Pfizer in 1966 and used in perfume from the 1980s"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-calone"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "seaweed",
+  "name": "Seaweed",
+  "family": "Aquatic",
+  "material": "both",
+  "summary": "Solvent-extracted from bladderwrack as a dark absolute that smells salty, leathery and green.",
+  "fields": {
+   "character": {
+    "value": [
+     "salty",
+     "marine",
+     "leathery",
+     "hay-like"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-biolandes-fucus"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "botanical": {
+    "value": "Fucus vesiculosus, a brown alga (Fucaceae)",
+    "basis": "sourced",
+    "src": [
+     "n1-fucus"
+    ]
+   },
+   "extraction": {
+    "value": "Solvent extraction of dried bladderwrack to an absolute",
+    "basis": "sourced",
+    "src": [
+     "n1-lush-seaweed"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Brittany, France",
+     "Coasts of the North Sea, western Baltic, Atlantic and Pacific"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-biolandes-fucus",
+     "n1-fucus"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n1-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "algae",
+  "name": "Algae",
+  "family": "Aquatic",
+  "material": "both",
+  "summary": "A salty, iodine-like marine note. Brown algae release scent-active pheromones, and Calone resembles one of them in structure.",
+  "fields": {
+   "character": {
+    "value": [
+     "marine",
+     "iodine",
+     "green",
+     "damp"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "molecules": {
+    "value": [
+     "Dictyopterenes",
+     "Ectocarpene"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-dictyopterene",
+     "n1-calone"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material. Seaweed absolute is one natural option.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "sea-salt",
+  "name": "Sea Salt",
+  "family": "Aquatic",
+  "material": "accord",
+  "summary": "Salt itself is not a perfume material. The effect is an accord that suggests salty skin and sea spray.",
+  "fields": {
+   "character": {
+    "value": [
+     "salty",
+     "mineral",
+     "dry",
+     "skin-like"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, carries the middle of a scent",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "extraction": {
+    "value": "Built as an accord, often with marine and ambery materials",
+    "basis": "sourced",
+    "src": [
+     "n1-caperfume-salt"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "sand",
+  "name": "Sand",
+  "family": "Aquatic",
+  "material": "accord",
+  "summary": "A fantasy note for warm beach sand, usually suggested with mineral, musky and ambery materials.",
+  "fields": {
+   "character": {
+    "value": [
+     "warm",
+     "dry",
+     "mineral",
+     "powdery"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "mineral-water",
+  "name": "Mineral Water",
+  "family": "Aquatic",
+  "material": "accord",
+  "summary": "An accord for cool, clean, stony water. Real mineral water is defined by dissolved salts, not by a perfume extract.",
+  "fields": {
+   "character": {
+    "value": [
+     "cool",
+     "clean",
+     "stony",
+     "transparent"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, noticed in the opening",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "rain",
+  "name": "Rain",
+  "family": "Aquatic",
+  "material": "accord",
+  "summary": "Perfumers recreate rain. The smell after rain on dry ground, petrichor, owes much to geosmin and oils held by soil and rock.",
+  "fields": {
+   "character": {
+    "value": [
+     "earthy",
+     "wet",
+     "fresh",
+     "green"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, noticed in the opening",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "Geosmin",
+     "Calone (watery effect)"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-geosmin",
+     "n1-calone"
+    ]
+   },
+   "origins": {
+    "value": [
+     "The word petrichor was coined by Australian researchers Bear and Thomas in 1964"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-petrichor"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "ozone",
+  "name": "Ozone",
+  "family": "Aquatic",
+  "material": "synthetic",
+  "summary": "A sharp, airy effect named after the gas smelt after lightning. Perfume imitates the idea with aroma chemicals, not ozone itself.",
+  "fields": {
+   "character": {
+    "value": [
+     "airy",
+     "sharp",
+     "clean",
+     "electric"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, noticed in the opening",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "Calone (ozonic facet)"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-calone"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Ozone was named in 1839 by Christian Friedrich Schönbein, from the Greek for to smell"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-ozone"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "waterfall",
+  "name": "Waterfall",
+  "family": "Aquatic",
+  "material": "accord",
+  "summary": "A fantasy accord for spray and wet rock: cold, airy and clean. No material comes from a waterfall.",
+  "fields": {
+   "character": {
+    "value": [
+     "airy",
+     "wet",
+     "cool",
+     "fresh"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, noticed in the opening",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "river-water",
+  "name": "River Water",
+  "family": "Aquatic",
+  "material": "accord",
+  "summary": "A fantasy accord for fresh water with a green, earthy bank. Geosmin is one molecule behind earthy water smells.",
+  "fields": {
+   "character": {
+    "value": [
+     "watery",
+     "green",
+     "earthy",
+     "cool"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, noticed in the opening",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "Geosmin"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n1-geosmin"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord: the formula varies by supplier, so it cannot be checked as one material.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ }
+]

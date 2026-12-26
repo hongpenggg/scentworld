@@ -1,0 +1,3515 @@
+[
+ {
+  "id": "green-tea",
+  "name": "Green Tea",
+  "family": "Greens",
+  "material": "both",
+  "summary": "Unoxidised leaf of the tea plant: grassy, leafy and slightly bitter. Perfumers use an absolute or build the effect.",
+  "fields": {
+   "botanical": {
+    "value": "Camellia sinensis, Theaceae",
+    "basis": "estimate",
+    "src": []
+   },
+   "extraction": {
+    "value": "Solvent extraction of the leaf to an absolute, or recreated as an accord",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "green",
+     "grassy",
+     "soft",
+     "slightly bitter"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "origins": {
+    "value": [
+     "China, where it originated",
+     "East Asia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-green-tea"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "restricted",
+    "detail": "The library lists a restriction for tea leaf absolute.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "black-tea",
+  "name": "Black Tea",
+  "family": "Greens",
+  "material": "both",
+  "summary": "Fully oxidised tea leaf, darker and warmer than green tea, with dried fruit and sometimes smoky shades.",
+  "fields": {
+   "botanical": {
+    "value": "Camellia sinensis, Theaceae",
+    "basis": "estimate",
+    "src": []
+   },
+   "extraction": {
+    "value": "Solvent extraction of the leaf to an absolute, or recreated as an accord",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "fruity",
+     "floral"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-black-tea"
+    ]
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "restricted",
+    "detail": "The library lists a restriction for tea leaf absolute.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "white-tea",
+  "name": "White Tea",
+  "family": "Greens",
+  "material": "accord",
+  "summary": "The least processed tea, made from young leaves and buds. In perfume it is usually a pale, sheer tea accord.",
+  "fields": {
+   "botanical": {
+    "value": "Camellia sinensis, Theaceae",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "sheer",
+     "soft",
+     "faintly floral",
+     "clean"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "origins": {
+    "value": [
+     "China, mainly Fujian",
+     "also Taiwan, Nepal, Thailand, Sri Lanka and India"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-white-tea"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "restricted",
+    "detail": "The library lists a restriction for tea leaf absolute. It applies when natural tea absolute is used.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "oolong-tea",
+  "name": "Oolong Tea",
+  "family": "Greens",
+  "material": "both",
+  "summary": "Partly oxidised tea that ranges from green and floral to roasted and honeyed, depending on how it is made.",
+  "fields": {
+   "botanical": {
+    "value": "Camellia sinensis, Theaceae",
+    "basis": "estimate",
+    "src": []
+   },
+   "extraction": {
+    "value": "Recreated as an accord or taken from the leaf by solvent",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "fruity",
+     "honeyed",
+     "roasted",
+     "green"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-oolong"
+    ]
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "origins": {
+    "value": [
+     "Fujian and Guangdong, China",
+     "Taiwan"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-oolong"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "restricted",
+    "detail": "The library lists a restriction for tea leaf absolute.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "mate",
+  "name": "Mate",
+  "family": "Greens",
+  "material": "natural",
+  "summary": "Leaf of a South American holly, brewed as a drink. It smells of hay, herbs and dried leaf, often with some smoke.",
+  "fields": {
+   "botanical": {
+    "value": "Ilex paraguariensis, Aquifoliaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-yerba-mate"
+    ]
+   },
+   "extraction": {
+    "value": "Solvent extraction of the dried leaf to an absolute",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "herbal",
+     "grassy",
+     "smoky"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-yerba-mate"
+    ]
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "origins": {
+    "value": [
+     "Paraguay",
+     "northern Argentina",
+     "Uruguay",
+     "southern Brazil"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-yerba-mate"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "mint",
+  "name": "Mint",
+  "family": "Greens",
+  "material": "natural",
+  "summary": "The fresh, cooling leaf of the Mentha genus. In a formula it usually means spearmint, peppermint or a blend of both.",
+  "fields": {
+   "botanical": {
+    "value": "Mentha species, Lamiaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-peppermint"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of the leaves and flowering tops",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "fresh",
+     "cool",
+     "green",
+     "sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "menthol",
+     "carvone"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-spearmint"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "The library lists a restriction for carvone, the main constituent of spearmint oil. This applies where spearmint material is used.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "spearmint",
+  "name": "Spearmint",
+  "family": "Greens",
+  "material": "natural",
+  "summary": "A sweet, green mint whose smell comes mostly from carvone, with very little of the cold menthol of peppermint.",
+  "fields": {
+   "botanical": {
+    "value": "Mentha spicata, Lamiaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-spearmint"
+    ]
+   },
+   "extraction": {
+    "value": "Distillation of the leaves to oil of spearmint",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-spearmint"
+    ]
+   },
+   "character": {
+    "value": [
+     "minty",
+     "green",
+     "cooling",
+     "spicy"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-spearmint"
+    ]
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "R-(-)-carvone",
+     "limonene",
+     "dihydrocarvone",
+     "1,8-cineole"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-spearmint"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Europe",
+     "southern temperate Asia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-spearmint"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "The library lists a restriction for carvone, the main constituent of spearmint oil.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Carvone",
+     "Limonene",
+     "Mentha Viridis Leaf Oil"
+    ],
+    "src": [
+     "n4-eurlex-2023-1545",
+     "n4-wikipedia-spearmint"
+    ]
+   }
+  }
+ },
+ {
+  "id": "peppermint",
+  "name": "Peppermint",
+  "family": "Greens",
+  "material": "natural",
+  "summary": "A hybrid mint rich in menthol, sharper and colder than spearmint.",
+  "fields": {
+   "botanical": {
+    "value": "Mentha x piperita, Lamiaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-peppermint"
+    ]
+   },
+   "extraction": {
+    "value": "Distillation of the leaves and flowering tops",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-peppermint"
+    ]
+   },
+   "character": {
+    "value": [
+     "minty",
+     "icy",
+     "sharp",
+     "sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "menthol",
+     "menthone",
+     "menthyl acetate",
+     "menthofuran",
+     "1,8-cineole"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-peppermint"
+    ]
+   },
+   "origins": {
+    "value": [
+     "United States (Oregon and Washington)"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-peppermint"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Menthol",
+     "Mentha Piperita Oil"
+    ],
+    "src": [
+     "n4-eurlex-2023-1545",
+     "n4-wikipedia-peppermint"
+    ]
+   }
+  }
+ },
+ {
+  "id": "basil",
+  "name": "Basil",
+  "family": "Greens",
+  "material": "natural",
+  "summary": "Sweet kitchen herb with anise and clove shades. The smell shifts a lot between cultivars.",
+  "fields": {
+   "botanical": {
+    "value": "Ocimum basilicum, Lamiaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-basil"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of the leaves and flowering tops",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "herbal",
+     "green",
+     "anise-like",
+     "clove-like"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "linalool",
+     "estragole",
+     "eugenol",
+     "1,8-cineole",
+     "myrcene"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-basil"
+    ]
+   },
+   "origins": {
+    "value": [
+     "India and tropical Asia to northern Australia",
+     "now grown worldwide"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-basil"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "The library lists a restriction for estragole, a major constituent of European basil oil.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "sage",
+  "name": "Sage",
+  "family": "Greens",
+  "material": "natural",
+  "summary": "Grey-leaved Mediterranean herb with a dry, camphor-like, savoury smell.",
+  "fields": {
+   "botanical": {
+    "value": "Salvia officinalis, Lamiaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-salvia-officinalis"
+    ]
+   },
+   "extraction": {
+    "value": "Distillation of the herb, grown in parts of Europe for oil",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-salvia-officinalis"
+    ]
+   },
+   "character": {
+    "value": [
+     "herbal",
+     "dry",
+     "camphoraceous",
+     "savoury"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "molecules": {
+    "value": [
+     "alpha-thujone",
+     "beta-thujone"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-salvia-officinalis"
+    ]
+   },
+   "origins": {
+    "value": [
+     "native to the Mediterranean"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-salvia-officinalis"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "The library lists a restriction for thujone, which sage oils contain.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "rosemary",
+  "name": "Rosemary",
+  "family": "Greens",
+  "material": "natural",
+  "summary": "Needle-leaved Mediterranean shrub with a sharp, pine-like, camphoraceous smell.",
+  "fields": {
+   "botanical": {
+    "value": "Salvia rosmarinus (syn. Rosmarinus officinalis), Lamiaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-rosemary"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of the leafy tops",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "sharp",
+     "piney",
+     "camphoraceous"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-rosemary"
+    ]
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "camphor"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-rosemary"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Mediterranean region"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-rosemary"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Camphor"
+    ],
+    "src": [
+     "n4-eurlex-2023-1545",
+     "n4-wikipedia-rosemary"
+    ]
+   }
+  }
+ },
+ {
+  "id": "thyme",
+  "name": "Thyme",
+  "family": "Greens",
+  "material": "natural",
+  "summary": "Small Mediterranean herb whose oil is dominated by thymol: warm, medicinal and dry.",
+  "fields": {
+   "botanical": {
+    "value": "Thymus vulgaris, Lamiaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-thyme"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of the flowering herb",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "herbal",
+     "warm",
+     "medicinal",
+     "dry"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "molecules": {
+    "value": [
+     "thymol",
+     "carvacrol",
+     "p-cymene",
+     "gamma-terpinene",
+     "linalool"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-thyme"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Mediterranean countries of southern Europe, North Africa and the Levant"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-thyme"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "tarragon",
+  "name": "Tarragon",
+  "family": "Greens",
+  "material": "natural",
+  "summary": "A culinary artemisia that smells of anise because of estragole.",
+  "fields": {
+   "botanical": {
+    "value": "Artemisia dracunculus, Asteraceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-tarragon"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of the herb",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "anise-like",
+     "aromatic"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-tarragon"
+    ]
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "estragole",
+     "methyl eugenol",
+     "trans-anethole",
+     "ocimene",
+     "limonene"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-tarragon"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "The library lists restrictions for estragole and methyl eugenol, both found in tarragon oil.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Anethole",
+     "Limonene",
+     "Pinene"
+    ],
+    "src": [
+     "n4-eurlex-2023-1545",
+     "n4-wikipedia-tarragon"
+    ]
+   }
+  }
+ },
+ {
+  "id": "bay-leaf",
+  "name": "Bay Leaf",
+  "family": "Greens",
+  "material": "natural",
+  "summary": "Leaf of the bay laurel: herbal and lightly floral, rich in cineole.",
+  "fields": {
+   "botanical": {
+    "value": "Laurus nobilis, Lauraceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-laurus-nobilis"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of the leaves",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "herbal",
+     "slightly floral"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-bay-leaf"
+    ]
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "molecules": {
+    "value": [
+     "1,8-cineole",
+     "terpinyl acetate",
+     "methyl eugenol",
+     "pinene",
+     "linalool"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-laurus-nobilis"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Mediterranean region"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-laurus-nobilis"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "The library lists a restriction for methyl eugenol, present in the leaf oil.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Laurus Nobilis Leaf Oil"
+    ],
+    "src": [
+     "n4-eurlex-2023-1545",
+     "n4-wikipedia-laurus-nobilis"
+    ]
+   }
+  }
+ },
+ {
+  "id": "eucalyptus",
+  "name": "Eucalyptus",
+  "family": "Greens",
+  "material": "natural",
+  "summary": "Leaf oil of an Australian tree, sharp, cooling and camphor-like, mostly cineole.",
+  "fields": {
+   "botanical": {
+    "value": "Eucalyptus globulus and related species, Myrtaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-eucalyptus-oil"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of the leaves",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-eucalyptus-oil"
+    ]
+   },
+   "character": {
+    "value": [
+     "penetrating",
+     "camphoraceous",
+     "woody-sweet"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-eucalyptus-oil"
+    ]
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "1,8-cineole (eucalyptol)"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-eucalyptus-oil"
+    ]
+   },
+   "origins": {
+    "value": [
+     "native mostly to Australia",
+     "true oil also produced in South Africa, Portugal, Spain, Brazil, Chile and Eswatini"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-eucalyptus-oil"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Eucalyptus Globulus Oil"
+    ],
+    "src": [
+     "n4-eurlex-2023-1545"
+    ]
+   }
+  }
+ },
+ {
+  "id": "galbanum",
+  "name": "Galbanum",
+  "family": "Greens",
+  "material": "natural",
+  "summary": "Gum resin from Persian Ferula plants with an intensely bitter green smell and a turpentine edge.",
+  "fields": {
+   "botanical": {
+    "value": "Ferula gummosa and related species, Apiaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-galbanum"
+    ]
+   },
+   "extraction": {
+    "value": "Distillation or solvent extraction of the gum resin",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "intensely green",
+     "bitter",
+     "resinous",
+     "balsamic"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-galbanum"
+    ]
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "origins": {
+    "value": [
+     "mountain slopes of northern Iran"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-galbanum"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "violet-leaf",
+  "name": "Violet Leaf",
+  "family": "Greens",
+  "material": "natural",
+  "summary": "The leaf of sweet violet, cool, wet and cucumber-like, quite unlike the powdery violet flower.",
+  "fields": {
+   "botanical": {
+    "value": "Viola odorata, Violaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-viola-odorata"
+    ]
+   },
+   "extraction": {
+    "value": "Solvent extraction of the leaves to an absolute",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "green",
+     "watery",
+     "cucumber-like",
+     "earthy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "fig-leaf",
+  "name": "Fig Leaf",
+  "family": "Greens",
+  "material": "accord",
+  "summary": "Perfumers build fig leaf from synthetics: green, milky and a little coconut-like. The natural absolute is prohibited.",
+  "fields": {
+   "botanical": {
+    "value": "Ficus carica, Moraceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-common-fig"
+    ]
+   },
+   "character": {
+    "value": [
+     "green",
+     "milky",
+     "woody",
+     "sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "origins": {
+    "value": [
+     "tree native to the Mediterranean and western and southern Asia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-common-fig"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "prohibited",
+    "detail": "The library lists a prohibition for fig leaf absolute. The note is recreated with other materials.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "tomato-leaf",
+  "name": "Tomato Leaf",
+  "family": "Greens",
+  "material": "accord",
+  "summary": "The pungent green smell of a tomato vine brushed by hand, usually recreated with green aroma chemicals.",
+  "fields": {
+   "botanical": {
+    "value": "Solanum lycopersicum, Solanaceae",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "green",
+     "pungent",
+     "leafy",
+     "earthy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "This is a perfumer's accord; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "blackcurrant-leaf",
+  "name": "Blackcurrant Leaf",
+  "family": "Greens",
+  "material": "natural",
+  "summary": "The aromatic leaf of the blackcurrant bush, green and tart. Perfumery more often uses the bud.",
+  "fields": {
+   "botanical": {
+    "value": "Ribes nigrum, Grossulariaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-blackcurrant"
+    ]
+   },
+   "extraction": {
+    "value": "Distillation or solvent extraction of the leaves; the unopened buds are the better known source",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "green",
+     "tart",
+     "fruity",
+     "sulphurous"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "origins": {
+    "value": [
+     "northern and central Europe and northern Asia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-blackcurrant"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "geranium-leaf",
+  "name": "Geranium Leaf",
+  "family": "Greens",
+  "material": "natural",
+  "summary": "Leaf of the rose geranium: rosy, green and minty. It is the source of geranium oil.",
+  "fields": {
+   "botanical": {
+    "value": "Pelargonium graveolens and hybrids, Geraniaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-pelargonium-graveolens"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of the leafy stems",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "rosy",
+     "green",
+     "minty",
+     "lemony"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "origins": {
+    "value": [
+     "native to South Africa, Zimbabwe and Mozambique"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-pelargonium-graveolens"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Pelargonium Graveolens Flower Oil"
+    ],
+    "src": [
+     "n4-eurlex-2023-1545",
+     "n4-wikipedia-pelargonium-graveolens"
+    ]
+   }
+  }
+ },
+ {
+  "id": "ivy",
+  "name": "Ivy",
+  "family": "Greens",
+  "material": "accord",
+  "summary": "A crisp, bitter green leaf effect, normally recreated with synthetics.",
+  "fields": {
+   "botanical": {
+    "value": "Hedera helix, Araliaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-hedera-helix"
+    ]
+   },
+   "character": {
+    "value": [
+     "green",
+     "crisp",
+     "bitter",
+     "damp"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "origins": {
+    "value": [
+     "plant native to most of Europe and parts of western Asia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-hedera-helix"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "This is a perfumer's accord; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "fern",
+  "name": "Fern",
+  "family": "Greens",
+  "material": "accord",
+  "summary": "An imagined scent: the fougère accord of lavender, coumarin and oakmoss, named after the French word for fern.",
+  "fields": {
+   "extraction": {
+    "value": "Blended accord; the genre dates from Houbigant's Fougère Royale of 1882",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-fougere"
+    ]
+   },
+   "character": {
+    "value": [
+     "aromatic",
+     "mossy",
+     "hay-like",
+     "fresh"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "molecules": {
+    "value": [
+     "coumarin"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-fougere"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "An accord whose formula varies. Oakmoss, a usual ingredient, is restricted.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "grass",
+  "name": "Grass",
+  "family": "Greens",
+  "material": "accord",
+  "summary": "A green accord ranging from sharp fresh blades to sweet drying hay.",
+  "fields": {
+   "character": {
+    "value": [
+     "green",
+     "fresh",
+     "leafy",
+     "hay-sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "cis-3-hexen-1-ol"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-cis-3-hexen-1-ol"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "This is a perfumer's accord; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "cut-grass",
+  "name": "Cut Grass",
+  "family": "Greens",
+  "material": "accord",
+  "summary": "The smell released when grass is damaged, carried by short-lived green leaf molecules that perfumers rebuild.",
+  "fields": {
+   "character": {
+    "value": [
+     "green",
+     "sharp",
+     "fresh",
+     "sappy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "cis-3-hexenal",
+     "cis-3-hexenol",
+     "trans-2-hexenal"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-smell-of-freshly-cut-grass"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "This is a perfumer's accord; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "green-leaves",
+  "name": "Green Leaves",
+  "family": "Greens",
+  "material": "accord",
+  "summary": "A generic crushed-leaf effect built mainly on six-carbon alcohols, aldehydes and esters.",
+  "fields": {
+   "character": {
+    "value": [
+     "green",
+     "leafy",
+     "sappy",
+     "fresh"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "(Z)-3-hexenal",
+     "(Z)-3-hexenol",
+     "(Z)-3-hexenyl acetate",
+     "hexanal"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-green-leaf-volatiles"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "The formula varies by supplier. 2-Hexenal, one possible ingredient, has a restriction in the library.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "clover",
+  "name": "Clover",
+  "family": "Greens",
+  "material": "accord",
+  "summary": "A sweet, green, hay-like flower accord, historically built on amyl salicylate.",
+  "fields": {
+   "botanical": {
+    "value": "Trifolium species, Fabaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-trifolium"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated; L.T. Piver's Trèfle Incarnat used the then new amyl salicylate",
+    "basis": "sourced",
+    "src": [
+     "n4-lightyears-piver-trefle"
+    ]
+   },
+   "character": {
+    "value": [
+     "sweet",
+     "green",
+     "hay-like",
+     "floral"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "molecules": {
+    "value": [
+     "amyl salicylate"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-lightyears-piver-trefle"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "This is a perfumer's accord; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "artemisia",
+  "name": "Artemisia",
+  "family": "Greens",
+  "material": "natural",
+  "summary": "Wormwood and its relatives: silvery, bitter, strongly herbal plants.",
+  "fields": {
+   "botanical": {
+    "value": "Artemisia absinthium and related species, Asteraceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-artemisia-absinthium"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of the flowering herb",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "bitter",
+     "herbal",
+     "dry",
+     "green"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "alpha-thujone",
+     "beta-thujone",
+     "chamazulene"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-artemisia-absinthium"
+    ]
+   },
+   "origins": {
+    "value": [
+     "temperate Eurasia and North Africa"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-artemisia-absinthium"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "The library lists a restriction for thujone, found in most chemotypes of wormwood.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "angelica",
+  "name": "Angelica",
+  "family": "Greens",
+  "material": "natural",
+  "summary": "A tall umbel plant whose root and seed give a musky, earthy, peppery green oil.",
+  "fields": {
+   "botanical": {
+    "value": "Angelica archangelica, Apiaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-angelica-archangelica"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of the root or seed",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "musky",
+     "earthy",
+     "green",
+     "peppery"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "molecules": {
+    "value": [
+     "alpha-pinene",
+     "beta-phellandrene",
+     "cyclopentadecanolide"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-angelica-archangelica"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "restricted",
+    "detail": "The library lists a restriction for angelica root oil.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Limonene",
+     "Pinene"
+    ],
+    "src": [
+     "n4-eurlex-2023-1545",
+     "n4-wikipedia-angelica-archangelica"
+    ]
+   }
+  }
+ },
+ {
+  "id": "celery",
+  "name": "Celery",
+  "family": "Greens",
+  "material": "natural",
+  "summary": "Celery seed oil is used in perfume: salty-green, spicy and persistent.",
+  "fields": {
+   "botanical": {
+    "value": "Apium graveolens, Apiaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-celery"
+    ]
+   },
+   "extraction": {
+    "value": "Distillation of the seeds (small fruits) to an essential oil",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-celery"
+    ]
+   },
+   "character": {
+    "value": [
+     "green",
+     "spicy",
+     "herbal",
+     "savoury"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "molecules": {
+    "value": [
+     "butylphthalide",
+     "sedanolide",
+     "apiole"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-celery"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "rhubarb",
+  "name": "Rhubarb",
+  "family": "Greens",
+  "material": "accord",
+  "summary": "Perfumers recreate the tart, pink-green snap of rhubarb stalks with synthetics.",
+  "fields": {
+   "botanical": {
+    "value": "Rheum x hybridum, Polygonaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-rhubarb"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated with aroma chemicals such as the green rhubarb material Rhubofix",
+    "basis": "sourced",
+    "src": [
+     "n4-dsm-firmenich-rhubofix"
+    ]
+   },
+   "character": {
+    "value": [
+     "tart",
+     "green",
+     "juicy",
+     "crisp"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "This is a perfumer's accord; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "cucumber",
+  "name": "Cucumber",
+  "family": "Greens",
+  "material": "accord",
+  "summary": "Cool, watery green, recreated with synthetics; the natural smell owes much to cucumber aldehyde.",
+  "fields": {
+   "botanical": {
+    "value": "Cucumis sativus, Cucurbitaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-cucumber"
+    ]
+   },
+   "character": {
+    "value": [
+     "watery",
+     "green",
+     "cool",
+     "melon-like"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "(E,Z)-2,6-nonadienal",
+     "2-nonenal"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-cucumber"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "This is a perfumer's accord; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "green-apple",
+  "name": "Green Apple",
+  "family": "Greens",
+  "material": "accord",
+  "summary": "No essential oil stands behind it: the crisp, sour apple is composed from fruity and green synthetics.",
+  "fields": {
+   "extraction": {
+    "value": "Blended from aroma chemicals; manzanate is one with a fruity apple smell",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-manzanate"
+    ]
+   },
+   "character": {
+    "value": [
+     "crisp",
+     "sour",
+     "fruity",
+     "green"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "manzanate"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-manzanate"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "This is a perfumer's accord; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "cinnamon",
+  "name": "Cinnamon",
+  "family": "Warm Spices",
+  "material": "natural",
+  "summary": "Inner bark of Cinnamomum trees: sweet, hot and woody, led by cinnamaldehyde.",
+  "fields": {
+   "botanical": {
+    "value": "Cinnamomum verum and related species, Lauraceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-cinnamon"
+    ]
+   },
+   "extraction": {
+    "value": "Distillation of the pounded bark",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-cinnamon"
+    ]
+   },
+   "character": {
+    "value": [
+     "sweet",
+     "hot",
+     "woody",
+     "spicy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "molecules": {
+    "value": [
+     "cinnamaldehyde"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-cinnamon"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Sri Lanka (Ceylon cinnamon)"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-cinnamon"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "The library lists a restriction for cinnamic aldehyde, the main constituent of cinnamon bark oil.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Cinnamomum Zeylanicum Bark Oil",
+     "Cinnamomum Cassia Leaf Oil"
+    ],
+    "src": [
+     "n4-eurlex-2023-1545"
+    ]
+   }
+  }
+ },
+ {
+  "id": "cassia",
+  "name": "Cassia",
+  "family": "Warm Spices",
+  "material": "natural",
+  "summary": "Bark of the Chinese cinnamon tree, hotter and rougher than true cinnamon. Not to be confused with cassie, a flower.",
+  "fields": {
+   "botanical": {
+    "value": "Cinnamomum cassia (Lauraceae), also called Chinese cinnamon",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-cassia"
+    ]
+   },
+   "extraction": {
+    "value": "Bark is stripped and dried in the shade; essential oil is also made from the stripped bark",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-cassia"
+    ]
+   },
+   "character": {
+    "value": [
+     "hot",
+     "sweet",
+     "woody",
+     "spicy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "molecules": {
+    "value": [
+     "cinnamaldehyde",
+     "coumarin"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-cassia"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Native to southern China",
+     "Produced in China and Vietnam"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-cassia"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "No standard found for cassia itself. The library lists a restriction for cinnamic aldehyde, which is found in the bark and its oil.",
+    "src": [
+     "n4-ifra-library",
+     "n4-wikipedia-cassia"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Cinnamomum Cassia Leaf Oil"
+    ],
+    "src": [
+     "n4-eurlex-2023-1545"
+    ]
+   }
+  },
+  "aliases": [
+   "Cassia bark",
+   "Chinese cinnamon"
+  ]
+ },
+ {
+  "id": "cardamom",
+  "name": "Cardamom",
+  "family": "Warm Spices",
+  "material": "natural",
+  "summary": "Seed pods of a ginger-family plant: aromatic, resinous and cool.",
+  "fields": {
+   "botanical": {
+    "value": "Elettaria cardamomum, Zingiberaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-cardamom"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of the seeds",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "aromatic",
+     "resinous"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-cardamom"
+    ]
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "1,8-cineole",
+     "alpha-terpinyl acetate",
+     "alpha-terpineol",
+     "limonene"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-cardamom"
+    ]
+   },
+   "origins": {
+    "value": [
+     "India",
+     "Indonesia",
+     "Guatemala"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-cardamom"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Terpineol",
+     "Limonene"
+    ],
+    "src": [
+     "n4-eurlex-2023-1545",
+     "n4-wikipedia-cardamom"
+    ]
+   }
+  }
+ },
+ {
+  "id": "clove",
+  "name": "Clove",
+  "family": "Warm Spices",
+  "material": "natural",
+  "summary": "Dried flower buds with a dense, warm, medicinal sweetness that comes mostly from eugenol.",
+  "fields": {
+   "botanical": {
+    "value": "Syzygium aromaticum, Myrtaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-clove"
+    ]
+   },
+   "extraction": {
+    "value": "Distillation of the buds, stems or leaves",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "warm",
+     "sweet",
+     "medicinal",
+     "woody"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "molecules": {
+    "value": [
+     "eugenol"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-clove"
+    ]
+   },
+   "origins": {
+    "value": [
+     "native to the Maluku Islands, Indonesia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-clove"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "The library lists a restriction for eugenol, the main constituent of clove oil.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Eugenia Caryophyllus Oil"
+    ],
+    "src": [
+     "n4-eurlex-2023-1545"
+    ]
+   }
+  }
+ },
+ {
+  "id": "nutmeg",
+  "name": "Nutmeg",
+  "family": "Warm Spices",
+  "material": "natural",
+  "summary": "The seed of a tree from the Banda Islands: warm, sweet and faintly resinous.",
+  "fields": {
+   "botanical": {
+    "value": "Myristica fragrans, Myristicaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-nutmeg"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of the ground seed",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-nutmeg"
+    ]
+   },
+   "character": {
+    "value": [
+     "warm",
+     "pungent",
+     "sweet",
+     "resinous"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "molecules": {
+    "value": [
+     "pinene",
+     "limonene",
+     "myristicin",
+     "safrole",
+     "geraniol"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-nutmeg"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Banda and Maluku Islands, Indonesia",
+     "also Penang, Grenada and Kerala"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-nutmeg"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "The library lists a standard for safrole, one of the constituents of nutmeg oil.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Limonene",
+     "Pinene",
+     "Terpineol"
+    ],
+    "src": [
+     "n4-eurlex-2023-1545",
+     "n4-wikipedia-nutmeg"
+    ]
+   }
+  }
+ },
+ {
+  "id": "ginger",
+  "name": "Ginger",
+  "family": "Warm Spices",
+  "material": "natural",
+  "summary": "A rhizome with a bright, biting, lemony warmth.",
+  "fields": {
+   "botanical": {
+    "value": "Zingiber officinale, Zingiberaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-ginger"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation or CO2 extraction of the rhizome",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "zesty",
+     "warm",
+     "fresh",
+     "woody"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "zingiberene",
+     "beta-bisabolene"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-ginger"
+    ]
+   },
+   "origins": {
+    "value": [
+     "originated in Maritime Southeast Asia",
+     "India is the largest producer (2023)"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-ginger"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "black-pepper",
+  "name": "Black Pepper",
+  "family": "Warm Spices",
+  "material": "natural",
+  "summary": "Dried fruit of a tropical vine. The oil is dry, woody and sparkling, without the heat on the tongue.",
+  "fields": {
+   "botanical": {
+    "value": "Piper nigrum, Piperaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-black-pepper"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of the crushed peppercorns",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "dry",
+     "spicy",
+     "woody",
+     "fresh"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "origins": {
+    "value": [
+     "South or Southeast Asia, including the Malabar Coast of India"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-black-pepper"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "pink-pepper",
+  "name": "Pink Pepper",
+  "family": "Warm Spices",
+  "material": "natural",
+  "summary": "Berries of Schinus trees, not true pepper: rosy, fresh and lightly peppery.",
+  "fields": {
+   "botanical": {
+    "value": "Schinus molle or Schinus terebinthifolia, Anacardiaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-pink-peppercorn"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation or CO2 extraction of the berries",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "rosy",
+     "peppery",
+     "fresh",
+     "fruity"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "origins": {
+    "value": [
+     "Schinus molle is the Peruvian peppertree; S. terebinthifolia the Brazilian pepper"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-pink-peppercorn"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "sichuan-pepper",
+  "name": "Sichuan Pepper",
+  "family": "Warm Spices",
+  "material": "natural",
+  "summary": "Dried husks of Zanthoxylum fruit, citrus-like and aromatic, famous for numbing the mouth.",
+  "fields": {
+   "botanical": {
+    "value": "Zanthoxylum species, Rutaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-sichuan-pepper"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation or CO2 extraction of the husks",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "citrus-like",
+     "aromatic"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-sichuan-pepper"
+    ]
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "linalool",
+     "limonene",
+     "1,8-cineole",
+     "myrcene"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-sichuan-pepper"
+    ]
+   },
+   "origins": {
+    "value": [
+     "China",
+     "Nepal (Zanthoxylum armatum)"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-sichuan-pepper"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "allspice",
+  "name": "Allspice",
+  "family": "Warm Spices",
+  "material": "natural",
+  "summary": "One berry that suggests clove, cinnamon, nutmeg and pepper together.",
+  "fields": {
+   "botanical": {
+    "value": "Pimenta dioica, Myrtaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-allspice"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of the dried unripe berries or leaves",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "warm",
+     "clove-like",
+     "sweet",
+     "peppery"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "molecules": {
+    "value": [
+     "eugenol"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-allspice"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Greater Antilles, southern Mexico and Central America"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-allspice"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "The library lists a restriction for eugenol, a volatile constituent of allspice.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "star-anise",
+  "name": "Star Anise",
+  "family": "Warm Spices",
+  "material": "natural",
+  "summary": "Star-shaped fruit with a sweet liquorice smell from anethole.",
+  "fields": {
+   "botanical": {
+    "value": "Illicium verum, Schisandraceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-illicium-verum"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of the fruit to star anise oil",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "liquorice-like",
+     "sweet",
+     "warm",
+     "fresh"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "molecules": {
+    "value": [
+     "anethole"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-illicium-verum"
+    ]
+   },
+   "origins": {
+    "value": [
+     "southern China",
+     "northeast Vietnam"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-illicium-verum"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Anethole"
+    ],
+    "src": [
+     "n4-eurlex-2023-1545",
+     "n4-wikipedia-illicium-verum"
+    ]
+   }
+  }
+ },
+ {
+  "id": "coriander",
+  "name": "Coriander",
+  "family": "Warm Spices",
+  "material": "natural",
+  "summary": "The seed oil is soft, citrusy and spicy, mostly linalool, unlike the sharp smell of the fresh leaf.",
+  "fields": {
+   "botanical": {
+    "value": "Coriandrum sativum, Apiaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-coriander"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of the seeds",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "citrusy",
+     "soft spicy",
+     "sweet",
+     "aromatic"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "linalool"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-coriander"
+    ]
+   },
+   "origins": {
+    "value": [
+     "native to the Mediterranean Basin"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-coriander"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "cumin",
+  "name": "Cumin",
+  "family": "Warm Spices",
+  "material": "natural",
+  "summary": "Seed spice with an earthy, warm, sweaty edge, used in tiny amounts.",
+  "fields": {
+   "botanical": {
+    "value": "Cuminum cyminum, Apiaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-cumin"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of the seeds",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "earthy",
+     "warm",
+     "aromatic",
+     "animalic"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "molecules": {
+    "value": [
+     "cuminaldehyde",
+     "p-cymene",
+     "gamma-terpinene",
+     "beta-pinene"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-cumin"
+    ]
+   },
+   "origins": {
+    "value": [
+     "India, the largest producer",
+     "Syria, Turkey, UAE and Iran"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-cumin"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "restricted",
+    "detail": "The library lists restrictions for cumin oil and for cuminaldehyde.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "turmeric",
+  "name": "Turmeric",
+  "family": "Warm Spices",
+  "material": "natural",
+  "summary": "Golden rhizome with an earthy, mustard-like, peppery warmth.",
+  "fields": {
+   "botanical": {
+    "value": "Curcuma longa, Zingiberaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-turmeric"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation or CO2 extraction of the rhizome",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "earthy",
+     "warm",
+     "mustard-like",
+     "peppery"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-turmeric"
+    ]
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "origins": {
+    "value": [
+     "Indian subcontinent and Southeast Asia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-turmeric"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "paprika",
+  "name": "Paprika",
+  "family": "Warm Spices",
+  "material": "both",
+  "summary": "Ground dried red pepper, sweet and fruity, smoky in the Spanish style. Often built as an accord.",
+  "fields": {
+   "botanical": {
+    "value": "Capsicum annuum, Solanaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-paprika"
+    ]
+   },
+   "extraction": {
+    "value": "CO2 or solvent extraction, or recreated as an accord",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "sweet",
+     "dry",
+     "fruity",
+     "smoky"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "origins": {
+    "value": [
+     "species native to northern South America and southwestern North America"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-paprika"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "chili",
+  "name": "Chili",
+  "family": "Warm Spices",
+  "material": "both",
+  "summary": "Capsicum fruit. Pure capsaicin has no smell, so perfume suggests heat with spice materials and green pepper notes.",
+  "fields": {
+   "botanical": {
+    "value": "Capsicum species, Solanaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-chili-pepper"
+    ]
+   },
+   "character": {
+    "value": [
+     "hot",
+     "spicy",
+     "green",
+     "fruity"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "capsaicin (odourless, gives the heat)"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-chili-pepper"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Central or South America; first cultivated in Mexico"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-chili-pepper"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "fennel",
+  "name": "Fennel",
+  "family": "Warm Spices",
+  "material": "natural",
+  "summary": "Aniseed-like herb and seed, greener and lighter than star anise.",
+  "fields": {
+   "botanical": {
+    "value": "Foeniculum vulgare, Apiaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-fennel"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of the crushed fruit",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "anise-like",
+     "sweet",
+     "green",
+     "camphoraceous"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "molecules": {
+    "value": [
+     "trans-anethole",
+     "estragole",
+     "fenchone",
+     "limonene"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-fennel"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "The library lists a restriction for estragole, which fennel fruit contains.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Anethole",
+     "Limonene"
+    ],
+    "src": [
+     "n4-eurlex-2023-1545",
+     "n4-wikipedia-fennel"
+    ]
+   }
+  }
+ },
+ {
+  "id": "caraway",
+  "name": "Caraway",
+  "family": "Warm Spices",
+  "material": "natural",
+  "summary": "The rye bread seed: warm, spicy, faintly anise-like, mostly carvone.",
+  "fields": {
+   "botanical": {
+    "value": "Carum carvi, Apiaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-caraway"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of the ground fruit",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "pungent",
+     "anise-like"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-caraway"
+    ]
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "molecules": {
+    "value": [
+     "S-carvone",
+     "limonene",
+     "anethole"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-caraway"
+    ]
+   },
+   "origins": {
+    "value": [
+     "western Asia, Europe and North Africa"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-caraway"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "The library lists a restriction for carvone, the main constituent of caraway oil.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Carvone",
+     "Limonene",
+     "Anethole"
+    ],
+    "src": [
+     "n4-eurlex-2023-1545",
+     "n4-wikipedia-caraway"
+    ]
+   }
+  }
+ },
+ {
+  "id": "juniper-berry",
+  "name": "Juniper Berry",
+  "family": "Warm Spices",
+  "material": "natural",
+  "summary": "The aromatic cones of juniper, piney and fresh: the smell associated with gin.",
+  "fields": {
+   "botanical": {
+    "value": "Juniperus communis, Cupressaceae",
+    "basis": "estimate",
+    "src": []
+   },
+   "extraction": {
+    "value": "Distillation of the crushed berries to an essential oil",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-juniper-berry"
+    ]
+   },
+   "character": {
+    "value": [
+     "fresh",
+     "balsamic",
+     "woody",
+     "peppery"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-juniper-berry"
+    ]
+   },
+   "volatility": {
+    "value": "High, mostly gone early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "molecules": {
+    "value": [
+     "pinene",
+     "sabinene",
+     "terpinen-4-ol",
+     "limonene",
+     "myrcene"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-juniper-berry"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n4-ifra-library"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Pinene",
+     "Limonene"
+    ],
+    "src": [
+     "n4-eurlex-2023-1545",
+     "n4-wikipedia-juniper-berry"
+    ]
+   }
+  }
+ },
+ {
+  "id": "tamarind",
+  "name": "Tamarind",
+  "family": "Warm Spices",
+  "material": "accord",
+  "summary": "Sweet-sour pulp from a pod. Perfumers usually rebuild it as a dark, tangy fruit accord.",
+  "fields": {
+   "botanical": {
+    "value": "Tamarindus indica, Fabaceae",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-tamarind"
+    ]
+   },
+   "character": {
+    "value": [
+     "tangy",
+     "sweet-sour",
+     "dried-fruit",
+     "brown"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "origins": {
+    "value": [
+     "tree indigenous to tropical Africa, long grown in Asia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-tamarind"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "This is a perfumer's accord; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "spice",
+  "name": "Spice",
+  "family": "Warm Spices",
+  "material": "accord",
+  "summary": "An unspecified warm spice accord; which spices it holds depends on the perfume.",
+  "fields": {
+   "character": {
+    "value": [
+     "warm",
+     "spicy",
+     "dry"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "The formula varies; several common spice constituents are restricted.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "spices",
+  "name": "Spices",
+  "family": "Warm Spices",
+  "material": "accord",
+  "summary": "A blend of spices listed without naming them, often some of clove, cinnamon, nutmeg or pepper.",
+  "fields": {
+   "character": {
+    "value": [
+     "warm",
+     "spicy",
+     "sweet",
+     "dry"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "The formula varies; several common spice constituents are restricted.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ }
+]

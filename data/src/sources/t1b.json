@@ -1,0 +1,646 @@
+{
+ "t1b-wikipedia-empress": {
+  "title": "Empress Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Empress_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-burns": {
+  "title": "Burnes Road",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Burns_Road",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-fishharbour": {
+  "title": "Karachi Fish Harbour",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Karachi_Fish_Harbour",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-frere": {
+  "title": "Frere Hall",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Frere_Hall",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-clifton": {
+  "title": "Clifton, Karachi",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Clifton,_Karachi",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-dawn-empress": {
+  "title": "The Empress rules",
+  "publisher": "Dawn",
+  "url": "https://www.dawn.com/news/432283",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1b-dawn-ghazi": {
+  "title": "Festival of the Ghazi begins today",
+  "publisher": "Dawn",
+  "url": "https://www.dawn.com/news/761890/festival-of-the-ghazi-begins-today",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1b-dawn-burns": {
+  "title": "Eating out: the wonders of Burnes Road",
+  "publisher": "Dawn",
+  "url": "https://dawn.com/news/676243/eating-out-the-wonders-of-burnes-road",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1b-dawn-harbour": {
+  "title": "Inside Pakistan's untapped fishing industry",
+  "publisher": "Dawn",
+  "url": "https://www.dawn.com/news/1142433",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1b-wikipedia-crawford": {
+  "title": "Crawford Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Crawford_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-sassoon": {
+  "title": "Sassoon Dock",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Sassoon_Dock",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-marine": {
+  "title": "Marine Drive, Mumbai",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Marine_Drive,_Mumbai",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-hajiali": {
+  "title": "Haji Ali Dargah",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Haji_Ali_Dargah",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-banganga": {
+  "title": "Banganga Tank",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Banganga_Tank",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-dadar": {
+  "title": "Dadar",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Dadar",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-indagare-crawford": {
+  "title": "Crawford Market",
+  "publisher": "Indagare",
+  "url": "https://www.indagare.com/shop/crawford-market",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1b-goya-sassoon": {
+  "title": "6 AM at Sassoon Docks",
+  "publisher": "Goya",
+  "url": "https://www.goya.in/blog/6-am-at-sassoon-docks",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1b-wtravel-monsoon": {
+  "title": "The Sound the Monsoon Makes When It Arrives",
+  "publisher": "W Travel Magazine",
+  "url": "https://www.wtravelmagazine.com/the-sound-the-monsoon-makes-when-it-arrives/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1b-lonelyplanet-dadar": {
+  "title": "Dadar Flower Market",
+  "publisher": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/points-of-interest/dadar-flower-market/1609467",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1b-wikipedia-mercadao": {
+  "title": "Municipal Market of São Paulo",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Municipal_Market_of_São_Paulo",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-ibirapuera": {
+  "title": "Ibirapuera Park",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ibirapuera_Park",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-liberdade": {
+  "title": "Liberdade (district of São Paulo)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Liberdade_(district_of_São_Paulo)",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-liberdadefair": {
+  "title": "Liberdade street market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Liberdade_street_market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-jardimbot": {
+  "title": "Botanical Garden of São Paulo",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/São_Paulo_Botanical_Garden",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-jardimluz": {
+  "title": "Jardim da Luz",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jardim_da_Luz",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-globalcomment-mercadao": {
+  "title": "Mercado Municipal, São Paulo",
+  "publisher": "Global Comment",
+  "url": "https://globalcomment.com/?p=116356",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1b-cultivar-ceagesp": {
+  "title": "Ceagesp tem maior feira de flores da América Latina",
+  "publisher": "Revista Cultivar",
+  "url": "https://www.revistacultivar.com.br/noticias/ceagesp-tem-maior-feira-de-flores-da-america-latina",
+  "kind": "trade",
+  "verified": "search"
+ },
+ "t1b-wikipedia-pakkhlong": {
+  "title": "Pak Khlong Talat",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pak_Khlong_Talat",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-yaowarat": {
+  "title": "Yaowarat Road",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Yaowarat_Road",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-watpho": {
+  "title": "Wat Pho",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Wat_Pho",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-ortorkor": {
+  "title": "Or Tor Kor Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Or_Tor_Kor_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-lumphini": {
+  "title": "Lumphini Park",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lumphini_Park",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-chatuchak": {
+  "title": "Chatuchak Weekend Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Chatuchak_Weekend_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-malaymail-yaowarat": {
+  "title": "Yaowarat: a Chinatown food hop in Bangkok",
+  "publisher": "Malay Mail",
+  "url": "https://www.malaymail.com/news/eat-drink/2018/01/28/yaowarat-a-chinatown-food-hop-in-bangkok/1563799",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1b-khaosod-yaowarat": {
+  "title": "Take a deeper taste of Bangkok's Chinatown",
+  "publisher": "Khaosod English",
+  "url": "https://www.khaosodenglish.com/featured/2016/12/04/take-deeper-taste-bangkoks-chinatown/amp/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1b-migrationology-ortorkor": {
+  "title": "Or Tor Kor Market in Bangkok",
+  "publisher": "Migrationology",
+  "url": "https://migrationology.com/or-tor-kor-market-bangkok-thailand",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1b-wikipedia-jamaica": {
+  "title": "Mercado Jamaica",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mercado_Jamaica",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-sonora": {
+  "title": "Mercado de Sonora",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mercado_de_Sonora",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-merced": {
+  "title": "La Merced Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/La_Merced_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-xochimilco": {
+  "title": "Xochimilco",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Xochimilco",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-chapultepec": {
+  "title": "Chapultepec",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Chapultepec",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-viveros": {
+  "title": "Viveros de Coyoacán",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Viveros_de_Coyoacán",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-aaa-jamaica": {
+  "title": "Jamaica Market (Mercado Jamaica)",
+  "publisher": "AAA TripCanvas",
+  "url": "https://www.aaa.com/tripcanvas/attraction/jamaica-market-mercado-jamaica-VA24869",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1b-cdmx-viveros": {
+  "title": "Viveros de Coyoacán",
+  "publisher": "Mexico City Government",
+  "url": "https://mexicocity.cdmx.gob.mx/venues/viveros-de-coyoacan/?lang=en",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1b-wikipedia-tiantan": {
+  "title": "Temple of Heaven",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Temple_of_Heaven",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-yonghe": {
+  "title": "Yonghe Temple",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Yonghe_Temple",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-jingshan": {
+  "title": "Jingshan Park",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jingshan_Park",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-niujie": {
+  "title": "Niujie",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Niujie",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-liulichang": {
+  "title": "Liulichang",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Liulichang",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-beijinggov-jingshan": {
+  "title": "Recommended time for flower appreciation: mid-to-late April to early-to-mid May",
+  "publisher": "Beijing Municipal Government",
+  "url": "https://english.beijing.gov.cn/specials/wanderinginbeijing/route2/scenicspots/202304/t20230427_3081408.html",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1b-beijinger-yonghe": {
+  "title": "Walking with the Lamas: A Quick Guide to Visiting Yonghegong",
+  "publisher": "The Beijinger",
+  "url": "https://www.thebeijinger.com/blog/2022/08/11/walking-lamas-quick-guide-visiting-yonghegong",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1b-dmt-maliandao": {
+  "title": "DMT magazine, issue 491377, page 61",
+  "publisher": "DMT",
+  "url": "https://read.dmtmag.com/i/491377/61",
+  "kind": "trade",
+  "verified": "search"
+ },
+ "t1b-chinadaily-maliandao": {
+  "title": "Maliandao Tea Street, China's first tea street",
+  "publisher": "China Daily",
+  "url": "https://govt.chinadaily.com.cn/s/201802/12/WS5b7863de498e855160e8e16f/maliandao-tea-street-chinas-first-tea-street.html",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1b-national-niujie": {
+  "title": "Seven halal dishes to try in Niujie, Beijing's central Muslim neighbourhood",
+  "publisher": "The National",
+  "url": "https://www.thenationalnews.com/lifestyle/food/2026/08/13/seven-halal-dishes-to-try-in-niujie-beijings-central-muslim-neighbourhood/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1b-beijinggov-liulichang": {
+  "title": "Liulichang Culture Street, a cluster of books, antiquities, calligraphic works and paintings",
+  "publisher": "Beijing Municipal Government",
+  "url": "https://english.beijing.gov.cn/travellinginbeijing/shopping/202006/t20200629_1934852.html",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1b-wikipedia-anarkali": {
+  "title": "Anarkali Bazaar",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Anarkali_Bazaar",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-fortroad": {
+  "title": "Fort Road Food Street",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Fort_Road_Food_Street",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-shalimar": {
+  "title": "Shalimar Gardens, Lahore",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Shalimar_Gardens,_Lahore",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-databar": {
+  "title": "Data Darbar",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Data_Darbar",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-jinnah": {
+  "title": "Bagh-e-Jinnah, Lahore",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bagh-e-Jinnah,_Lahore",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-delhigate": {
+  "title": "Delhi Gate, Lahore",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Delhi_Gate,_Lahore",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-tribune-anarkali": {
+  "title": "Architectural heritage of Anarkali Bazaar reflects Mughal, British eras",
+  "publisher": "The Express Tribune",
+  "url": "https://tribune.com.pk/story/2110025/entertainment",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1b-tribune-akbari": {
+  "title": "Akbari Market spices up the Walled City",
+  "publisher": "The Express Tribune",
+  "url": "https://tribune.com.pk/story/1486164/akbari-market-spices-walled-city/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1b-dawnherald-shalimar": {
+  "title": "People & Society",
+  "publisher": "Dawn Herald",
+  "url": "https://herald.dawn.com/news/1153710",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1b-dawn-datarose": {
+  "title": "CM performs ghusl at Data Darbar",
+  "publisher": "Dawn",
+  "url": "https://www.dawn.com/news/1704018",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1b-wikipedia-spicebazaar": {
+  "title": "Spice Bazaar",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Spice_Bazaar",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-galata": {
+  "title": "Galata Bridge",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Galata_Bridge",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-gulhane": {
+  "title": "Gülhane Park",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Gülhane_Park",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-emirgan": {
+  "title": "Emirgan Park",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Emirgan_Park",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-beyazit": {
+  "title": "Beyazıt Square",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Beyazıt_Square",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-advantour-spice": {
+  "title": "Spice Bazaar Istanbul: the sights, the smells, and the sounds",
+  "publisher": "Advantour",
+  "url": "https://www.advantour.com/turkey/istanbul/spice-bazaar.htm",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1b-timeout-kurukahveci": {
+  "title": "Kurukahveci Mehmet Efendi",
+  "publisher": "Time Out",
+  "url": "https://www.timeout.com/istanbul/shopping/kurukahveci-mehmet-efendi",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1b-dailysabah-balik": {
+  "title": "Street food day: Fish sandwiches",
+  "publisher": "Daily Sabah",
+  "url": "https://www.dailysabah.com/food/2016/12/17/street-food-day-fish-sandwiches",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1b-goturkiye-gulhane": {
+  "title": "Gülhane Park",
+  "publisher": "Go Türkiye",
+  "url": "https://goturkiye.com/istanbul/gulhane-park",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1b-ktb-sahaflar": {
+  "title": "Beyazıt Sahaflar Çarşısı (second-hand book market)",
+  "publisher": "Istanbul Provincial Directorate of Culture and Tourism",
+  "url": "https://istanbul.ktb.gov.tr/EN-285219/fatih-beyazit--sahaflar-carsisi-second-hand-book--marke-.html",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1b-wikipedia-kolomenskoye": {
+  "title": "Kolomenskoye",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kolomenskoye",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-gorky": {
+  "title": "Gorky Park (Moscow)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Gorky_Park_(Moscow)",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-sanduny": {
+  "title": "Sanduny",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Sanduny",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-meshchansky": {
+  "title": "Meshchansky District",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Meshchansky_District",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-christ": {
+  "title": "Christ the Saviour Cathedral",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Christ_the_Saviour_Cathedral",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-fodors-danilovsky": {
+  "title": "Danilovsky Rynok",
+  "publisher": "Fodor's",
+  "url": "https://fodors.fodors.com/world/europe/russia/moscow/things-to-do/shopping/market",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1b-moscowtimes-aptekarsky": {
+  "title": "Peony paradise at Moscow's Aptekarsky Ogorod",
+  "publisher": "The Moscow Times",
+  "url": "https://www.themoscowtimes.com/2016/06/10/peony-paradise-at-moscows-aptekarsky-ogorod-a53262",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1b-discovermoscow-bloom": {
+  "title": "Blooming spring",
+  "publisher": "Discover Moscow",
+  "url": "https://discover.moscow/blooming-spring",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1b-wikipedia-benthanh": {
+  "title": "Bến Thành Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bến_Thành_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-binhtay": {
+  "title": "Bình Tây Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bình_Tây_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-jade": {
+  "title": "Jade Emperor Pagoda",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jade_Emperor_Pagoda",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-saigonzoo": {
+  "title": "Saigon Zoo and Botanical Gardens",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Saigon_Zoo_and_Botanical_Gardens",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-wikipedia-thienhau": {
+  "title": "Thien Hau Temple (Cholon)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Thien_Hau_Temple_(Cholon)",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1b-afar-benthanh": {
+  "title": "Ben Thanh and Binh Tay Markets",
+  "publisher": "AFAR",
+  "url": "https://www.afar.com/places/ben-thanh-and-binh-tay-markets-ho-chi-minh",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1b-vna-binhtay": {
+  "title": "Binh Tay Market",
+  "publisher": "Vietnam Airlines",
+  "url": "https://www.vietnamairlines.com/en/useful-information/travel-guide/binh-tay-market",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1b-frommers-jade": {
+  "title": "Emperor Jade Pagoda (Phuoc Hai)",
+  "publisher": "Frommer's",
+  "url": "https://www.frommers.com/destinations/ho-chi-minh-city/attractions/emperor-jade-pagoda-phuoc-hai",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1b-vnanet-hothiky": {
+  "title": "The flower market at night",
+  "publisher": "Vietnam News Agency",
+  "url": "https://vietnam.vnanet.vn/english/tin-tuc/the-flower-market-at-night-544.html",
+  "kind": "journalism",
+  "verified": "search"
+ }
+}

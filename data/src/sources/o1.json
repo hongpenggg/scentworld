@@ -1,0 +1,646 @@
+{
+  "o1-wikipedia-madurai-malli": {
+    "title": "Madurai Malli",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Madurai_Malli",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-grasse": {
+    "title": "Grasse",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Grasse",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-jasmine": {
+    "title": "Jasmine",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jasmine",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-amber": {
+    "title": "Amber",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Amber",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-labdanum": {
+    "title": "Labdanum",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Labdanum",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-benzoin": {
+    "title": "Benzoin (resin)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Benzoin_(resin)",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-bergamot": {
+    "title": "Bergamot orange",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bergamot_orange",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-calabria": {
+    "title": "Calabria",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Calabria",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-cologne": {
+    "title": "Eau de Cologne",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Eau_de_Cologne",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-musk": {
+    "title": "Musk",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Musk",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-musk-deer": {
+    "title": "Musk deer",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Musk_deer",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-synthetic-musk": {
+    "title": "Synthetic musk",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Synthetic_musk",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-ruzicka": {
+    "title": "Leopold Ružička",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Leopold_Ru%C5%BEi%C4%8Dka",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-galaxolide": {
+    "title": "Galaxolide",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Galaxolide",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-iff": {
+    "title": "International Flavors & Fragrances",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/International_Flavors_%26_Fragrances",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-patchouli": {
+    "title": "Patchouli",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Patchouli",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-damask-rose": {
+    "title": "Rosa × damascena",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rosa_%C3%97_damascena",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-rose-valley": {
+    "title": "Rose Valley, Bulgaria",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rose_Valley,_Bulgaria",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-isparta": {
+    "title": "Isparta",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Isparta",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-vetiver": {
+    "title": "Vetiver",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Vetiver",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-atlas-cedar": {
+    "title": "Cedrus atlantica",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cedrus_atlantica",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-lebanon-cedar": {
+    "title": "Cedrus libani",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cedrus_libani",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-azrou": {
+    "title": "Azrou",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Azrou",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-santalum-album": {
+    "title": "Santalum album",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Santalum_album",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-mysore-soap": {
+    "title": "Mysore Sandal Soap",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mysore_Sandal_Soap",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-santalum-spicatum": {
+    "title": "Santalum spicatum",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Santalum_spicatum",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-vanilla": {
+    "title": "Vanilla",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Vanilla",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-vanillin": {
+    "title": "Vanillin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Vanillin",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-sambava": {
+    "title": "Sambava",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sambava",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-lemon": {
+    "title": "Lemon",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lemon",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-oakmoss": {
+    "title": "Evernia prunastri",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Evernia_prunastri",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-malus-sieversii": {
+    "title": "Malus sieversii",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Malus_sieversii",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-firmenich": {
+    "title": "Firmenich",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Firmenich",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-ambergris": {
+    "title": "Ambergris",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ambergris",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-ambroxide": {
+    "title": "Ambroxide",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ambroxide",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-nutmeg": {
+    "title": "Nutmeg",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nutmeg",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-banda": {
+    "title": "Banda Islands",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Banda_Islands",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-gouyave": {
+    "title": "Gouyave",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gouyave",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-lily": {
+    "title": "Lily of the valley",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lily_of_the_valley",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-roudnitska": {
+    "title": "Edmond Roudnitska",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Edmond_Roudnitska",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-pelargonium": {
+    "title": "Pelargonium graveolens",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pelargonium_graveolens",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-tobacco": {
+    "title": "Tobacco",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tobacco",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-jamestown": {
+    "title": "Jamestown, Virginia",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jamestown,_Virginia",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-vuelta-abajo": {
+    "title": "Vuelta Abajo",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Vuelta_Abajo",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-neroli": {
+    "title": "Neroli",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Neroli",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-nabeul": {
+    "title": "Nabeul",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nabeul",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-viola": {
+    "title": "Viola odorata",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Viola_odorata",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-tiemann": {
+    "title": "Ferdinand Tiemann",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ferdinand_Tiemann",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-holzminden": {
+    "title": "Holzminden",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Holzminden",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-coumarin": {
+    "title": "Coumarin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Coumarin",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-perkin": {
+    "title": "William Henry Perkin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/William_Henry_Perkin",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-russia-leather": {
+    "title": "Russia leather",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Russia_leather",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-chouara": {
+    "title": "Chouara Tannery",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chouara_Tannery",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-cardamom": {
+    "title": "Cardamom",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cardamom",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-idukki": {
+    "title": "Idukki district",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Idukki_district",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-iris-pallida": {
+    "title": "Iris pallida",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Iris_pallida",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-orris": {
+    "title": "Orris root",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Orris_root",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-mitcham": {
+    "title": "Mitcham",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mitcham",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-cistus": {
+    "title": "Cistus ladanifer",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cistus_ladanifer",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-frankincense-land": {
+    "title": "Land of Frankincense",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Land_of_Frankincense",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-incense-route": {
+    "title": "Incense Route",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Incense_Route",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-kodo": {
+    "title": "Kōdō",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/K%C5%8Dd%C5%8D",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-agarwood": {
+    "title": "Agarwood",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Agarwood",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-kannauj": {
+    "title": "Kannauj",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Kannauj",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-wikipedia-mandarin": {
+    "title": "Mandarin orange",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mandarin_orange",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "o1-almonitor-shubra": {
+    "title": "How Egypt's jasmine village became global flower producer",
+    "publisher": "Al-Monitor",
+    "url": "https://www.al-monitor.com/originals/2022/01/how-egypts-jasmine-village-became-global-flower-producer",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "o1-google-baur-patent": {
+    "title": "US481685A patent, Albert Baur",
+    "publisher": "Google Patents",
+    "url": "https://patents.google.com/patent/US481685A/en",
+    "kind": "official",
+    "verified": "search"
+  },
+  "o1-oxford-musk-routes": {
+    "title": "Along the musk routes: exchanges between Tibet and the Islamic world",
+    "publisher": "Oxford University Research Archive",
+    "url": "https://ora.ox.ac.uk/objects/uuid:09af5569-af22-4664-99a3-41523e332a4c",
+    "kind": "scholarly",
+    "verified": "search"
+  },
+  "o1-herbsociety-patchouli": {
+    "title": "Patchouli: what was once old becomes new again",
+    "publisher": "The Herb Society of America",
+    "url": "https://blog.herbsociety.org/?p=9547",
+    "kind": "reference",
+    "verified": "search"
+  },
+  "o1-yahoo-haiti-vetiver": {
+    "title": "Amid crisis, Haiti fights to save oil used in fine perfumes",
+    "publisher": "Yahoo News",
+    "url": "https://news.yahoo.com/amid-crisis-haiti-fights-save-153614057.html",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "o1-chestofbooks-cedarwood": {
+    "title": "Oil of red cedar wood, The Volatile Oils",
+    "publisher": "Chest of Books",
+    "url": "https://www.chestofbooks.com/health/aromatherapy/The-Volatile-Oils-Vol2/112-Oil-Of-Red-Cedar-Wood.html",
+    "kind": "reference",
+    "verified": "search"
+  },
+  "o1-fructidor-tucuman": {
+    "title": "Tucumán is the leading region for the production of lemons",
+    "publisher": "Fructidor",
+    "url": "https://fructidor.com/news/news-detail/4858b4b1-68f8-4c59-a608-4bd3e251dfd1",
+    "kind": "trade",
+    "verified": "search"
+  },
+  "o1-ffern-oakmoss": {
+    "title": "Oakmoss",
+    "publisher": "Ffern",
+    "url": "https://ffern.co/ingredients/oakmoss",
+    "kind": "brand",
+    "verified": "search"
+  },
+  "o1-biolandes-oakmoss": {
+    "title": "Oakmoss",
+    "publisher": "Biolandes",
+    "url": "https://biolandes.com/en/product/oakmoss/",
+    "kind": "trade",
+    "verified": "search"
+  },
+  "o1-mdpi-mandarin": {
+    "title": "Plants article on citrus including mandarin history",
+    "publisher": "MDPI Plants",
+    "url": "https://www.mdpi.com/2223-7747/13/24/3527",
+    "kind": "scholarly",
+    "verified": "search"
+  },
+  "o1-carolinacountry-clary": {
+    "title": "A local crop's prized compound",
+    "publisher": "Carolina Country",
+    "url": "https://www.carolinacountry.com/carolina-stories/a-local-crop-s-prized-compound",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "o1-chimia-ambrox": {
+    "title": "CHIMIA 2024 article on Ambrox production",
+    "publisher": "CHIMIA",
+    "url": "https://www.chimia.ch/chimia/article/download/2024_468/2024_468/23673",
+    "kind": "scholarly",
+    "verified": "search"
+  },
+  "o1-firmenich-damascenone": {
+    "title": "Damascenone",
+    "publisher": "dsm-firmenich",
+    "url": "https://studio.dsm-firmenich.com/product/damascenone-pe-937450",
+    "kind": "brand",
+    "verified": "search"
+  },
+  "o1-lonelyplanet-gouyave": {
+    "title": "Gouyave nutmeg processing station",
+    "publisher": "Lonely Planet",
+    "url": "https://www.lonelyplanet.com/pois/1395288",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "o1-reunion-geranium": {
+    "title": "Bourbon geranium",
+    "publisher": "Île de La Réunion Tourisme",
+    "url": "https://en.reunion.fr/practical/reunion-island/gastronomy-reunionese/fragrances-and-spices/bourbon-geranium",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "o1-cirad-geranium": {
+    "title": "Distiller le géranium rosat à La Réunion",
+    "publisher": "CIRAD",
+    "url": "https://open-library.cirad.fr/files/4/812__Distiller_le_Geranium_rosat_a_la_Reunion.pdf",
+    "kind": "scholarly",
+    "verified": "search"
+  },
+  "o1-allafrica-nabeul": {
+    "title": "Tunisie: Nabeul se parfume au printemps",
+    "publisher": "AllAfrica",
+    "url": "https://fr.allafrica.com/stories/202603220124.html",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "o1-cotedazur-violets": {
+    "title": "The emblematic violets of Tourrettes",
+    "publisher": "Côte d'Azur France Tourisme",
+    "url": "https://cotedazurfrance.com/to-do/flowers-and-perfumes/the-emblematic-violets-of-tourrettes/",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "o1-chemistryviews-haarmann": {
+    "title": "Wilhelm Haarmann (1847 – 1931)",
+    "publisher": "ChemistryViews",
+    "url": "https://www.chemistryviews.org/?p=41099",
+    "kind": "reference",
+    "verified": "search"
+  },
+  "o1-bristol-irone": {
+    "title": "Irone, Molecule of the Month",
+    "publisher": "University of Bristol",
+    "url": "https://www.chm.bris.ac.uk/motm/irone/mot2.htm",
+    "kind": "scholarly",
+    "verified": "search"
+  },
+  "o1-mongabay-caura": {
+    "title": "Traditional groups sowing sustainable crops could save Venezuelan park",
+    "publisher": "Mongabay",
+    "url": "https://news.mongabay.com/2018/09/traditional-groups-sowing-sustainable-crops-could-save-venezuelan-park",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "o1-barcelo-chouara": {
+    "title": "Chouwara tannery",
+    "publisher": "Barceló travel guide",
+    "url": "https://www.barcelo.com/guia-turismo/en/morocco/fez/things-to-do/curtiduria-chouwara/",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "o1-france-voyage-ventoux": {
+    "title": "When is the flowering period of lavender",
+    "publisher": "Ventoux Provence",
+    "url": "https://www.ventouxprovence.fr/en/reportages/lavande-grands-espaces-au-pays-de-sault/when-is-the-flowering-period-of-lavender.html",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "o1-uebt-cistus": {
+    "title": "Cistus",
+    "publisher": "Union for Ethical BioTrade",
+    "url": "https://uebt.org/ingredient-stories/cistus",
+    "kind": "trade",
+    "verified": "search"
+  },
+  "o1-biolandes-ambreine": {
+    "title": "Ambreine",
+    "publisher": "Biolandes",
+    "url": "https://biolandes.com/en/product/ambreine/",
+    "kind": "trade",
+    "verified": "search"
+  },
+  "o1-bsi-agarwood": {
+    "title": "Non-detriment findings study of Aquilaria malaccensis in India",
+    "publisher": "Botanical Survey of India",
+    "url": "https://bsi.gov.in/uploads/documents/Non-Detriment%20Findings%20(NDFs)/NDF%20Study%20Report%20of%20Aquilaria%20malaccensis%20(Agarwood)%20in%20India.pdf",
+    "kind": "official",
+    "verified": "search"
+  },
+  "o1-wikipedia-rolfe": {
+    "title": "John Rolfe",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/John_Rolfe",
+    "kind": "reference",
+    "verified": "page"
+  }
+}

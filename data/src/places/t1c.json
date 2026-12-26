@@ -1,0 +1,3941 @@
+[
+ {
+  "id": "buenos-aires-san-telmo-market",
+  "name": "San Telmo market",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "iso2": "AR",
+  "lat": -34.62056,
+  "lng": -58.37167,
+  "tz": "America/Argentina/Buenos_Aires",
+  "tier": 1,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Coffee from the roaster stall",
+    "note": "Coffee",
+    "basis": "inferred",
+    "sources": [
+     "t1c-baturismo-san-telmo"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Choripán on the grill",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-baturismo-san-telmo"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Baked empanadas",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-baturismo-san-telmo"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Old wood and antiques",
+    "note": "Dry Wood",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "San Telmo, the oldest neighbourhood in Buenos Aires, has food halls, antique shops and a long-running antiques fair on Plaza Dorrego. Coffee is sold in the market itself.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-san-telmo",
+   "t1c-baturismo-san-telmo"
+  ]
+ },
+ {
+  "id": "buenos-aires-cafe-tortoni",
+  "name": "Café Tortoni",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "iso2": "AR",
+  "lat": -34.608667,
+  "lng": -58.37825,
+  "tz": "America/Argentina/Buenos_Aires",
+  "tier": 1,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Freshly poured coffee",
+    "note": "Coffee",
+    "basis": "inferred",
+    "sources": [
+     "t1c-baturismo-tortoni"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Thick hot chocolate",
+    "note": "Chocolate",
+    "basis": "inferred",
+    "sources": [
+     "t1c-canal26-tortoni"
+    ],
+    "day": [
+     1,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Fried churros",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-canal26-tortoni"
+    ],
+    "day": [
+     1,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Polished wood of the old salon",
+    "note": "Mahogany",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "At Café Tortoni on Avenida de Mayo, chocolate with churros is still served, a ritual that visitors come for.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-baturismo-tortoni",
+   "t1c-canal26-tortoni"
+  ]
+ },
+ {
+  "id": "buenos-aires-mataderos-fair",
+  "name": "Feria de Mataderos",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "iso2": "AR",
+  "lat": -34.667,
+  "lng": -58.5,
+  "tz": "America/Argentina/Buenos_Aires",
+  "tier": 1,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Meat on the asado grill",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1c-vice-mataderos"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Rendering flank steak fat",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1c-vice-mataderos"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Leather goods on the craft stalls",
+    "note": "Leather",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Yerba mate",
+    "note": "Mate",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "In the Mataderos neighbourhood a Sunday fair brings out gauchos and grills, and a writer for VICE found the air around it thick with the smell of cooking meat.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-vice-mataderos",
+   "t1c-baturismo-mataderos",
+   "t1c-wikipedia-mataderos"
+  ]
+ },
+ {
+  "id": "buenos-aires-rosedal-palermo",
+  "name": "El Rosedal de Palermo",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "iso2": "AR",
+  "lat": -34.57333,
+  "lng": -58.41472,
+  "tz": "America/Argentina/Buenos_Aires",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Roses in spring bloom",
+    "note": "Rose",
+    "basis": "documented",
+    "sources": [
+     "t1c-nomado-rosedal"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Clipped lawns",
+    "note": "Cut Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Water of the park lake",
+    "note": "River Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "On a warm October morning the roses in this Palermo garden can be smelled from the outer paths. The main flush runs from late September into November.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1c-nomado-rosedal"
+  ],
+  "season": "September to November"
+ },
+ {
+  "id": "buenos-aires-corrientes-bookshops",
+  "name": "Avenida Corrientes bookshops",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "iso2": "AR",
+  "lat": -34.603978,
+  "lng": -58.386201,
+  "tz": "America/Argentina/Buenos_Aires",
+  "tier": 1,
+  "layers": [
+   "urban",
+   "culture",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Paper of second-hand books",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-corrientes"
+    ],
+    "day": [
+     0,
+     1,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Pizza from the old pizzerias",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-baturismo-corrientes",
+     "t1c-wikipedia-corrientes"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Coffee at pavement cafés",
+    "note": "Coffee",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "The blocks of Corrientes west of downtown hold a large cluster of bookshops, many of them second-hand, with well-known pizzerias between them. The street is nicknamed the one that never sleeps.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-corrientes",
+   "t1c-baturismo-corrientes"
+  ]
+ },
+ {
+  "id": "buenos-aires-japanese-gardens",
+  "name": "Buenos Aires Japanese Gardens",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "iso2": "AR",
+  "lat": -34.575333,
+  "lng": -58.409389,
+  "tz": "America/Argentina/Buenos_Aires",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Pond water with carp",
+    "note": "River Water",
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-japanese-gardens"
+    ],
+    "day": [
+     2,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Cherry blossom in early spring",
+    "note": "Cherry Blossom",
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-japanese-gardens"
+    ],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Bonsai greenhouse soil",
+    "note": "Wet Earth",
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-japanese-gardens"
+    ],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "A bridge crosses a lake stocked with carp, ringed by sakura, maples and azaleas from Japan alongside South American tipa and floss silk trees.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-japanese-gardens"
+  ]
+ },
+ {
+  "id": "new-york-strand-bookstore",
+  "name": "Strand Book Store",
+  "city": "New York City",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 40.7333,
+  "lng": -73.9908,
+  "tz": "America/New_York",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Old paper and ink",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1c-litreactor-strand"
+    ],
+    "day": [
+     0,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Musty rare books upstairs",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1c-nysun-strand"
+    ],
+    "day": [
+     0,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Dust on the shelves",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1c-litreactor-strand"
+    ],
+    "day": [
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Coffee carried in from the street",
+    "note": "Coffee",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Writers describe the Strand by its smell: old paper and dust, and in the rare book department the musty note that book lovers go looking for.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1c-litreactor-strand",
+   "t1c-nysun-strand"
+  ]
+ },
+ {
+  "id": "new-york-katzs-delicatessen",
+  "name": "Katz's Delicatessen",
+  "city": "New York City",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 40.722327,
+  "lng": -73.987422,
+  "tz": "America/New_York",
+  "tier": 1,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Pastrami",
+    "note": "Black Pepper",
+    "basis": "documented",
+    "sources": [
+     "t1c-ftbf-katz"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     3
+    ]
+   },
+   {
+    "label": "Pickles",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Rye bread",
+    "note": "Caraway",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "At this Lower East Side delicatessen, one tour writer reports that the smell of pastrami gets the appetite going the moment they walk in.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1c-ftbf-katz"
+  ]
+ },
+ {
+  "id": "new-york-brooklyn-botanic-garden",
+  "name": "Brooklyn Botanic Garden",
+  "city": "New York City",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 40.67,
+  "lng": -73.9625,
+  "tz": "America/New_York",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Scented leaves and flowers in the Fragrance Garden",
+    "note": "Lavender",
+    "basis": "inferred",
+    "sources": [
+     "t1c-bbg-fragrance"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Lilacs in spring",
+    "note": "Lilac",
+    "basis": "inferred",
+    "sources": [
+     "t1c-bbg-lilacs"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Early fragrant cherry blossom",
+    "note": "Cherry Blossom",
+    "basis": "documented",
+    "sources": [
+     "t1c-bbg-cherries"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Raised stone beds in the Fragrance Garden invite visitors to touch and smell. Elsewhere the lilac collection and rows of flowering cherries give spring its own route through the grounds.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-bbg-fragrance",
+   "t1c-bbg-lilacs",
+   "t1c-bbg-cherries"
+  ],
+  "season": "April to May"
+ },
+ {
+  "id": "new-york-chelsea-market",
+  "name": "Chelsea Market",
+  "city": "New York City",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 40.7425,
+  "lng": -74.00611,
+  "tz": "America/New_York",
+  "tier": 1,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Bread from the bakery",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-sideways-amys",
+     "t1c-wikipedia-chelsea-market"
+    ],
+    "day": [
+     3,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Coffee counters",
+    "note": "Coffee",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Sweet and savoury cooking",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-sideways-amys"
+    ],
+    "day": [
+     1,
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Old brick of the factory halls",
+    "note": "Clay",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Biscuits, including the Oreo, were once made in this block of former National Biscuit Company buildings. Its ground floor is now a food hall.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-chelsea-market"
+  ]
+ },
+ {
+  "id": "new-york-coney-island",
+  "name": "Coney Island boardwalk",
+  "city": "New York City",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 40.575,
+  "lng": -73.9825,
+  "tz": "America/New_York",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Salt breeze",
+    "note": "Sea Salt",
+    "basis": "documented",
+    "sources": [
+     "t1c-tastingtable-coney"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Sunscreen",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1c-tastingtable-coney"
+    ],
+    "day": [
+     0,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Candy apples",
+    "note": "Caramel",
+    "basis": "documented",
+    "sources": [
+     "t1c-tastingtable-coney"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Hot dogs from the counters",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-coney"
+    ],
+    "day": [
+     0,
+     3,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "Where the subway lines end near the water, one food guide found salt on the breeze mixed with candy apples and sunscreen.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1c-tastingtable-coney"
+  ],
+  "season": "Summer"
+ },
+ {
+  "id": "new-york-flower-district",
+  "name": "Flower District, West 28th Street",
+  "city": "New York City",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 40.7465,
+  "lng": -73.9905,
+  "tz": "America/New_York",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Wisteria cuttings",
+    "note": "Wisteria",
+    "basis": "documented",
+    "sources": [
+     "t1c-bloomberg-flower-district"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Sweet peas",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1c-bloomberg-flower-district"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Hyacinths",
+    "note": "Hyacinth",
+    "basis": "documented",
+    "sources": [
+     "t1c-bloomberg-flower-district"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Around six in the morning on West 28th Street, a Bloomberg reporter in 2018 caught wisteria, sweet pea and hyacinth where one might expect only traffic.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1c-bloomberg-flower-district"
+  ],
+  "season": "Spring"
+ },
+ {
+  "id": "shenzhen-dafen-village",
+  "name": "Dafen Oil Painting Village",
+  "city": "Shenzhen",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 22.612363,
+  "lng": 114.131601,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Oil paint",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-dafen"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Paint thinner",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "New canvas",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "A painter began copying pictures here in 1989 and an industry of hand-painted replicas grew around that start. Dafen is still known for oil painting.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-dafen"
+  ]
+ },
+ {
+  "id": "shenzhen-lianhuashan-park",
+  "name": "Lianhuashan Park",
+  "city": "Shenzhen",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 22.555,
+  "lng": 114.05,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Flame tree flowers",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-chinadaily-lianhuashan"
+    ],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Lawns",
+    "note": "Cut Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Warm earth after rain",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "In summer the phoenix trees turn this hill park, at the northern end of the Futian business district, red with flowers.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-chinadaily-lianhuashan",
+   "t1c-wikipedia-lianhuashan"
+  ],
+  "season": "Summer"
+ },
+ {
+  "id": "shenzhen-bay-park",
+  "name": "Shenzhen Bay Park",
+  "city": "Shenzhen",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 22.5245,
+  "lng": 113.9881,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Salt on the breeze",
+    "note": "Sea Salt",
+    "basis": "documented",
+    "sources": [
+     "t1c-nomado-shenzhen-bay"
+    ],
+    "day": [
+     2,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Damp mangrove mud",
+    "note": "Wet Earth",
+    "basis": "documented",
+    "sources": [
+     "t1c-nomado-shenzhen-bay"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Decaying leaves at low tide",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1c-nomado-shenzhen-bay"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "A long waterfront park faces Hong Kong across the bay. Near the mangroves, one travel guide notes, the air changes from open breeze to damp earth and salt.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-shenzhen-bay",
+   "t1c-nomado-shenzhen-bay"
+  ]
+ },
+ {
+  "id": "shenzhen-hongfa-temple",
+  "name": "Hongfa Temple at Fairylake",
+  "city": "Shenzhen",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 22.5786389,
+  "lng": 114.16555,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Temple incense",
+    "note": "Incense",
+    "basis": "inferred",
+    "sources": [
+     "t1c-trip-hongfa"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Garden trees and foliage",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-fairylake"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Lake water",
+    "note": "River Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Hongfa, a Buddhist temple, stands inside Fairylake Botanical Garden, which spreads across the foot of Wutong Mountain.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-trip-hongfa",
+   "t1c-wikipedia-fairylake"
+  ]
+ },
+ {
+  "id": "shenzhen-dongmen",
+  "name": "Dongmen pedestrian street",
+  "city": "Shenzhen",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 22.54778,
+  "lng": 114.11556,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Fermented tofu frying",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-trip-dongmen"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Skewers over heat",
+    "note": "Cumin",
+    "basis": "inferred",
+    "sources": [
+     "t1c-trip-dongmen"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Tropical fruit",
+    "note": "Mango",
+    "basis": "inferred",
+    "sources": [
+     "t1c-trip-dongmen"
+    ],
+    "day": [
+     0,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Dongmen began about 300 years ago as the Shenzhen market town that later gave the city its name. Today its pedestrian streets mix shopping with snack counters.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-dongmen",
+   "t1c-trip-dongmen"
+  ]
+ },
+ {
+  "id": "shenzhen-gankeng-hakka-town",
+  "name": "Gankeng Hakka Town",
+  "city": "Shenzhen",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 22.645,
+  "lng": 114.128,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Mugwort rice cakes",
+    "note": "Artemisia",
+    "basis": "inferred",
+    "sources": [
+     "t1c-trip-gankeng"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Hakka rice wine",
+    "note": "Sake",
+    "basis": "inferred",
+    "sources": [
+     "t1c-trip-gankeng"
+    ],
+    "day": [
+     0,
+     1,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Sweet osmanthus jelly",
+    "note": "Osmanthus",
+    "basis": "inferred",
+    "sources": [
+     "t1c-trip-gankeng"
+    ],
+    "day": [
+     0,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Chicken from a clay oven",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-trip-gankeng"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "In Longgang District, Gankeng keeps old Hakka houses as a setting for crafts and food, with snack stalls selling mugwort cakes and rice wine.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-longgang-gankeng",
+   "t1c-trip-gankeng"
+  ]
+ },
+ {
+  "id": "bengaluru-kr-market",
+  "name": "K R Market flower lanes",
+  "city": "Bengaluru",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 12.96361,
+  "lng": 77.5775,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Strings of jasmine",
+    "note": "Jasmine",
+    "basis": "documented",
+    "sources": [
+     "t1c-somethingcurated-kr"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Roses in heaps",
+    "note": "Rose",
+    "basis": "inferred",
+    "sources": [
+     "t1c-somethingcurated-kr"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Marigold",
+    "note": "Marigold",
+    "basis": "inferred",
+    "sources": [
+     "t1c-timeout-kr"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Incense",
+    "note": "Incense",
+    "basis": "inferred",
+    "sources": [
+     "t1c-timeout-kr"
+    ],
+    "day": [
+     2,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "At the largest wholesale market in Bengaluru, flower sellers work from early morning, and sweet-smelling jasmine hangs in long strings among the other blooms.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1c-wikipedia-kr-market",
+   "t1c-somethingcurated-kr"
+  ]
+ },
+ {
+  "id": "bengaluru-lalbagh",
+  "name": "Lalbagh Botanical Garden",
+  "city": "Bengaluru",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 12.95,
+  "lng": 77.59,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Aromatic plants at dawn",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1c-deccanherald-lalbagh"
+    ],
+    "day": [
+     3,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Flower displays in the Glass House",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-incredibleindia-lalbagh"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Lawns after watering",
+    "note": "Cut Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Deccan Herald once announced that walkers and joggers at Lalbagh would be met at dawn by some 1,300 aromatic plants.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1c-deccanherald-lalbagh"
+  ]
+ },
+ {
+  "id": "bengaluru-gandhi-bazaar",
+  "name": "Gandhi Bazaar, Basavanagudi",
+  "city": "Bengaluru",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 12.94583,
+  "lng": 77.57083,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Flower stalls",
+    "note": "Jasmine",
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-gandhi-bazaar"
+    ],
+    "day": [
+     3,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Spice mixes and condiments",
+    "note": "Spices",
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-gandhi-bazaar"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fresh fruit",
+    "note": "Banana",
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-gandhi-bazaar"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "One of the older parts of the city, Basavanagudi shops along a market street known mainly for flower and condiment hawkers, with temples close by.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-gandhi-bazaar"
+  ]
+ },
+ {
+  "id": "bengaluru-vv-puram-food-street",
+  "name": "VV Puram food street",
+  "city": "Bengaluru",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 12.948,
+  "lng": 77.574,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Ghee on a hot griddle",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-lbb-vvpuram"
+    ],
+    "day": [
+     0,
+     0,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Frying bajji",
+    "note": "Chili",
+    "basis": "inferred",
+    "sources": [
+     "t1c-lbb-vvpuram"
+    ],
+    "day": [
+     0,
+     0,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Spiced pav bhaji",
+    "note": "Coriander",
+    "basis": "inferred",
+    "sources": [
+     "t1c-lbb-vvpuram"
+    ],
+    "day": [
+     0,
+     0,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "Evening is the time to come to VV Puram, a food street where one city guide lists ghee dosa among the things to order.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-lbb-vvpuram"
+  ]
+ },
+ {
+  "id": "bengaluru-mysore-sandal-soap-works",
+  "name": "Mysore Sandal Soap works, Yeshwanthpur",
+  "city": "Bengaluru",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 13.013,
+  "lng": 77.555,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Sandalwood",
+    "note": "Sandalwood",
+    "basis": "documented",
+    "sources": [
+     "t1c-deccanherald-ksdl"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fresh soap",
+    "note": "Soapy Notes",
+    "basis": "inferred",
+    "sources": [
+     "t1c-deccanherald-ksdl"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Cartons and wrapping paper",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     1,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Soap scented with sandalwood oil has been made for the state since 1916. At the Yeshwanthpur factory outlet, Deccan Herald reports, the fragrance greets visitors.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1c-deccanherald-ksdl"
+  ]
+ },
+ {
+  "id": "bengaluru-mavalli-tiffin-room",
+  "name": "Mavalli Tiffin Room",
+  "city": "Bengaluru",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 12.955,
+  "lng": 77.586,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Filter coffee",
+    "note": "Coffee",
+    "basis": "inferred",
+    "sources": [
+     "t1c-lonelyplanet-filter-coffee",
+     "t1c-tripoto-mtr"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Ghee with idli and dosa",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-lonelyplanet-filter-coffee"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Lemon rice",
+    "note": "Lemon",
+    "basis": "inferred",
+    "sources": [
+     "t1c-lonelyplanet-filter-coffee"
+    ],
+    "day": [
+     0,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Started in the 1920s on Lalbagh Road, this tiffin room has a name for filter coffee, and people stop by just to drink a cup standing up.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-tripoto-mtr",
+   "t1c-lonelyplanet-filter-coffee"
+  ]
+ },
+ {
+  "id": "osaka-tsuruhashi",
+  "name": "Tsuruhashi station quarter",
+  "city": "Osaka",
+  "country": "Japan",
+  "iso2": "JP",
+  "lat": 34.665347,
+  "lng": 135.531297,
+  "tz": "Asia/Tokyo",
+  "tier": 1,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Grilling meat from the yakiniku shops",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1c-japantimes-tsuruhashi"
+    ],
+    "day": [
+     0,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Charcoal smoke",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-japantimes-tsuruhashi"
+    ],
+    "day": [
+     0,
+     1,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Kimchi from the Korean market stalls",
+    "note": "Chili",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "The Japan Times reported in 2001 that the smell of grilling meat reaches arrivals as they leave the ticket gates, sometimes even before.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1c-japantimes-tsuruhashi"
+  ]
+ },
+ {
+  "id": "osaka-kuromon-market",
+  "name": "Kuromon Ichiba market",
+  "city": "Osaka",
+  "country": "Japan",
+  "iso2": "JP",
+  "lat": 34.6654,
+  "lng": 135.5063,
+  "tz": "Asia/Tokyo",
+  "tier": 1,
+  "layers": [
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Seafood on the grill",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-nomado-kuromon"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fresh fish on ice",
+    "note": "Sea Water",
+    "basis": "inferred",
+    "sources": [
+     "t1c-nomado-kuromon"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Seasonal fruit",
+    "note": "Strawberry",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "For more than 150 years, by one guide’s account, this covered market has supplied the kitchens of Osaka. Its stalls also sell seafood to eat on the spot.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-nomado-kuromon"
+  ]
+ },
+ {
+  "id": "osaka-dotonbori",
+  "name": "Dotonbori",
+  "city": "Osaka",
+  "country": "Japan",
+  "iso2": "JP",
+  "lat": 34.668507,
+  "lng": 135.501,
+  "tz": "Asia/Tokyo",
+  "tier": 1,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Takoyaki on the iron plate",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-timeout-dotonbori"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Sizzling street food",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1c-byfood-dotonbori"
+    ],
+    "day": [
+     0,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Canal water",
+    "note": "River Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "After dark in the neon-lit district the smell of food sizzling fills the street, and takoyaki counters are among the places serving.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-timeout-dotonbori",
+   "t1c-byfood-dotonbori"
+  ]
+ },
+ {
+  "id": "osaka-shitennoji",
+  "name": "Shitennoji Temple",
+  "city": "Osaka",
+  "country": "Japan",
+  "iso2": "JP",
+  "lat": 34.6539,
+  "lng": 135.51645,
+  "tz": "Asia/Tokyo",
+  "tier": 1,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Incense at the burner",
+    "note": "Incense",
+    "basis": "inferred",
+    "sources": [
+     "t1c-osakainfo-course"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Candle wax",
+    "note": "Beeswax",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Stone paving after rain",
+    "note": "Rain",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Founded in the 6th century and sometimes counted as the first Buddhist temple of Japan, Shitennoji has been rebuilt several times. Most of what stands today dates from 1963.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-shitennoji"
+  ]
+ },
+ {
+  "id": "osaka-castle-plum-grove",
+  "name": "Osaka Castle plum grove",
+  "city": "Osaka",
+  "country": "Japan",
+  "iso2": "JP",
+  "lat": 34.6875,
+  "lng": 135.5325,
+  "tz": "Asia/Tokyo",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Plum blossom",
+    "note": "Plum",
+    "basis": "inferred",
+    "sources": [
+     "t1c-japanguide-ume"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Cold moat water",
+    "note": "River Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Bare winter earth",
+    "note": "Soil",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Close to 1,300 plum trees stand between the moats on the east side of the castle grounds, flowering in turn from January into March.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-japanguide-ume"
+  ],
+  "season": "January to March"
+ },
+ {
+  "id": "osaka-nakanoshima-rose-garden",
+  "name": "Nakanoshima Park rose garden",
+  "city": "Osaka",
+  "country": "Japan",
+  "iso2": "JP",
+  "lat": 34.693056,
+  "lng": 135.506431,
+  "tz": "Asia/Tokyo",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Roses at their spring peak",
+    "note": "Rose",
+    "basis": "documented",
+    "sources": [
+     "t1c-japantimes-nakanoshima"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "River on both sides",
+    "note": "River Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Grass",
+    "note": "Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "This park lies on a sandbank between two rivers. When its roses peak, the Japan Times wrote in 2001, thousands come out to enjoy their colour and fragrance.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1c-japantimes-nakanoshima",
+   "t1c-wikipedia-nakanoshima"
+  ],
+  "season": "May and October"
+ },
+ {
+  "id": "lagos-balogun-market",
+  "name": "Balogun Market",
+  "city": "Lagos",
+  "country": "Nigeria",
+  "iso2": "NG",
+  "lat": 6.4563,
+  "lng": 3.3886,
+  "tz": "Africa/Lagos",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Cinnamon from the spice sellers",
+    "note": "Cinnamon",
+    "basis": "inferred",
+    "sources": [
+     "t1c-googlearts-balogun"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Turmeric",
+    "note": "Turmeric",
+    "basis": "inferred",
+    "sources": [
+     "t1c-googlearts-balogun"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Pepper soup spice",
+    "note": "Spice",
+    "basis": "inferred",
+    "sources": [
+     "t1c-googlearts-balogun"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "New cloth",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-balogun"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Spread across many streets of Lagos Island with no single address, Balogun is the place to go for fabric and shoes, while spice sellers move among the stalls.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-balogun",
+   "t1c-googlearts-balogun"
+  ]
+ },
+ {
+  "id": "lagos-lekki-conservation-centre",
+  "name": "Lekki Conservation Centre",
+  "city": "Lagos",
+  "country": "Nigeria",
+  "iso2": "NG",
+  "lat": 6.4364,
+  "lng": 3.5356,
+  "tz": "Africa/Lagos",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Swamp water and wet earth",
+    "note": "Wet Earth",
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-lekki"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Mangrove leaves",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-lekki"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Coconut palms at the approach",
+    "note": "Coconut",
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-lekki"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "On the Lekki Peninsula a reserve of 78 hectares protects swamp and savannah. A boardwalk goes into the wetland, and a boulevard of coconut palms leads to the entrance.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-lekki"
+  ]
+ },
+ {
+  "id": "lagos-mile-12-market",
+  "name": "Mile 12 market",
+  "city": "Lagos",
+  "country": "Nigeria",
+  "iso2": "NG",
+  "lat": 6.6059,
+  "lng": 3.3975,
+  "tz": "Africa/Lagos",
+  "tier": 1,
+  "layers": [
+   "food",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Fresh peppers",
+    "note": "Chili",
+    "basis": "inferred",
+    "sources": [
+     "t1c-businessday-mile12"
+    ],
+    "day": [
+     3,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Tomatoes",
+    "note": "Tomato Leaf",
+    "basis": "inferred",
+    "sources": [
+     "t1c-businessday-mile12"
+    ],
+    "day": [
+     3,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Onions",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-businessday-mile12"
+    ],
+    "day": [
+     3,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Wholesalers and retailers come to Mile 12 for produce.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-businessday-mile12"
+  ]
+ },
+ {
+  "id": "lagos-nike-art-gallery",
+  "name": "Nike Art Gallery",
+  "city": "Lagos",
+  "country": "Nigeria",
+  "iso2": "NG",
+  "lat": 6.4355,
+  "lng": 3.4885,
+  "tz": "Africa/Lagos",
+  "tier": 1,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Oil paint on canvas",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-atlasobscura-nike"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Indigo-dyed adire cloth",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Carved wood",
+    "note": "Dry Wood",
+    "basis": "inferred",
+    "sources": [
+     "t1c-atlasobscura-nike"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "In Lekki, a gallery named for the textile artist Nike Davies-Okundaye fills its floors with paintings and sculpture.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-atlasobscura-nike"
+  ]
+ },
+ {
+  "id": "lagos-tarkwa-bay",
+  "name": "Tarkwa Bay beach",
+  "city": "Lagos",
+  "country": "Nigeria",
+  "iso2": "NG",
+  "lat": 6.40148,
+  "lng": 3.39527,
+  "tz": "Africa/Lagos",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Sea air",
+    "note": "Sea Salt",
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-tarkwa"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fish on the grill",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-discoverlagos-tarkwa"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Fresh coconut",
+    "note": "Coconut",
+    "basis": "inferred",
+    "sources": [
+     "t1c-discoverlagos-tarkwa"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Boat engine exhaust",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Reached only by boat, this beach draws swimmers, and vendors sell grilled fish and coconuts on the sand.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-tarkwa",
+   "t1c-discoverlagos-tarkwa"
+  ]
+ },
+ {
+  "id": "lagos-elegushi-beach",
+  "name": "Elegushi beach",
+  "city": "Lagos",
+  "country": "Nigeria",
+  "iso2": "NG",
+  "lat": 6.423,
+  "lng": 3.4783,
+  "tz": "Africa/Lagos",
+  "tier": 1,
+  "layers": [
+   "food",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Grilled fish",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-discoverlagos-elegushi"
+    ],
+    "day": [
+     0,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Suya spice over flame",
+    "note": "Spices",
+    "basis": "inferred",
+    "sources": [
+     "t1c-discoverlagos-elegushi"
+    ],
+    "day": [
+     0,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Ocean spray",
+    "note": "Sea Water",
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-elegushi"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "A private beach at Lekki owned by the Elegushi royal family, busiest towards dusk when the food sellers are at work.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-elegushi",
+   "t1c-discoverlagos-elegushi"
+  ]
+ },
+ {
+  "id": "los-angeles-original-farmers-market",
+  "name": "The Original Farmers Market",
+  "city": "Los Angeles",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 34.0725,
+  "lng": -118.36028,
+  "tz": "America/Los_Angeles",
+  "tier": 1,
+  "layers": [
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Freshly roasted coffee beans",
+    "note": "Coffee",
+    "basis": "documented",
+    "sources": [
+     "t1c-beverlypress-farmers"
+    ],
+    "day": [
+     3,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Peanut butter from the grinder",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-discoverla-farmers"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Doughnuts",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-discoverla-farmers"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "When a roaster opened at this market, the Beverly Press reported in 2023, the aroma of freshly roasted coffee began drifting through the stalls.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1c-beverlypress-farmers"
+  ]
+ },
+ {
+  "id": "los-angeles-la-brea-tar-pits",
+  "name": "La Brea Tar Pits",
+  "city": "Los Angeles",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 34.0628,
+  "lng": -118.356,
+  "tz": "America/Los_Angeles",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Warm asphalt",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1c-sdreader-labrea"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Rotten egg gas over the Lake Pit",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1c-yahoo-labrea"
+    ],
+    "day": [
+     1,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Park grass",
+    "note": "Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Tar still oozes up in places around Hancock Park, where a San Diego Reader writer found the smell of asphalt hanging heavily.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1c-sdreader-labrea"
+  ]
+ },
+ {
+  "id": "los-angeles-flower-district",
+  "name": "Los Angeles Flower District",
+  "city": "Los Angeles",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 34.040268,
+  "lng": -118.249826,
+  "tz": "America/Los_Angeles",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Eucalyptus branches",
+    "note": "Eucalyptus",
+    "basis": "inferred",
+    "sources": [
+     "t1c-timeout-la-flower"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Cut flowers",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-la-flower"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Wet stems and green trimmings",
+    "note": "Green Leaves",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Six blocks of downtown hold nearly 200 wholesale flower dealers. It grew out of a small flower mart and now ranks as the largest wholesale flower district in the United States.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-la-flower",
+   "t1c-timeout-la-flower"
+  ]
+ },
+ {
+  "id": "los-angeles-griffith-park",
+  "name": "Griffith Park trails",
+  "city": "Los Angeles",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 34.133,
+  "lng": -118.3,
+  "tz": "America/Los_Angeles",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "California sagebrush",
+    "note": "Sage",
+    "basis": "documented",
+    "sources": [
+     "t1c-kcrw-griffith"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Wild tobacco",
+    "note": "Tobacco Flower",
+    "basis": "documented",
+    "sources": [
+     "t1c-kcrw-griffith"
+    ],
+    "day": [
+     1,
+     1,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Laurel sumac",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1c-kcrw-griffith"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Dry dusty trail",
+    "note": "Soil",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Scent walks have been led through this park, where KCRW reports pungent wild tobacco growing among pleasanter plants such as California sagebrush and laurel sumac.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1c-kcrw-griffith"
+  ]
+ },
+ {
+  "id": "los-angeles-venice-boardwalk",
+  "name": "Venice Beach boardwalk",
+  "city": "Los Angeles",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 33.99083,
+  "lng": -118.45917,
+  "tz": "America/Los_Angeles",
+  "tier": 1,
+  "layers": [
+   "urban",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Incense from the vendor stalls",
+    "note": "Incense",
+    "basis": "documented",
+    "sources": [
+     "t1c-hotelerwin-venice"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Ocean air",
+    "note": "Ocean Breeze",
+    "basis": "inferred",
+    "sources": [
+     "t1c-hotelerwin-venice"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Sunscreen",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "A hotel guide to Ocean Front Walk picks out the smell of hand-rolled incense among the sellers who set up their stalls there.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1c-hotelerwin-venice"
+  ]
+ },
+ {
+  "id": "los-angeles-exposition-park-rose-garden",
+  "name": "Exposition Park Rose Garden",
+  "city": "Los Angeles",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 34.017,
+  "lng": -118.286,
+  "tz": "America/Los_Angeles",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Roses",
+    "note": "Rose",
+    "basis": "inferred",
+    "sources": [
+     "t1c-laparks-rose"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Watered beds",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Lawn",
+    "note": "Cut Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "The city parks department counts more than 15,000 roses here, hybrid teas, floribundas and old garden roses among them.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-laparks-rose"
+  ],
+  "season": "April to May"
+ },
+ {
+  "id": "chennai-koyambedu-flower-market",
+  "name": "Koyambedu flower market",
+  "city": "Chennai",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 13.0694,
+  "lng": 80.1948,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Jasmine buds",
+    "note": "Jasmine",
+    "basis": "inferred",
+    "sources": [
+     "t1c-fodors-chennai-flowers"
+    ],
+    "day": [
+     3,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Marigold garlands",
+    "note": "Marigold",
+    "basis": "inferred",
+    "sources": [
+     "t1c-fodors-chennai-flowers"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Vegetables from the neighbouring yards",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-koyambedu"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Part of a 295-acre wholesale complex for perishables, where flower trading begins while most of Chennai is still asleep.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-koyambedu",
+   "t1c-fodors-chennai-flowers"
+  ]
+ },
+ {
+  "id": "chennai-marina-beach",
+  "name": "Marina Beach",
+  "city": "Chennai",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 13.05418,
+  "lng": 80.28368,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Sea breeze",
+    "note": "Ocean Breeze",
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-marina"
+    ],
+    "day": [
+     2,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Roasting corn with lime and chilli",
+    "note": "Lime",
+    "basis": "inferred",
+    "sources": [
+     "t1c-onmanorama-marina"
+    ],
+    "day": [
+     0,
+     1,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Sundal with mango and coconut",
+    "note": "Coconut",
+    "basis": "inferred",
+    "sources": [
+     "t1c-onmanorama-marina"
+    ],
+    "day": [
+     0,
+     1,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "Evening brings people down to the long sands below the lighthouse to cool off, and hundreds of small shops and food stalls serve them.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-marina",
+   "t1c-onmanorama-marina"
+  ]
+ },
+ {
+  "id": "chennai-kapaleeshwarar-temple",
+  "name": "Kapaleeshwarar Temple",
+  "city": "Chennai",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 13.0337,
+  "lng": 80.2699,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Incense",
+    "note": "Incense",
+    "basis": "inferred",
+    "sources": [
+     "t1c-incredibleindia-kapali"
+    ],
+    "day": [
+     3,
+     1,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Flower offerings",
+    "note": "Jasmine",
+    "basis": "inferred",
+    "sources": [
+     "t1c-incredibleindia-kapali"
+    ],
+    "day": [
+     3,
+     1,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Water of the temple tank",
+    "note": "River Water",
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-kapaleeshwarar"
+    ],
+    "day": [
+     2,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "West of this Mylapore temple lies a large tank that holds water through the year. In the main festival processions, the figures of the 63 Nayanar saints follow Shiva.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-kapaleeshwarar"
+  ]
+ },
+ {
+  "id": "chennai-kasimedu-harbour",
+  "name": "Kasimedu fishing harbour",
+  "city": "Chennai",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 13.125111,
+  "lng": 80.2955,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Landed fish",
+    "note": "Sea Water",
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-kasimedu",
+     "t1c-thewire-kasimedu"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Salt air",
+    "note": "Sea Salt",
+    "basis": "inferred",
+    "sources": [
+     "t1c-thewire-kasimedu"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Boat fuel",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "North of the port, a fishing hamlet lives by its harbour and fish market, which wholesalers and household shoppers alike reach in the early hours.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-kasimedu",
+   "t1c-thewire-kasimedu"
+  ]
+ },
+ {
+  "id": "chennai-theosophical-society-gardens",
+  "name": "Theosophical Society gardens, Adyar",
+  "city": "Chennai",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 13.01016,
+  "lng": 80.27028,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Cashew blossom in the evening",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1c-tsadyar-newsletter"
+    ],
+    "day": [
+     1,
+     1,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Frangipani in the morning",
+    "note": "Frangipani",
+    "basis": "documented",
+    "sources": [
+     "t1c-tsadyar-newsletter"
+    ],
+    "day": [
+     3,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Parijat at night",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1c-tsadyar-newsletter"
+    ],
+    "day": [
+     1,
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "label": "Rangoon creeper in the afternoon",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1c-tsadyar-newsletter"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "A 2008 campus newsletter reads like a clock of scents: frangipani early, Rangoon creeper after noon, cashew blossom towards evening and parijat after dark.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1c-tsadyar-newsletter"
+  ]
+ },
+ {
+  "id": "chennai-semmozhi-poonga",
+  "name": "Semmozhi Poonga",
+  "city": "Chennai",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 13.0505,
+  "lng": 80.2514,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Herb garden leaves",
+    "note": "Basil",
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-semmozhi"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Flower beds",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-semmozhi"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Damp soil by the duck pond",
+    "note": "Wet Earth",
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-semmozhi"
+    ],
+    "day": [
+     3,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "A government botanical garden on the former site of a drive-in restaurant, laid out as smaller gardens that include a herb section and a duck pond.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-semmozhi"
+  ]
+ },
+ {
+  "id": "kinshasa-kinsuka-riverside",
+  "name": "Kinsuka riverside",
+  "city": "Kinshasa",
+  "country": "Democratic Republic of the Congo",
+  "iso2": "CD",
+  "lat": -4.3347,
+  "lng": 15.2167,
+  "tz": "Africa/Kinshasa",
+  "tier": 1,
+  "layers": [
+   "food",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Braised fresh fish",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-mediacongo-kinsuka"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Liboke steaming in leaves",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-acp-liboke"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Congo River water",
+    "note": "River Water",
+    "basis": "inferred",
+    "sources": [
+     "t1c-mediacongo-kinsuka"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "At Kinsuka in Ngaliema, a fishing settlement by the Congo doubles as a place to unwind, with bar-restaurants serving fresh fish from the grill.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-mediacongo-kinsuka",
+   "t1c-acp-liboke"
+  ]
+ },
+ {
+  "id": "kinshasa-marche-de-la-liberte",
+  "name": "Marché de la Liberté, Masina",
+  "city": "Kinshasa",
+  "country": "Democratic Republic of the Congo",
+  "iso2": "CD",
+  "lat": -4.36306,
+  "lng": 15.395,
+  "tz": "Africa/Kinshasa",
+  "tier": 1,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Smoked fish",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Ripe plantains",
+    "note": "Banana",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Leafy greens",
+    "note": "Green Leaves",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "One of the large markets of Kinshasa stands in the commune of Masina.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-masina"
+  ]
+ },
+ {
+  "id": "kinshasa-botanical-garden",
+  "name": "Kinshasa Botanical Garden",
+  "city": "Kinshasa",
+  "country": "Democratic Republic of the Congo",
+  "iso2": "CD",
+  "lat": -4.3167,
+  "lng": 15.3075,
+  "tz": "Africa/Kinshasa",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Forest tree leaves",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t1c-actualite-jardin"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Bark in the shade",
+    "note": "Tree Bark",
+    "basis": "inferred",
+    "sources": [
+     "t1c-actualite-jardin"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Earth after rain",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "In Gombe, a few hectares set aside as a garden gather about a hundred species of tree as a sample of Congolese plant life.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-actualite-jardin"
+  ]
+ },
+ {
+  "id": "kinshasa-academie-des-beaux-arts",
+  "name": "Académie des Beaux-Arts",
+  "city": "Kinshasa",
+  "country": "Democratic Republic of the Congo",
+  "iso2": "CD",
+  "lat": -4.320861,
+  "lng": 15.293197,
+  "tz": "Africa/Kinshasa",
+  "tier": 1,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Carved wood",
+    "note": "Dry Wood",
+    "basis": "inferred",
+    "sources": [
+     "t1c-acp-aba"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Wet clay in the ceramics studio",
+    "note": "Clay",
+    "basis": "inferred",
+    "sources": [
+     "t1c-acp-aba",
+     "t1c-wikipedia-aba"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Paint in the studios",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-acp-aba"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Founded in 1943 as a mission art school and moved to the capital later, the academy teaches sculpture, ceramics and painting in working studios.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-aba",
+   "t1c-acp-aba"
+  ]
+ },
+ {
+  "id": "kinshasa-lola-ya-bonobo",
+  "name": "Lola ya Bonobo",
+  "city": "Kinshasa",
+  "country": "Democratic Republic of the Congo",
+  "iso2": "CD",
+  "lat": -4.48694,
+  "lng": 15.26806,
+  "tz": "Africa/Kinshasa",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Damp primary forest",
+    "note": "Moss",
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-lola"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Fruit on the trees",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-lola"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Wet earth",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "South of the city, about 60 bonobos live in 30 hectares of forest, where they can forage among fruiting trees and edible plants.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-lola"
+  ]
+ },
+ {
+  "id": "kinshasa-bralima-brewery",
+  "name": "Bralima brewery, Barumbu",
+  "city": "Kinshasa",
+  "country": "Democratic Republic of the Congo",
+  "iso2": "CD",
+  "lat": -4.31694,
+  "lng": 15.32778,
+  "tz": "Africa/Kinshasa",
+  "tier": 1,
+  "layers": [
+   "urban",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Malt",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-bralima"
+    ],
+    "day": [
+     2,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Primus lager",
+    "note": "Beer",
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-bralima"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Sweet soft drink syrup",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "A brewing company founded in 1923, known for Primus lager, has its head office on Avenue du Drapeau in Barumbu.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-bralima"
+  ]
+ },
+ {
+  "id": "bogota-paloquemao",
+  "name": "Paloquemao market",
+  "city": "Bogotá",
+  "country": "Colombia",
+  "iso2": "CO",
+  "lat": 4.6155,
+  "lng": -74.085,
+  "tz": "America/Bogota",
+  "tier": 1,
+  "layers": [
+   "food",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Cut flowers at dawn",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-visitbogota-paloquemao"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Aromatic herbs",
+    "note": "Mint",
+    "basis": "inferred",
+    "sources": [
+     "t1c-visitbogota-paloquemao"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Tropical fruit",
+    "note": "Passionfruit",
+    "basis": "inferred",
+    "sources": [
+     "t1c-visitbogota-paloquemao"
+    ],
+    "day": [
+     3,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Shoppers come to Paloquemao for a very wide spread of fruit, vegetables, herbs and grains, and the flower section is at its busiest in the early morning.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-visitbogota-paloquemao"
+  ]
+ },
+ {
+  "id": "bogota-la-puerta-falsa",
+  "name": "La Puerta Falsa",
+  "city": "Bogotá",
+  "country": "Colombia",
+  "iso2": "CO",
+  "lat": 4.5977,
+  "lng": -74.0752,
+  "tz": "America/Bogota",
+  "tier": 1,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Hot chocolate",
+    "note": "Chocolate",
+    "basis": "inferred",
+    "sources": [
+     "t1c-afar-puertafalsa"
+    ],
+    "day": [
+     3,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Tamales unwrapped from their leaves",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-afar-puertafalsa"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fresh cheese and buttered bread",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-afar-puertafalsa"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "A small eating house near Plaza Bolívar, trading since the early nineteenth century, where the hot chocolate comes with cheese on the side.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-afar-puertafalsa"
+  ]
+ },
+ {
+  "id": "bogota-botanical-garden",
+  "name": "Bogotá Botanical Garden",
+  "city": "Bogotá",
+  "country": "Colombia",
+  "iso2": "CO",
+  "lat": 4.66788,
+  "lng": -74.099779,
+  "tz": "America/Bogota",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Medicinal and kitchen herbs",
+    "note": "Rosemary",
+    "basis": "inferred",
+    "sources": [
+     "t1c-bogotagov-jardin"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Orchid house",
+    "note": "Orchid",
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-jbb"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Cool damp greenery",
+    "note": "Green Leaves",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Named for José Celestino Mutis, the garden grows about a hundred medicinal, aromatic and culinary species and keeps an orchid collection.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-bogotagov-jardin",
+   "t1c-wikipedia-jbb"
+  ]
+ },
+ {
+  "id": "bogota-monserrate-path",
+  "name": "Monserrate footpath",
+  "city": "Bogotá",
+  "country": "Colombia",
+  "iso2": "CO",
+  "lat": 4.60583,
+  "lng": -74.05639,
+  "tz": "America/Bogota",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Eucalyptus",
+    "note": "Eucalyptus",
+    "basis": "documented",
+    "sources": [
+     "t1c-kimkim-monserrate"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Pine",
+    "note": "Pine",
+    "basis": "documented",
+    "sources": [
+     "t1c-kimkim-monserrate"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Food at the summit stalls",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-wikipedia-monserrate"
+    ],
+    "day": [
+     1,
+     3,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "A steep stone walkway climbs through aromatic pine and eucalyptus woodland to the hilltop church, a place of pilgrimage above the city.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1c-kimkim-monserrate",
+   "t1c-wikipedia-monserrate"
+  ]
+ },
+ {
+  "id": "bogota-chorro-de-quevedo",
+  "name": "Chorro de Quevedo",
+  "city": "Bogotá",
+  "country": "Colombia",
+  "iso2": "CO",
+  "lat": 4.59778,
+  "lng": -74.06972,
+  "tz": "America/Bogota",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Chicha, fermented maize drink",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1c-bogotagov-chicha"
+    ],
+    "day": [
+     0,
+     1,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Paint on the walls",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Coffee from small cafés",
+    "note": "Coffee",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "A little square in La Candelaria with narrow lanes, artists’ studios and street art around it, and a local name for chicha.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-bogotagov-chicha",
+   "t1c-wikipedia-chorro"
+  ]
+ },
+ {
+  "id": "bogota-usaquen-flea-market",
+  "name": "Usaquén flea market",
+  "city": "Bogotá",
+  "country": "Colombia",
+  "iso2": "CO",
+  "lat": 4.71972,
+  "lng": -74.03667,
+  "tz": "America/Bogota",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Street food",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Leather crafts",
+    "note": "Leather",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Coffee around the plaza",
+    "note": "Coffee",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Every Sunday handicraft stalls fill the streets around the main plaza of Usaquén, a colonial quarter that was once a separate town.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1c-wikipedia-usaquen"
+  ]
+ }
+]

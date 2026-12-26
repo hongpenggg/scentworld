@@ -1,0 +1,3711 @@
+[
+ {
+  "id": "sandalwood",
+  "name": "Sandalwood",
+  "family": "Woody",
+  "material": "both",
+  "summary": "Creamy, soft wood from the heartwood of Santalum trees. Oil is costly, so much of the effect comes from synthetics.",
+  "fields": {
+   "botanical": {
+    "value": "Santalum album and S. spicatum (Santalaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-sandalwood-oil"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of heartwood chips and billets",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-sandalwood-oil"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "alpha-santalol",
+     "beta-santalol"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-sandalwood-oil"
+    ]
+   },
+   "origins": {
+    "value": [
+     "India",
+     "Indonesia",
+     "Australia",
+     "Pacific Islands"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-sandalwood"
+    ]
+   },
+   "sustainability": {
+    "value": "Slow-growing; some species have been over-harvested, and Indian sandalwood is described as threatened.",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-sandalwood"
+    ]
+   },
+   "character": {
+    "value": [
+     "woody",
+     "creamy",
+     "soft",
+     "lightly floral"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-sandalwood-oil"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Santalum Album Oil",
+     "Santalol"
+    ],
+    "src": [
+     "n2-eu1545",
+     "n2-wikipedia-sandalwood-oil"
+    ]
+   }
+  }
+ },
+ {
+  "id": "cedar",
+  "name": "Cedar",
+  "family": "Woody",
+  "material": "natural",
+  "summary": "Dry, pencil-shaving wood. Most cedarwood oil actually comes from junipers and cypresses, not true cedars.",
+  "fields": {
+   "extraction": {
+    "value": "Distillation of wood, and sometimes foliage, roots and stumps",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-cedar-oil"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "cedrol",
+     "cedrene"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-cedar-oil"
+    ]
+   },
+   "botanical": {
+    "value": "Mainly Juniperus and Cupressus species (Cupressaceae); true cedars are Cedrus",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-cedar-oil"
+    ]
+   },
+   "character": {
+    "value": [
+     "dry",
+     "woody",
+     "pencil shavings"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "The library restricts cedrene, a constituent of this oil; no standard was found under the oil name.",
+    "src": [
+     "n2-ifra",
+     "n2-wikipedia-cedar-oil"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "vetiver",
+  "name": "Vetiver",
+  "family": "Woody",
+  "material": "natural",
+  "summary": "Oil from the roots of a tropical grass: earthy, smoky, dry and green.",
+  "fields": {
+   "botanical": {
+    "value": "Chrysopogon zizanioides (Poaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-vetiver"
+    ]
+   },
+   "extraction": {
+    "value": "Distillation of the roots",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-vetiver"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "khusimol",
+     "alpha-vetivone",
+     "beta-vetivone"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-vetiver"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Haiti",
+     "India",
+     "Indonesia",
+     "Réunion"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-vetiver"
+    ]
+   },
+   "character": {
+    "value": [
+     "earthy",
+     "woody",
+     "smoky",
+     "dry"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found for vetiver oil; a separate Standard restricts acetylated vetiver oil, a derivative.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "patchouli",
+  "name": "Patchouli",
+  "family": "Woody",
+  "material": "natural",
+  "summary": "Distilled leaves of a bushy mint relative: heavy, earthy, woody and balsamic.",
+  "fields": {
+   "botanical": {
+    "value": "Pogostemon cablin (Lamiaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-patchouli"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of dried leaves and twigs",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-patchouli"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "patchoulol",
+     "norpatchoulenol"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-patchouli"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Indonesia (over 90% of oil)",
+     "native to Southeast Asia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-patchouli"
+    ]
+   },
+   "character": {
+    "value": [
+     "heavy",
+     "woody",
+     "earthy",
+     "balsamic",
+     "spicy"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-patchouli"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Pogostemon Cablin Oil"
+    ],
+    "src": [
+     "n2-eu1545",
+     "n2-wikipedia-patchouli"
+    ]
+   }
+  }
+ },
+ {
+  "id": "oud",
+  "name": "Oud",
+  "family": "Woody",
+  "material": "both",
+  "summary": "Oud is the same material as agarwood: infected Aquilaria wood, dense and complex, often imitated.",
+  "fields": {
+   "botanical": {
+    "value": "Aquilaria species, including A. malaccensis (Thymelaeaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-agarwood"
+    ]
+   },
+   "extraction": {
+    "value": "Resin-bearing heartwood is harvested after infection and distilled for oil or burned as incense",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-agarwood"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "sesquiterpenes",
+     "chromones"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-agarwood"
+    ]
+   },
+   "sustainability": {
+    "value": "CITES Appendix II covers the main agar-producing taxa; A. malaccensis was listed in 1995.",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-agarwood"
+    ]
+   },
+   "character": {
+    "value": [
+     "woody",
+     "resinous",
+     "soft fruity-floral",
+     "complex"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-agarwood"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  },
+  "aliases": [
+   "Oudh",
+   "Agarwood"
+  ]
+ },
+ {
+  "id": "agarwood",
+  "name": "Agarwood",
+  "family": "Woody",
+  "material": "both",
+  "summary": "The dark, resin-soaked heartwood also called oud: infected Aquilaria wood, dense and complex, often imitated.",
+  "fields": {
+   "botanical": {
+    "value": "Aquilaria species, including A. malaccensis (Thymelaeaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-agarwood"
+    ]
+   },
+   "extraction": {
+    "value": "Resin-bearing heartwood is harvested after infection and distilled for oil or burned as incense",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-agarwood"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "sesquiterpenes",
+     "chromones"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-agarwood"
+    ]
+   },
+   "sustainability": {
+    "value": "CITES Appendix II covers the main agar-producing taxa; A. malaccensis was listed in 1995.",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-agarwood"
+    ]
+   },
+   "character": {
+    "value": [
+     "woody",
+     "resinous",
+     "soft fruity-floral",
+     "complex"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-agarwood"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  },
+  "aliases": [
+   "Oud",
+   "Aloeswood"
+  ]
+ },
+ {
+  "id": "cypress",
+  "name": "Cypress",
+  "family": "Woody",
+  "material": "natural",
+  "summary": "Green, resinous conifer from the Mediterranean cypress.",
+  "fields": {
+   "botanical": {
+    "value": "Cupressus sempervirens (Cupressaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-cypress"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Eastern Mediterranean",
+     "Iran"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-cypress"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of leafy twigs",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "resinous",
+     "green",
+     "dry",
+     "fresh"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "pine",
+  "name": "Pine",
+  "family": "Woody",
+  "material": "natural",
+  "summary": "Sharp, fresh needle oil, mostly from Scots pine and related species.",
+  "fields": {
+   "botanical": {
+    "value": "Pinus species, especially Pinus sylvestris (Pinaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-pine-oil"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of needles, twigs and cones",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-pine-oil"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "pinene"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-pine-oil"
+    ]
+   },
+   "character": {
+    "value": [
+     "fresh",
+     "resinous",
+     "sharp",
+     "green"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, fades early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Pinus Mugo",
+     "Pinus Pumila"
+    ],
+    "src": [
+     "n2-eu1545"
+    ]
+   }
+  }
+ },
+ {
+  "id": "fir",
+  "name": "Fir",
+  "family": "Woody",
+  "material": "natural",
+  "summary": "Resinous, pine-scented oil from fir needles and branches.",
+  "fields": {
+   "botanical": {
+    "value": "Abies alba, European silver fir (Pinaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-abies-alba"
+    ]
+   },
+   "extraction": {
+    "value": "A resinous essential oil is extracted from the tree",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-abies-alba"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Mountains of Europe"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-abies-alba"
+    ]
+   },
+   "character": {
+    "value": [
+     "resinous",
+     "pine-like",
+     "fresh"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-abies-alba"
+    ]
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "spruce",
+  "name": "Spruce",
+  "family": "Woody",
+  "material": "natural",
+  "summary": "Cool forest conifer: fresh needles, resin and a little sweetness.",
+  "fields": {
+   "botanical": {
+    "value": "Picea abies, Norway spruce, and other Picea species (Pinaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-picea-abies"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Northern, Central and Eastern Europe"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-picea-abies"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of needles and twigs",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "fresh",
+     "resinous",
+     "green",
+     "cool"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "juniper",
+  "name": "Juniper",
+  "family": "Woody",
+  "material": "natural",
+  "summary": "Crisp, gin-like freshness from juniper berries, which are really small fleshy cones.",
+  "fields": {
+   "botanical": {
+    "value": "Juniperus species (Cupressaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-juniper-berry"
+    ]
+   },
+   "extraction": {
+    "value": "Essential oil extracted from the berry-like cones",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-juniper-berry"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "pinene",
+     "sabinene",
+     "terpinen-4-ol",
+     "limonene",
+     "myrcene"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-juniper-berry"
+    ]
+   },
+   "character": {
+    "value": [
+     "fresh",
+     "balsamic",
+     "terpenic",
+     "woody",
+     "peppery"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-juniper-berry"
+    ]
+   },
+   "volatility": {
+    "value": "High, fades early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Pinene",
+     "Limonene"
+    ],
+    "src": [
+     "n2-eu1545",
+     "n2-wikipedia-juniper-berry"
+    ]
+   }
+  }
+ },
+ {
+  "id": "rosewood",
+  "name": "Rosewood",
+  "family": "Woody",
+  "material": "both",
+  "summary": "Sweet, rosy wood rich in linalool, from an Amazon tree now endangered.",
+  "fields": {
+   "botanical": {
+    "value": "Aniba rosodora, pau-rosa (Lauraceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-rosewood"
+    ]
+   },
+   "extraction": {
+    "value": "Logs are chipped and steam distilled",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-rosewood"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "linalool"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-rosewood"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Brazil",
+     "Amazon basin countries"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-rosewood"
+    ]
+   },
+   "sustainability": {
+    "value": "IUCN lists Aniba rosodora as Endangered; distillation of its oil drove the decline.",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-rosewood"
+    ]
+   },
+   "character": {
+    "value": [
+     "sweet",
+     "rosy",
+     "woody",
+     "soft"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "The library lists a specification standard for linalool, the main constituent; none under rosewood.",
+    "src": [
+     "n2-ifra",
+     "n2-wikipedia-rosewood"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "guaiacwood",
+  "name": "Guaiacwood",
+  "family": "Woody",
+  "material": "natural",
+  "summary": "Smoky, rosy-balsamic oil from a dense Gran Chaco tree sold as palo santo, not the same as Bursera palo santo.",
+  "fields": {
+   "botanical": {
+    "value": "Bulnesia sarmientoi (Zygophyllaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-bulnesia"
+    ]
+   },
+   "extraction": {
+    "value": "Oil produced from the wood",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-bulnesia"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Argentina",
+     "Bolivia",
+     "Paraguay"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-bulnesia"
+    ]
+   },
+   "sustainability": {
+    "value": "IUCN listed Bulnesia sarmientoi as Endangered in 2018.",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-bulnesia"
+    ]
+   },
+   "character": {
+    "value": [
+     "smoky",
+     "balsamic",
+     "rosy",
+     "woody"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  },
+  "aliases": [
+   "Guaiac wood"
+  ]
+ },
+ {
+  "id": "oak",
+  "name": "Oak",
+  "family": "Woody",
+  "material": "both",
+  "summary": "Warm, tannic barrel wood with a vanilla edge; often built from moss, woods and vanillin.",
+  "fields": {
+   "botanical": {
+    "value": "Quercus species (Fagaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-oak"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "vanillin (from barrel oak)"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-oak"
+    ]
+   },
+   "character": {
+    "value": [
+     "woody",
+     "vanillic",
+     "dry",
+     "warm"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted. Oakmoss is covered separately.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "birch",
+  "name": "Birch",
+  "family": "Woody",
+  "material": "natural",
+  "summary": "Smoky, leathery tar made by dry distilling birch bark; the classic Russian leather smell.",
+  "fields": {
+   "botanical": {
+    "value": "Betula species (Betulaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-birch-tar"
+    ]
+   },
+   "extraction": {
+    "value": "Dry distillation of birch bark",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-birch-tar"
+    ]
+   },
+   "character": {
+    "value": [
+     "smoky",
+     "leathery",
+     "phenolic",
+     "tarry"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-birch-tar"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "listed",
+    "detail": "The library lists a Standard for birch wood pyrolysate, the crude tar material.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "cashmere-wood",
+  "name": "Cashmere Wood",
+  "family": "Woody",
+  "material": "synthetic",
+  "summary": "A marketing name usually built on Cashmeran, a synthetic: soft, musky, spicy wood. There is no cashmere tree.",
+  "fields": {
+   "extraction": {
+    "value": "Synthesis",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-cashmeran"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "6,7-dihydro-1,1,2,3,3-pentamethyl-4(5H)-indanone (DPMI)"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-cashmeran"
+    ]
+   },
+   "origins": {
+    "value": "Discovered at International Flavors & Fragrances in the 1970s",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-cashmeran"
+    ]
+   },
+   "character": {
+    "value": [
+     "soft",
+     "musky",
+     "woody",
+     "spicy"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-cashmeran"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "restricted",
+    "detail": "The library restricts DPMI (Cashmeran), the molecule usually behind this note.",
+    "src": [
+     "n2-ifra",
+     "n2-wikipedia-cashmeran"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  },
+  "aliases": [
+   "Cashmeran"
+  ]
+ },
+ {
+  "id": "hinoki",
+  "name": "Hinoki",
+  "family": "Woody",
+  "material": "natural",
+  "summary": "Japanese cypress: clean, lemony, dry wood.",
+  "fields": {
+   "botanical": {
+    "value": "Chamaecyparis obtusa (Cupressaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-hinoki"
+    ]
+   },
+   "extraction": {
+    "value": "Essential oil distilled from wood or leaves",
+    "basis": "estimate",
+    "src": []
+   },
+   "molecules": {
+    "value": [
+     "sabinene",
+     "elemol",
+     "myrcene",
+     "limonene",
+     "eudesmols"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-hinoki"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Central Japan"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-hinoki"
+    ]
+   },
+   "character": {
+    "value": [
+     "lemony",
+     "clean",
+     "light",
+     "earthy"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-hinoki"
+    ]
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Limonene"
+    ],
+    "src": [
+     "n2-eu1545",
+     "n2-wikipedia-hinoki"
+    ]
+   }
+  }
+ },
+ {
+  "id": "teak",
+  "name": "Teak",
+  "family": "Woody",
+  "material": "accord",
+  "summary": "Freshly milled teak smells somewhat leathery. As a perfume note it is normally recreated.",
+  "fields": {
+   "botanical": {
+    "value": "Tectona grandis (Lamiaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-teak"
+    ]
+   },
+   "origins": {
+    "value": [
+     "India",
+     "Bangladesh",
+     "Myanmar",
+     "Thailand",
+     "Indonesia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-teak"
+    ]
+   },
+   "character": {
+    "value": [
+     "leathery",
+     "dry",
+     "warm wood"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-teak"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "No single defined material; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "ebony",
+  "name": "Ebony",
+  "family": "Woody",
+  "material": "accord",
+  "summary": "A dense black hardwood used as an image of dark, polished wood; perfumers recreate it.",
+  "fields": {
+   "botanical": {
+    "value": "Diospyros species (Ebenaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-ebony"
+    ]
+   },
+   "sustainability": {
+    "value": "Many ebony species are listed by CITES and have been heavily over-harvested.",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-ebony"
+    ]
+   },
+   "character": {
+    "value": [
+     "dark",
+     "dry",
+     "polished",
+     "woody"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "No single defined material; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "mahogany",
+  "name": "Mahogany",
+  "family": "Woody",
+  "material": "accord",
+  "summary": "A warm reddish-timber impression, recreated by perfumers rather than extracted.",
+  "fields": {
+   "botanical": {
+    "value": "Swietenia species (Meliaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-mahogany"
+    ]
+   },
+   "sustainability": {
+    "value": "All Swietenia species are listed in CITES appendices.",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-mahogany"
+    ]
+   },
+   "character": {
+    "value": [
+     "warm",
+     "smooth",
+     "woody"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "No single defined material; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "bamboo",
+  "name": "Bamboo",
+  "family": "Woody",
+  "material": "accord",
+  "summary": "A fresh, watery green idea of bamboo, composed by the perfumer.",
+  "fields": {
+   "botanical": {
+    "value": "Bambusoideae, a grass subfamily (Poaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-bamboo"
+    ]
+   },
+   "character": {
+    "value": [
+     "green",
+     "watery",
+     "fresh",
+     "light"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "No single defined material; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "driftwood",
+  "name": "Driftwood",
+  "family": "Woody",
+  "material": "accord",
+  "summary": "Salt-bleached wood from the shore, imagined with dry woods, ambery and marine materials.",
+  "fields": {
+   "character": {
+    "value": [
+     "dry",
+     "salty",
+     "bleached wood",
+     "ambery"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "No single defined material; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "tree-moss",
+  "name": "Tree Moss",
+  "family": "Woody",
+  "material": "natural",
+  "summary": "A lichen from conifers, processed for perfume: earthy, woody and tarry compared with oakmoss.",
+  "fields": {
+   "botanical": {
+    "value": "Pseudevernia furfuracea, a lichen",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-treemoss"
+    ]
+   },
+   "extraction": {
+    "value": "Resinoid and extracts made from the dried lichen",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-treemoss"
+    ]
+   },
+   "origins": {
+    "value": "Large amounts are processed in Grasse, France",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-treemoss"
+    ]
+   },
+   "character": {
+    "value": [
+     "earthy",
+     "woody",
+     "resinous",
+     "inky"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "listed",
+    "detail": "The library lists a Standard for treemoss extracts.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "oakmoss",
+  "name": "Oakmoss",
+  "family": "Woody",
+  "material": "natural",
+  "summary": "Not a moss but a lichen: woody, sharp, faintly sweet, central to chypre and fougère.",
+  "fields": {
+   "botanical": {
+    "value": "Evernia prunastri, a lichen",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-oakmoss"
+    ]
+   },
+   "extraction": {
+    "value": "Extracted as absolutes and extracts, used as fixatives",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-oakmoss"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Harvested in South-Central Europe",
+     "processed in Grasse, France"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-oakmoss"
+    ]
+   },
+   "character": {
+    "value": [
+     "woody",
+     "sharp",
+     "slightly sweet",
+     "complex"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-oakmoss"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "listed",
+    "detail": "The library lists a Standard for oakmoss extracts, and their use is highly restricted.",
+    "src": [
+     "n2-ifra",
+     "n2-wikipedia-oakmoss"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "virginian-cedar",
+  "name": "Virginian Cedar",
+  "family": "Woody",
+  "material": "natural",
+  "summary": "Eastern red cedar, a juniper: the smooth pencil-shaving smell of cedar chests.",
+  "fields": {
+   "botanical": {
+    "value": "Juniperus virginiana (Cupressaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-juniperus-virginiana"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of wood shavings",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-juniperus-virginiana"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "alpha-cedrene",
+     "thujopsene",
+     "cedrol"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-juniperus-virginiana"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Eastern North America"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-juniperus-virginiana"
+    ]
+   },
+   "sustainability": {
+    "value": "IUCN rates Juniperus virginiana as Least Concern.",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-juniperus-virginiana"
+    ]
+   },
+   "character": {
+    "value": [
+     "dry",
+     "smooth",
+     "pencil shavings",
+     "woody"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "The library restricts cedrene, a constituent of this oil; no standard was found under the oil name.",
+    "src": [
+     "n2-ifra",
+     "n2-wikipedia-juniperus-virginiana"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Juniperus Virginiana Oil"
+    ],
+    "src": [
+     "n2-eu1545"
+    ]
+   }
+  }
+ },
+ {
+  "id": "atlas-cedar",
+  "name": "Atlas Cedar",
+  "family": "Woody",
+  "material": "natural",
+  "summary": "From true cedar of the Moroccan and Algerian mountains: warm, soft, slightly sweet wood.",
+  "fields": {
+   "botanical": {
+    "value": "Cedrus atlantica (Pinaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-atlas-cedar"
+    ]
+   },
+   "extraction": {
+    "value": "Steam distillation of wood",
+    "basis": "estimate",
+    "src": []
+   },
+   "origins": {
+    "value": [
+     "Morocco",
+     "Algeria"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-atlas-cedar"
+    ]
+   },
+   "sustainability": {
+    "value": "IUCN lists Cedrus atlantica as Endangered.",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-atlas-cedar"
+    ]
+   },
+   "character": {
+    "value": [
+     "warm",
+     "woody",
+     "soft",
+     "slightly sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Cedrus Atlantica Oil/Extract"
+    ],
+    "src": [
+     "n2-eu1545"
+    ]
+   }
+  }
+ },
+ {
+  "id": "texas-cedar",
+  "name": "Texas Cedar",
+  "family": "Woody",
+  "material": "natural",
+  "summary": "Ashe juniper oil: a stronger, rougher cedar than the Virginian type and a source of cedrol.",
+  "fields": {
+   "botanical": {
+    "value": "Juniperus ashei (Cupressaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-ashe-juniper"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "cedrol",
+     "thujopsene",
+     "cedrene"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-osu-cedarwood"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Texas, United States",
+     "northeastern Mexico"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-ashe-juniper"
+    ]
+   },
+   "sustainability": {
+    "value": "IUCN rates Juniperus ashei as Least Concern.",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-ashe-juniper"
+    ]
+   },
+   "character": {
+    "value": [
+     "woody",
+     "strong",
+     "rough",
+     "dry"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-osu-cedarwood"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "The library restricts cedrene, a constituent of this oil; no standard was found under the oil name.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "papyrus",
+  "name": "Papyrus",
+  "family": "Woody",
+  "material": "accord",
+  "summary": "A dry, smoky-reedy note named for the paper sedge; often suggested with cypriol, oil of a related plant.",
+  "fields": {
+   "botanical": {
+    "value": "Cyperus papyrus (Cyperaceae); cypriol comes from the related Cyperus scariosus",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-papyrus",
+     "n2-premierepeau-cypriol"
+    ]
+   },
+   "origins": {
+    "value": "The plant is native to Africa",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-papyrus"
+    ]
+   },
+   "character": {
+    "value": [
+     "dry",
+     "reedy",
+     "smoky",
+     "earthy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "No single defined material; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "clearwood",
+  "name": "Clearwood",
+  "family": "Woody",
+  "material": "synthetic",
+  "summary": "A dsm-firmenich ingredient made by fermenting sugarcane: a cleaner patchouli-like wood.",
+  "fields": {
+   "extraction": {
+    "value": "Fermentation of sugarcane-derived feedstock by biotechnology",
+    "basis": "sourced",
+    "src": [
+     "n2-europabio-clearwood",
+     "n2-dsmfirmenich-clearwood"
+    ]
+   },
+   "origins": {
+    "value": "Launched by Firmenich in 2014",
+    "basis": "sourced",
+    "src": [
+     "n2-europabio-clearwood"
+    ]
+   },
+   "character": {
+    "value": [
+     "patchouli-like",
+     "clean",
+     "woody",
+     "ambery"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-dsmfirmenich-clearwood"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "iso-e-super",
+  "name": "Iso E Super",
+  "family": "Woody",
+  "material": "synthetic",
+  "summary": "Synthetic with a smooth, velvety woody-amber effect that lingers on skin and fabric.",
+  "fields": {
+   "extraction": {
+    "value": "Synthesis",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-iso-e"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "tetramethyl acetyloctahydronaphthalenes (OTNE)"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-iso-e"
+    ]
+   },
+   "origins": {
+    "value": "Made at IFF in 1973; patent granted 1975",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-iso-e"
+    ]
+   },
+   "character": {
+    "value": [
+     "smooth",
+     "woody",
+     "ambery",
+     "velvety"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-iso-e"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "restricted",
+    "detail": "The library restricts OTNE, the material sold as Iso E Super.",
+    "src": [
+     "n2-ifra",
+     "n2-wikipedia-iso-e"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Tetramethyl Acetyloctahydronaphthalenes"
+    ],
+    "src": [
+     "n2-eu1545"
+    ]
+   }
+  },
+  "aliases": [
+   "OTNE"
+  ]
+ },
+ {
+  "id": "tobacco",
+  "name": "Tobacco",
+  "family": "Woody",
+  "material": "both",
+  "summary": "Cured tobacco leaf: warm, hay-sweet and smoky. Perfumers use extracts or rebuild it.",
+  "fields": {
+   "botanical": {
+    "value": "Nicotiana tabacum (Solanaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-tobacco"
+    ]
+   },
+   "extraction": {
+    "value": "Solvent extraction of cured leaves",
+    "basis": "estimate",
+    "src": []
+   },
+   "molecules": {
+    "value": [
+     "megastigmatrienone"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-tobacco"
+    ]
+   },
+   "origins": {
+    "value": "Native to tropical and subtropical America",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-tobacco"
+    ]
+   },
+   "character": {
+    "value": [
+     "warm",
+     "hay-like",
+     "sweet",
+     "smoky"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "amberwood",
+  "name": "Amberwood",
+  "family": "Woody",
+  "material": "accord",
+  "summary": "A dry, ambery-woody effect built mainly from powerful synthetics. It is not the wood of any tree.",
+  "fields": {
+   "character": {
+    "value": [
+     "dry",
+     "woody",
+     "ambery",
+     "tenacious"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-iff-amber-xtreme",
+     "n2-symrise-ambrocenide"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "No single defined material; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "woody-notes",
+  "name": "Woody Notes",
+  "family": "Woody",
+  "material": "accord",
+  "summary": "A catalogue umbrella for a blend of woody materials, natural or synthetic.",
+  "fields": {
+   "character": {
+    "value": [
+     "woody",
+     "dry",
+     "warm"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "No single defined material; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "frankincense",
+  "name": "Frankincense",
+  "family": "Resinous",
+  "material": "natural",
+  "summary": "Resin tapped from Boswellia trees: bright, peppery, pine-like and smoky when burned.",
+  "fields": {
+   "botanical": {
+    "value": "Boswellia species, including B. sacra (Burseraceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-frankincense"
+    ]
+   },
+   "extraction": {
+    "value": "Tapped resin; essential oil by steam distillation",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-frankincense"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "alpha-pinene",
+     "beta-pinene",
+     "limonene"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-frankincense"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Oman",
+     "Horn of Africa",
+     "Arabian Peninsula"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-frankincense"
+    ]
+   },
+   "sustainability": {
+    "value": "Populations are declining; IUCN warned in 1998 that B. sacra is near threatened. Boswellia is not listed by CITES.",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-frankincense"
+    ]
+   },
+   "character": {
+    "value": [
+     "terpenic",
+     "peppery",
+     "resinous",
+     "woody",
+     "green"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-frankincense"
+    ]
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Pinene",
+     "Limonene"
+    ],
+    "src": [
+     "n2-eu1545",
+     "n2-wikipedia-frankincense"
+    ]
+   }
+  },
+  "aliases": [
+   "Olibanum"
+  ]
+ },
+ {
+  "id": "myrrh",
+  "name": "Myrrh",
+  "family": "Resinous",
+  "material": "natural",
+  "summary": "Gum-resin of small thorny Commiphora trees: bitter-sweet, medicinal and warm.",
+  "fields": {
+   "botanical": {
+    "value": "Commiphora species, mainly C. myrrha (Burseraceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-myrrh"
+    ]
+   },
+   "extraction": {
+    "value": "Resin exuded from cuts; essential oil is extracted from it",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-myrrh"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Horn of Africa",
+     "Arabian Peninsula"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-myrrh"
+    ]
+   },
+   "character": {
+    "value": [
+     "bitter",
+     "balsamic",
+     "warm",
+     "medicinal"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "benzoin",
+  "name": "Benzoin",
+  "family": "Resinous",
+  "material": "natural",
+  "summary": "Balsamic resin from Styrax trees with a sweet, vanilla warmth; also a fixative.",
+  "fields": {
+   "botanical": {
+    "value": "Styrax tonkinensis (Siam) and S. paralleloneurus (Sumatra)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-benzoin"
+    ]
+   },
+   "extraction": {
+    "value": "Resin collected from the bark",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-benzoin"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Thailand",
+     "Laos",
+     "Cambodia",
+     "Vietnam",
+     "Sumatra"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-benzoin"
+    ]
+   },
+   "character": {
+    "value": [
+     "sweet",
+     "vanillic",
+     "balsamic",
+     "powdery"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-benzoin"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "labdanum",
+  "name": "Labdanum",
+  "family": "Resinous",
+  "material": "natural",
+  "summary": "Sticky resin of rockrose shrubs: ambery, leathery and animalic, the backbone of amber accords.",
+  "fields": {
+   "botanical": {
+    "value": "Cistus ladanifer and C. creticus (Cistaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-labdanum"
+    ]
+   },
+   "extraction": {
+    "value": "Resin is extracted from the shrub; essential oil by steam distillation",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-labdanum"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Mediterranean"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-labdanum"
+    ]
+   },
+   "character": {
+    "value": [
+     "ambery",
+     "sweet",
+     "woody",
+     "leathery",
+     "animalic"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-labdanum"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  },
+  "aliases": [
+   "Cistus"
+  ]
+ },
+ {
+  "id": "elemi",
+  "name": "Elemi",
+  "family": "Resinous",
+  "material": "natural",
+  "summary": "Philippine tree resin with a sharp, lemony pine smell.",
+  "fields": {
+   "botanical": {
+    "value": "Canarium luzonicum (Burseraceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-elemi"
+    ]
+   },
+   "extraction": {
+    "value": "Oil steam distilled from the oleoresin",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-elemi"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "phellandrene",
+     "limonene",
+     "elemol",
+     "elemicin"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-elemi"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Philippines"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-elemi"
+    ]
+   },
+   "character": {
+    "value": [
+     "lemony",
+     "pine-like",
+     "sharp",
+     "resinous"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-elemi"
+    ]
+   },
+   "volatility": {
+    "value": "High, fades early",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Limonene"
+    ],
+    "src": [
+     "n2-eu1545",
+     "n2-wikipedia-elemi"
+    ]
+   }
+  }
+ },
+ {
+  "id": "copal",
+  "name": "Copal",
+  "family": "Resinous",
+  "material": "natural",
+  "summary": "Aromatic tree resins burned as incense in Mesoamerica since pre-Columbian times.",
+  "fields": {
+   "botanical": {
+    "value": "Protium copal (Burseraceae) and other resin trees",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-copal"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Mexico and Central America",
+     "East Africa"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-copal"
+    ]
+   },
+   "character": {
+    "value": [
+     "resinous",
+     "lemony",
+     "smoky",
+     "light"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "styrax",
+  "name": "Styrax",
+  "family": "Resinous",
+  "material": "natural",
+  "summary": "Balsam from wounded Liquidambar bark: balsamic, leathery, with a floral lilac side.",
+  "fields": {
+   "botanical": {
+    "value": "Liquidambar orientalis and L. styraciflua (Altingiaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-storax"
+    ]
+   },
+   "extraction": {
+    "value": "Resin from wounded bark, processed into resinoid, oil or absolute",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-storax"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "cinnamic acid",
+     "cinnamyl cinnamate",
+     "styrene"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-storax"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Asia Minor",
+     "North America"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-storax"
+    ]
+   },
+   "character": {
+    "value": [
+     "balsamic",
+     "leathery",
+     "floral"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-storax"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "restricted",
+    "detail": "The library restricts styrax.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  },
+  "aliases": [
+   "Storax"
+  ]
+ },
+ {
+  "id": "balsam-fir",
+  "name": "Balsam Fir",
+  "family": "Resinous",
+  "material": "natural",
+  "summary": "North American fir with very fragrant needles and resin blisters on its bark.",
+  "fields": {
+   "botanical": {
+    "value": "Abies balsamea (Pinaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-balsam-fir"
+    ]
+   },
+   "extraction": {
+    "value": "Essential oil from needles",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-balsam-fir"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Canada",
+     "northeastern United States"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-balsam-fir"
+    ]
+   },
+   "character": {
+    "value": [
+     "sweet",
+     "resinous",
+     "fresh",
+     "forest"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "peru-balsam",
+  "name": "Peru Balsam",
+  "family": "Resinous",
+  "material": "natural",
+  "summary": "Dark Central American balsam: sweet, vanilla, woody. A well-known skin sensitiser.",
+  "fields": {
+   "botanical": {
+    "value": "Myroxylon balsamum var. pereirae (Fabaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-peru"
+    ]
+   },
+   "extraction": {
+    "value": "Resin soaked up from stripped trunk, then extracted or distilled",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-peru"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Central America",
+     "South America"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-peru"
+    ]
+   },
+   "character": {
+    "value": [
+     "sweet",
+     "balsamic",
+     "vanillic",
+     "woody",
+     "powdery"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-peru"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "listed",
+    "detail": "The library lists a Standard for Peru balsam; the crude balsam is banned as a fragrance ingredient, extracts and distillates are limited.",
+    "src": [
+     "n2-ifra",
+     "n2-wikipedia-peru"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Myroxylon Pereirae Oil/Extract"
+    ],
+    "src": [
+     "n2-eu1545"
+    ]
+   }
+  }
+ },
+ {
+  "id": "tolu-balsam",
+  "name": "Tolu Balsam",
+  "family": "Resinous",
+  "material": "natural",
+  "summary": "South American balsam with a warm, mellow, slightly spicy sweetness.",
+  "fields": {
+   "botanical": {
+    "value": "Myroxylon balsamum var. balsamum (Fabaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-tolu"
+    ]
+   },
+   "extraction": {
+    "value": "Resin collected from V-shaped cuts in the trunk",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-tolu"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Colombia",
+     "Peru",
+     "Venezuela"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-tolu"
+    ]
+   },
+   "character": {
+    "value": [
+     "warm",
+     "mellow",
+     "sweet",
+     "spicy"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-tolu"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "gum-arabic",
+  "name": "Gum Arabic",
+  "family": "Resinous",
+  "material": "natural",
+  "summary": "Acacia gum, mainly a binder. As a perfume note it is a soft resinous idea more than a smell of its own.",
+  "fields": {
+   "botanical": {
+    "value": "Acacia species (Fabaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-gum-arabic"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Sudan",
+     "Chad",
+     "Nigeria",
+     "Senegal"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-gum-arabic"
+    ]
+   },
+   "character": {
+    "value": [
+     "faint",
+     "soft",
+     "sweetish"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "pine-resin",
+  "name": "Pine Resin",
+  "family": "Resinous",
+  "material": "natural",
+  "summary": "Oleoresin of pines: distilled into turpentine, leaving brittle rosin with a faint pine smell.",
+  "fields": {
+   "botanical": {
+    "value": "Pinus species (Pinaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-rosin"
+    ]
+   },
+   "extraction": {
+    "value": "Distillation separates turpentine from rosin",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-rosin"
+    ]
+   },
+   "character": {
+    "value": [
+     "resinous",
+     "pine-like",
+     "sharp",
+     "sticky"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Turpentine"
+    ],
+    "src": [
+     "n2-eu1545",
+     "n2-wikipedia-rosin"
+    ]
+   }
+  }
+ },
+ {
+  "id": "amber-resin",
+  "name": "Amber Resin",
+  "family": "Resinous",
+  "material": "accord",
+  "summary": "Perfume amber is an accord, usually labdanum with vanilla-like sweetness, not fossil tree resin.",
+  "fields": {
+   "molecules": {
+    "value": [
+     "labdanum is the main ingredient of the accord"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-labdanum"
+    ]
+   },
+   "character": {
+    "value": [
+     "warm",
+     "sweet",
+     "resinous",
+     "powdery"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "No single defined material; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  },
+  "aliases": [
+   "Amber"
+  ]
+ },
+ {
+  "id": "incense",
+  "name": "Incense",
+  "family": "Resinous",
+  "material": "both",
+  "summary": "The smell of aromatic material smouldering; in perfume often frankincense with smoke and woods.",
+  "fields": {
+   "extraction": {
+    "value": "Aromatic plant materials, often with essential oils, burned to release smoke",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-incense"
+    ]
+   },
+   "character": {
+    "value": [
+     "smoky",
+     "resinous",
+     "dry",
+     "warm"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "No single defined material; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "opopanax",
+  "name": "Opopanax",
+  "family": "Resinous",
+  "material": "natural",
+  "summary": "Sweet, warm gum-resin usually from a Commiphora, a relative of myrrh.",
+  "fields": {
+   "botanical": {
+    "value": "Commiphora guidottii (Burseraceae); true Opopanax is a different plant",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-opopanax"
+    ]
+   },
+   "character": {
+    "value": [
+     "sweet",
+     "balsamic",
+     "warm",
+     "resinous"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "listed",
+    "detail": "The library lists a Standard for opoponax.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "fir-resin",
+  "name": "Fir Resin",
+  "family": "Resinous",
+  "material": "natural",
+  "summary": "Clear oleoresin from blisters in fir bark: sweet, green, piney.",
+  "fields": {
+   "botanical": {
+    "value": "Abies species, such as A. balsamea (Pinaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-balsam-fir"
+    ]
+   },
+   "extraction": {
+    "value": "Resin tapped from bark blisters; absolute by solvent extraction",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "sweet",
+     "resinous",
+     "green",
+     "piney"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "soil",
+  "name": "Soil",
+  "family": "Earthy",
+  "material": "accord",
+  "summary": "Damp garden earth, built around geosmin, a molecule made by soil microbes.",
+  "fields": {
+   "molecules": {
+    "value": [
+     "geosmin"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-geosmin"
+    ]
+   },
+   "character": {
+    "value": [
+     "earthy",
+     "musty",
+     "damp",
+     "dark"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "No single defined material; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "wet-earth",
+  "name": "Wet Earth",
+  "family": "Earthy",
+  "material": "accord",
+  "summary": "The smell after rain on dry ground, called petrichor, recreated with earthy materials.",
+  "fields": {
+   "molecules": {
+    "value": [
+     "geosmin",
+     "2-methylisoborneol"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-petrichor"
+    ]
+   },
+   "origins": {
+    "value": "The word petrichor was introduced by Bear and Thomas in 1964",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-petrichor"
+    ]
+   },
+   "character": {
+    "value": [
+     "earthy",
+     "damp",
+     "fresh",
+     "musty"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-petrichor",
+     "n2-wikipedia-geosmin"
+    ]
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "No single defined material; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  },
+  "aliases": [
+   "Petrichor"
+  ]
+ },
+ {
+  "id": "peat",
+  "name": "Peat",
+  "family": "Earthy",
+  "material": "accord",
+  "summary": "Boggy, smoky earth, familiar from peat-dried malt whisky.",
+  "fields": {
+   "origins": {
+    "value": "Peat fires dry malted barley at distilleries on Islay, Scotland",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-peat"
+    ]
+   },
+   "character": {
+    "value": [
+     "smoky",
+     "earthy",
+     "tarry",
+     "damp"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "No single defined material; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "mushroom",
+  "name": "Mushroom",
+  "family": "Earthy",
+  "material": "both",
+  "summary": "Damp, fungal and woodsy; octenol, the mushroom alcohol, is the key molecule.",
+  "fields": {
+   "molecules": {
+    "value": [
+     "1-octen-3-ol"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-octenol"
+    ]
+   },
+   "extraction": {
+    "value": "Recreated mainly with synthetic octenol",
+    "basis": "estimate",
+    "src": []
+   },
+   "character": {
+    "value": [
+     "fungal",
+     "damp",
+     "earthy",
+     "metallic"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n2-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "truffle",
+  "name": "Truffle",
+  "family": "Earthy",
+  "material": "accord",
+  "summary": "Pungent underground fungus, musky and earthy; perfumers recreate it.",
+  "fields": {
+   "botanical": {
+    "value": "Tuber species, fungi (Tuberaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-truffle"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "1-octen-3-ol",
+     "2-octenal",
+     "sulfur compounds"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-truffle"
+    ]
+   },
+   "character": {
+    "value": [
+     "earthy",
+     "musky",
+     "pungent",
+     "savoury"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "No single defined material; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "moss",
+  "name": "Moss",
+  "family": "Earthy",
+  "material": "accord",
+  "summary": "A damp forest-floor impression. Perfume moss usually means lichen extracts or synthetics, not true moss.",
+  "fields": {
+   "character": {
+    "value": [
+     "green",
+     "damp",
+     "earthy",
+     "soft"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "No single defined material; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "lichen",
+  "name": "Lichen",
+  "family": "Earthy",
+  "material": "both",
+  "summary": "Dry, woody, inky growth on bark and stone; oakmoss is the lichen perfumery knows best.",
+  "fields": {
+   "botanical": {
+    "value": "A partnership of fungus and alga or cyanobacterium; Evernia prunastri is used in perfume",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-lichen",
+     "n2-wikipedia-oakmoss"
+    ]
+   },
+   "character": {
+    "value": [
+     "woody",
+     "dry",
+     "earthy",
+     "inky"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "listed",
+    "detail": "The library lists Standards for oakmoss and treemoss extracts, both from lichens.",
+    "src": [
+     "n2-ifra",
+     "n2-wikipedia-lichen"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "tree-bark",
+  "name": "Tree Bark",
+  "family": "Earthy",
+  "material": "accord",
+  "summary": "Rough, dry, slightly bitter bark, composed from woods, roots and moss.",
+  "fields": {
+   "botanical": {
+    "value": "Bark is the outer tissue of woody stems, including cork",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-bark"
+    ]
+   },
+   "character": {
+    "value": [
+     "dry",
+     "woody",
+     "bitter",
+     "rough"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "No single defined material; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "dry-wood",
+  "name": "Dry Wood",
+  "family": "Earthy",
+  "material": "accord",
+  "summary": "Seasoned, sapless timber, usually suggested with cedar materials and woody synthetics.",
+  "fields": {
+   "character": {
+    "value": [
+     "dry",
+     "woody",
+     "papery",
+     "warm"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "No single defined material; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "volcanic-rock",
+  "name": "Volcanic Rock",
+  "family": "Earthy",
+  "material": "accord",
+  "summary": "An imagined mineral, smoky note. Nothing is extracted from rock; perfumers build it.",
+  "fields": {
+   "extraction": {
+    "value": "A reconstruction from mineral, smoky and metallic materials",
+    "basis": "sourced",
+    "src": [
+     "n2-premierepeau-lava"
+    ]
+   },
+   "character": {
+    "value": [
+     "mineral",
+     "smoky",
+     "metallic",
+     "sulfurous"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-premierepeau-lava"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "No single defined material; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "clay",
+  "name": "Clay",
+  "family": "Earthy",
+  "material": "accord",
+  "summary": "Cool, mineral earth like damp pottery clay, recreated by perfumers.",
+  "fields": {
+   "character": {
+    "value": [
+     "mineral",
+     "damp",
+     "cool",
+     "earthy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "No single defined material; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "black-truffle",
+  "name": "Black Truffle",
+  "family": "Earthy",
+  "material": "accord",
+  "summary": "Périgord truffle: undergrowth, wet earth, dried fruit and a hint of cocoa.",
+  "fields": {
+   "botanical": {
+    "value": "Tuber melanosporum (Tuberaceae)",
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-black-truffle"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "2-methyl-1-butanol",
+     "isoamyl alcohol",
+     "2-methylbutyraldehyde",
+     "3-methylbutyraldehyde"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-black-truffle"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Southern Europe"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-black-truffle"
+    ]
+   },
+   "character": {
+    "value": [
+     "undergrowth",
+     "wet earth",
+     "dried fruit",
+     "cocoa hint"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n2-wikipedia-black-truffle"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "No single defined material; the formula varies by supplier.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ }
+]

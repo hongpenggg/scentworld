@@ -1,0 +1,4531 @@
+[
+ {
+  "id": "lima-barrio-chino",
+  "name": "Barrio Chino, Calle Capón",
+  "city": "Lima",
+  "country": "Peru",
+  "iso2": "PE",
+  "lat": -12.050957,
+  "lng": -77.025769,
+  "tz": "America/Lima",
+  "tier": 1,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Chifa stir-fry from the wok",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-barrio-chino"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Ginger in the cooking",
+    "note": "Ginger",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Sweet buns from bakeries",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Soy sauce and roast meat",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "Chinese immigrants began shaping this corner of central Lima in the mid-nineteenth century, and small restaurants and grocers grew up around them. It now spreads over several blocks around Jirón Ucayali.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1d-wikipedia-barrio-chino"
+  ]
+ },
+ {
+  "id": "lima-mercado-surquillo",
+  "name": "Mercado de Surquillo",
+  "city": "Lima",
+  "country": "Peru",
+  "iso2": "PE",
+  "lat": -12.11722,
+  "lng": -77.02056,
+  "tz": "America/Lima",
+  "tier": 1,
+  "layers": [
+   "food",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Ripe tropical fruit",
+    "note": "Mango",
+    "basis": "inferred",
+    "sources": [
+     "t1d-afar-surquillo"
+    ],
+    "day": [
+     2,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Fresh herbs in bunches",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-afar-surquillo"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Fresh seafood on ice",
+    "note": "Sea Water",
+    "basis": "inferred",
+    "sources": [
+     "t1d-afar-surquillo"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Lime over ceviche",
+    "note": "Lime",
+    "basis": "inferred",
+    "sources": [
+     "t1d-afar-surquillo"
+    ],
+    "day": [
+     0,
+     3,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Stalls here carry seafood, vegetables, fruit, meat and herbs, along with Andean and Amazonian produce that shoppers can ask the sellers about. Ceviche can be made for you on the spot.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-afar-surquillo"
+  ]
+ },
+ {
+  "id": "lima-bosque-el-olivar",
+  "name": "Bosque El Olivar",
+  "city": "Lima",
+  "country": "Peru",
+  "iso2": "PE",
+  "lat": -12.10167,
+  "lng": -77.03472,
+  "tz": "America/Lima",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Olive trees",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-el-olivar"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Old bark and dry wood",
+    "note": "Tree Bark",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Watered lawns",
+    "note": "Cut Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Damp grey morning air",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Olive trees were brought to this spot in 1560, and the grove that grew from them survives as a public park inside San Isidro.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1d-wikipedia-el-olivar"
+  ]
+ },
+ {
+  "id": "lima-pantanos-de-villa",
+  "name": "Pantanos de Villa",
+  "city": "Lima",
+  "country": "Peru",
+  "iso2": "PE",
+  "lat": -12.2137,
+  "lng": -76.989,
+  "tz": "America/Lima",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Brackish lagoon water",
+    "note": "River Water",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-pantanos"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Wet marsh ground",
+    "note": "Wet Earth",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-pantanos"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Reeds and sedges",
+    "note": "Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Salt air off the Pacific",
+    "note": "Sea Salt",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "Inside the district of Chorrillos, brackish lagoons and marshes are fed by water filtering underground, a patch of wetland kept as a wildlife refuge within a very large city.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1d-wikipedia-pantanos"
+  ]
+ },
+ {
+  "id": "lima-muelle-chorrillos",
+  "name": "Chorrillos fishermen’s wharf",
+  "city": "Lima",
+  "country": "Peru",
+  "iso2": "PE",
+  "lat": -12.18639,
+  "lng": -77.02111,
+  "tz": "America/Lima",
+  "tier": 1,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Fresh catch being cleaned",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Sea spray at the pier",
+    "note": "Sea Water",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-chorrillos"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Wet weed on the pilings",
+    "note": "Seaweed",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Boat fuel",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Chorrillos began as a fishing settlement and was named too for Saint Peter, the patron saint of its fishermen. It lies on the southern stretch of Lima's coast.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-wikipedia-chorrillos"
+  ]
+ },
+ {
+  "id": "lima-costa-verde",
+  "name": "Costa Verde at Miraflores",
+  "city": "Lima",
+  "country": "Peru",
+  "iso2": "PE",
+  "lat": -12.09833,
+  "lng": -77.07806,
+  "tz": "America/Lima",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Pacific surf",
+    "note": "Ocean Breeze",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-costa-verde"
+    ],
+    "day": [
+     2,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Salt on the beach",
+    "note": "Sea Salt",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-costa-verde"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Damp coastal fog",
+    "note": "Mineral Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Road traffic below the cliffs",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-costa-verde"
+    ],
+    "day": [
+     2,
+     2,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "Cliffs, promenades and beaches run for some twenty kilometres along the bay, with a highway threaded between the city above and the water.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1d-wikipedia-costa-verde"
+  ]
+ },
+ {
+  "id": "london-borough-market",
+  "name": "Borough Market",
+  "city": "London",
+  "country": "United Kingdom",
+  "iso2": "GB",
+  "lat": 51.50556,
+  "lng": -0.09083,
+  "tz": "Europe/London",
+  "tier": 1,
+  "layers": [
+   "food",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Coffee being brewed",
+    "note": "Coffee",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Fresh bread and pastry",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-borough"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Ripening cheese",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-borough"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Frying onions and hot food",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "A market has stood on or near this spot since at least the twelfth century. The present buildings date from the 1850s, and today's stalls mostly sell speciality food to the public.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1d-wikipedia-borough"
+  ]
+ },
+ {
+  "id": "london-columbia-road",
+  "name": "Columbia Road Flower Market",
+  "city": "London",
+  "country": "United Kingdom",
+  "iso2": "GB",
+  "lat": 51.5294,
+  "lng": -0.0694,
+  "tz": "Europe/London",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Cut flowers in buckets",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1d-atlas-obscura-columbia"
+    ],
+    "day": [
+     2,
+     3,
+     0,
+     0
+    ]
+   },
+   {
+    "label": "Potted herbs",
+    "note": "Rosemary",
+    "basis": "inferred",
+    "sources": [
+     "t1d-timeout-columbia"
+    ],
+    "day": [
+     2,
+     3,
+     0,
+     0
+    ]
+   },
+   {
+    "label": "Bulbs and damp compost",
+    "note": "Soil",
+    "basis": "inferred",
+    "sources": [
+     "t1d-timeout-columbia"
+    ],
+    "day": [
+     2,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "label": "Coffee from nearby shops",
+    "note": "Coffee",
+    "basis": "inferred",
+    "sources": [
+     "t1d-timeout-columbia"
+    ],
+    "day": [
+     2,
+     3,
+     0,
+     0
+    ]
+   }
+  ],
+  "story": "On Sundays a short East End street fills with stalls of flowers, houseplants, herbs, bulbs and shrubs.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-atlas-obscura-columbia",
+   "t1d-timeout-columbia",
+   "t1d-wikipedia-columbia"
+  ],
+  "season": "Sundays"
+ },
+ {
+  "id": "london-brick-lane",
+  "name": "Brick Lane",
+  "city": "London",
+  "country": "United Kingdom",
+  "iso2": "GB",
+  "lat": 51.524472,
+  "lng": -0.071806,
+  "tz": "Europe/London",
+  "tier": 1,
+  "layers": [
+   "food",
+   "culture",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Curry house spices",
+    "note": "Cumin",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-brick-lane"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Beigels fresh from the oven",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-irishtimes-beigel",
+     "t1d-wikipedia-beigel"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     3
+    ]
+   },
+   {
+    "label": "Salt beef",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-irishtimes-beigel"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     3
+    ]
+   },
+   {
+    "label": "Cardamom in the sweet shops",
+    "note": "Cardamom",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Curry houses and beigel bakeries share one East London street, and the street is still as well known for its beigels as for its bhajis.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-wikipedia-brick-lane",
+   "t1d-irishtimes-beigel",
+   "t1d-wikipedia-beigel"
+  ]
+ },
+ {
+  "id": "london-kew-palm-house",
+  "name": "Palm House, Kew",
+  "city": "London",
+  "country": "United Kingdom",
+  "iso2": "GB",
+  "lat": 51.47917,
+  "lng": -0.29278,
+  "tz": "Europe/London",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Warm humid air",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Tropical foliage",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-palm-house"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Moist potting soil",
+    "note": "Soil",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Flowering tropical plants",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Completed in 1848, this curved glasshouse holds palms and other tropical plants, many of them endangered in the wild. An upper walkway takes visitors in among the higher leaves.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1d-wikipedia-palm-house"
+  ]
+ },
+ {
+  "id": "london-queen-marys-gardens",
+  "name": "Queen Mary's Rose Gardens",
+  "city": "London",
+  "country": "United Kingdom",
+  "iso2": "GB",
+  "lat": 51.53222,
+  "lng": -0.15667,
+  "tz": "Europe/London",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Roses in bloom",
+    "note": "Rose",
+    "basis": "inferred",
+    "sources": [
+     "t1d-royalparks-queen-marys"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Mown lawns",
+    "note": "Cut Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Rain on the beds",
+    "note": "Rain",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Lake water nearby",
+    "note": "River Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Within the Inner Circle of Regent's Park, rose beds and benches invite people to sit among the flowers. The Royal Parks names the scents along with the sights as part of a visit.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-royalparks-queen-marys"
+  ],
+  "season": "Early summer"
+ },
+ {
+  "id": "london-griffin-brewery",
+  "name": "Griffin Brewery, Chiswick",
+  "city": "London",
+  "country": "United Kingdom",
+  "iso2": "GB",
+  "lat": 51.48722,
+  "lng": -0.25056,
+  "tz": "Europe/London",
+  "tier": 1,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Hops in the brewhouse",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1d-morningadvertiser-fullers"
+    ],
+    "day": [
+     1,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Malt",
+    "note": "Beer",
+    "basis": "documented",
+    "sources": [
+     "t1d-drinksbusiness-fullers",
+     "t1d-morningadvertiser-fullers"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Wisteria on the brewery wall",
+    "note": "Wisteria",
+    "basis": "documented",
+    "sources": [
+     "t1d-wikipedia-griffin"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "River air from the Thames",
+    "note": "River Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Beer has long been brewed on this Chiswick site, where tours pass mash tuns and copper vessels. An old wisteria, planted in the early nineteenth century, climbs the brewery walls.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-morningadvertiser-fullers",
+   "t1d-drinksbusiness-fullers",
+   "t1d-wikipedia-griffin"
+  ]
+ },
+ {
+  "id": "rio-mercadao-de-madureira",
+  "name": "Mercadão de Madureira",
+  "city": "Rio de Janeiro",
+  "country": "Brazil",
+  "iso2": "BR",
+  "lat": -22.87083,
+  "lng": -43.33667,
+  "tz": "America/Sao_Paulo",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "ingredients",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Leaves for ritual herbal baths",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-culturetrip-rio-markets"
+    ],
+    "day": [
+     3,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Rosemary and basil",
+    "note": "Rosemary",
+    "basis": "inferred",
+    "sources": [
+     "t1d-pucrio-madureira"
+    ],
+    "day": [
+     2,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Myrrh",
+    "note": "Myrrh",
+    "basis": "inferred",
+    "sources": [
+     "t1d-pucrio-madureira"
+    ],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Fruit on the upper floor",
+    "note": "Mango",
+    "basis": "inferred",
+    "sources": [
+     "t1d-riotur-madureira"
+    ],
+    "day": [
+     2,
+     3,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Hundreds of shops on two floors sell toys, party goods and food, and a section for the Afro-Brazilian faiths offers sacred leaves and plants for ritual baths.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-culturetrip-rio-markets",
+   "t1d-pucrio-madureira",
+   "t1d-riotur-madureira"
+  ]
+ },
+ {
+  "id": "rio-jardim-botanico",
+  "name": "Jardim Botânico",
+  "city": "Rio de Janeiro",
+  "country": "Brazil",
+  "iso2": "BR",
+  "lat": -22.9675,
+  "lng": -43.22389,
+  "tz": "America/Sao_Paulo",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Spices along the Spice Trail",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1d-jbrj-spice-trail"
+    ],
+    "day": [
+     1,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Basil in the sensory garden",
+    "note": "Basil",
+    "basis": "inferred",
+    "sources": [
+     "t1d-jbrj-sensory"
+    ],
+    "day": [
+     2,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Lavender in the sensory garden",
+    "note": "Lavender",
+    "basis": "inferred",
+    "sources": [
+     "t1d-jbrj-sensory"
+    ],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Rainforest damp",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Founded in 1808 to acclimatise spices such as nutmeg, pepper and cinnamon, the garden later opened to the public. A sensory area lets visitors know plants by touch and smell.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-jbrj-spice-trail",
+   "t1d-jbrj-sensory",
+   "t1d-wikipedia-jardim-botanico"
+  ]
+ },
+ {
+  "id": "rio-floresta-da-tijuca",
+  "name": "Floresta da Tijuca",
+  "city": "Rio de Janeiro",
+  "country": "Brazil",
+  "iso2": "BR",
+  "lat": -22.9594,
+  "lng": -43.2778,
+  "tz": "America/Sao_Paulo",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Wet leaves",
+    "note": "Green Leaves",
+    "basis": "documented",
+    "sources": [
+     "t1d-correiodamanha-tijuca"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Tree bark",
+    "note": "Tree Bark",
+    "basis": "documented",
+    "sources": [
+     "t1d-correiodamanha-tijuca"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Roots and damp earth",
+    "note": "Wet Earth",
+    "basis": "documented",
+    "sources": [
+     "t1d-correiodamanha-tijuca"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Discreet forest flowers",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1d-correiodamanha-tijuca"
+    ],
+    "day": [
+     2,
+     1,
+     1,
+     2
+    ]
+   }
+  ],
+  "story": "Much of what looks like untouched Atlantic Forest was replanted. Slopes cleared for fuel, coffee and cattle were given back to trees from the nineteenth century, partly to protect the city's water.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1d-correiodamanha-tijuca",
+   "t1d-wikipedia-tijuca"
+  ]
+ },
+ {
+  "id": "rio-confeitaria-colombo",
+  "name": "Confeitaria Colombo",
+  "city": "Rio de Janeiro",
+  "country": "Brazil",
+  "iso2": "BR",
+  "lat": -22.905,
+  "lng": -43.17889,
+  "tz": "America/Sao_Paulo",
+  "tier": 1,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Coffee at the tables",
+    "note": "Coffee",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-colombo"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Condensed milk pudding",
+    "note": "Condensed Milk",
+    "basis": "inferred",
+    "sources": [
+     "t1d-timeout-colombo"
+    ],
+    "day": [
+     0,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Sweet pastries from the counter",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-timeout-colombo"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Tea from the upstairs salon",
+    "note": "Black Tea",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-colombo"
+    ],
+    "day": [
+     0,
+     1,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "A coffeehouse in the old centre since 1894, it added a second floor with a tearoom in 1922. An opening in the ceiling lets people downstairs see up to the stained-glass skylight.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-wikipedia-colombo",
+   "t1d-timeout-colombo"
+  ]
+ },
+ {
+  "id": "rio-copacabana-beach",
+  "name": "Copacabana beach",
+  "city": "Rio de Janeiro",
+  "country": "Brazil",
+  "iso2": "BR",
+  "lat": -22.96694,
+  "lng": -43.18056,
+  "tz": "America/Sao_Paulo",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Atlantic surf",
+    "note": "Sea Water",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-copacabana"
+    ],
+    "day": [
+     2,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Warm sand",
+    "note": "Sand",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-copacabana"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Coconut water at kiosks",
+    "note": "Coconut",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Sunscreen",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     3,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "The long beach of this Rio neighbourhood faces the Atlantic, edged by a Portuguese pavement laid in a wave pattern.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1d-wikipedia-copacabana"
+  ]
+ },
+ {
+  "id": "rio-ilha-de-paqueta",
+  "name": "Ilha de Paquetá",
+  "city": "Rio de Janeiro",
+  "country": "Brazil",
+  "iso2": "BR",
+  "lat": -22.75972,
+  "lng": -43.10889,
+  "tz": "America/Sao_Paulo",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Bay water",
+    "note": "Sea Water",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-paqueta"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Horses and carriages",
+    "note": "Horse Saddle",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-paqueta"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Garden flowers after dark",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "label": "Shade trees",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-paqueta"
+    ],
+    "day": [
+     1,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Cars are kept off this island in Guanabara Bay, so people get around by bicycle and horse-drawn carriage. It also counts around twenty baobabs.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1d-wikipedia-paqueta"
+  ]
+ },
+ {
+  "id": "paris-marche-aux-fleurs",
+  "name": "Marché aux fleurs, Île de la Cité",
+  "city": "Paris",
+  "country": "France",
+  "iso2": "FR",
+  "lat": 48.8551,
+  "lng": 2.3469,
+  "tz": "Europe/Paris",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Cut flowers",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-marche-fleurs"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Potted rose bushes",
+    "note": "Rose",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Damp soil in pots",
+    "note": "Soil",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Air off the Seine",
+    "note": "River Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     1,
+     2
+    ]
+   }
+  ],
+  "story": "Between Notre-Dame and the Sainte-Chapelle, flower sellers have traded since the early nineteenth century. The market took Queen Elizabeth II's name after a state visit in 2014.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-wikipedia-marche-fleurs",
+   "t1d-paris-marche-fleurs"
+  ]
+ },
+ {
+  "id": "paris-rue-des-rosiers",
+  "name": "Rue des Rosiers",
+  "city": "Paris",
+  "country": "France",
+  "iso2": "FR",
+  "lat": 48.857069,
+  "lng": 2.359625,
+  "tz": "Europe/Paris",
+  "tier": 1,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Jewish baking",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1d-francetoday-rosiers"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Spiced falafel frying",
+    "note": "Cumin",
+    "basis": "documented",
+    "sources": [
+     "t1d-francetoday-rosiers"
+    ],
+    "day": [
+     0,
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Pickles and tahini",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Cinnamon in the pastries",
+    "note": "Cinnamon",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "At the heart of the Marais's old Jewish quarter, the Pletzl, falafel counters and bakeries now share a street that has also filled with fashion shops.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-francetoday-rosiers",
+   "t1d-wikipedia-rosiers"
+  ]
+ },
+ {
+  "id": "paris-poilane-cherche-midi",
+  "name": "Poilâne, rue du Cherche-Midi",
+  "city": "Paris",
+  "country": "France",
+  "iso2": "FR",
+  "lat": 48.8513,
+  "lng": 2.3287,
+  "tz": "Europe/Paris",
+  "tier": 1,
+  "layers": [
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Sourdough from the wood oven",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1d-poilane-saint-germain"
+    ],
+    "day": [
+     3,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Butter biscuits",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1d-poilane-saint-germain"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Wood fire below the shop",
+    "note": "Dry Wood",
+    "basis": "inferred",
+    "sources": [
+     "t1d-dailybeast-poilane"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Flour dust",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "The oven sits in the basement, and the shop above is small. Pierre Poilâne opened the bakery in 1932, and its loaves are still baked over a wood fire.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1d-poilane-saint-germain",
+   "t1d-dailybeast-poilane"
+  ]
+ },
+ {
+  "id": "paris-marche-d-aligre",
+  "name": "Marché d'Aligre",
+  "city": "Paris",
+  "country": "France",
+  "iso2": "FR",
+  "lat": 48.8491,
+  "lng": 2.3786,
+  "tz": "Europe/Paris",
+  "tier": 1,
+  "layers": [
+   "food",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Spices and oils",
+    "note": "Cumin",
+    "basis": "inferred",
+    "sources": [
+     "t1d-visitparisregion-aligre"
+    ],
+    "day": [
+     2,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Poultry from the stalls",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-visitparisregion-aligre"
+    ],
+    "day": [
+     1,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Cheese counters",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-lebovitz-aligre"
+    ],
+    "day": [
+     2,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Fruit and vegetables on the street",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-parisfr-aligre"
+    ],
+    "day": [
+     3,
+     3,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "An open-air fruit and vegetable market and the covered Beauvau hall sit side by side in the twelfth arrondissement, joined as one trading place since the nineteenth century.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1d-visitparisregion-aligre",
+   "t1d-lebovitz-aligre",
+   "t1d-parisfr-aligre"
+  ]
+ },
+ {
+  "id": "paris-roseraie-de-bagatelle",
+  "name": "Roseraie de Bagatelle",
+  "city": "Paris",
+  "country": "France",
+  "iso2": "FR",
+  "lat": 48.87167,
+  "lng": 2.24722,
+  "tz": "Europe/Paris",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Roses in the rose garden",
+    "note": "Rose",
+    "basis": "inferred",
+    "sources": [
+     "t1d-paris-bagatelle"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Clipped box edging",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Mown grass",
+    "note": "Cut Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Damp woodland of the Bois",
+    "note": "Moss",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     1,
+     2
+    ]
+   }
+  ],
+  "story": "In the Bois de Boulogne, a rose garden has held an international contest for new varieties since 1907, with one of its prizes awarded for scent.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1d-paris-bagatelle"
+  ],
+  "season": "Late spring to summer"
+ },
+ {
+  "id": "paris-jardin-des-plantes",
+  "name": "Jardin des Plantes",
+  "city": "Paris",
+  "country": "France",
+  "iso2": "FR",
+  "lat": 48.84396,
+  "lng": 2.3596,
+  "tz": "Europe/Paris",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Flower beds",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-jardin-des-plantes"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Gravel paths after rain",
+    "note": "Rain",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Greenhouse foliage",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-jardin-des-plantes"
+    ],
+    "day": [
+     0,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Rose garden",
+    "note": "Rose",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-jardin-des-plantes"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "On the left bank of the Seine, the natural history museum keeps a botanical garden of more than ten thousand species, with tropical greenhouses and an alpine garden.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-wikipedia-jardin-des-plantes"
+  ]
+ },
+ {
+  "id": "hyderabad-gudimalkapur-flower-market",
+  "name": "Gudimalkapur flower market",
+  "city": "Hyderabad",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 17.37972,
+  "lng": 78.43583,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Jasmine",
+    "note": "Jasmine",
+    "basis": "documented",
+    "sources": [
+     "t1d-siasat-gudimalkapur"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Marigolds",
+    "note": "Marigold",
+    "basis": "documented",
+    "sources": [
+     "t1d-siasat-gudimalkapur"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Tuberose",
+    "note": "Tuberose",
+    "basis": "inferred",
+    "sources": [
+     "t1d-siasat-gudimalkapur"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Roses",
+    "note": "Rose",
+    "basis": "inferred",
+    "sources": [
+     "t1d-siasat-gudimalkapur"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Trading starts before sunrise at this wholesale market, where marigold, jasmine, tuberose and rose arrive from across South India.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-siasat-gudimalkapur"
+  ]
+ },
+ {
+  "id": "hyderabad-laad-bazaar",
+  "name": "Laad Bazaar and the attar shops by Charminar",
+  "city": "Hyderabad",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 17.361923,
+  "lng": 78.472842,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Jasmine attar",
+    "note": "Jasmine",
+    "basis": "inferred",
+    "sources": [
+     "t1d-newsminute-ittar",
+     "t1d-incredibleindia-hyd-shop"
+    ],
+    "day": [
+     1,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Rose attar",
+    "note": "Rose",
+    "basis": "inferred",
+    "sources": [
+     "t1d-incredibleindia-hyd-shop"
+    ],
+    "day": [
+     1,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Sandalwood oil",
+    "note": "Sandalwood",
+    "basis": "inferred",
+    "sources": [
+     "t1d-incredibleindia-hyd-shop"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Oud",
+    "note": "Oud",
+    "basis": "inferred",
+    "sources": [
+     "t1d-incredibleindia-hyd-shop"
+    ],
+    "day": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "label": "Warm lac for bangles",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-laad"
+    ],
+    "day": [
+     0,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "West of the Charminar, bangle sellers set lac rings with coloured stones. Perfume shops nearby decant oil-based attars into small bottles.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-newsminute-ittar",
+   "t1d-incredibleindia-hyd-shop",
+   "t1d-wikipedia-laad"
+  ]
+ },
+ {
+  "id": "hyderabad-moazzam-jahi-market",
+  "name": "Moazzam Jahi Market",
+  "city": "Hyderabad",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 17.3845,
+  "lng": 78.475052,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Mango ice cream",
+    "note": "Mango",
+    "basis": "inferred",
+    "sources": [
+     "t1d-siasat-famous-icecream"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Cream and milk being churned",
+    "note": "Milk",
+    "basis": "inferred",
+    "sources": [
+     "t1d-siasat-famous-icecream"
+    ],
+    "day": [
+     0,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Fruit and vegetables",
+    "note": "Banana",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-moazzam"
+    ],
+    "day": [
+     2,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Sun-warmed stone",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Built as a fruit market, this granite building is now known for hand-made ice cream. The fruit wholesale moved out in the 1980s, though produce and grocery shops remain.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1d-siasat-famous-icecream",
+   "t1d-wikipedia-moazzam"
+  ]
+ },
+ {
+  "id": "hyderabad-begum-bazaar",
+  "name": "Begum Bazaar",
+  "city": "Hyderabad",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 17.373412,
+  "lng": 78.473774,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "urban",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Sacks of spices",
+    "note": "Turmeric",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Dried chillies",
+    "note": "Chili",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Dry fruits and nuts",
+    "note": "Date",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fish from the fish market",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-begum"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "A wholesale quarter of the old city dating from Qutb Shahi rule, about half a kilometre from the Naya Pul bridge. Traders sell household goods in bulk, and it has one of the city's larger fish markets.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1d-wikipedia-begum"
+  ]
+ },
+ {
+  "id": "hyderabad-kbr-national-park",
+  "name": "KBR National Park",
+  "city": "Hyderabad",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 17.420635,
+  "lng": 78.41927,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Leafy scrub forest",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t1d-incredibleindia-kbr"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Dry earth on the trail",
+    "note": "Soil",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "First rain on dust",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Night-blooming shrubs",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     0,
+     2,
+     3
+    ]
+   }
+  ],
+  "story": "Forest land around a former palace in Jubilee Hills became a national park in 1998. Its paths fill early with walkers, and peacocks live among the trees.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-incredibleindia-kbr",
+   "t1d-wikipedia-kbr"
+  ]
+ },
+ {
+  "id": "hyderabad-hussain-sagar",
+  "name": "Hussain Sagar and Tank Bund",
+  "city": "Hyderabad",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 17.42477,
+  "lng": 78.47332,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "urban",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Lake water",
+    "note": "River Water",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-hussain-sagar"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Roasted corn from carts",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     1,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Evening breeze off the water",
+    "note": "Mineral Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "label": "Traffic on the bund road",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "Ibrahim Quli Qutb Shah had this heart-shaped lake made in 1562. A large statue carved from a single stone now stands out in the water.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-wikipedia-hussain-sagar"
+  ]
+ },
+ {
+  "id": "tehran-tajrish-bazaar",
+  "name": "Tajrish Bazaar",
+  "city": "Tehran",
+  "country": "Iran",
+  "iso2": "IR",
+  "lat": 35.80556,
+  "lng": 51.43806,
+  "tz": "Asia/Tehran",
+  "tier": 1,
+  "layers": [
+   "food",
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Herbs and spices from apothecary shops",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1d-culturetrip-tehran-markets"
+    ],
+    "day": [
+     2,
+     3,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Saffron",
+    "note": "Saffron",
+    "basis": "inferred",
+    "sources": [
+     "t1d-culturetrip-tehran-markets"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Pickles in tubs",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Dates and nuts",
+    "note": "Date",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "A traditional bazaar in the north of Tehran, where apothecary shops called attari sell herbs and spices alongside food and dairy stalls.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-culturetrip-tehran-markets"
+  ]
+ },
+ {
+  "id": "tehran-darband",
+  "name": "Darband",
+  "city": "Tehran",
+  "country": "Iran",
+  "iso2": "IR",
+  "lat": 35.8233111,
+  "lng": 51.425028,
+  "tz": "Asia/Tehran",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Kebabs over charcoal",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-atc-darband"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Mountain stream",
+    "note": "River Water",
+    "basis": "inferred",
+    "sources": [
+     "t1d-atc-darband"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Tea from samovars",
+    "note": "Black Tea",
+    "basis": "inferred",
+    "sources": [
+     "t1d-atc-darband"
+    ],
+    "day": [
+     1,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Water pipe tobacco",
+    "note": "Tobacco",
+    "basis": "inferred",
+    "sources": [
+     "t1d-atc-darband"
+    ],
+    "day": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "story": "A trail toward Mount Tochal begins here as a climb up a narrow valley. Teahouses set low platforms beside the running water, and people from the city come up to cool off.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-atc-darband",
+   "t1d-wikipedia-darband"
+  ]
+ },
+ {
+  "id": "tehran-enqelab-street",
+  "name": "Enqelab Street bookshops",
+  "city": "Tehran",
+  "country": "Iran",
+  "iso2": "IR",
+  "lat": 35.7018833,
+  "lng": 51.4333528,
+  "tz": "Asia/Tehran",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "New print and paper",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-culturetrip-tehran-books"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Old secondhand books",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-culturetrip-tehran-books"
+    ],
+    "day": [
+     0,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Coffee in student cafés",
+    "note": "Coffee",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Street traffic",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     3,
+     1
+    ]
+   }
+  ],
+  "story": "Opposite the University of Tehran, shopfront after shopfront is stacked with books, new and secondhand, within easy wandering distance of the student cafés.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-culturetrip-tehran-books"
+  ]
+ },
+ {
+  "id": "tehran-botanical-garden",
+  "name": "National Botanical Garden of Iran",
+  "city": "Tehran",
+  "country": "Iran",
+  "iso2": "IR",
+  "lat": 35.739667,
+  "lng": 51.182556,
+  "tz": "Asia/Tehran",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Roses in bloom",
+    "note": "Rose",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Garden herbs",
+    "note": "Thyme",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Conifers",
+    "note": "Cypress",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Irrigation channels",
+    "note": "River Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "A large garden on the western side of Tehran, planned as a main centre for horticulture and plant taxonomy, where a herbarium of Iranian plants has been gradually built up.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1d-wikipedia-nbgi"
+  ]
+ },
+ {
+  "id": "tehran-grand-bazaar",
+  "name": "Tehran Grand Bazaar",
+  "city": "Tehran",
+  "country": "Iran",
+  "iso2": "IR",
+  "lat": 35.675,
+  "lng": 51.4194,
+  "tz": "Asia/Tehran",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "ingredients",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Wool carpets",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-grand-bazaar"
+    ],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Spice stalls",
+    "note": "Turmeric",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Rosewater",
+    "note": "Rose",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Kebab lunches",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     3,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "More than ten kilometres of corridors make up this bazaar, each stretch given to its own kind of goods. The main way in is from Sabze Meydan.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1d-wikipedia-grand-bazaar"
+  ]
+ },
+ {
+  "id": "tehran-mellat-park",
+  "name": "Mellat Park",
+  "city": "Tehran",
+  "country": "Iran",
+  "iso2": "IR",
+  "lat": 35.7784,
+  "lng": 51.4105,
+  "tz": "Asia/Tehran",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Plane and pine trees",
+    "note": "Pine",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Watered lawns",
+    "note": "Cut Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Spring flower beds",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Pond water",
+    "note": "River Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "One of the largest green spaces in Tehran runs beside Valiasr Street in the north of the city, at the foot of the Alborz.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-wikipedia-mellat"
+  ]
+ },
+ {
+  "id": "taipei-dihua-street",
+  "name": "Dihua Street",
+  "city": "Taipei",
+  "country": "Taiwan",
+  "iso2": "TW",
+  "lat": 25.066552,
+  "lng": 121.509948,
+  "tz": "Asia/Taipei",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "culture",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Chinese medicinal herbs",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1d-traveltaipei-dihua"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Dried seafood",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Tea",
+    "note": "Oolong Tea",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-dihua"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Incense materials",
+    "note": "Incense",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-dihua"
+    ],
+    "day": [
+     1,
+     1,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Herbs, fabrics, incense materials and tea have passed through this Dadaocheng street for generations. Before Lunar New Year its arcades fill with stalls of dried goods and sweets.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-traveltaipei-dihua",
+   "t1d-wikipedia-dihua"
+  ]
+ },
+ {
+  "id": "taipei-longshan-temple",
+  "name": "Longshan Temple",
+  "city": "Taipei",
+  "country": "Taiwan",
+  "iso2": "TW",
+  "lat": 25.03722,
+  "lng": 121.49944,
+  "tz": "Asia/Taipei",
+  "tier": 1,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Incense smoke",
+    "note": "Incense",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-longshan",
+     "t1d-smithsonian-longshan"
+    ],
+    "day": [
+     3,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Flower offerings",
+    "note": "Magnolia",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fruit on the offering tables",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Candle wax",
+    "note": "Beeswax",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "story": "Worshippers in Wanhua cast crescent-shaped blocks to put questions to the deities, then pass new amulets through the smoke over the great incense burner in the courtyard.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1d-wikipedia-longshan",
+   "t1d-smithsonian-longshan"
+  ]
+ },
+ {
+  "id": "taipei-shilin-night-market",
+  "name": "Shilin Night Market",
+  "city": "Taipei",
+  "country": "Taiwan",
+  "iso2": "TW",
+  "lat": 25.0866,
+  "lng": 121.5254,
+  "tz": "Asia/Taipei",
+  "tier": 1,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Fermented tofu frying",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-culturetrip-fermented-tofu"
+    ],
+    "day": [
+     0,
+     0,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Fried chicken cutlets",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     0,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Five-spice and star anise",
+    "note": "Star Anise",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     0,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Sweet shaved ice and fruit",
+    "note": "Mango",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     1,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Food lanes spread around Cixian Temple, founded in 1796, at what is often called the largest and best-known night market in Taiwan.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-culturetrip-fermented-tofu",
+   "t1d-wikipedia-shilin"
+  ]
+ },
+ {
+  "id": "taipei-jianguo-flower-market",
+  "name": "Jianguo Holiday Flower Market",
+  "city": "Taipei",
+  "country": "Taiwan",
+  "iso2": "TW",
+  "lat": 25.0375,
+  "lng": 121.5375,
+  "tz": "Asia/Taipei",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Orchids",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-huffpost-taipei-orchid"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Cut flowers and potted plants",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t1d-foreignersintaiwan-jianguo"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Water misted over the stalls",
+    "note": "Mineral Water",
+    "basis": "inferred",
+    "sources": [
+     "t1d-foreignersintaiwan-jianguo"
+    ],
+    "day": [
+     1,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Tea tasting stalls",
+    "note": "Oolong Tea",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Open at weekends only, this market sets out rows of orchids and garden plants. Moth orchids in particular are thought to draw happiness toward their owner.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-huffpost-taipei-orchid",
+   "t1d-foreignersintaiwan-jianguo"
+  ],
+  "season": "Weekends"
+ },
+ {
+  "id": "taipei-beitou-hot-springs",
+  "name": "Beitou hot springs",
+  "city": "Taipei",
+  "country": "Taiwan",
+  "iso2": "TW",
+  "lat": 25.1167,
+  "lng": 121.5,
+  "tz": "Asia/Taipei",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Sulphur from the springs",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-beitou",
+     "t1d-broadsheet-taipei"
+    ],
+    "day": [
+     3,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Steam off hot water",
+    "note": "Mineral Water",
+    "basis": "inferred",
+    "sources": [
+     "t1d-broadsheet-taipei"
+    ],
+    "day": [
+     3,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Wet hillside greenery",
+    "note": "Moss",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Rain on the slopes",
+    "note": "Rain",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Hot springs made this northern district a bathing place. A German sulphur merchant opened its first hot spring club shortly before Japanese rule.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1d-wikipedia-beitou",
+   "t1d-broadsheet-taipei"
+  ]
+ },
+ {
+  "id": "taipei-maokong-tea-hills",
+  "name": "Maokong tea hills",
+  "city": "Taipei",
+  "country": "Taiwan",
+  "iso2": "TW",
+  "lat": 24.968,
+  "lng": 121.588,
+  "tz": "Asia/Taipei",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Oolong tea being brewed",
+    "note": "Oolong Tea",
+    "basis": "inferred",
+    "sources": [
+     "t1d-aaa-maokong",
+     "t1d-wikipedia-maokong"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Tea bushes",
+    "note": "Green Tea",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-maokong"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Wet forest on the hill",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Night blossoms",
+    "note": "Jasmine",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     0,
+     2,
+     3
+    ]
+   }
+  ],
+  "story": "Tea farms and teahouses dot these southern hills, reached by gondola from the zoo. People ride up to sit over a pot and look back across the city.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-aaa-maokong",
+   "t1d-wikipedia-maokong"
+  ]
+ },
+ {
+  "id": "luanda-ilha-do-cabo",
+  "name": "Ilha do Cabo",
+  "city": "Luanda",
+  "country": "Angola",
+  "iso2": "AO",
+  "lat": -8.77861,
+  "lng": 13.24361,
+  "tz": "Africa/Luanda",
+  "tier": 1,
+  "layers": [
+   "food",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Fresh fish off the boats",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-verangola-ilha-peixe"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Grilling at beach restaurants",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-verangola-caribe"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Open Atlantic",
+    "note": "Ocean Breeze",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-ilha-luanda"
+    ],
+    "day": [
+     2,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Sandy shore",
+    "note": "Sand",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-ilha-luanda"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Ilha do Cabo is a low spit of sand off the shore of Luanda. Fish is sold from the beach and the boats, and restaurants along the shore look out to sea.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-verangola-ilha-peixe",
+   "t1d-verangola-caribe",
+   "t1d-wikipedia-ilha-luanda"
+  ]
+ },
+ {
+  "id": "luanda-mussulo",
+  "name": "Mussulo peninsula",
+  "city": "Luanda",
+  "country": "Angola",
+  "iso2": "AO",
+  "lat": -8.97,
+  "lng": 13.12,
+  "tz": "Africa/Luanda",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Coconut palms",
+    "note": "Coconut",
+    "basis": "inferred",
+    "sources": [
+     "t1d-afar-mussulo"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Bay water",
+    "note": "Sea Water",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-mussulo"
+    ],
+    "day": [
+     2,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Mangrove edges",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Lunch from the beach huts",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-mussulo"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Weekend boats carry people from the mainland to this long arm of sand. The calm bay side has huts and restaurants, while strong surf keeps most visitors off the ocean beach.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1d-afar-mussulo",
+   "t1d-wikipedia-mussulo"
+  ]
+ },
+ {
+  "id": "luanda-benfica-craft-market",
+  "name": "Benfica craft market",
+  "city": "Luanda",
+  "country": "Angola",
+  "iso2": "AO",
+  "lat": -8.94432,
+  "lng": 13.16431,
+  "tz": "Africa/Luanda",
+  "tier": 1,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Carved wood",
+    "note": "Dry Wood",
+    "basis": "inferred",
+    "sources": [
+     "t1d-taag-benfica"
+    ],
+    "day": [
+     0,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Woven cloth and textiles",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-taag-benfica"
+    ],
+    "day": [
+     0,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Fired pottery",
+    "note": "Clay",
+    "basis": "inferred",
+    "sources": [
+     "t1d-taag-benfica"
+    ],
+    "day": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Wax and polish on carvings",
+    "note": "Beeswax",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "South of the centre, craftspeople and sellers set out wood carvings, textiles and pottery, and prices are settled by talking them over.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-taag-benfica",
+   "t1d-welcometoangola-benfica"
+  ]
+ },
+ {
+  "id": "luanda-fortaleza-sao-miguel",
+  "name": "Fortaleza de São Miguel",
+  "city": "Luanda",
+  "country": "Angola",
+  "iso2": "AO",
+  "lat": -8.8083,
+  "lng": 13.2234,
+  "tz": "Africa/Luanda",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Sun-warmed stone",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Breeze off the bay",
+    "note": "Ocean Breeze",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Dry grass on the slopes",
+    "note": "Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Old iron cannon",
+    "note": "Metallic Notes",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Built in 1576 under Paulo Dias de Novais, the fortress sits above the Ingombota district. For some years in the 1640s it was in Dutch hands.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1d-wikipedia-fortaleza"
+  ]
+ },
+ {
+  "id": "luanda-mercado-da-mabunda",
+  "name": "Mabunda fish market",
+  "city": "Luanda",
+  "country": "Angola",
+  "iso2": "AO",
+  "lat": -8.86,
+  "lng": 13.2,
+  "tz": "Africa/Luanda",
+  "tier": 1,
+  "layers": [
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Fresh fish on the stalls",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-verangola-mabunda"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Scales and brine at the cleaning area",
+    "note": "Salty Notes",
+    "basis": "inferred",
+    "sources": [
+     "t1d-verangola-mabunda"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Ice from the cold stores",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-verangola-mabunda"
+    ],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Sea air",
+    "note": "Sea Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "This fish market in the Samba area reopened in 2025 after months of renovation, with hundreds of stalls, a space for scaling and refrigerated containers for the catch.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1d-verangola-mabunda"
+  ]
+ },
+ {
+  "id": "luanda-baia-marginal",
+  "name": "Marginal and Bay of Luanda",
+  "city": "Luanda",
+  "country": "Angola",
+  "iso2": "AO",
+  "lat": -8.813,
+  "lng": 13.232,
+  "tz": "Africa/Luanda",
+  "tier": 1,
+  "layers": [
+   "urban",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Bay water",
+    "note": "Sea Water",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-port-luanda"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Palm-lined promenade",
+    "note": "Green Leaves",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Ships in the harbour",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-port-luanda"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Street snacks in the evening",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     0,
+     2,
+     3
+    ]
+   }
+  ],
+  "story": "Luanda's working port sits on the bay, so the city's waterfront looks out on cargo traffic as well as open water.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-wikipedia-port-luanda"
+  ]
+ },
+ {
+  "id": "bandung-kopi-aroma",
+  "name": "Kopi Aroma, Jalan Banceuy",
+  "city": "Bandung",
+  "country": "Indonesia",
+  "iso2": "ID",
+  "lat": -6.919,
+  "lng": 107.606,
+  "tz": "Asia/Jakarta",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Coffee roasting",
+    "note": "Coffee",
+    "basis": "documented",
+    "sources": [
+     "t1d-detik-kopi",
+     "t1d-gnfi-kopi"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Freshly ground beans",
+    "note": "Coffee",
+    "basis": "documented",
+    "sources": [
+     "t1d-gnfi-kopi"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Rubber-wood fire in the roaster",
+    "note": "Dry Wood",
+    "basis": "inferred",
+    "sources": [
+     "t1d-metrotv-kopi"
+    ],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Jute sacks of ageing beans",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     1,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Since 1930 this family roaster has sold its own robusta and arabica over the counter in an old Dutch-era building, using machines made in Germany and a fire fed with rubber wood.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-detik-kopi",
+   "t1d-gnfi-kopi",
+   "t1d-metrotv-kopi"
+  ]
+ },
+ {
+  "id": "bandung-tangkuban-perahu",
+  "name": "Tangkuban Perahu crater",
+  "city": "Bandung",
+  "country": "Indonesia",
+  "iso2": "ID",
+  "lat": -6.77,
+  "lng": 107.6,
+  "tz": "Asia/Jakarta",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Sulphur on the wind",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1d-smithsonian-gvp-tangkuban"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Volcanic rock and ash",
+    "note": "Volcanic Rock",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-tangkuban"
+    ],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Cool mountain forest",
+    "note": "Fir",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Snacks from hill stalls",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "North of the city, a road climbs to the rim of an active volcano. Sulphur can carry well beyond the crater: in 2019 strong winds brought the smell as far as Cimahi.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-smithsonian-gvp-tangkuban",
+   "t1d-wikipedia-tangkuban"
+  ]
+ },
+ {
+  "id": "bandung-jalan-braga",
+  "name": "Jalan Braga",
+  "city": "Bandung",
+  "country": "Indonesia",
+  "iso2": "ID",
+  "lat": -6.9179137,
+  "lng": 107.609448,
+  "tz": "Asia/Jakarta",
+  "tier": 1,
+  "layers": [
+   "food",
+   "culture",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Fresh bread at Sumber Hidangan",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1d-seasia-sumber-hidangan"
+    ],
+    "day": [
+     3,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Coffee from the cafés",
+    "note": "Coffee",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-braga"
+    ],
+    "day": [
+     1,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Restaurant kitchens at night",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-braga"
+    ],
+    "day": [
+     0,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Rain on old paving",
+    "note": "Rain",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     1,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "What began as a cart road to a Dutch planter's coffee warehouse became the smart promenade of the 1920s. A bakery from 1929 still trades among the cafés.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-seasia-sumber-hidangan",
+   "t1d-wikipedia-braga"
+  ]
+ },
+ {
+  "id": "bandung-tahura-djuanda",
+  "name": "Djuanda Forest Park",
+  "city": "Bandung",
+  "country": "Indonesia",
+  "iso2": "ID",
+  "lat": -6.857108,
+  "lng": 107.633001,
+  "tz": "Asia/Jakarta",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Pine stands",
+    "note": "Pine",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-djuanda",
+     "t1d-rri-djuanda"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Forest soil",
+    "note": "Soil",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-djuanda"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "River in the valley",
+    "note": "River Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Damp cave rock",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "A conservation forest and botanical garden climbs from about 770 to 1,330 metres above sea level, named for Indonesia's last prime minister.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-wikipedia-djuanda",
+   "t1d-rri-djuanda"
+  ]
+ },
+ {
+  "id": "bandung-pasar-pandu",
+  "name": "Pasar Pandu flower stalls",
+  "city": "Bandung",
+  "country": "Indonesia",
+  "iso2": "ID",
+  "lat": -6.907,
+  "lng": 107.598,
+  "tz": "Asia/Jakarta",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Fragrant cut flowers",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1d-detik-pandu"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Tuberose stems",
+    "note": "Tuberose",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Roses",
+    "note": "Rose",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Pandan and petals for grave visits",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Flower sellers give this neighbourhood market its sweet side. A local news report was headlined with the fragrance that spreads from their stalls.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1d-detik-pandu"
+  ]
+ },
+ {
+  "id": "bandung-pasar-bunga-wastukencana",
+  "name": "Pasar Bunga Wastukencana",
+  "city": "Bandung",
+  "country": "Indonesia",
+  "iso2": "ID",
+  "lat": -6.91,
+  "lng": 107.609,
+  "tz": "Asia/Jakarta",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Single stems and bouquets",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-idalamat-wastukencana"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Roses",
+    "note": "Rose",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Cut stems and wet foliage",
+    "note": "Green Leaves",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Arrangement boards being made",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Florists here sell single stems and simple bouquets, and also take orders for large standing arrangements and flower boards.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-idalamat-wastukencana"
+  ]
+ },
+ {
+  "id": "chicago-spice-house-old-town",
+  "name": "The Spice House, Old Town",
+  "city": "Chicago",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 41.9111,
+  "lng": -87.6395,
+  "tz": "America/Chicago",
+  "tier": 1,
+  "layers": [
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Spices as you step in",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1d-fodors-spice-house"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Cinnamon",
+    "note": "Cinnamon",
+    "basis": "inferred",
+    "sources": [
+     "t1d-timeout-spice-house"
+    ],
+    "day": [
+     0,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Black pepper",
+    "note": "Black Pepper",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Vanilla beans",
+    "note": "Vanilla",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "An apothecary-style shopfront in Old Town sells spices and blends from jars.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-fodors-spice-house",
+   "t1d-timeout-spice-house"
+  ]
+ },
+ {
+  "id": "chicago-garfield-park-conservatory",
+  "name": "Garfield Park Conservatory",
+  "city": "Chicago",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 41.88639,
+  "lng": -87.71722,
+  "tz": "America/Chicago",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Humid fern greenery",
+    "note": "Fern",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-garfield"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Seasonal flower show",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Citrus blossom",
+    "note": "Orange Blossom",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Warm wet soil",
+    "note": "Soil",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "On the West Side, glasshouses keep a warm green climate through the Chicago winter, with a fern room and changing flower shows.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-wikipedia-garfield",
+   "t1d-atlasobscura-garfield"
+  ]
+ },
+ {
+  "id": "chicago-chinatown",
+  "name": "Chinatown, Wentworth Avenue",
+  "city": "Chicago",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 41.8525,
+  "lng": -87.63194,
+  "tz": "America/Chicago",
+  "tier": 1,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Baked pork buns",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-timeout-chiu-quon"
+    ],
+    "day": [
+     3,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Egg custard tarts",
+    "note": "Custard",
+    "basis": "inferred",
+    "sources": [
+     "t1d-timeout-chiu-quon"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Sesame balls frying",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-timeout-chiu-quon"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Roast duck and five-spice",
+    "note": "Star Anise",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "Chicago's Chinese community first gathered in the Loop before the neighbourhood took shape on the South Side. Its oldest Chinese bakery fills cases with buns, sponge cakes and tarts each day.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-timeout-chiu-quon",
+   "t1d-wikipedia-chinatown-chicago"
+  ]
+ },
+ {
+  "id": "chicago-devon-avenue",
+  "name": "Devon Avenue",
+  "city": "Chicago",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 41.998,
+  "lng": -87.695,
+  "tz": "America/Chicago",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "food",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Spices from the grocers",
+    "note": "Cardamom",
+    "basis": "inferred",
+    "sources": [
+     "t1d-islands-devon"
+    ],
+    "day": [
+     1,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Indian and Pakistani sweets",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1d-islands-devon",
+     "t1d-wbez-devon"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Curries and grills",
+    "note": "Cumin",
+    "basis": "inferred",
+    "sources": [
+     "t1d-islands-devon"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Incense from prayer-goods shops",
+    "note": "Incense",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Grocers, sweet shops, sari stores and jewellers line this stretch of the far North Side, a centre of South Asian shopping in Chicago.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-islands-devon",
+   "t1d-wbez-devon"
+  ]
+ },
+ {
+  "id": "chicago-green-city-market",
+  "name": "Green City Market, Lincoln Park",
+  "city": "Chicago",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 41.9267,
+  "lng": -87.6352,
+  "tz": "America/Chicago",
+  "tier": 1,
+  "layers": [
+   "food",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Ripe tomatoes and leaves",
+    "note": "Tomato Leaf",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-green-city"
+    ],
+    "day": [
+     3,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Orchard fruit",
+    "note": "Apple",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Cut herbs",
+    "note": "Basil",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Park grass",
+    "note": "Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "A non-profit farmers' market in Lincoln Park puts growers from the region in front of city cooks, with an emphasis on local and sustainable farming.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1d-wikipedia-green-city"
+  ]
+ },
+ {
+  "id": "chicago-montrose-beach",
+  "name": "Montrose Beach",
+  "city": "Chicago",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 42.009605,
+  "lng": -87.658496,
+  "tz": "America/Chicago",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Lake breeze",
+    "note": "Mineral Water",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-chicago-beaches"
+    ],
+    "day": [
+     2,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Warm dune sand",
+    "note": "Sand",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Dune grasses",
+    "note": "Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Barbecue smoke from the park",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "Lake Michigan gives the city a long public shoreline run by the Park District, and the beach at Montrose Avenue in Uptown is part of it.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1d-wikipedia-chicago-beaches"
+  ]
+ }
+]

@@ -1,0 +1,604 @@
+{
+ "t2b-wiki-reading": {
+  "title": "Reading Terminal Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Reading_Terminal_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-wiki-italian": {
+  "title": "Italian Market (Philadelphia)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Italian_Market_(Philadelphia)",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-wiki-bartram": {
+  "title": "Bartram's Garden",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bartram%27s_Garden",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-wiki-sweetauburn": {
+  "title": "Sweet Auburn Curb Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Sweet_Auburn_Curb_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-atlantabg-fragrance": {
+  "title": "Fragrance and Sensory Garden",
+  "publisher": "Atlanta Botanical Garden",
+  "url": "https://atlantabg.org/map-location/fragrance-and-sensory-garden/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t2b-wiki-kushida": {
+  "title": "Kushida Shrine (Fukuoka)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kushida_Shrine_(Fukuoka)",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-wiki-nakasu": {
+  "title": "Nakasu",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nakasu",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-wiki-boqueria": {
+  "title": "La Boqueria",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/La_Boqueria",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-silversea-boqueria": {
+  "title": "Things to Do in Barcelona: A Foray through Spain's Most Iconic Market",
+  "publisher": "Silversea",
+  "url": "https://discover.silversea.com/destinations/a-mushroom-based-foray-through-barcelonas-iconic-boqueria/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2b-bcn-flors": {
+  "title": "Mercat de Flors de la Rambla",
+  "publisher": "Ajuntament de Barcelona",
+  "url": "https://ajuntament.barcelona.cat/mercats/en/mercat-de-flors-de-la-rambla",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t2b-accor-yangon": {
+  "title": "Myanmar's best textiles, homeware and herbs: exploring markets in Yangon",
+  "publisher": "Accor",
+  "url": "https://all.accor.com/gb/thailand/magazine/one-hour-one-day-one-week/myanmars-best-textiles-homeware-and-herbs-exploring-markets-in-yangon-1404f.shtml",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2b-wiki-arboretum": {
+  "title": "Nairobi Arboretum",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nairobi_Arboretum",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-aaa-quangba": {
+  "title": "Quang Ba Flower Market",
+  "publisher": "AAA",
+  "url": "https://www.aaa.com/tripcanvas/attraction/quang-ba-flower-market-VA22246",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2b-kayak-bamako": {
+  "title": "Bamako travel guide",
+  "publisher": "KAYAK",
+  "url": "https://www.ca.kayak.com/Bamako.5361.guide",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2b-tripadvisor-marsfield": {
+  "title": "Lilacs everywhere!! Review of Field of Mars",
+  "publisher": "Tripadvisor",
+  "url": "https://www.tripadvisor.com/ShowUserReviews-g298507-d306235-r275395643-Field_of_Mars_Marsovo_Pole-St_Petersburg_Northwestern_District.html",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2b-wiki-spbbotanic": {
+  "title": "Saint Petersburg Botanical Garden",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Saint_Petersburg_Botanical_Garden",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-lonelyplanet-tsingtao": {
+  "title": "Tsingtao Beer Museum",
+  "publisher": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/china/shandong/qingdao/attractions/tsingtao-beer-museum/a/poi-sig/1238017/356071",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2b-wiki-zhanqiao": {
+  "title": "Zhan Qiao",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Zhan_Qiao",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-wiki-xinghai": {
+  "title": "Xinghai Square",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Xinghai_Square",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-trip-dalian-locust": {
+  "title": "The 34th Dalian Locust Flower Festival",
+  "publisher": "Trip.com",
+  "url": "https://uk.trip.com/events/the-34th-dalian-locust-flower-festival-20250428",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2b-washingtonorg-eastern": {
+  "title": "Eastern Market",
+  "publisher": "Washington.org",
+  "url": "https://washington.org/DC-guide-to/eastern-market",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t2b-wiki-tidal": {
+  "title": "Tidal Basin",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Tidal_Basin",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-nps-tidal": {
+  "title": "Tidal Basin Loop Trail",
+  "publisher": "National Park Service",
+  "url": "https://www.nps.gov/subjects/cherryblossom/tidal-basin-loop-trail.htm",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t2b-usbg-guide": {
+  "title": "USBG visitor guide",
+  "publisher": "United States Botanic Garden",
+  "url": "https://www.usbg.gov/sites/default/files/images/usbg-visitor-guide-eng-final.pdf",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t2b-wiki-shwedagon": {
+  "title": "Shwedagon Pagoda",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Shwedagon_Pagoda",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-wiki-theingyi": {
+  "title": "Theingyi Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Theingyi_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-wiki-daming": {
+  "title": "Daming Lake",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Daming_Lake",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-wiki-baotu": {
+  "title": "Baotu Spring",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Baotu_Spring",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-woc-jinan": {
+  "title": "Jinan, a city of springs",
+  "publisher": "The World of Chinese",
+  "url": "https://www.theworldofchinese.com/2020/04/jinan-a-city-of-springs",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2b-wiki-sanjuan": {
+  "title": "San Juan de Dios Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/San_Juan_de_Dios_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-hotels-gdlmarkets": {
+  "title": "Best Markets in Guadalajara",
+  "publisher": "Hotels.com",
+  "url": "https://au.hotels.com/go/mexico/best-markets-guadalajara",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2b-vietnamplus-lanong": {
+  "title": "The ancient practice of oriental medicine in the Hanoi Old Quarter",
+  "publisher": "VietnamPlus",
+  "url": "https://en.vietnamplus.vn/the-ancient-practice-of-oriental-medicine-in-the-hanoi-old-quarter-post288388.vnp",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2b-vov-quangba": {
+  "title": "Quang Ba night flower market",
+  "publisher": "Voice of Vietnam",
+  "url": "https://amp.vov.vn/en/places/quang-ba-night-flower-market-305460.vov",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2b-vnexpress-litterature": {
+  "title": "Temple of Literature: Hanoi's historic center of learning",
+  "publisher": "VnExpress",
+  "url": "https://e.vnexpress.net/news/travel/places/temple-of-literature-4820154.html",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2b-expatexchange-abidjan": {
+  "title": "Best Markets in Abidjan",
+  "publisher": "Expat Exchange",
+  "url": "https://www.expatexchange.com/ctryguide/22563/59/Ivory-Coast/Living-in-Abidjan-Best-Markets-in-Abidjan",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2b-wiki-banco": {
+  "title": "Banco National Park",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Banco_National_Park",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-insw-fishmarket": {
+  "title": "New Sydney Fish Market grand opening",
+  "publisher": "Infrastructure NSW",
+  "url": "https://www.infrastructure.nsw.gov.au/news/new-sydney-fish-market-grand-opening/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t2b-wiki-rbgsydney": {
+  "title": "Royal Botanic Garden, Sydney",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Royal_Botanic_Garden,_Sydney",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-botanicgardens-mustsee": {
+  "title": "Must See December 2025",
+  "publisher": "Botanic Gardens of Sydney",
+  "url": "https://www.botanicgardens.org.au/sites/default/files/2025-12/Must%20See%20December%202025%20-%20Must%20See%20DL%20%28folded%2C%20297mm%20x%20210mm%29%20%281%29.pdf",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t2b-broadsheet-lukumades": {
+  "title": "Lukumades",
+  "publisher": "Broadsheet",
+  "url": "https://www.broadsheet.com.au/melbourne/cafes/lukamades",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2b-whatson-qvm": {
+  "title": "A visitor's guide to Queen Victoria Market",
+  "publisher": "City of Melbourne",
+  "url": "https://whatson.melbourne.vic.gov.au/article/visitors-guide-to-queen-victoria-market",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t2b-wiki-rbgv": {
+  "title": "Royal Botanic Gardens Victoria",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Royal_Botanic_Gardens_Victoria",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-wiki-kurmi": {
+  "title": "Kurmi Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kurmi_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-dailytrust-kurmi": {
+  "title": "Kurmi: Inside Kano's oldest market",
+  "publisher": "Daily Trust",
+  "url": "https://dailytrust.com/kurmi-inside-kanos-oldest-market/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2b-wiki-kofarmata": {
+  "title": "Kofar Mata Dye Pits",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kofar_Mata_Dye_Pits",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-timeout-bokaap": {
+  "title": "Taste the story of the Bo-Kaap like a local",
+  "publisher": "Time Out",
+  "url": "https://www.timeout.com/cape-town/things-to-do/taste-the-story-of-the-bo-kaap-like-a-local",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2b-wiki-kirstenbosch": {
+  "title": "Kirstenbosch National Botanical Garden",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kirstenbosch_National_Botanical_Garden",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-sanbi-pelargonium": {
+  "title": "Pelargonium capitatum",
+  "publisher": "SANBI PlantZAfrica",
+  "url": "https://pza.sanbi.org/node/10710",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t2b-wiki-seapoint": {
+  "title": "Sea Point",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Sea_Point",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-arabnews-qehwa": {
+  "title": "Brewing memories, Peshawar's 120-year-old tea house pours history by the cup",
+  "publisher": "Arab News",
+  "url": "https://www.arabnews.com/node/2606601/pakistan",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2b-dawn-namakmandi": {
+  "title": "Dawn report on Peshawar food and qehwa",
+  "publisher": "Dawn",
+  "url": "https://www.dawn.com/news/1749117",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2b-houseofsaud-souqs": {
+  "title": "Jeddah Souq Guide: Best Traditional Markets to Explore",
+  "publisher": "House of Saud",
+  "url": "https://houseofsaud.com/travel/jeddah-souq-guide/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2b-wiki-albalad": {
+  "title": "Al-Balad, Jeddah",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Al-Balad,_Jeddah",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-wiki-babur": {
+  "title": "Gardens of Babur",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Gardens_of_Babur",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-tourhq-kabul": {
+  "title": "3-Day Kabul History and Culture Tour with Museums, Markets and Views",
+  "publisher": "TourHQ",
+  "url": "https://www.tourhq.com/tours/201240/3-day-kabul-history-and-culture-tour-with-museums-markets-and-views",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2b-afar-karura": {
+  "title": "Review of Karura Forest",
+  "publisher": "AFAR",
+  "url": "https://www.afar.com/places/karura-forest-nairobi",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2b-fao-bamako": {
+  "title": "FAO study of market gardens at Niamakoroni",
+  "publisher": "FAO",
+  "url": "https://www.fao.org/3/y5617e/y5617e03.htm",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t2b-pulitzer-bamako": {
+  "title": "'Guerrilla gardening' takes root in hunger-hit Mali",
+  "publisher": "Pulitzer Center",
+  "url": "https://pulitzercenter.org/stories/guerrilla-gardening-takes-root-hunger-hit-mali",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2b-dailystar-shutki": {
+  "title": "Craving shutki? Just head to Ctg Asadganj market",
+  "publisher": "The Daily Star",
+  "url": "https://www.thedailystar.net/chattogram/news/craving-shutki-3101886",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2b-wiki-patenga": {
+  "title": "Patenga Sea Beach",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Patenga_Sea_Beach",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-wiki-faisalclock": {
+  "title": "Clock Tower, Faisalabad",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Faisalabad_Clock_Tower",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-fridaytimes-faisalabad": {
+  "title": "Broken Beginning",
+  "publisher": "The Friday Times",
+  "url": "https://www.thefridaytimes.com/29-Jun-2018/broken-beginning",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2b-wiki-uaf": {
+  "title": "University of Agriculture, Faisalabad",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/University_of_Agriculture,_Faisalabad",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-gulfnews-spicesouk": {
+  "title": "Savor the atmosphere of the past with mounds of aromatic herbs, spices, and ancient scents",
+  "publisher": "Gulf News",
+  "url": "https://gulfnews.com/amp/story/videos%2Fnews%2Fexplore-the-aromatic-world-of-dubais-spice-souk-1.500188312",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2b-wiki-spicesouk": {
+  "title": "Dubai Spice Souk",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Dubai_Spice_Souk",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-afar-waterfront": {
+  "title": "Waterfront Market",
+  "publisher": "AFAR",
+  "url": "https://www.afar.com/places/waterfront-market?p=101",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2b-culturetrip-casasouks": {
+  "title": "The 10 Best Souks and Medinas in Casablanca",
+  "publisher": "Culture Trip",
+  "url": "https://theculturetrip.com/africa/morocco/casablanca/articles/10-top-souks-and-medinas-in-casablanca",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2b-culturetrip-habous": {
+  "title": "The 10 Best Things To See and Do in The Habous Quarter, Casablanca",
+  "publisher": "Culture Trip",
+  "url": "https://theculturetrip.com/africa/morocco/casablanca/articles/the-top-10-things-to-do-and-see-in-casablanca-s-habous-quarter",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2b-wiki-bodija": {
+  "title": "Bodija Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bodija_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-iita-forest": {
+  "title": "IITA Forest Reserve",
+  "publisher": "IITA Forest Center",
+  "url": "https://forestcenter.iita.org/index.php/about/iita-forest-reserve",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t2b-birdlife-iita": {
+  "title": "IITA Forest Reserve, Ibadan",
+  "publisher": "BirdLife DataZone",
+  "url": "https://datazone.birdlife.org/site/factsheet/iita-forest-reserve-ibadan-iba-nigeria",
+  "kind": "dataset",
+  "verified": "search"
+ },
+ "t2b-wiki-aoc": {
+  "title": "Atatürk Forest Farm and Zoo",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Atat%C3%BCrk_Forest_Farm_and_Zoo",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-accor-ankara": {
+  "title": "The heartbeat of Anatolian city Ankara",
+  "publisher": "Accor",
+  "url": "https://all.accor.com/gb/middle-east/magazine/one-hour-one-day-one-week/the-heartbeat-of-anatolian-city-ankara-10b95.shtml",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2b-saveur-turkenmarkt": {
+  "title": "Berlin's Türkenmarkt",
+  "publisher": "Saveur",
+  "url": "https://www.saveur.com/article/travels/berlins-turkenmarkt/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2b-wiki-tiergarten": {
+  "title": "Großer Tiergarten",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Gro%C3%9Fer_Tiergarten",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-southafrica-victoria": {
+  "title": "Victoria Street Market, a unique and colourful shopping stop",
+  "publisher": "South African Tourism",
+  "url": "https://www.southafrica.net/in/en/travel/article/victoria-street-market-a-unique-and-colourful-shopping-stop",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t2b-wiki-warwick": {
+  "title": "Warwick Junction, Durban",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Warwick_Junction,_Durban",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-lonelyplanet-jagalchi": {
+  "title": "Jagalchi Fish Market",
+  "publisher": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/points-of-interest/jagalchi-fish-market/1427397",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2b-wiki-jagalchi": {
+  "title": "Jagalchi Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jagalchi_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-wiki-beomeosa": {
+  "title": "Beomeosa",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Beomeosa",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-koryo-okryu": {
+  "title": "Okryugwan Pyongyang cold noodle restaurant",
+  "publisher": "Koryo Tours",
+  "url": "https://koryogroup.com/blog/okryugwan-pyongyang-cold-noodle-restaurant-north-korea-travel-guide",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2b-wiki-moran": {
+  "title": "Moran Hill",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Moran_Hill",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-koryo-moranbong": {
+  "title": "Moranbong Park",
+  "publisher": "Koryo Tours",
+  "url": "https://koryogroup.com/blog/moranbong-park-north-korea-travel-guide",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2b-wiki-kozahan": {
+  "title": "Koza Han",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Koza_Han",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-wiki-uludag": {
+  "title": "Uludağ",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Uluda%C4%9F",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-ktb-chestnut": {
+  "title": "Candied chestnuts",
+  "publisher": "Bursa Provincial Directorate of Culture and Tourism",
+  "url": "https://bursa.ktb.gov.tr/EN-207593/candied-chestnuts.html",
+  "kind": "official",
+  "verified": "search"
+ }
+}

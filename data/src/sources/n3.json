@@ -1,0 +1,492 @@
+{
+ "n3-ifra": {
+  "title": "IFRA Standards Library",
+  "publisher": "IFRA",
+  "url": "https://ifrafragrance.org/standards-library",
+  "kind": "official",
+  "verified": "page"
+ },
+ "n3-eu1545": {
+  "title": "Commission Regulation (EU) 2023/1545",
+  "publisher": "EUR-Lex",
+  "url": "https://eur-lex.europa.eu/eli/reg/2023/1545/oj",
+  "kind": "official",
+  "verified": "page"
+ },
+ "n3-bergamot-orange": {
+  "title": "Bergamot orange",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bergamot_orange",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-bergamot-essential-oil": {
+  "title": "Bergamot essential oil",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bergamot_essential_oil",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-lemon": {
+  "title": "Lemon",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lemon",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-limonene": {
+  "title": "Limonene",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Limonene",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-citral": {
+  "title": "Citral",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Citral",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-lime-fruit": {
+  "title": "Lime (fruit)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lime_(fruit)",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-orange-oil": {
+  "title": "Orange oil",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Orange_oil",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-grapefruit": {
+  "title": "Grapefruit",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Grapefruit",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-nootkatone": {
+  "title": "Nootkatone",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nootkatone",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-mandarin-orange": {
+  "title": "Mandarin orange",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mandarin_orange",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-tangerine": {
+  "title": "Tangerine",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Tangerine",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-yuzu": {
+  "title": "Yuzu",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Yuzu",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-pomelo": {
+  "title": "Pomelo",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pomelo",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-citron": {
+  "title": "Citron",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Citron",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-blood-orange": {
+  "title": "Blood orange",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Blood_orange",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-bitter-orange": {
+  "title": "Bitter orange",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bitter_orange",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-petitgrain": {
+  "title": "Petitgrain",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Petitgrain",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-cymbopogon-citratus": {
+  "title": "Cymbopogon citratus",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cymbopogon_citratus",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-aloysia-citrodora": {
+  "title": "Aloysia citrodora",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Aloysia_citrodora",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-kumquat": {
+  "title": "Kumquat",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kumquat",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-clementine": {
+  "title": "Clementine",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Clementine",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-calamansi": {
+  "title": "Calamansi",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Calamansi",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-apple": {
+  "title": "Apple",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Apple",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-peach": {
+  "title": "Peach",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Peach",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-pear": {
+  "title": "Pear",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pear",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-ethyl-decadienoate": {
+  "title": "Ethyl decadienoate",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ethyl_decadienoate",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-isoamyl-acetate": {
+  "title": "Isoamyl acetate",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Isoamyl_acetate",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-plum": {
+  "title": "Plum",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Plum",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-apricot": {
+  "title": "Apricot",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Apricot",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-fig": {
+  "title": "Fig",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Fig",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-cherry": {
+  "title": "Cherry",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cherry",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-strawberry": {
+  "title": "Strawberry",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Strawberry",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-raspberry": {
+  "title": "Raspberry",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Raspberry",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-raspberry-ketone": {
+  "title": "Raspberry ketone",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Raspberry_ketone",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-blackberry": {
+  "title": "Blackberry",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Blackberry",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-blueberry": {
+  "title": "Blueberry",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Blueberry",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-blackcurrant": {
+  "title": "Blackcurrant",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Blackcurrant",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-redcurrant": {
+  "title": "Redcurrant",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Redcurrant",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-gooseberry": {
+  "title": "Gooseberry",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Gooseberry",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-grape": {
+  "title": "Grape",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Grape",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-methyl-anthranilate": {
+  "title": "Methyl anthranilate",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Methyl_anthranilate",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-melon": {
+  "title": "Melon",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Melon",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-watermelon": {
+  "title": "Watermelon",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Watermelon",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-calone": {
+  "title": "Calone",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Calone",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-mango": {
+  "title": "Mango",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mango",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-papaya": {
+  "title": "Papaya",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Papaya",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-passion-fruit": {
+  "title": "Passion fruit",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Passion_fruit",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-lychee": {
+  "title": "Lychee",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lychee",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-guava": {
+  "title": "Guava",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Guava",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-pomegranate": {
+  "title": "Pomegranate",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pomegranate",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-persimmon": {
+  "title": "Persimmon",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Persimmon",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-quince": {
+  "title": "Quince",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Quince",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-coconut": {
+  "title": "Coconut",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Coconut",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-date-palm": {
+  "title": "Date palm",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Date_palm",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-banana": {
+  "title": "Banana",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Banana",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-pineapple": {
+  "title": "Pineapple",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pineapple",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-allyl-hexanoate": {
+  "title": "Allyl hexanoate",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Allyl_hexanoate",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-kiwifruit": {
+  "title": "Kiwifruit",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kiwifruit",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-rum": {
+  "title": "Rum",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Rum",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-whisky": {
+  "title": "Whisky",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Whisky",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-cognac": {
+  "title": "Cognac",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cognac",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-brandy": {
+  "title": "Brandy",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Brandy",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-wine": {
+  "title": "Wine",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Wine",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-champagne": {
+  "title": "Champagne",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Champagne",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-sake": {
+  "title": "Sake",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Sake",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-beer": {
+  "title": "Beer",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Beer",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-absinthe": {
+  "title": "Absinthe",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Absinthe",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n3-gin": {
+  "title": "Gin",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Gin",
+  "kind": "reference",
+  "verified": "page"
+ }
+}

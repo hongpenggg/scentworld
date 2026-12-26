@@ -1,0 +1,3478 @@
+[
+ {
+  "id": "st-johns-public-market-antigua",
+  "name": "St. John's Public Market",
+  "city": "St. John's",
+  "country": "Antigua and Barbuda",
+  "iso2": "AG",
+  "lat": 17.117,
+  "lng": -61.85,
+  "tz": "America/Antigua",
+  "tier": 3,
+  "layers": [
+   "food",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Black pineapple",
+    "note": "Pineapple",
+    "basis": "inferred",
+    "sources": [
+     "t3b-lonelyplanet-public-market-stjohns"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Island spices and herbs",
+    "note": "Spices",
+    "basis": "inferred",
+    "sources": [
+     "t3b-lonelyplanet-public-market-stjohns"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Fresh fish",
+    "note": "Salty Notes",
+    "basis": "inferred",
+    "sources": [
+     "t3b-lonelyplanet-public-market-stjohns"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Antigua's black pineapple, grown mainly in the south of the island, turns up here beside herbs, spices and seafood.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-lonelyplanet-public-market-stjohns"
+  ]
+ },
+ {
+  "id": "nassau-potters-cay",
+  "name": "Potter's Cay",
+  "city": "Nassau",
+  "country": "Bahamas",
+  "iso2": "BS",
+  "lat": 25.0785,
+  "lng": -77.336,
+  "tz": "America/Nassau",
+  "tier": 3,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Lime on fresh conch",
+    "note": "Lime",
+    "basis": "inferred",
+    "sources": [
+     "t3b-caribjournal-conch",
+     "t3b-bahamas-potters-cay"
+    ],
+    "day": [
+     0,
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Harbour salt air",
+    "note": "Sea Salt",
+    "basis": "inferred",
+    "sources": [
+     "t3b-bahamas-potters-cay"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Peppers and onion chopped to order",
+    "note": "Chili",
+    "basis": "inferred",
+    "sources": [
+     "t3b-caribjournal-conch"
+    ],
+    "day": [
+     0,
+     3,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "Stalls line a dock in Nassau Harbour, where conch arrives daily from several islands and goes into salads dressed with lime.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-caribjournal-conch",
+   "t3b-bahamas-potters-cay"
+  ]
+ },
+ {
+  "id": "oistins-fish-fry",
+  "name": "Oistins Fish Fry",
+  "city": "Oistins",
+  "country": "Barbados",
+  "iso2": "BB",
+  "lat": 13.06444,
+  "lng": -59.54444,
+  "tz": "America/Barbados",
+  "tier": 3,
+  "layers": [
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Grilled fish smoke",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3b-largeup-oistins",
+     "t3b-audley-oistins"
+    ],
+    "day": [
+     0,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Sea air off the landing",
+    "note": "Sea Water",
+    "basis": "inferred",
+    "sources": [
+     "t3b-wikipedia-oistins"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Lemon and herb marinade",
+    "note": "Lemon",
+    "basis": "inferred",
+    "sources": [
+     "t3b-largeup-oistins"
+    ],
+    "day": [
+     0,
+     1,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "Friday night is the time to come, when stalls in this fishing town cook the catch on open grills and in frying pans for a crowd.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-largeup-oistins",
+   "t3b-audley-oistins",
+   "t3b-wikipedia-oistins"
+  ]
+ },
+ {
+  "id": "toledo-cacao-belize",
+  "name": "Toledo cacao farms",
+  "city": "Punta Gorda",
+  "country": "Belize",
+  "iso2": "BZ",
+  "lat": 16.09889,
+  "lng": -88.80944,
+  "tz": "America/Belize",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Toasted cacao beans",
+    "note": "Cocoa",
+    "basis": "inferred",
+    "sources": [
+     "t3b-nbc-belize-chocolate"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Stone-ground chocolate",
+    "note": "Dark Chocolate",
+    "basis": "inferred",
+    "sources": [
+     "t3b-travelbelize-cacao"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Citrus and chiles on the farm",
+    "note": "Chili",
+    "basis": "inferred",
+    "sources": [
+     "t3b-nbc-belize-chocolate"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Maya farming families in southern Belize grow cacao among citrus and chiles, and some show visitors how toasted beans are peeled and ground on stone.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-nbc-belize-chocolate",
+   "t3b-travelbelize-cacao"
+  ],
+  "region": "Toledo District"
+ },
+ {
+  "id": "gouyave-nutmeg-station",
+  "name": "Gouyave Nutmeg Processing Station",
+  "city": "Gouyave",
+  "country": "Grenada",
+  "iso2": "GD",
+  "lat": 12.16639,
+  "lng": -61.73,
+  "tz": "America/Grenada",
+  "tier": 3,
+  "layers": [
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Nutmeg on the main road",
+    "note": "Nutmeg",
+    "basis": "documented",
+    "sources": [
+     "t3b-lonelyplanet-nutmeg"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Mace and shells being sorted",
+    "note": "Spice",
+    "basis": "inferred",
+    "sources": [
+     "t3b-afar-gouyave"
+    ],
+    "day": [
+     0,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Sea breeze on the shore front",
+    "note": "Ocean Breeze",
+    "basis": "inferred",
+    "sources": [
+     "t3b-afar-gouyave"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Nutmeg is processed and dried in a large building facing the water, and the spice can be smelled from the town's main road.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-lonelyplanet-nutmeg",
+   "t3b-afar-gouyave"
+  ]
+ },
+ {
+  "id": "boston-bay-jerk",
+  "name": "Boston Bay jerk pits",
+  "city": "Port Antonio",
+  "country": "Jamaica",
+  "iso2": "JM",
+  "lat": 18.162,
+  "lng": -76.357,
+  "tz": "America/Jamaica",
+  "tier": 3,
+  "layers": [
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Pimento wood smoke",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3b-saveur-jamaica-dishes"
+    ],
+    "day": [
+     0,
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Allspice",
+    "note": "Allspice",
+    "basis": "inferred",
+    "sources": [
+     "t3b-tasteandtravel-jerk"
+    ],
+    "day": [
+     0,
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Thyme and hot pepper marinade",
+    "note": "Thyme",
+    "basis": "inferred",
+    "sources": [
+     "t3b-tasteandtravel-jerk"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Sea from the bay",
+    "note": "Sea Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Jerk here is cooked over wood from the pimento, the tree that gives allspice. The pits near the beach are widely credited as the birthplace of the style.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-saveur-jamaica-dishes",
+   "t3b-tasteandtravel-jerk"
+  ],
+  "region": "Portland"
+ },
+ {
+  "id": "soufriere-sulphur-springs",
+  "name": "Sulphur Springs",
+  "city": "Soufrière",
+  "country": "Saint Lucia",
+  "iso2": "LC",
+  "lat": 13.8372,
+  "lng": -61.0478,
+  "tz": "America/St_Lucia",
+  "tier": 3,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Sulphur like boiled eggs",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3b-mummytravels-sulphur"
+    ],
+    "day": [
+     3,
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Warm mineral mud",
+    "note": "Clay",
+    "basis": "inferred",
+    "sources": [
+     "t3b-stlucia-sulphur"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Volcanic steam and rock",
+    "note": "Volcanic Rock",
+    "basis": "inferred",
+    "sources": [
+     "t3b-stlucia-sulphur"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Steam rises from the ground just outside a town that French colonists named for its sulphur. Visitors soak and coat themselves in the mud.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-mummytravels-sulphur",
+   "t3b-stlucia-sulphur"
+  ]
+ },
+ {
+  "id": "nevis-bath-stream",
+  "name": "Bath Stream hot spring",
+  "city": "Charlestown",
+  "country": "Saint Kitts and Nevis",
+  "iso2": "KN",
+  "lat": 17.133,
+  "lng": -62.617,
+  "tz": "America/St_Kitts",
+  "tier": 3,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Mineral steam at the source",
+    "note": "Mineral Water",
+    "basis": "documented",
+    "sources": [
+     "t3b-backpack-bath-springs"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Wet stone and grass",
+    "note": "Grass",
+    "basis": "inferred",
+    "sources": [
+     "t3b-backpack-bath-springs"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Hot spring water",
+    "note": "Waterfall",
+    "basis": "inferred",
+    "sources": [
+     "t3b-wikipedia-bath-nevis"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "A short walk from Charlestown, hot water leaves a spring house and runs down a stone channel where people sit for a free soak beside an old hotel.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-backpack-bath-springs",
+   "t3b-wikipedia-bath-nevis"
+  ],
+  "region": "Nevis"
+ },
+ {
+  "id": "kingstown-central-market",
+  "name": "Kingstown Central Market",
+  "city": "Kingstown",
+  "country": "Saint Vincent and the Grenadines",
+  "iso2": "VC",
+  "lat": 13.15778,
+  "lng": -61.225,
+  "tz": "America/St_Vincent",
+  "tier": 3,
+  "layers": [
+   "food",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Ground and whole spices",
+    "note": "Spices",
+    "basis": "inferred",
+    "sources": [
+     "t3b-fodors-kingstown-market",
+     "t3b-afar-kingstown-market"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Fresh fish",
+    "note": "Salty Notes",
+    "basis": "inferred",
+    "sources": [
+     "t3b-fodors-kingstown-market"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Ripe fruit and ground provisions",
+    "note": "Guava",
+    "basis": "inferred",
+    "sources": [
+     "t3b-fodors-kingstown-market"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Fridays and Saturdays fill this three-storey market, with produce and spices downstairs and dry goods above.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-fodors-kingstown-market",
+   "t3b-afar-kingstown-market"
+  ]
+ },
+ {
+  "id": "la-brea-pitch-lake",
+  "name": "Pitch Lake",
+  "city": "La Brea",
+  "country": "Trinidad and Tobago",
+  "iso2": "TT",
+  "lat": 10.2325,
+  "lng": -61.62806,
+  "tz": "America/Port_of_Spain",
+  "tier": 3,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Freshly laid road",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3b-beezneez-pitch-lake"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Sulphur near the pools",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3b-beezneez-pitch-lake"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Rain pooled on warm asphalt",
+    "note": "Rain",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "This is the largest natural asphalt deposit in the world, and guides walk visitors out across its black surface.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-beezneez-pitch-lake",
+   "t3b-wikipedia-pitch-lake"
+  ]
+ },
+ {
+  "id": "poas-volcano-crater",
+  "name": "Poás Volcano crater",
+  "city": "Alajuela",
+  "country": "Costa Rica",
+  "iso2": "CR",
+  "lat": 10.2,
+  "lng": -84.233,
+  "tz": "America/Costa_Rica",
+  "tier": 3,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Sulphur from the crater",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3b-lonelyplanet-poas"
+    ],
+    "day": [
+     3,
+     3,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Volcanic rock and ash",
+    "note": "Volcanic Rock",
+    "basis": "inferred",
+    "sources": [
+     "t3b-wikipedia-poas"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Cloud forest damp",
+    "note": "Moss",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "An active crater with a very acidic lake sits near the summit, and visitors need a reservation and get limited time there.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-lonelyplanet-poas",
+   "t3b-wikipedia-poas"
+  ]
+ },
+ {
+  "id": "juayua-weekend-fair",
+  "name": "Juayúa weekend food fair",
+  "city": "Juayúa",
+  "country": "El Salvador",
+  "iso2": "SV",
+  "lat": 13.833,
+  "lng": -89.733,
+  "tz": "America/El_Salvador",
+  "tier": 3,
+  "layers": [
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Pupusas on the griddle",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3b-fodors-juayua"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Local coffee",
+    "note": "Coffee",
+    "basis": "inferred",
+    "sources": [
+     "t3b-fodors-juayua",
+     "t3b-wikipedia-juayua"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Meat over charcoal",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3b-fodors-juayua"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "On Saturdays and Sundays a food festival fills the centre of this town, which has coffee farms all around it.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-fodors-juayua",
+   "t3b-wikipedia-juayua"
+  ],
+  "region": "Sonsonate"
+ },
+ {
+  "id": "chichicastenango-church-steps",
+  "name": "Santo Tomás church steps",
+  "city": "Chichicastenango",
+  "country": "Guatemala",
+  "iso2": "GT",
+  "lat": 14.9428,
+  "lng": -91.1111,
+  "tz": "America/Guatemala",
+  "tier": 3,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Copal smoke",
+    "note": "Copal",
+    "basis": "documented",
+    "sources": [
+     "t3b-lonelyplanet-santo-tomas"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Cut flowers for offerings",
+    "note": "Marigold",
+    "basis": "inferred",
+    "sources": [
+     "t3b-wikipedia-chichicastenango"
+    ],
+    "day": [
+     3,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Market day produce",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3b-wikipedia-chichicastenango"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Maya prayer leaders swing censers on the steps of an old church where flower sellers gather, while the market spreads across the town.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-lonelyplanet-santo-tomas",
+   "t3b-wikipedia-chichicastenango"
+  ],
+  "season": "Fullest on Thursday and Sunday market days"
+ },
+ {
+  "id": "marcala-coffee-hills",
+  "name": "Marcala coffee hills",
+  "city": "Marcala",
+  "country": "Honduras",
+  "iso2": "HN",
+  "lat": 14.15,
+  "lng": -88.01833,
+  "tz": "America/Tegucigalpa",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Coffee harvest",
+    "note": "Coffee",
+    "basis": "inferred",
+    "sources": [
+     "t3b-wikipedia-marcala",
+     "t3b-higgins-marcala"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Pine hills",
+    "note": "Pine",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Damp highland soil",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     1,
+     2
+    ]
+   }
+  ],
+  "story": "Coffee from these highlands carries its own registered origin name, the first in Central America. The town sits among the farms that grow it.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-wikipedia-marcala",
+   "t3b-higgins-marcala"
+  ],
+  "region": "La Paz",
+  "season": "Harvest runs through the cooler months"
+ },
+ {
+  "id": "esteli-cigar-barns",
+  "name": "Estelí tobacco and cigar houses",
+  "city": "Estelí",
+  "country": "Nicaragua",
+  "iso2": "NI",
+  "lat": 13.0929,
+  "lng": -86.3559,
+  "tz": "America/Managua",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Fermenting tobacco",
+    "note": "Tobacco",
+    "basis": "documented",
+    "sources": [
+     "t3b-lisagermany-esteli"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Rolled cigars in storage",
+    "note": "Tobacco Flower",
+    "basis": "inferred",
+    "sources": [
+     "t3b-indietraveller-esteli"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Cedar in the storage room",
+    "note": "Cedar",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Much of the leaf is fermented out on the tobacco farms, stacked, turned and watched for warmth over about a year before it is rolled.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-lisagermany-esteli",
+   "t3b-indietraveller-esteli"
+  ]
+ },
+ {
+  "id": "boquete-coffee-town",
+  "name": "Boquete coffee roasters",
+  "city": "Boquete",
+  "country": "Panama",
+  "iso2": "PA",
+  "lat": 8.78,
+  "lng": -82.44,
+  "tz": "America/Panama",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Coffee on every corner",
+    "note": "Coffee",
+    "basis": "documented",
+    "sources": [
+     "t3b-expat-boquete"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Roasting beans at the farms",
+    "note": "Caramel",
+    "basis": "inferred",
+    "sources": [
+     "t3b-tourismpanama-boquete"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Geisha coffee in bloom and cup",
+    "note": "Jasmine",
+    "basis": "inferred",
+    "sources": [
+     "t3b-expat-boquete"
+    ],
+    "day": [
+     2,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Coffee farms around this mountain town run tours from planting and harvest to roasting and tasting, with Geisha among the varieties.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-expat-boquete",
+   "t3b-tourismpanama-boquete"
+  ],
+  "region": "Chiriquí"
+ },
+ {
+  "id": "la-paz-witches-market",
+  "name": "Witches' Market, Calle Linares",
+  "city": "La Paz",
+  "country": "Bolivia",
+  "iso2": "BO",
+  "lat": -16.4965,
+  "lng": -68.1385,
+  "tz": "America/La_Paz",
+  "tier": 3,
+  "layers": [
+   "culture",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Incense drifting down the street",
+    "note": "Incense",
+    "basis": "documented",
+    "sources": [
+     "t3b-intrepid-witches-market"
+    ],
+    "day": [
+     2,
+     3,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Dried herbs",
+    "note": "Sage",
+    "basis": "inferred",
+    "sources": [
+     "t3b-fodors-mercado-brujas"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Ritual resins and offerings",
+    "note": "Copal",
+    "basis": "inferred",
+    "sources": [
+     "t3b-fodors-mercado-brujas"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Stallholders along an old street in the centre sell herbs, incense and small charms that people take home for offerings.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-intrepid-witches-market",
+   "t3b-fodors-mercado-brujas"
+  ]
+ },
+ {
+  "id": "vinces-cacao-haciendas",
+  "name": "Vinces cacao haciendas",
+  "city": "Vinces",
+  "country": "Ecuador",
+  "iso2": "EC",
+  "lat": -1.55,
+  "lng": -79.733,
+  "tz": "America/Guayaquil",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Cacao fermenting",
+    "note": "Cocoa",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Beans drying in the sun",
+    "note": "Dark Chocolate",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Humid river lowland",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     3
+    ]
+   }
+  ],
+  "story": "A town on the Vinces River whose old wooden buildings once belonged to the owners of rich cacao plantations.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-wikipedia-vinces"
+  ],
+  "region": "Los Ríos"
+ },
+ {
+  "id": "georgetown-stabroek-market",
+  "name": "Stabroek Market",
+  "city": "Georgetown",
+  "country": "Guyana",
+  "iso2": "GY",
+  "lat": 6.80993,
+  "lng": -58.1676,
+  "tz": "America/Guyana",
+  "tier": 3,
+  "layers": [
+   "urban",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "River water at the wharf",
+    "note": "River Water",
+    "basis": "inferred",
+    "sources": [
+     "t3b-wikipedia-stabroek-market"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Market produce",
+    "note": "Mango",
+    "basis": "inferred",
+    "sources": [
+     "t3b-wikipedia-stabroek-market",
+     "t3b-atlasobscura-stabroek"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Cassareep and spices",
+    "note": "Spices",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "An iron and steel market hall with a tall clock stands by the Demerara River, filled with customers every day.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-wikipedia-stabroek-market",
+   "t3b-atlasobscura-stabroek"
+  ]
+ },
+ {
+  "id": "san-pedro-petitgrain-stills",
+  "name": "San Pedro petitgrain stills",
+  "city": "San Pedro de Ycuamandiyú",
+  "country": "Paraguay",
+  "iso2": "PY",
+  "lat": -24.092,
+  "lng": -57.076,
+  "tz": "America/Asuncion",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Petitgrain from the stills",
+    "note": "Petitgrain",
+    "basis": "documented",
+    "sources": [
+     "t3b-infonegocios-petitgrain"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Crushed bitter orange leaves",
+    "note": "Bitter Orange",
+    "basis": "inferred",
+    "sources": [
+     "t3b-achs-petitgrain"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Wood fire under the boiler",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Small growers cut the leaves and twigs of bitter orange and steam them in stills, often shared between neighbours. Much of the world's petitgrain starts here.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-infonegocios-petitgrain",
+   "t3b-achs-petitgrain"
+  ],
+  "region": "San Pedro"
+ },
+ {
+  "id": "paramaribo-central-market",
+  "name": "Paramaribo Central Market",
+  "city": "Paramaribo",
+  "country": "Suriname",
+  "iso2": "SR",
+  "lat": 5.8232,
+  "lng": -55.1545,
+  "tz": "America/Paramaribo",
+  "tier": 3,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Fish hall",
+    "note": "Salty Notes",
+    "basis": "inferred",
+    "sources": [
+     "t3b-davidsbeenhere-paramaribo"
+    ],
+    "day": [
+     3,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Masala and spice pastes",
+    "note": "Spices",
+    "basis": "inferred",
+    "sources": [
+     "t3b-lonelyplanet-paramaribo-market"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Tropical fruit",
+    "note": "Papaya",
+    "basis": "inferred",
+    "sources": [
+     "t3b-lonelyplanet-paramaribo-market"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Downstairs by the river, one hall sells fish fresh, dried and smoked, while neighbouring rows stack fruit, masala and Indonesian spice pastes.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-davidsbeenhere-paramaribo",
+   "t3b-lonelyplanet-paramaribo-market"
+  ]
+ },
+ {
+  "id": "montevideo-mercado-del-puerto",
+  "name": "Mercado del Puerto",
+  "city": "Montevideo",
+  "country": "Uruguay",
+  "iso2": "UY",
+  "lat": -34.9057,
+  "lng": -56.2117,
+  "tz": "America/Montevideo",
+  "tier": 3,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Wood smoke from the parrillas",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3b-nomadotravel-montevideo-asado"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Beef on the grill",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3b-nomadotravel-montevideo-asado"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Red wine at the counter",
+    "note": "Wine",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Port air outside",
+    "note": "Sea Water",
+    "basis": "inferred",
+    "sources": [
+     "t3b-wikipedia-mercado-puerto"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "An iron market hall from 1868 stands beside the port, now given over to grills and busiest at weekend lunch.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-nomadotravel-montevideo-asado",
+   "t3b-wikipedia-mercado-puerto"
+  ]
+ },
+ {
+  "id": "pinones-fritter-kiosks",
+  "name": "Piñones fritter kiosks",
+  "city": "Loíza",
+  "country": "Puerto Rico",
+  "iso2": "PR",
+  "lat": 18.453,
+  "lng": -65.939,
+  "tz": "America/Puerto_Rico",
+  "tier": 3,
+  "layers": [
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Fritters frying, carried to the beach",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3b-afar-dona-olga"
+    ],
+    "day": [
+     0,
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Surf and salt",
+    "note": "Ocean Breeze",
+    "basis": "inferred",
+    "sources": [
+     "t3b-afar-dona-olga"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Coconut drinks and fillings",
+    "note": "Coconut",
+    "basis": "inferred",
+    "sources": [
+     "t3b-plateapr-pinones"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "A coastal road east of San Juan is lined with beachside kiosks frying alcapurrias and bacalaítos.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-afar-dona-olga",
+   "t3b-plateapr-pinones"
+  ]
+ },
+ {
+  "id": "ile-dorleans-sugar-shack",
+  "name": "Île d'Orléans sugar shacks",
+  "city": "Québec City",
+  "country": "Canada",
+  "iso2": "CA",
+  "lat": 46.91,
+  "lng": -70.97,
+  "tz": "America/Toronto",
+  "tier": 3,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Boiling maple syrup",
+    "note": "Maple Syrup",
+    "basis": "inferred",
+    "sources": [
+     "t3b-bonjourquebec-sugar-shack"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Wood smoke from the evaporator",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3b-bonjourquebec-sugar-shack"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Snow-melt in the maple bush",
+    "note": "Tree Bark",
+    "basis": "inferred",
+    "sources": [
+     "t3b-tce-maple"
+    ],
+    "day": [
+     2,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "On this island by Québec City, sugar shacks belong to late winter and spring, when maple sap is boiled down into syrup.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-bonjourquebec-sugar-shack",
+   "t3b-tce-maple"
+  ],
+  "region": "Quebec",
+  "season": "Sugaring season, roughly March and April"
+ },
+ {
+  "id": "osoyoos-sage-desert",
+  "name": "Osoyoos desert slopes",
+  "city": "Osoyoos",
+  "country": "Canada",
+  "iso2": "CA",
+  "lat": 49.0542,
+  "lng": -119.5167,
+  "tz": "America/Vancouver",
+  "tier": 3,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Sage after rain",
+    "note": "Sage",
+    "basis": "inferred",
+    "sources": [
+     "t3b-globalnews-desert-rain"
+    ],
+    "day": [
+     3,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Wet sandy ground",
+    "note": "Wet Earth",
+    "basis": "inferred",
+    "sources": [
+     "t3b-globalnews-desert-rain"
+    ],
+    "day": [
+     2,
+     1,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Warm pine and dry brush",
+    "note": "Pine",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Dry benches in the far south of British Columbia carry several kinds of sagebrush. After a heavy shower, people at the desert centre say you cannot miss it.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-globalnews-desert-rain",
+   "t3b-wikipedia-nkmip-desert"
+  ],
+  "region": "British Columbia"
+ },
+ {
+  "id": "new-orleans-french-quarter",
+  "name": "French Quarter",
+  "city": "New Orleans",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 29.9575,
+  "lng": -90.062,
+  "tz": "America/Chicago",
+  "tier": 3,
+  "layers": [
+   "food",
+   "culture",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Coffee with chicory",
+    "note": "Coffee",
+    "basis": "inferred",
+    "sources": [
+     "t3b-timeout-cafe-du-monde"
+    ],
+    "day": [
+     3,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fried dough and powdered sugar",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3b-natgeo-beignets",
+     "t3b-timeout-cafe-du-monde"
+    ],
+    "day": [
+     3,
+     3,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Sweet olive and jasmine",
+    "note": "Jasmine",
+    "basis": "inferred",
+    "sources": [
+     "t3b-wwno-new-orleans-smells"
+    ],
+    "day": [
+     1,
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "story": "Near the French Market, a coffee stand that dates from 1862 serves its chicory blend alongside beignets.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-timeout-cafe-du-monde",
+   "t3b-natgeo-beignets",
+   "t3b-wwno-new-orleans-smells"
+  ],
+  "region": "Louisiana"
+ },
+ {
+  "id": "tucson-sonoran-creosote",
+  "name": "Sonoran Desert after rain",
+  "city": "Tucson",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 32.254,
+  "lng": -111.197,
+  "tz": "America/Phoenix",
+  "tier": 3,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Creosote leaves in rain",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3b-nps-ajo-mountain"
+    ],
+    "day": [
+     2,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "First drops on desert soil",
+    "note": "Rain",
+    "basis": "inferred",
+    "sources": [
+     "t3b-uanews-desert-rain"
+    ],
+    "day": [
+     1,
+     1,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Dry mineral ground",
+    "note": "Sand",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "When the summer storms arrive, people step outside to breathe. Creosote gets most of the credit, though researchers count many other desert plants in the mix.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-nps-ajo-mountain",
+   "t3b-uanews-desert-rain"
+  ],
+  "region": "Arizona",
+  "season": "Summer monsoon, about June to September"
+ },
+ {
+  "id": "hershey-chocolate-town",
+  "name": "Chocolate Avenue",
+  "city": "Hershey",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 40.2783,
+  "lng": -76.6511,
+  "tz": "America/New_York",
+  "tier": 3,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Chocolate on the air",
+    "note": "Chocolate",
+    "basis": "inferred",
+    "sources": [
+     "t3b-visitpa-hershey"
+    ],
+    "day": [
+     3,
+     3,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Roasting cocoa",
+    "note": "Cocoa",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Milk chocolate and sweets",
+    "note": "Milk",
+    "basis": "inferred",
+    "sources": [
+     "t3b-wikipedia-hershey"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "A town tied to its chocolate company, where the street lamps are shaped like wrapped Kisses and one corner joins Chocolate and Cocoa avenues.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-visitpa-hershey",
+   "t3b-wikipedia-hershey"
+  ],
+  "region": "Pennsylvania"
+ },
+ {
+  "id": "gilroy-garlic-fields",
+  "name": "Gilroy garlic country",
+  "city": "Gilroy",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 37.0058,
+  "lng": -121.5683,
+  "tz": "America/Los_Angeles",
+  "tier": 3,
+  "layers": [
+   "food",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Garlic in the air",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3b-csmonitor-gilroy"
+    ],
+    "day": [
+     2,
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Turned field soil",
+    "note": "Soil",
+    "basis": "inferred",
+    "sources": [
+     "t3b-wikipedia-gilroy"
+    ],
+    "day": [
+     3,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Dry summer grass",
+    "note": "Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "South of San Jose lies a farm town that calls itself the garlic capital of the world. Processing plants and a long-running festival keep the title going.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-csmonitor-gilroy",
+   "t3b-wikipedia-gilroy"
+  ],
+  "region": "California",
+  "season": "Strongest around the summer harvest"
+ },
+ {
+  "id": "vermont-sugarbush",
+  "name": "A Vermont sugarhouse",
+  "city": "Montpelier",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 44.25972,
+  "lng": -72.56472,
+  "tz": "America/New_York",
+  "tier": 3,
+  "layers": [
+   "food",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Sap boiling into syrup",
+    "note": "Maple Syrup",
+    "basis": "documented",
+    "sources": [
+     "t3b-vermontpublic-sugaring"
+    ],
+    "day": [
+     1,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Wood fire",
+    "note": "Dry Wood",
+    "basis": "inferred",
+    "sources": [
+     "t3b-vermontpublic-sugaring"
+    ],
+    "day": [
+     1,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Thawing woodland mud",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Freezing nights and mild days set the sap running, and in the sugarhouses the boiling can go on until midnight.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-vermontpublic-sugaring"
+  ],
+  "region": "Vermont",
+  "season": "Mostly March and April"
+ },
+ {
+  "id": "muir-woods-redwoods",
+  "name": "Muir Woods redwoods",
+  "city": "Mill Valley",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 37.8919,
+  "lng": -122.5708,
+  "tz": "America/Los_Angeles",
+  "tier": 3,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Redwood bark and needles",
+    "note": "Tree Bark",
+    "basis": "inferred",
+    "sources": [
+     "t3b-nps-muir-trees",
+     "t3b-wikipedia-muir-woods"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Bay laurel leaves",
+    "note": "Bay Leaf",
+    "basis": "inferred",
+    "sources": [
+     "t3b-nps-muir-trees",
+     "t3b-wikipedia-muir-woods"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fog-damp forest floor",
+    "note": "Wet Earth",
+    "basis": "inferred",
+    "sources": [
+     "t3b-wikipedia-muir-woods"
+    ],
+    "day": [
+     3,
+     1,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Ocean fog rolls in off the Pacific and drips from the redwoods, keeping the ground damp through a summer that brings almost no rain.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-nps-muir-trees",
+   "t3b-wikipedia-muir-woods"
+  ],
+  "region": "California"
+ },
+ {
+  "id": "hatch-chile-roasting",
+  "name": "Hatch chile roasters",
+  "city": "Hatch",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 32.64833,
+  "lng": -107.20861,
+  "tz": "America/Denver",
+  "tier": 3,
+  "layers": [
+   "food",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Green chile blistering over flame",
+    "note": "Chili",
+    "basis": "inferred",
+    "sources": [
+     "t3b-nhpr-chile-perfume",
+     "t3b-saveur-hatch-valley"
+    ],
+    "day": [
+     1,
+     3,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Irrigated valley fields",
+    "note": "Wet Earth",
+    "basis": "inferred",
+    "sources": [
+     "t3b-saveur-hatch-valley"
+    ],
+    "day": [
+     3,
+     1,
+     1,
+     2
+    ]
+   },
+   {
+    "label": "Propane-fired drum smoke",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Late summer brings the harvest, and roasters turn green chiles beside the road in the town that calls itself the chile capital.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-nhpr-chile-perfume",
+   "t3b-saveur-hatch-valley"
+  ],
+  "region": "New Mexico",
+  "season": "Roasting season, about August and September"
+ },
+ {
+  "id": "cedar-rapids-cereal-downtown",
+  "name": "Downtown by the cereal mill",
+  "city": "Cedar Rapids",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 41.9833,
+  "lng": -91.668,
+  "tz": "America/Chicago",
+  "tier": 3,
+  "layers": [
+   "urban",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Berry cereal from the mill",
+    "note": "Raspberry",
+    "basis": "documented",
+    "sources": [
+     "t3b-tourismcr-crunch-berries"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Toasting oats and grain",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3b-wikipedia-cedar-rapids"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "River running through downtown",
+    "note": "River Water",
+    "basis": "inferred",
+    "sources": [
+     "t3b-wikipedia-cedar-rapids"
+    ],
+    "day": [
+     2,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "On some days a sweet berry smell drifts across downtown from the cereal mill by the river, and locals have a name for it: Crunch Berry Day.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-tourismcr-crunch-berries",
+   "t3b-wikipedia-cedar-rapids"
+  ],
+  "region": "Iowa"
+ },
+ {
+  "id": "bardstown-bourbon-warehouses",
+  "name": "Bardstown bourbon distilleries",
+  "city": "Bardstown",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 37.8175,
+  "lng": -85.455,
+  "tz": "America/New_York",
+  "tier": 3,
+  "layers": [
+   "food",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Fermenting mash on the breeze",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3b-vinepair-bardstown"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Bourbon in the rickhouses",
+    "note": "Whiskey",
+    "basis": "inferred",
+    "sources": [
+     "t3b-ajc-bardstown"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Charred oak barrels",
+    "note": "Oak",
+    "basis": "inferred",
+    "sources": [
+     "t3b-ajc-bardstown"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "A small Kentucky town that calls itself the Bourbon Capital of the World, a title it displays on signs and water towers.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-vinepair-bardstown",
+   "t3b-ajc-bardstown"
+  ],
+  "region": "Kentucky"
+ },
+ {
+  "id": "sequim-lavender-farms",
+  "name": "Sequim lavender farms",
+  "city": "Sequim",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 48.07361,
+  "lng": -123.11222,
+  "tz": "America/Los_Angeles",
+  "tier": 3,
+  "layers": [
+   "nature",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Lavender on the breeze",
+    "note": "Lavender",
+    "basis": "documented",
+    "sources": [
+     "t3b-pdn-sequim-lavender"
+    ],
+    "day": [
+     2,
+     3,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Lavender being distilled and dried",
+    "note": "Lavender",
+    "basis": "inferred",
+    "sources": [
+     "t3b-olympicpeninsula-lavender"
+    ],
+    "day": [
+     0,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Salt air from the strait",
+    "note": "Ocean Breeze",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     1,
+     2
+    ]
+   }
+  ],
+  "story": "Lavender farms dot this valley on the north side of the Olympic Peninsula, and on the third weekend of July the town holds a festival for them.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-pdn-sequim-lavender",
+   "t3b-olympicpeninsula-lavender"
+  ],
+  "region": "Washington",
+  "season": "Late June and July"
+ },
+ {
+  "id": "flagstaff-ponderosa-forest",
+  "name": "Coconino ponderosa forest",
+  "city": "Flagstaff",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 35.14,
+  "lng": -111.69,
+  "tz": "America/Phoenix",
+  "tier": 3,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Butterscotch from sun-warmed bark",
+    "note": "Butterscotch",
+    "basis": "documented",
+    "sources": [
+     "t3b-npr-ponderosa",
+     "t3b-fws-ponderosa"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Vanilla in the furrows",
+    "note": "Vanilla",
+    "basis": "documented",
+    "sources": [
+     "t3b-fws-ponderosa"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Pine needles",
+    "note": "Pine",
+    "basis": "inferred",
+    "sources": [
+     "t3b-fws-ponderosa"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Hikers press their noses to the bark and disagree about the answer: butterscotch, vanilla, or something else from the baking cupboard.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3b-npr-ponderosa",
+   "t3b-fws-ponderosa"
+  ],
+  "region": "Arizona"
+ },
+ {
+  "id": "yellowstone-norris-basin",
+  "name": "Norris Geyser Basin",
+  "city": "Yellowstone National Park",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 44.7286,
+  "lng": -110.7044,
+  "tz": "America/Denver",
+  "tier": 3,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Rotten-egg hydrogen sulfide",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3b-nps-artists-paintpot"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Lodgepole pine forest",
+    "note": "Pine",
+    "basis": "inferred",
+    "sources": [
+     "t3b-nps-artists-paintpot"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Mineral steam",
+    "note": "Mineral Water",
+    "basis": "inferred",
+    "sources": [
+     "t3b-wikipedia-norris"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Boardwalks and trails cross ground where geysers and hot pools vent, and the edges of the basin give way to lodgepole pine.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-nps-artists-paintpot",
+   "t3b-wikipedia-norris"
+  ],
+  "region": "Wyoming"
+ },
+ {
+  "id": "holualoa-kona-coffee",
+  "name": "Hōlualoa coffee slopes",
+  "city": "Hōlualoa",
+  "country": "United States",
+  "iso2": "US",
+  "lat": 19.61472,
+  "lng": -155.9675,
+  "tz": "Pacific/Honolulu",
+  "tier": 3,
+  "layers": [
+   "nature",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Coffee blossom, called Kona snow",
+    "note": "Jasmine",
+    "basis": "inferred",
+    "sources": [
+     "t3b-buddhascup-kona-snow"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Roasting Kona beans",
+    "note": "Coffee",
+    "basis": "inferred",
+    "sources": [
+     "t3b-gohawaii-holualoa"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Rain on volcanic slopes",
+    "note": "Rain",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     3,
+     1
+    ]
+   }
+  ],
+  "story": "An art village on the slopes of Hualālai among small coffee farms. In late winter the branches turn white with short-lived blossom.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-buddhascup-kona-snow",
+   "t3b-gohawaii-holualoa"
+  ],
+  "region": "Hawaii",
+  "season": "Blossom about February to April"
+ },
+ {
+  "id": "papantla-vanilla-streets",
+  "name": "Papantla centre",
+  "city": "Papantla",
+  "country": "Mexico",
+  "iso2": "MX",
+  "lat": 20.4466,
+  "lng": -97.3249,
+  "tz": "America/Mexico_City",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Vanilla in the streets",
+    "note": "Vanilla",
+    "basis": "documented",
+    "sources": [
+     "t3b-visitmexico-vanilla-route"
+    ],
+    "day": [
+     2,
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Vanilla liqueur and extract",
+    "note": "Rum",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Humid Gulf hills",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     1,
+     3
+    ]
+   }
+  ],
+  "story": "The Totonac heartland is famed for vanilla, which grows naturally in these hills. The town is also known for the flying dancers who circle down from a tall pole.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-visitmexico-vanilla-route",
+   "t3b-wikipedia-papantla"
+  ],
+  "region": "Veracruz"
+ },
+ {
+  "id": "oaxaca-pasillo-de-humo",
+  "name": "Pasillo de Humo, Mercado 20 de Noviembre",
+  "city": "Oaxaca",
+  "country": "Mexico",
+  "iso2": "MX",
+  "lat": 17.0586,
+  "lng": -96.726,
+  "tz": "America/Mexico_City",
+  "tier": 3,
+  "layers": [
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Grill smoke filling the aisle",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3b-elfinanciero-humo",
+     "t3b-foodandpleasure-humo"
+    ],
+    "day": [
+     1,
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Spring onions and chiles on the coals",
+    "note": "Chili",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Regional chocolate and bread",
+    "note": "Chocolate",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "In one aisle of this central market, tasajo, cecina and chorizo are grilled over coals until the haze gives the corridor its name.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-elfinanciero-humo",
+   "t3b-foodandpleasure-humo"
+  ],
+  "region": "Oaxaca"
+ },
+ {
+  "id": "tequila-town-ovens",
+  "name": "Tequila distillery quarter",
+  "city": "Tequila",
+  "country": "Mexico",
+  "iso2": "MX",
+  "lat": 20.8821,
+  "lng": -103.836,
+  "tz": "America/Mexico_City",
+  "tier": 3,
+  "layers": [
+   "food",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Cooked agave from the ovens",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3b-programadestinos-tequila"
+    ],
+    "day": [
+     3,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Fermenting agave juice",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3b-wikipedia-tequila"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Oak barrels resting",
+    "note": "Oak",
+    "basis": "inferred",
+    "sources": [
+     "t3b-wikipedia-tequila"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Blue agave fields surround a town whose distilleries bake the hearts of the plant before crushing and distilling them.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-programadestinos-tequila",
+   "t3b-wikipedia-tequila"
+  ],
+  "region": "Jalisco"
+ },
+ {
+  "id": "chamula-san-juan-church",
+  "name": "Church of San Juan Chamula",
+  "city": "San Juan Chamula",
+  "country": "Mexico",
+  "iso2": "MX",
+  "lat": 16.783,
+  "lng": -92.683,
+  "tz": "America/Mexico_City",
+  "tier": 3,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Copal resin",
+    "note": "Copal",
+    "basis": "inferred",
+    "sources": [
+     "t3b-atlasobscura-chamula",
+     "t3b-mnd-chamula"
+    ],
+    "day": [
+     1,
+     3,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Candle wax and smoke",
+    "note": "Beeswax",
+    "basis": "inferred",
+    "sources": [
+     "t3b-mnd-chamula"
+    ],
+    "day": [
+     2,
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Fresh pine needles underfoot",
+    "note": "Pine",
+    "basis": "inferred",
+    "sources": [
+     "t3b-mnd-chamula"
+    ],
+    "day": [
+     3,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "There are no pews. Families kneel on a floor spread with pine needles and fix rows of candles to it, in a Tzotzil practice that visitors are asked not to photograph.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-atlasobscura-chamula",
+   "t3b-mnd-chamula"
+  ],
+  "region": "Chiapas"
+ },
+ {
+  "id": "belem-ver-o-peso-erveiras",
+  "name": "Ver-o-Peso herb stalls",
+  "city": "Belém",
+  "country": "Brazil",
+  "iso2": "BR",
+  "lat": -1.4527,
+  "lng": -48.5036,
+  "tz": "America/Belem",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Scented herb baths",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3b-diariodopara-erveiras"
+    ],
+    "day": [
+     3,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Patchouli",
+    "note": "Patchouli",
+    "basis": "inferred",
+    "sources": [
+     "t3b-oliberal-erveiras",
+     "t3b-diariodopara-erveiras"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "River fish landing",
+    "note": "River Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Priprioca root",
+    "note": "Vetiver",
+    "basis": "inferred",
+    "sources": [
+     "t3b-diariodopara-erveiras"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Herb women mix roots, leaves and barks into bottled baths for luck and love, with their busiest days before the June saints' feasts and New Year.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-diariodopara-erveiras",
+   "t3b-oliberal-erveiras"
+  ],
+  "region": "Pará"
+ },
+ {
+  "id": "manaus-adolpho-lisboa-market",
+  "name": "Mercado Adolpho Lisboa",
+  "city": "Manaus",
+  "country": "Brazil",
+  "iso2": "BR",
+  "lat": -3.13996,
+  "lng": -60.023,
+  "tz": "America/Manaus",
+  "tier": 3,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Amazon river fish",
+    "note": "River Water",
+    "basis": "inferred",
+    "sources": [
+     "t3b-frommers-manaus-market"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Fruit from the forest",
+    "note": "Passionfruit",
+    "basis": "inferred",
+    "sources": [
+     "t3b-frommers-manaus-market"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Rio Negro waterfront",
+    "note": "Wet Earth",
+    "basis": "inferred",
+    "sources": [
+     "t3b-wikipedia-adolpho-lisboa"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "An iron market hall built during the rubber boom faces the Rio Negro on one side and the city on the other.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-frommers-manaus-market",
+   "t3b-wikipedia-adolpho-lisboa"
+  ],
+  "region": "Amazonas"
+ },
+ {
+  "id": "ilheus-cacao-farms",
+  "name": "Ilhéus cacao farms",
+  "city": "Ilhéus",
+  "country": "Brazil",
+  "iso2": "BR",
+  "lat": -14.76,
+  "lng": -39.15,
+  "tz": "America/Bahia",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Cacao fermenting",
+    "note": "Cocoa",
+    "basis": "documented",
+    "sources": [
+     "t3b-correiobraziliense-ilheus"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Beans on the drying decks",
+    "note": "Dark Chocolate",
+    "basis": "inferred",
+    "sources": [
+     "t3b-itatiaia-cacau"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Sweet white pulp",
+    "note": "Lychee",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Farms in cacao country show visitors how the beans ferment for several days before going out to the drying decks.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-correiobraziliense-ilheus",
+   "t3b-itatiaia-cacau"
+  ],
+  "region": "Bahia"
+ },
+ {
+  "id": "vinales-tobacco-barns",
+  "name": "Viñales tobacco barns",
+  "city": "Viñales",
+  "country": "Cuba",
+  "iso2": "CU",
+  "lat": 22.6189,
+  "lng": -83.7069,
+  "tz": "America/Havana",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Ammonia from curing leaves",
+    "note": "Tobacco",
+    "basis": "documented",
+    "sources": [
+     "t3b-frommers-vinales"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Thatched drying shed",
+    "note": "Dry Wood",
+    "basis": "inferred",
+    "sources": [
+     "t3b-frommers-vinales",
+     "t3b-wikipedia-vinales"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Red farm soil",
+    "note": "Soil",
+    "basis": "inferred",
+    "sources": [
+     "t3b-wikipedia-vinales"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Steep limestone outcrops rise from a flat farming valley where tobacco is hung in drying barns and growers may wave a visitor in to look.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-frommers-vinales",
+   "t3b-wikipedia-vinales"
+  ],
+  "region": "Pinar del Río",
+  "season": "Curing runs through late winter and spring"
+ },
+ {
+  "id": "tamboril-cigar-town",
+  "name": "Tamboril cigar workshops",
+  "city": "Tamboril",
+  "country": "Dominican Republic",
+  "iso2": "DO",
+  "lat": 19.4854,
+  "lng": -70.611,
+  "tz": "America/Santo_Domingo",
+  "tier": 3,
+  "layers": [
+   "culture",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Leaf drying at street corners",
+    "note": "Tobacco",
+    "basis": "documented",
+    "sources": [
+     "t3b-acento-tamboril"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Cigar smoke",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3b-acento-tamboril"
+    ],
+    "day": [
+     0,
+     1,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Morning coffee at the rolling tables",
+    "note": "Coffee",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Next door to Santiago, a town that counts its cigar factories and rollers among the most numerous anywhere.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-acento-tamboril"
+  ],
+  "region": "Santiago"
+ },
+ {
+  "id": "chuao-drying-plaza",
+  "name": "Chuao drying plaza",
+  "city": "Chuao",
+  "country": "Venezuela",
+  "iso2": "VE",
+  "lat": 10.493,
+  "lng": -67.53,
+  "tz": "America/Caracas",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Cacao drying before the church",
+    "note": "Cocoa",
+    "basis": "inferred",
+    "sources": [
+     "t3b-roughguides-chuao",
+     "t3b-wikipedia-chuao"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Sour, yeasty ferment",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3b-saveur-cacao-bean",
+     "t3b-wikipedia-chuao"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Sea air from the coast",
+    "note": "Sea Water",
+    "basis": "inferred",
+    "sources": [
+     "t3b-wikipedia-chuao"
+    ],
+    "day": [
+     2,
+     1,
+     1,
+     2
+    ]
+   }
+  ],
+  "story": "In a coastal village reached by boat, beans are raked into wide circles on the paving in front of the church and gathered in again at night.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-roughguides-chuao",
+   "t3b-wikipedia-chuao",
+   "t3b-saveur-cacao-bean"
+  ],
+  "region": "Aragua"
+ },
+ {
+  "id": "salento-coffee-fincas",
+  "name": "Salento coffee fincas",
+  "city": "Salento",
+  "country": "Colombia",
+  "iso2": "CO",
+  "lat": 4.633,
+  "lng": -75.567,
+  "tz": "America/Bogota",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Pan-roasted coffee",
+    "note": "Coffee",
+    "basis": "inferred",
+    "sources": [
+     "t3b-desktodirtbag-salento"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Banana shade plants",
+    "note": "Banana",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Green Cocora valley",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t3b-wikipedia-salento"
+    ],
+    "day": [
+     3,
+     1,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Family farms near this hill town and the Cocora valley walk visitors from seedling to cup, finishing with beans turned in a pan and ground by hand.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-desktodirtbag-salento",
+   "t3b-wikipedia-salento"
+  ],
+  "region": "Quindío"
+ },
+ {
+  "id": "pisac-colonial-ovens",
+  "name": "Pisac wood ovens and market",
+  "city": "Pisac",
+  "country": "Peru",
+  "iso2": "PE",
+  "lat": -13.42417,
+  "lng": -71.85778,
+  "tz": "America/Lima",
+  "tier": 3,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Bread and empanadas from clay ovens",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3b-cuzcoeats-pisac"
+    ],
+    "day": [
+     3,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Wood-fired oven",
+    "note": "Dry Wood",
+    "basis": "inferred",
+    "sources": [
+     "t3b-frommers-pisac"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Andean herbs",
+    "note": "Mint",
+    "basis": "inferred",
+    "sources": [
+     "t3b-cuzcoeats-pisac"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Big clay ovens tucked around the market bake bread and empanadas over wood, and one near the corner of the main square works in the colonial style.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-cuzcoeats-pisac",
+   "t3b-frommers-pisac"
+  ],
+  "region": "Cusco"
+ },
+ {
+  "id": "chiloe-curanto-smallholding",
+  "name": "Chiloé curanto kitchens",
+  "city": "Ancud",
+  "country": "Chile",
+  "iso2": "CL",
+  "lat": -41.8707,
+  "lng": -73.8162,
+  "tz": "America/Santiago",
+  "tier": 3,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Wood smoke where curanto cooks",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3b-natgeo-chiloe"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Shellfish steaming under leaves",
+    "note": "Salty Notes",
+    "basis": "inferred",
+    "sources": [
+     "t3b-wikipedia-curanto"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Cold southern sea",
+    "note": "Sea Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Shellfish, meat and potato cakes go onto hot stones in a pit, get covered with big leaves and turf, and everyone waits.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-natgeo-chiloe",
+   "t3b-wikipedia-curanto"
+  ],
+  "region": "Los Lagos"
+ },
+ {
+  "id": "maipu-bodegas",
+  "name": "Maipú bodegas",
+  "city": "Maipú",
+  "country": "Argentina",
+  "iso2": "AR",
+  "lat": -32.967,
+  "lng": -68.75,
+  "tz": "America/Argentina/Mendoza",
+  "tier": 3,
+  "layers": [
+   "food",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Grapes being trodden and pressed",
+    "note": "Grape",
+    "basis": "inferred",
+    "sources": [
+     "t3b-timeout-mendoza-harvest"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Wine in the cellars",
+    "note": "Wine",
+    "basis": "inferred",
+    "sources": [
+     "t3b-wikipedia-maipu-mendoza",
+     "t3b-timeout-mendoza-harvest"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Irrigated vineyard soil",
+    "note": "Soil",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Vineyards spread across the flats just south of Mendoza city with the Andes behind them, and at harvest some cellars invite visitors to pick and tread.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-timeout-mendoza-harvest",
+   "t3b-wikipedia-maipu-mendoza"
+  ],
+  "region": "Mendoza",
+  "season": "Grape harvest about February to April"
+ },
+ {
+  "id": "les-cayes-vetiver-stills",
+  "name": "Les Cayes vetiver distilleries",
+  "city": "Les Cayes",
+  "country": "Haiti",
+  "iso2": "HT",
+  "lat": 18.192,
+  "lng": -73.7495,
+  "tz": "America/Port-au-Prince",
+  "tier": 3,
+  "layers": [
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Earthy vetiver roots",
+    "note": "Vetiver",
+    "basis": "documented",
+    "sources": [
+     "t3b-voa-haiti-vetiver"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Oil coming off the still",
+    "note": "Vetiver",
+    "basis": "inferred",
+    "sources": [
+     "t3b-givaudan-haiti-vetiver"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Freshly dug dry earth",
+    "note": "Soil",
+    "basis": "inferred",
+    "sources": [
+     "t3b-givaudan-haiti-vetiver"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Farmers on this southern peninsula dig grass roots for one of perfumery's main base materials. Bales are loaded into vats and steamed for their oil.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3b-voa-haiti-vetiver",
+   "t3b-givaudan-haiti-vetiver"
+  ],
+  "region": "Sud"
+ }
+]

@@ -1,0 +1,478 @@
+{
+ "n1-ifra": {
+  "title": "IFRA Standards Library",
+  "publisher": "IFRA",
+  "url": "https://ifrafragrance.org/standards-library",
+  "kind": "official",
+  "verified": "page"
+ },
+ "n1-eu1545": {
+  "title": "Commission Regulation (EU) 2023/1545",
+  "publisher": "EUR-Lex",
+  "url": "https://eur-lex.europa.eu/eli/reg/2023/1545/oj",
+  "kind": "official",
+  "verified": "page"
+ },
+ "n1-rose": {
+  "title": "Rose oil",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Rose_oil",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-jasminum": {
+  "title": "Jasmine",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jasmine",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-grandiflorum": {
+  "title": "Jasminum grandiflorum",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jasminum_grandiflorum",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-lavender": {
+  "title": "Lavender oil",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lavender_oil",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-angustifolia": {
+  "title": "Lavandula angustifolia",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lavandula_angustifolia",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-ylang": {
+  "title": "Cananga odorata",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cananga_odorata",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-tuberose": {
+  "title": "Polianthes tuberosa",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Polianthes_tuberosa",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-orris": {
+  "title": "Orris root",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Orris_root",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-violet": {
+  "title": "Viola odorata",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Viola_odorata",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-ionone": {
+  "title": "Ionone",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ionone",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-muguet": {
+  "title": "Lily of the valley",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lily_of_the_valley",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-gardenia": {
+  "title": "Gardenia",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Gardenia",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-freesia": {
+  "title": "Freesia",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Freesia",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-champaca": {
+  "title": "Magnolia champaca",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Magnolia_champaca",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-magnolia": {
+  "title": "Magnolia",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Magnolia",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-osmanthus": {
+  "title": "Osmanthus fragrans",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Osmanthus_fragrans",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-peony": {
+  "title": "Peony",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Peony",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-lilac": {
+  "title": "Syringa vulgaris",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Syringa_vulgaris",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-carnation": {
+  "title": "Carnation",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Carnation",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-heliotrope": {
+  "title": "Heliotropium arborescens",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Heliotropium_arborescens",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-piperonal": {
+  "title": "Piperonal",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Piperonal",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-neroli": {
+  "title": "Neroli",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Neroli",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-ofw": {
+  "title": "Orange flower water",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Orange_flower_water",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-matricaria": {
+  "title": "Matricaria chamomilla",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Matricaria_chamomilla",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-roman": {
+  "title": "Chamaemelum nobile",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Chamaemelum_nobile",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-geranium": {
+  "title": "Pelargonium graveolens",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pelargonium_graveolens",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-geraniumoil": {
+  "title": "Geranium oil",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Geranium_oil",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-honeysuckle": {
+  "title": "Honeysuckle",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Honeysuckle",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-mimosa": {
+  "title": "Acacia dealbata",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Acacia_dealbata",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-narcissus": {
+  "title": "Narcissus poeticus",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Narcissus_poeticus",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-hyacinth": {
+  "title": "Hyacinthus orientalis",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Hyacinthus_orientalis",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-phenyl": {
+  "title": "Phenylacetaldehyde",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Phenylacetaldehyde",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-nelumbo": {
+  "title": "Nelumbo nucifera",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nelumbo_nucifera",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-nymphaea": {
+  "title": "Nymphaea caerulea",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nymphaea_caerulea",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-plumeria": {
+  "title": "Plumeria",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Plumeria",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-wisteria": {
+  "title": "Wisteria",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Wisteria",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-cyclamen": {
+  "title": "Cyclamen",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cyclamen",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-clary": {
+  "title": "Salvia sclarea",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Salvia_sclarea",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-tagetes": {
+  "title": "Tagetes",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Tagetes",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-saffron": {
+  "title": "Saffron",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Saffron",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-helichrysum": {
+  "title": "Helichrysum italicum",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Helichrysum_italicum",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-peach": {
+  "title": "Peach",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Peach",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-cherry": {
+  "title": "Cherry blossom",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cherry_blossom",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-apple": {
+  "title": "Apple",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Apple",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-tiare": {
+  "title": "Gardenia taitensis",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Gardenia_taitensis",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-alba": {
+  "title": "Rosa × alba",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Rosa_×_alba",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-orchid": {
+  "title": "Orchid",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Orchid",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-hawthorn": {
+  "title": "Crataegus monogyna",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Crataegus_monogyna",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-nicotiana": {
+  "title": "Nicotiana alata",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nicotiana_alata",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-calone": {
+  "title": "Calone",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Calone",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-dms": {
+  "title": "Dimethyl sulfide",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Dimethyl_sulfide",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-fucus": {
+  "title": "Fucus vesiculosus",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Fucus_vesiculosus",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-dictyopterene": {
+  "title": "Dictyopterene",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Dictyopterene",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-petrichor": {
+  "title": "Petrichor",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Petrichor",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-geosmin": {
+  "title": "Geosmin",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Geosmin",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-ozone": {
+  "title": "Ozone",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ozone",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n1-lush-seaweed": {
+  "title": "seaweed absolute",
+  "publisher": "Lush",
+  "url": "https://www.lush.com/us/en_us/i/seaweed-absolute",
+  "kind": "brand",
+  "verified": "search"
+ },
+ "n1-biolandes-fucus": {
+  "title": "seaweed fucus",
+  "publisher": "Biolandes",
+  "url": "https://biolandes.com/en/product/seaweed-fucus/",
+  "kind": "trade",
+  "verified": "search"
+ },
+ "n1-firmenich-osmanthus": {
+  "title": "osmanthus abs pe 969340",
+  "publisher": "dsm-firmenich",
+  "url": "https://studio.dsm-firmenich.com/product/osmanthus-abs-pe-969340",
+  "kind": "trade",
+  "verified": "search"
+ },
+ "n1-firmenich-mimosa": {
+  "title": "mimosa abs pe 960019",
+  "publisher": "dsm-firmenich",
+  "url": "https://studio.dsm-firmenich.com/product/mimosa-abs-pe-960019",
+  "kind": "trade",
+  "verified": "search"
+ },
+ "n1-delacourte-silent": {
+  "title": "Silent Flowers in Perfumery: The Art of Reconstitution",
+  "publisher": "Sylvaine Delacourte",
+  "url": "https://www.sylvaine-delacourte.com/en/blog/silent-flowers",
+  "kind": "trade",
+  "verified": "search"
+ },
+ "n1-parfumo-honeysuckle": {
+  "title": "Honeysuckle absolute",
+  "publisher": "Parfumo",
+  "url": "https://www.parfumo.com/Fragrance_Note/Honeysuckle_absolute?current_page=1",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "n1-premierepeau-lotus": {
+  "title": "Lotus (glossary)",
+  "publisher": "Premiere Peau",
+  "url": "https://premierepeau.com/pages/glossary-terms/lotus",
+  "kind": "trade",
+  "verified": "search"
+ },
+ "n1-premierepeau-tobacco": {
+  "title": "Tobacco Blossom",
+  "publisher": "Premiere Peau",
+  "url": "https://premierepeau.com/pages/glossary-terms/tobacco-blossom",
+  "kind": "trade",
+  "verified": "search"
+ },
+ "n1-scentbird-blackorchid": {
+  "title": "Scentbird blog",
+  "publisher": "Scentbird",
+  "url": "https://scentbird.com/blog/?p=27203",
+  "kind": "brand",
+  "verified": "search"
+ },
+ "n1-caperfume-salt": {
+  "title": "Ingredient Guide · Aquatic",
+  "publisher": "Caperfume",
+  "url": "https://caperfume.com/pages/discover-ingredient/salt",
+  "kind": "trade",
+  "verified": "search"
+ }
+}

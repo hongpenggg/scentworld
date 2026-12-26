@@ -2,6 +2,29 @@
 
 All notable changes to ScentWorld will be documented in this file.
 
+## [3.0.0] - Unreleased
+
+### Added
+- **Explore**: a 3D globe of places and their smells, with five scent layers, a time-of-day slider, place comparison, ingredient origin tours and scent postcards. A list view covers devices without WebGL.
+- **Discover**: a sourced profile for every note, plus the perfumery lessons.
+- Evidence labels on every claim, and source lists beside them.
+- Data pipeline with validation (`data/src` to `data/*.json`).
+- Unit, browser and accessibility tests, size budgets, a monthly link report, and CI on every pull request.
+
+### Changed
+- ScentWorld and ScentWorld AI are now one app. `gemini.html` and `/scentworldai/` redirect, and `?formula=` links still work.
+- The R&D panel separates measured figures from estimates, and shows how many notes have been checked for IFRA Standards and allergens.
+- 14 catalogue notes that were wrongly filed as Synthetic now have their own family. The library has 301 notes.
+
+### Removed
+- `v2.html`, `oldpage.html` and `assets/perfume-enhancements.js`. Their features live in the new app.
+- Tailwind's CDN build and all other third-party scripts.
+
+### Security
+- `api/openrouter.ts` accepted any prompt and model, so anyone could spend the site's OpenRouter credit. It now accepts only the two composer tasks.
+- Removed the leftover Pages step that wrote an API key into a public page. The page itself stopped using it in an earlier version, but the key was public until then. **Revoke any key stored in the `VITE_OPENROUTER_API_KEY` secret, then delete the secret.**
+- Strict Content Security Policy.
+
 ## [2.0.0] - 2026-02-09
 
 ### ✨ Major Updates

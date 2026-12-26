@@ -1,0 +1,16 @@
+[
+ {
+  "id": "istanbul",
+  "city": "Istanbul",
+  "country": "Türkiye",
+  "placeId": "istanbul-spice-bazaar",
+  "title": "Morning at the bazaar",
+  "text": "Coffee is ground near the door and the air turns warm.",
+  "notes": [
+   "Saffron",
+   "Coffee"
+  ],
+  "basis": "editorial",
+  "src": []
+ }
+]

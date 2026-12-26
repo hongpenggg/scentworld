@@ -1,0 +1,118 @@
+[
+ {
+  "id": "istanbul-spice-bazaar",
+  "name": "Spice Bazaar",
+  "city": "Istanbul",
+  "country": "Türkiye",
+  "iso2": "TR",
+  "lat": 41.0165,
+  "lng": 28.9706,
+  "tz": "Europe/Istanbul",
+  "tier": 1,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Saffron",
+    "note": "Saffron",
+    "basis": "inferred",
+    "sources": [
+     "example-market"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Coffee",
+    "note": "Coffee",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Leather",
+    "note": "Leather",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Sacks of spice line a covered market beside the water.",
+  "storyBasis": "documented",
+  "sources": [
+   "example-market"
+  ]
+ },
+ {
+  "id": "istanbul-galata-bridge",
+  "name": "Galata Bridge",
+  "city": "Istanbul",
+  "country": "Türkiye",
+  "iso2": "TR",
+  "lat": 41.02,
+  "lng": 28.973,
+  "tz": "Europe/Istanbul",
+  "tier": 1,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Sea air",
+    "note": "Sea Salt",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Grilled fish",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Coffee",
+    "note": "Coffee",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Anglers work the rail while boats sell grilled fish below.",
+  "storyBasis": "editorial",
+  "sources": []
+ }
+]

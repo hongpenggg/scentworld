@@ -1,0 +1,737 @@
+{
+ "t3a-lufthansa-tirana": {
+  "title": "Eat, see, do: Tirana",
+  "publisher": "Lufthansa",
+  "url": "https://www.lufthansa.com/ae/en/articles/explore-the-world/eat-see-do-tirana",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-iyp-pazari": {
+  "title": "Pazari i Ri",
+  "publisher": "In Your Pocket",
+  "url": "https://www.inyourpocket.com/albania/tirana/venues/pazari-i-ri",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-wp-escaldes": {
+  "title": "Les Escaldes",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Les_Escaldes",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-caldea-water": {
+  "title": "Thermal water",
+  "publisher": "Caldea",
+  "url": "https://www.caldea.com/en/thermal-water",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-wl-gum": {
+  "title": "GUM Market Yerevan: Quick Guide to the Best Yerevan Market",
+  "publisher": "Wander-Lush",
+  "url": "https://wander-lush.org/gum-market-yerevan-armenia/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-iyp-komarovsky": {
+  "title": "Komarovsky Market",
+  "publisher": "In Your Pocket",
+  "url": "https://www.inyourpocket.com/belarus/minsk/venues/komarovsky-market",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-rg-sarajevo": {
+  "title": "6 reasons why Sarajevo is the coolest city in the Balkans",
+  "publisher": "Rough Guides",
+  "url": "https://www.roughguides.com/article/reasons-sarajevo-coolest-balkans/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-natgeo-rosefestival": {
+  "title": "Rose harvest festival in the Rose Valley",
+  "publisher": "National Geographic",
+  "url": "https://www.nationalgeographic.com/travel/article/things-to-do-rose-harvest-festival",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-tcn-hvar": {
+  "title": "Aromatic June: Hvar Lavender Fields and a Velo Grablje Festival",
+  "publisher": "Total Croatia News",
+  "url": "https://total-croatia-news.com/news/travel/hvar-lavender/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-islands-agros": {
+  "title": "Cyprus: Come Up Roses",
+  "publisher": "Islands",
+  "url": "https://www.islands.com/cyprus-come-roses",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-wp-lostice": {
+  "title": "Loštice",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lo%C5%A1tice",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-radioprague-tvaruzky": {
+  "title": "Olomoucké Tvarůžky: The Smelly Moravian Cheese Delicacy",
+  "publisher": "Radio Prague International",
+  "url": "https://english.radio.cz/node/8156777",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-bornholminfo-smoke": {
+  "title": "Bornholm Smokehouses",
+  "publisher": "bornholm.info",
+  "url": "https://bornholm.info/en/bornholm-smokehouses/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-falstaff-bornholm": {
+  "title": "Sea, smoke and time",
+  "publisher": "Falstaff",
+  "url": "https://www.falstaff.com/nordics/news/sea-smoke-and-time",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-rauhalahti-sauna": {
+  "title": "Jätkänkämppä lodge and smoke sauna",
+  "publisher": "Rauhalahti",
+  "url": "https://rauhalahti.fi/en/restaurants/jatkankamppa/the-jatkankamppa-lodge-and-worlds-biggest-smoke-sauna",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-guinness-getting-here": {
+  "title": "Getting to the Guinness Storehouse",
+  "publisher": "Guinness Storehouse",
+  "url": "https://www.guinness-storehouse.com/en/getting-here",
+  "kind": "brand",
+  "verified": "search"
+ },
+ "t3a-visitdublin-brewing": {
+  "title": "The art of brewing",
+  "publisher": "Visit Dublin",
+  "url": "https://www.visitdublin.com/guides/art-of-brewing",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-lv-riga-market": {
+  "title": "Riga Central Market",
+  "publisher": "Latvia Travel",
+  "url": "https://www.latvia.travel/en/sight/riga-central-market",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-michelin-riga": {
+  "title": "Aircraft hangars, history and harvests at Riga Central Market",
+  "publisher": "MICHELIN Guide",
+  "url": "https://guide.michelin.com/en/article/travel/aircraft-hangars-history-harvests-riga-chefs-restaurants-using-central-market-produce",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-tourismusli-winery": {
+  "title": "The Prince of Liechtenstein Winery",
+  "publisher": "Liechtenstein Marketing",
+  "url": "https://tourismus.li/en/lie/place/The%20Prince%20of%20Liechtenstein%20Winery/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-falstaff-lt-fish": {
+  "title": "Smoked Fish: Lithuania's Most Aromatic Seaside Tradition",
+  "publisher": "Falstaff",
+  "url": "https://www.falstaff.com/en/news/smoked-fish-lithuanias-most-aromatic-seaside-tradition",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-vl-nessmoort": {
+  "title": "Veiner Nëssmoort",
+  "publisher": "Visit Luxembourg",
+  "url": "https://www.visitluxembourg.com/event/veiner-nessmoort",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-chronicle-nutmarket": {
+  "title": "Thousands flock to Vianden nut market",
+  "publisher": "Chronicle.lu",
+  "url": "https://chronicle.lu/category/festivals/47084-thousands-flock-to-vianden-nut-market",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-michelin-qormi": {
+  "title": "Malta's Qormi bread: a unique, centuries-old delicacy",
+  "publisher": "MICHELIN Guide",
+  "url": "https://guide.michelin.com/mt/en/article/features/malta-s-qormi-bread---a-unique-centuries-old-delicacy",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-wp-qormi": {
+  "title": "Qormi",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Qormi",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-showcaves-cricova": {
+  "title": "Cricova Galeriile Subterane",
+  "publisher": "showcaves.com",
+  "url": "https://showcaves.com/english/other/subterranea/Cricova.html",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "t3a-visitmonaco-72h": {
+  "title": "72-hour itinerary",
+  "publisher": "Visit Monaco",
+  "url": "https://media-trade.visitmonaco.com/en/editorial-resources/new-experiences/summer-experiences/72-hour-itinerary",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-visitmonaco-condamine": {
+  "title": "La Condamine market",
+  "publisher": "Visit Monaco",
+  "url": "https://www.visitmonaco.com/en/explore/the-12-must-sees-in-monaco/la-condamine-market",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-wp-njegus-prsut": {
+  "title": "Njeguški pršut",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Njegu%C5%A1ki_pr%C5%A1ut",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-zaans-eating": {
+  "title": "Food and drink in Zaandam",
+  "publisher": "Zaans.nl",
+  "url": "https://www.zaans.nl/en/sights-zaandam/eating-out-in-zaandam",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-balcanicaucaso-bazaar": {
+  "title": "The Old Bazaar",
+  "publisher": "OBC Transeuropa",
+  "url": "https://www.balcanicaucaso.org/en/cp_article/the-old-bazaar/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-wikivoyage-carsija": {
+  "title": "Skopje/Stara Čaršija",
+  "publisher": "Wikivoyage",
+  "url": "https://en.wikivoyage.org/wiki/Skopje/Stara_%C4%8Car%C5%A1ija",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "t3a-rg-lofoten": {
+  "title": "The Lofoten islands",
+  "publisher": "Rough Guides",
+  "url": "https://www.roughguides.com/destinations/europe/norway/trondheim-lofoten-islands/lofoten-islands/a",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-visitnorway-stockfish": {
+  "title": "Stockfish",
+  "publisher": "Visit Norway",
+  "url": "https://www.visitnorway.com/things-to-do/food-and-drink/stockfish",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-visittorun-gingerbread": {
+  "title": "Gingerbread of Toruń",
+  "publisher": "Visit Toruń",
+  "url": "https://visittorun.pl/50/gingerbread-of-torun-2",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-smithsonian-torun": {
+  "title": "The Sights and Smells of Torun",
+  "publisher": "Smithsonian Magazine",
+  "url": "https://www.smithsonianmag.com/travel/the-sights-and-smells-of-torun-42955717/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-serbia-grillfest": {
+  "title": "Famous Leskovac Grill Festival opens today",
+  "publisher": "Serbia Travel",
+  "url": "https://serbia.travel/en/news/10267-leskovac-grill-festival-opens-today",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-wp-rostiljijada": {
+  "title": "Roštiljijada",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ro%C5%A1tiljijada",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-slovakiatravel-cheese": {
+  "title": "Traditional cheese is where to start your gastro journey in the north",
+  "publisher": "Slovakia Travel",
+  "url": "https://slovakia.travel/en/traditional-cheese-is-where-to-start-your-gastro-journey-in-the-north",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-slovenia-wellness-salt": {
+  "title": "Wellness at the heart of nature",
+  "publisher": "Slovenian Tourist Board",
+  "url": "https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/6043-wellness-at-the-heart-of-nature",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-wp-surstromming": {
+  "title": "Surströmming",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Surstr%C3%B6mming",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-swedishpress-ulvon": {
+  "title": "Ulvön: the mecca of fermented herring",
+  "publisher": "Swedish Press",
+  "url": "https://swedishpress.com/ulvon-the-mecca-of-fermented-herring-and-reluctant-tourist-paradise/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-fribourg-chocolat": {
+  "title": "Le parfum de la gourmandise",
+  "publisher": "Fribourg Region",
+  "url": "https://fribourg.ch/fr/blog/le-chocolat/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-myswitzerland-cailler": {
+  "title": "Maison Cailler, the Swiss chocolate factory",
+  "publisher": "Switzerland Tourism",
+  "url": "https://www.myswitzerland.com/en-us/experiences/maison-cailler-the-swiss-chocolate-factory",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-wikivoyage-prizren": {
+  "title": "Prizren",
+  "publisher": "Wikivoyage",
+  "url": "https://en.wikivoyage.org/wiki/Prizren",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "t3a-wanderlush-prizren": {
+  "title": "Things to do in Prizren, Kosovo",
+  "publisher": "Wander-Lush",
+  "url": "https://wander-lush.org/things-to-do-in-prizren-kosovo/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-tyb-ilulissat": {
+  "title": "Ilulissat City Guide",
+  "publisher": "Take Your Backpack",
+  "url": "https://www.takeyourbackpack.com/backpacking-in-greenland/visit-ilulissat/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-wp-grasse": {
+  "title": "Grasse",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Grasse",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-npr-grasse": {
+  "title": "In France's perfume capital of the world, there's a world of beautiful fragrance",
+  "publisher": "NPR",
+  "url": "https://www.npr.org/2021/09/25/1039336681/grasse-perfume-france",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-paca-valensole": {
+  "title": "Lavande et lavandin (Valensole)",
+  "publisher": "Provence-Alpes-Côte d’Azur Tourism",
+  "url": "https://provence-alpes-cotedazur.com/en/get-inspired/natural-areas/natural-wealth/lavande-et-lavandin-valensole-en-3261657/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-pressreader-roquefort": {
+  "title": "The Mail on Sunday feature on Roquefort",
+  "publisher": "The Mail on Sunday",
+  "url": "https://www.pressreader.com/uk/the-mail-on-sunday/20201206/283845805968739",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-showcaves-roquefort": {
+  "title": "Caves de Roquefort",
+  "publisher": "showcaves.com",
+  "url": "https://showcaves.com/english/fr/region/Roquefort.html",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "t3a-francefr-smell-corsica": {
+  "title": "Smell Corsica",
+  "publisher": "France.fr",
+  "url": "https://www.france.fr/en/article/smell-10/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-natgeo-corsica": {
+  "title": "Corsica: sea urchins and maquis herbs",
+  "publisher": "National Geographic",
+  "url": "https://www.nationalgeographic.com/travel/article/what-to-eat-corsica-sea-urchins-maquis-herbs",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-italia-bergamot": {
+  "title": "Calabrian bergamot from table to perfume",
+  "publisher": "Italia.it",
+  "url": "https://www.italia.it/en/calabria/things-to-do/calabrian-bergamot-from-table-to-perfume",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-scmp-bergamot": {
+  "title": "Bergamot: perfume oil, tea, food and juices",
+  "publisher": "South China Morning Post",
+  "url": "https://www.scmp.com/lifestyle/food-drink/article/3064697/bergamot-perfume-oil-and-tea-food-and-juices-how-fruits",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-italia-alba-fair": {
+  "title": "Alba White Truffle Fair",
+  "publisher": "Italia.it",
+  "url": "https://www.italia.it/en/piedmont/cuneo/alba/things-to-do/event-alba-white-truffle-fair",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-tomato-langhirano": {
+  "title": "How Italy's Po Valley gives new meaning to ham and cheese",
+  "publisher": "The Tomato",
+  "url": "https://thetomato.ca/2016-november-december/ham-and-cheese",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-er-prosciutto": {
+  "title": "PDO Prosciutto di Parma",
+  "publisher": "Emilia-Romagna Turismo",
+  "url": "https://emiliaromagnaturismo.it/en/food-valley/pdo-prosciutto-di-parma",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-falstaff-laphroaig": {
+  "title": "Peat and sea salt in the air: a visit to Laphroaig",
+  "publisher": "Falstaff",
+  "url": "https://www.falstaff.com/en/news/peat-and-sea-salt-in-the-air-a-visit-to-laphroaig",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-whiskymag-smoke": {
+  "title": "Holy smoke",
+  "publisher": "Whisky Magazine",
+  "url": "https://www.whiskymag.com/articles/1-holy-smoke/",
+  "kind": "trade",
+  "verified": "search"
+ },
+ "t3a-yahoo-marmite-burton": {
+  "title": "I live near the Marmite factory",
+  "publisher": "Yahoo News",
+  "url": "https://tw.news.yahoo.com/live-near-marmite-factory-us-082344511.html",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-gbh-burton": {
+  "title": "What happened to the brewing capital of the world?",
+  "publisher": "Good Beer Hunting",
+  "url": "https://www.goodbeerhunting.com/blog/2021/8/3/what-happened-to-the-brewing-capital-of-the-world-the-voices-and-vestiges-of-burton-on-trent",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-courier-smokies": {
+  "title": "Foraging for smokies helps to warm the cockles",
+  "publisher": "The Courier",
+  "url": "https://thecourier.co.uk/fp/lifestyle/food-drink/1722856/foraging-for-smokies-helps-to-warm-the-cockles",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-wp-arbroath-smokie": {
+  "title": "Arbroath smokie",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Arbroath_smokie",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-iberia-jerez": {
+  "title": "Best wineries in Jerez",
+  "publisher": "Iberia Club Magazine",
+  "url": "https://iberiaclubmagazine.iberia.com/en/articles/2020/9/best-wineries-in-jerez/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-decanter-jerez": {
+  "title": "Jerez travel guide",
+  "publisher": "Decanter",
+  "url": "https://www.decanter.com/wine/wine-regions/spain/jerez-travel-guide-1502/",
+  "kind": "trade",
+  "verified": "search"
+ },
+ "t3a-repsol-pimenton": {
+  "title": "Cómo se cultiva y hace el famoso pimentón de La Vera",
+  "publisher": "Guía Repsol",
+  "url": "https://www.guiarepsol.com/es/comer/en-el-mercado/pimenton-de-la-vera-denominacion-de-origen-caceres/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-mallorcamag-soller": {
+  "title": "Orangenblüten im Sóller-Tal: Ein süßlicher Duft wie Samt und Seide",
+  "publisher": "Mallorca Magazin",
+  "url": "https://www.mallorcamagazin.com/nachrichten/lokales/2022/04/26/101465/ein-susslicher-duft-wie-samt-und-seide.html",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-cologne-4711": {
+  "title": "House of Fragrances 4711",
+  "publisher": "Cologne Tourism",
+  "url": "https://www.cologne-tourism.com/see-experience/poi/house-of-fragrances-4711",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-koeln-farina": {
+  "title": "Fragrance Museum Farina House",
+  "publisher": "Cologne Tourism",
+  "url": "https://willkommen.koelntourismus.de/en/poi/fragrance-museum-farina-house",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-beeradvocate-rauchbier": {
+  "title": "Rauchbier: smoke gets in your beer",
+  "publisher": "BeerAdvocate",
+  "url": "https://www.beeradvocate.com/articles/2125/rauchbier-smoke-gets-in-your-beer/",
+  "kind": "trade",
+  "verified": "search"
+ },
+ "t3a-schlenkerla-overview": {
+  "title": "Aecht Schlenkerla Rauchbier: an overview",
+  "publisher": "Schlenkerla",
+  "url": "https://www.schlenkerla.de/sonstiges/druckvorlagen/Aecht_Schlenkerla_Rauchbier_(Schlenkerla_Smokebeer)_an_overview.pdf",
+  "kind": "brand",
+  "verified": "search"
+ },
+ "t3a-theworld-chios": {
+  "title": "The enduring harvest of the tears of Chios",
+  "publisher": "The World",
+  "url": "https://theworld.org/stories/2024/07/25/the-enduring-harvest-of-the-tears-of-chios",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-dg-chios": {
+  "title": "Exploring the mastic traditions of Chios",
+  "publisher": "Discover Greece",
+  "url": "https://www.discovergreece.com/experiences/exploring-mastic-traditions-chios",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-goturkiye-isparta": {
+  "title": "The Rose of Isparta",
+  "publisher": "GoTürkiye",
+  "url": "https://goturkiye.com/isparta/smell",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-dailysabah-isparta": {
+  "title": "Isparta, land of roses, welcomes thousands for annual harvest",
+  "publisher": "Daily Sabah",
+  "url": "https://www.dailysabah.com/feature/2018/05/17/isparta-land-of-roses-welcomes-thousands-for-annual-harvest",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-wp-pazari": {
+  "title": "New Bazaar, Tirana",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pazari_i_Ri",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-wp-cantillon": {
+  "title": "Cantillon Brewery",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cantillon_Brewery",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-wp-bascarsija": {
+  "title": "Baščaršija",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ba%C5%A1%C4%8Dar%C5%A1ija",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-wp-rose-valley": {
+  "title": "Rose Valley, Bulgaria",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Rose_Valley,_Bulgaria",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-wp-gudhjem": {
+  "title": "Gudhjem",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Gudhjem",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-wp-abanotubani": {
+  "title": "Abanotubani",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Abanotubani",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-wp-riga-market": {
+  "title": "Riga Central Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Riga_Central_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-wp-roquefort": {
+  "title": "Roquefort",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Roquefort",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-wp-prizren": {
+  "title": "Prizren",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Prizren",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-wp-ilulissat": {
+  "title": "Ilulissat",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ilulissat",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-wp-pimenton": {
+  "title": "Paprika (Pimentón)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Piment%C3%B3n",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-wp-soller": {
+  "title": "Sóller",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/S%C3%B3ller",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-wp-ostiepok": {
+  "title": "Oštiepok",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/O%C5%A1tiepok",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-wp-vaduz": {
+  "title": "Vaduz",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Vaduz",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-wp-stockfish": {
+  "title": "Stockfish",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Stockfish",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-wp-tallinn-market": {
+  "title": "Tallinn Christmas Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Tallinn_Christmas_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-wp-guinness": {
+  "title": "Guinness Brewery",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Guinness_Brewery",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-wp-burton": {
+  "title": "Burton upon Trent",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Burton_upon_Trent",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-wp-port-ellen": {
+  "title": "Port Ellen",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Port_Ellen",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-lonelyplanet-cantillon": {
+  "title": "Cantillon Brewery",
+  "publisher": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/belgium/brussels/attractions/cantillon-brewery/a/poi-sig/1261034/358708",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-saveur-lofoten": {
+  "title": "The Shipwrecked Sailors & the Wandering Cod",
+  "publisher": "Saveur",
+  "url": "https://www.saveur.com/norway-lofoten-dried-cod/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-dailysabah-isparta-sweet": {
+  "title": "Sweet-smelling flowers of Isparta lure tourists",
+  "publisher": "Daily Sabah",
+  "url": "https://www.dailysabah.com/travel/2017/06/21/sweet-smelling-flowers-of-isparta-lure-tourists",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-gtsm-hverir": {
+  "title": "Hverir Geothermal Area Travel Guide",
+  "publisher": "Guide to Iceland",
+  "url": "https://guidetoiceland.is/travel-iceland/drive/hverir-geothermal-area",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-georgia-baths": {
+  "title": "Exploring Tbilisi’s Sulfur Baths",
+  "publisher": "Georgian National Tourism Administration",
+  "url": "https://georgia.travel/exploring-tbilisi-sulfur-baths",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-visitmodena-castelvetro": {
+  "title": "Acetaia Comunale di Castelvetro",
+  "publisher": "Visit Modena",
+  "url": "https://www.visitmodena.it/en/discover-modena/land-of-flavors/the-vinegar-factories/municipal-vinegar-loft-of-castelvetro-of-modena",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-zaans-chocolate": {
+  "title": "Smells Like Chocolate",
+  "publisher": "Zaans.nl",
+  "url": "https://www.zaans.nl/en/locations/1443225091/smells-like-chocolate",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-slovenia-parks-brochure": {
+  "title": "Nature Parks in Slovenia",
+  "publisher": "Slovenian Tourist Board",
+  "url": "https://www.slovenia.info/uploads/publikacije/en/ANG_parki_lowres__pub.pdf",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-wdez-obor": {
+  "title": "Reuters feature on Bucharest mici, syndicated",
+  "publisher": "Reuters via WDEZ",
+  "url": "https://wdez.com/?p=181335",
+  "kind": "journalism",
+  "verified": "search"
+ }
+}

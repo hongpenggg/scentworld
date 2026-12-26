@@ -1,0 +1,10 @@
+# Not part of the served site.
+/.github
+/docs
+/tests
+/scripts
+/data/src
+/playwright.config.js
+/eslint.config.js
+/test-results
+/playwright-report

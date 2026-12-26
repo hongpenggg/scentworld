@@ -43,7 +43,7 @@
     ]
    },
    {
-    "label": "Cosmetics and soaps",
+    "label": "Cosmetics",
     "note": "Soapy Notes",
     "basis": "inferred",
     "sources": [
@@ -1221,7 +1221,7 @@
     ]
    }
   ],
-  "story": "Since 1926 this town on the Farmington River has been home to a vast rubber plantation, still run by a Bridgestone subsidiary.",
+  "story": "Since 1926 this town on the Farmington River has been home to a vast rubber plantation, still run by a Firestone subsidiary.",
   "storyBasis": "inferred",
   "sources": [
    "t3c-wikipedia-harbel"
@@ -1257,7 +1257,7 @@
     ]
    },
    {
-    "label": "Palm and fruit gardens",
+    "label": "Oasis palms",
     "note": "Date",
     "basis": "inferred",
     "sources": [
@@ -1384,10 +1384,8 @@
    {
     "label": "Black tea from the factory",
     "note": "Black Tea",
-    "basis": "inferred",
-    "sources": [
-     "t3c-wikipedia-mulanje"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      1,
      3,
@@ -1461,10 +1459,8 @@
    {
     "label": "Wet beach sand",
     "note": "Sand",
-    "basis": "inferred",
-    "sources": [
-     "t3c-wikipedia-nouakchott-fish"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      3,
@@ -2505,7 +2501,7 @@
    {
     "label": "Tanning vats",
     "note": "Hide",
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
      "t3c-wikipedia-chouara"
     ],

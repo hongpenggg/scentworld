@@ -57,7 +57,7 @@ There is no build step. The site is static files plus one serverless function, a
 | `npm run data` | Validate `data/src` and regenerate `data/*.json` |
 | `npm run data:check` | Fail if the generated data is stale |
 | `npm run budget` | Check download sizes |
-| `npm run check:links` | Check source links (needs network, runs weekly) |
+| `npm run check:links` | Check source links (needs network, runs monthly) |
 
 ## AI setup
 

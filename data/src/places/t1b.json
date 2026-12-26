@@ -43,10 +43,8 @@
    {
     "label": "Loose tea",
     "note": "Black Tea",
-    "basis": "inferred",
-    "sources": [
-     "t1b-wikipedia-empress"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      1,
      2,
@@ -436,10 +434,8 @@
    {
     "label": "Whole and ground spices",
     "note": "Spices",
-    "basis": "inferred",
-    "sources": [
-     "t1b-wikipedia-crawford"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      1,
      2,
@@ -763,10 +759,8 @@
    {
     "label": "Temple incense",
     "note": "Incense",
-    "basis": "inferred",
-    "sources": [
-     "t1b-wikipedia-banganga"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      3,
      1,
@@ -900,10 +894,8 @@
    {
     "label": "Grass after rain",
     "note": "Grass",
-    "basis": "inferred",
-    "sources": [
-     "t1b-wikipedia-ibirapuera"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      3,
      2,
@@ -1075,10 +1067,8 @@
    {
     "label": "Old trees giving shade",
     "note": "Tree Bark",
-    "basis": "inferred",
-    "sources": [
-     "t1b-wikipedia-jardimluz"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      2,
@@ -1341,7 +1331,7 @@
   ],
   "smells": [
    {
-    "label": "Herbal compresses at the massage school",
+    "label": "Herbs at the massage school",
     "note": null,
     "basis": "inferred",
     "sources": [
@@ -1357,10 +1347,8 @@
    {
     "label": "Temple incense",
     "note": "Incense",
-    "basis": "inferred",
-    "sources": [
-     "t1b-wikipedia-watpho"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      3,
@@ -1527,10 +1515,8 @@
    {
     "label": "Potting soil and compost",
     "note": "Soil",
-    "basis": "inferred",
-    "sources": [
-     "t1b-wikipedia-chatuchak"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      1,
      2,
@@ -1933,8 +1919,7 @@
     "note": "Pine",
     "basis": "inferred",
     "sources": [
-     "t1b-cdmx-viveros",
-     "t1b-wikipedia-viveros"
+     "t1b-cdmx-viveros"
     ],
     "day": [
      3,
@@ -2493,10 +2478,8 @@
    {
     "label": "Charcoal barbecue",
     "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t1b-wikipedia-fortroad"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      0,
      0,
@@ -2887,7 +2870,7 @@
     ]
    },
    {
-    "label": "Bosphorus water",
+    "label": "Golden Horn water",
     "note": "Sea Water",
     "basis": "inferred",
     "sources": [

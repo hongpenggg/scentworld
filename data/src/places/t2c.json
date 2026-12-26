@@ -557,7 +557,7 @@
     ]
    }
   ],
-  "story": "A lake with twin pavilions, built to mark a 1908 railway milestone, sits at the centre of this downtown park, where visitors can go boating.",
+  "story": "A lake with twin pavilions, built to mark a 1908 railway milestone, sits at the centre of this downtown park.",
   "storyBasis": "inferred",
   "sources": [
    "t2c-wikipedia-taichung-park"
@@ -1159,7 +1159,7 @@
     ]
    }
   ],
-  "story": "The old customs house by the harbour was once where the lower city bought produce, cigars and cachaça. Today its stalls are mostly given to handicrafts.",
+  "story": "A handicraft market facing the Bay of All Saints, housed since 1971 in the old Salvador Customs House.",
   "storyBasis": "inferred",
   "sources": [
    "t2c-wikipedia-mercado-modelo"
@@ -1407,8 +1407,8 @@
   ],
   "smells": [
    {
-    "label": "Food staples and spices",
-    "note": "Spices",
+    "label": "Sacks of grain and beans",
+    "note": null,
     "basis": "inferred",
     "sources": [
      "t2c-wikipedia-bakaara"
@@ -1423,10 +1423,8 @@
    {
     "label": "Cosmetics and perfumes",
     "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2c-wikipedia-bakaara"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      1,
      2,
@@ -1459,7 +1457,7 @@
     ]
    }
   ],
-  "story": "The city's largest open market trades food, cloth, medicine and cosmetics, the everyday supplies of households across the capital.",
+  "story": "Somalia's largest open market, created in 1972, where traders sell daily essentials such as maize, sorghum, beans, sesame, rice and medicine.",
   "storyBasis": "inferred",
   "sources": [
    "t2c-wikipedia-bakaara"

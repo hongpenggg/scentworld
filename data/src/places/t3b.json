@@ -1128,10 +1128,8 @@
    {
     "label": "Cacao fermenting",
     "note": "Cocoa",
-    "basis": "inferred",
-    "sources": [
-     "t3b-wikipedia-vinces"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      2,
@@ -1142,10 +1140,8 @@
    {
     "label": "Beans drying in the sun",
     "note": "Dark Chocolate",
-    "basis": "inferred",
-    "sources": [
-     "t3b-wikipedia-vinces"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      1,
      3,
@@ -3196,7 +3192,7 @@
     ]
    },
    {
-    "label": "Misty green valley",
+    "label": "Green Cocora valley",
     "note": "Green Leaves",
     "basis": "inferred",
     "sources": [

@@ -18,10 +18,8 @@
    {
     "label": "Temple incense",
     "note": "Incense",
-    "basis": "inferred",
-    "sources": [
-     "t1a-wiki-glodok"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      2,
@@ -620,10 +618,8 @@
    {
     "label": "Ripe mangoes and local fruit",
     "note": "Mango",
-    "basis": "inferred",
-    "sources": [
-     "t1a-wiki-karwan"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      3,
      2,
@@ -634,10 +630,8 @@
    {
     "label": "Bananas in bunches",
     "note": "Banana",
-    "basis": "inferred",
-    "sources": [
-     "t1a-wiki-karwan"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      3,
      2,
@@ -740,10 +734,8 @@
    {
     "label": "Incense at prayer",
     "note": "Incense",
-    "basis": "inferred",
-    "sources": [
-     "t1a-wiki-dhakeshwari"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      3,
      1,
@@ -1197,10 +1189,8 @@
    {
     "label": "Turmeric",
     "note": "Turmeric",
-    "basis": "inferred",
-    "sources": [
-     "t1a-wiki-khari"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      3,
@@ -1209,8 +1199,8 @@
     ]
    },
    {
-    "label": "Cardamom and whole spices",
-    "note": "Cardamom",
+    "label": "Whole spices",
+    "note": "Spices",
     "basis": "inferred",
     "sources": [
      "t1a-wiki-khari"
@@ -1578,10 +1568,8 @@
    {
     "label": "Incense in the courtyard",
     "note": "Incense",
-    "basis": "inferred",
-    "sources": [
-     "t1a-wiki-citygod"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      3,
@@ -1592,10 +1580,8 @@
    {
     "label": "Steamed dumplings and snacks",
     "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t1a-wiki-citygod"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      1,
      3,
@@ -1640,7 +1626,7 @@
    {
     "label": "Incense offerings",
     "note": "Incense",
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
      "t1a-wiki-longhua"
     ],
@@ -1765,10 +1751,8 @@
    {
     "label": "Incense smoke",
     "note": "Incense",
-    "basis": "inferred",
-    "sources": [
-     "t1a-wiki-jingan"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      3,
@@ -2073,10 +2057,8 @@
    {
     "label": "Incense",
     "note": "Incense",
-    "basis": "inferred",
-    "sources": [
-     "t1a-wiki-banyan"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      3,
@@ -2195,10 +2177,8 @@
    {
     "label": "Wooded hillside",
     "note": "Green Leaves",
-    "basis": "inferred",
-    "sources": [
-     "t1a-wiki-yuexiu"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      3,
      2,
@@ -2403,10 +2383,8 @@
    {
     "label": "Garden flowers",
     "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t1a-wiki-azhar"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      2,
@@ -2813,10 +2791,8 @@
    {
     "label": "Night market grills",
     "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t1a-wiki-divisoria"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      0,
      1,
@@ -3277,10 +3253,8 @@
    {
     "label": "Incense",
     "note": "Incense",
-    "basis": "inferred",
-    "sources": [
-     "t1a-wiki-kalighat"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      3,
      2,
@@ -3461,10 +3435,8 @@
    {
     "label": "Sea water in the tanks",
     "note": "Sea Water",
-    "basis": "inferred",
-    "sources": [
-     "t1a-wiki-noryangjin"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      3,
      2,
@@ -3509,10 +3481,8 @@
    {
     "label": "Incense",
     "note": "Incense",
-    "basis": "inferred",
-    "sources": [
-     "t1a-wiki-jogyesa"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      3,
      2,
@@ -3656,10 +3626,8 @@
    {
     "label": "Leaves on the slopes",
     "note": "Green Leaves",
-    "basis": "inferred",
-    "sources": [
-     "t1a-wiki-namsan"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      2,
@@ -3704,10 +3672,8 @@
    {
     "label": "Spices and dried herbs",
     "note": "Spices",
-    "basis": "inferred",
-    "sources": [
-     "t1a-wiki-muizz"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      1,
      2,

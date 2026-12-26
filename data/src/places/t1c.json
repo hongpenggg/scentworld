@@ -873,10 +873,8 @@
    {
     "label": "Paint thinner",
     "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t1c-wikipedia-dafen"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      1,
      3,
@@ -1678,10 +1676,8 @@
    {
     "label": "Kimchi from the Korean market stalls",
     "note": "Chili",
-    "basis": "inferred",
-    "sources": [
-     "t1c-wikipedia-tsuruhashi"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      1,
      2,

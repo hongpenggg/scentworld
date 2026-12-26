@@ -109,10 +109,8 @@
    {
     "label": "Spice counters",
     "note": "Spices",
-    "basis": "inferred",
-    "sources": [
-     "t2b-wiki-italian"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      1,
      2,
@@ -384,7 +382,7 @@
   ],
   "smells": [
    {
-    "label": "Simmering noodle broth",
+    "label": "Cooking at the yatai stalls",
     "note": null,
     "basis": "inferred",
     "sources": [
@@ -650,10 +648,8 @@
    {
     "label": "Medicinal herbs",
     "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2b-wiki-spbbotanic"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      3,
@@ -888,7 +884,7 @@
     ]
    }
   ],
-  "story": "This very large square opens toward Xinghai Bay, so walkers cross paving and lawns and arrive at the sea.",
+  "story": "Built on reclaimed land just north of Xinghai Bay, this is a very large city square.",
   "storyBasis": "inferred",
   "sources": [
    "t2b-wiki-xinghai"
@@ -3253,10 +3249,8 @@
    {
     "label": "Cultivated soil",
     "note": "Soil",
-    "basis": "inferred",
-    "sources": [
-     "t2b-wiki-uaf"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      2,
@@ -4026,7 +4020,7 @@
   ],
   "smells": [
    {
-    "label": "Dried bark and roots",
+    "label": "Traditional medicine herbs",
     "note": "Dry Wood",
     "basis": "inferred",
     "sources": [

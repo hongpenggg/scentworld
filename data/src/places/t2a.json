@@ -1,4352 +1,4397 @@
 [
- {
-  "id": "chengdu-wenshu-monastery",
-  "name": "Wenshu Monastery",
-  "city": "Chengdu",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 30.675,
-  "lng": 104.0728,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "culture"
-  ],
-  "smells": [
-   {
-    "label": "Temple incense",
-    "note": "Incense",
-    "basis": "documented",
-    "sources": [
-     "t2a-wildgreatwall-wenshu"
-    ],
-    "day": [
-     2,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Old timber halls",
-    "note": "Dry Wood",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     1,
-     2,
-     1,
-     1
-    ]
-   },
-   {
-    "label": "Tea in the garden",
-    "note": "Green Tea",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     1,
-     2,
-     2,
-     0
-    ]
-   }
-  ],
-  "story": "Still a working Buddhist temple, Wenshu lines up its halls along one axis with quiet courtyards between them.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-wildgreatwall-wenshu"
-  ]
- },
- {
-  "id": "chengdu-heming-teahouse",
-  "name": "Heming Teahouse, People's Park",
-  "city": "Chengdu",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 30.6595,
-  "lng": 104.0549,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "food",
-   "culture"
-  ],
-  "smells": [
-   {
-    "label": "Jasmine tea steeping",
-    "note": "Jasmine",
-    "basis": "inferred",
-    "sources": [
-     "t2a-trip-chengdu-teahouses"
-    ],
-    "day": [
-     1,
-     3,
-     2,
-     0
-    ]
-   },
-   {
-    "label": "Green tea leaves",
-    "note": "Green Tea",
-    "basis": "inferred",
-    "sources": [
-     "t2a-trip-chengdu-teahouses"
-    ],
-    "day": [
-     1,
-     3,
-     2,
-     0
-    ]
-   },
-   {
-    "label": "Park greenery",
-    "note": "Green Leaves",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     2,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "Tea is the point of a visit to Heming, a long-running teahouse in People's Park, and jasmine is an easy order.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-trip-chengdu-teahouses"
-  ]
- },
- {
-  "id": "kuala-lumpur-brickfields-garlands",
-  "name": "Garland stalls of Brickfields",
-  "city": "Kuala Lumpur",
-  "country": "Malaysia",
-  "iso2": "MY",
-  "lat": 3.1297,
-  "lng": 101.6867,
-  "tz": "Asia/Kuala_Lumpur",
-  "tier": 2,
-  "layers": [
-   "culture",
-   "ingredients"
-  ],
-  "smells": [
-   {
-    "label": "Jasmine garlands",
-    "note": "Jasmine",
-    "basis": "inferred",
-    "sources": [
-     "t2a-lonelyplanet-garlands"
-    ],
-    "day": [
-     3,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Marigold strings",
-    "note": "Marigold",
-    "basis": "inferred",
-    "sources": [
-     "t2a-lonelyplanet-garlands"
-    ],
-    "day": [
-     2,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Spice shops and cooking",
-    "note": "Spices",
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-brickfields"
-    ],
-    "day": [
-     1,
-     2,
-     3,
-     2
-    ]
-   }
-  ],
-  "story": "Along Jalan Tun Sambanthan, stallholders in Little India thread bright flowers into garlands for religious ceremonies.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-lonelyplanet-garlands",
-   "t2a-wikipedia-brickfields"
-  ]
- },
- {
-  "id": "kuala-lumpur-chow-kit",
-  "name": "Chow Kit market",
-  "city": "Kuala Lumpur",
-  "country": "Malaysia",
-  "iso2": "MY",
-  "lat": 3.163306,
-  "lng": 101.696889,
-  "tz": "Asia/Kuala_Lumpur",
-  "tier": 2,
-  "layers": [
-   "food"
-  ],
-  "smells": [
-   {
-    "label": "Ripe durian",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-lonelyplanet-chowkit"
-    ],
-    "day": [
-     2,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Cut herbs and greens",
-    "note": "Green Leaves",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     3,
-     2,
-     1,
-     0
-    ]
-   },
-   {
-    "label": "Ginger and fresh roots",
-    "note": "Ginger",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     3,
-     2,
-     1,
-     0
-    ]
-   }
-  ],
-  "story": "Narrow lanes of fresh produce make up Chow Kit, where shoppers stop to choose a durian.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-lonelyplanet-chowkit"
-  ]
- },
- {
-  "id": "dar-es-salaam-kivukoni-fish-market",
-  "name": "Kivukoni fish market",
-  "city": "Dar es Salaam",
-  "country": "Tanzania",
-  "iso2": "TZ",
-  "lat": -6.8142,
-  "lng": 39.2901,
-  "tz": "Africa/Dar_es_Salaam",
-  "tier": 2,
-  "layers": [
-   "food",
-   "urban"
-  ],
-  "smells": [
-   {
-    "label": "Fresh fish",
-    "note": null,
-    "basis": "documented",
-    "sources": [
-     "t2a-frommers-dar"
-    ],
-    "day": [
-     3,
-     3,
-     1,
-     0
-    ]
-   },
-   {
-    "label": "Harbour salt air",
-    "note": "Sea Salt",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     2,
-     2,
-     2
-    ]
-   },
-   {
-    "label": "Cooking fires",
-    "note": null,
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     3,
-     2,
-     0
-    ]
-   }
-  ],
-  "story": "Fresh catch is sorted and laid out for buyers from early morning, beside the Kivukoni waterfront.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-frommers-dar"
-  ]
- },
- {
-  "id": "dar-es-salaam-kariakoo-market",
-  "name": "Kariakoo market",
-  "city": "Dar es Salaam",
-  "country": "Tanzania",
-  "iso2": "TZ",
-  "lat": -6.8197,
-  "lng": 39.273,
-  "tz": "Africa/Dar_es_Salaam",
-  "tier": 2,
-  "layers": [
-   "food",
-   "urban"
-  ],
-  "smells": [
-   {
-    "label": "Heaped fresh produce",
-    "note": "Green Leaves",
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-kariakoo"
-    ],
-    "day": [
-     3,
-     3,
-     2,
-     0
-    ]
-   },
-   {
-    "label": "Sacks of cloves and spices",
-    "note": "Clove",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     1,
-     2,
-     2,
-     0
-    ]
-   },
-   {
-    "label": "Ripe mangoes",
-    "note": "Mango",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     3,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "Kariakoo is the city's oldest shopping district and a large part of how its food moves from trader to kitchen.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-citizen-kariakoo",
-   "t2a-wikipedia-kariakoo"
-  ]
- },
- {
-  "id": "suzhou-couples-retreat-garden",
-  "name": "Couple's Retreat Garden",
-  "city": "Suzhou",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 31.3183,
-  "lng": 120.6345,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "nature",
-   "culture"
-  ],
-  "smells": [
-   {
-    "label": "Sweet osmanthus in autumn",
-    "note": "Osmanthus",
-    "basis": "inferred",
-    "sources": [
-     "t2a-chinadiscovery-gardens",
-     "t2a-cgtn-osmanthus"
-    ],
-    "day": [
-     2,
-     2,
-     3,
-     2
-    ]
-   },
-   {
-    "label": "Still pond water",
-    "note": "River Water",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     1,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Mossy rockery",
-    "note": "Moss",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     1,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "A walled classical garden off Pingjiang Road, in a city that took sweet osmanthus as its flower.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-chinadiscovery-gardens",
-   "t2a-cgtn-osmanthus"
-  ],
-  "season": "Osmanthus blooms in autumn"
- },
- {
-  "id": "suzhou-tiger-hill",
-  "name": "Tiger Hill",
-  "city": "Suzhou",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 31.337531,
-  "lng": 120.576167,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "nature",
-   "culture"
-  ],
-  "smells": [
-   {
-    "label": "Potted miniature trees",
-    "note": "Green Leaves",
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-tiger-hill"
-    ],
-    "day": [
-     2,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Spring magnolia",
-    "note": "Magnolia",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Damp stone paths",
-    "note": "Wet Earth",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     3,
-     1,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "A historic hill with a temple founded in the year 327, a well linked to the author of the Tea Classic and a large collection of penjing.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-wikipedia-tiger-hill"
-  ]
- },
- {
-  "id": "ahmedabad-jamalpur-flower-market",
-  "name": "Jamalpur flower market",
-  "city": "Ahmedabad",
-  "country": "India",
-  "iso2": "IN",
-  "lat": 23.0122,
-  "lng": 72.5776,
-  "tz": "Asia/Kolkata",
-  "tier": 2,
-  "layers": [
-   "ingredients",
-   "culture"
-  ],
-  "smells": [
-   {
-    "label": "Marigold heaps",
-    "note": "Marigold",
-    "basis": "inferred",
-    "sources": [
-     "t2a-knocksense-jamalpur"
-    ],
-    "day": [
-     3,
-     2,
-     1,
-     0
-    ]
-   },
-   {
-    "label": "Desi roses",
-    "note": "Rose",
-    "basis": "inferred",
-    "sources": [
-     "t2a-knocksense-jamalpur"
-    ],
-    "day": [
-     3,
-     2,
-     1,
-     0
-    ]
-   },
-   {
-    "label": "Lilies",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-knocksense-jamalpur"
-    ],
-    "day": [
-     3,
-     2,
-     1,
-     0
-    ]
-   }
-  ],
-  "story": "Trading starts before sunrise at Jamalpur, the city's wholesale home for loose flowers and garlands.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-knocksense-jamalpur"
-  ]
- },
- {
-  "id": "ahmedabad-manek-chowk",
-  "name": "Manek Chowk",
-  "city": "Ahmedabad",
-  "country": "India",
-  "iso2": "IN",
-  "lat": 23.02361,
-  "lng": 72.58861,
-  "tz": "Asia/Kolkata",
-  "tier": 2,
-  "layers": [
-   "food",
-   "urban"
-  ],
-  "smells": [
-   {
-    "label": "Buttery pav bhaji",
-    "note": "Spices",
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-manek-chowk"
-    ],
-    "day": [
-     0,
-     0,
-     3,
-     3
-    ]
-   },
-   {
-    "label": "Dosa on the griddle",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-manek-chowk"
-    ],
-    "day": [
-     0,
-     0,
-     3,
-     3
-    ]
-   },
-   {
-    "label": "Morning vegetables",
-    "note": "Green Leaves",
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-manek-chowk"
-    ],
-    "day": [
-     3,
-     1,
-     0,
-     0
-    ]
-   }
-  ],
-  "story": "One square, several lives: produce in the morning, jewellers by day and food stalls after dark.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-wikipedia-manek-chowk"
-  ]
- },
- {
-  "id": "hangzhou-manjuelong-village",
-  "name": "Manjuelong village",
-  "city": "Hangzhou",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 30.2147,
-  "lng": 120.1256,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "nature"
-  ],
-  "smells": [
-   {
-    "label": "Osmanthus blossom",
-    "note": "Osmanthus",
-    "basis": "inferred",
-    "sources": [
-     "t2a-hangzhou-manjuelong"
-    ],
-    "day": [
-     2,
-     2,
-     3,
-     2
-    ]
-   },
-   {
-    "label": "Osmanthus-scented Longjing tea",
-    "note": "Green Tea",
-    "basis": "inferred",
-    "sources": [
-     "t2a-hangzhou-manjuelong"
-    ],
-    "day": [
-     0,
-     2,
-     2,
-     0
-    ]
-   },
-   {
-    "label": "Wooded hillside",
-    "note": "Green Leaves",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     3,
-     2,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "Thousands of osmanthus trees, some more than a century old, grow around this Hangzhou village.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-hangzhou-manjuelong"
-  ],
-  "season": "Osmanthus flowers in early autumn"
- },
- {
-  "id": "hangzhou-longjing-village",
-  "name": "Longjing village",
-  "city": "Hangzhou",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 30.2216,
-  "lng": 120.1076,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "ingredients",
-   "nature"
-  ],
-  "smells": [
-   {
-    "label": "Tea leaves in the pan",
-    "note": "Green Tea",
-    "basis": "inferred",
-    "sources": [
-     "t2a-lonelyplanet-longjing"
-    ],
-    "day": [
-     1,
-     3,
-     1,
-     0
-    ]
-   },
-   {
-    "label": "Roasted chestnut note of new tea",
-    "note": "Chestnut",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     1,
-     2,
-     1,
-     0
-    ]
-   },
-   {
-    "label": "Tea bushes after rain",
-    "note": "Rain",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     1,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "Longjing tea takes its name from this village on the edge of Hangzhou.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-lonelyplanet-longjing"
-  ],
-  "season": "Picking and firing peak in spring"
- },
- {
-  "id": "xian-muslim-quarter",
-  "name": "Muslim Quarter, Beiyuanmen",
-  "city": "Xi'an",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 34.26414,
-  "lng": 108.93897,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "food",
-   "culture"
-  ],
-  "smells": [
-   {
-    "label": "Cumin lamb on charcoal",
-    "note": "Cumin",
-    "basis": "inferred",
-    "sources": [
-     "t2a-chinavigators-muslim-quarter"
-    ],
-    "day": [
-     0,
-     2,
-     3,
-     3
-    ]
-   },
-   {
-    "label": "Chili and hot oil",
-    "note": "Chili",
-    "basis": "inferred",
-    "sources": [
-     "t2a-chinavigators-muslim-quarter"
-    ],
-    "day": [
-     0,
-     2,
-     3,
-     2
-    ]
-   },
-   {
-    "label": "Griddle-baked bread",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-chinavigators-muslim-quarter"
-    ],
-    "day": [
-     2,
-     2,
-     2,
-     2
-    ]
-   }
-  ],
-  "story": "Hui cooks have made these lanes a place to eat: lamb skewers, stewed meat in griddle bread and bowls of noodles.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-chinavigators-muslim-quarter"
-  ]
- },
- {
-  "id": "xian-shuyuanmen",
-  "name": "Shuyuanmen calligraphy street",
-  "city": "Xi'an",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 34.2553,
-  "lng": 108.9475,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "culture",
-   "urban"
-  ],
-  "smells": [
-   {
-    "label": "Ink",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-gpsmycity-shuyuanmen"
-    ],
-    "day": [
-     0,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Stacks of paper",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-gpsmycity-shuyuanmen"
-    ],
-    "day": [
-     0,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Old wood shopfronts",
-    "note": "Dry Wood",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     1,
-     2,
-     1,
-     1
-    ]
-   }
-  ],
-  "story": "Brushes, ink and paper fill the shopfronts of Shuyuanmen, a street serving calligraphers.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-gpsmycity-shuyuanmen"
-  ]
- },
- {
-  "id": "hong-kong-man-mo-temple",
-  "name": "Man Mo Temple",
-  "city": "Hong Kong",
-  "country": "Hong Kong",
-  "iso2": "HK",
-  "lat": 22.283982,
-  "lng": 114.150239,
-  "tz": "Asia/Hong_Kong",
-  "tier": 2,
-  "layers": [
-   "culture"
-  ],
-  "smells": [
-   {
-    "label": "Incense coils",
-    "note": "Incense",
-    "basis": "documented",
-    "sources": [
-     "t2a-klm-man-mo"
-    ],
-    "day": [
-     2,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Sandalwood",
-    "note": "Sandalwood",
-    "basis": "documented",
-    "sources": [
-     "t2a-klm-man-mo"
-    ],
-    "day": [
-     2,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Lacquered wood",
-    "note": "Dry Wood",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     1,
-     1,
-     1,
-     1
-    ]
-   }
-  ],
-  "story": "Incense coils hang in rows from the ceiling of this Sheung Wan temple, each one burning for weeks.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-klm-man-mo"
-  ]
- },
- {
-  "id": "hong-kong-dried-seafood-street",
-  "name": "Dried Seafood Street, Des Voeux Road West",
-  "city": "Hong Kong",
-  "country": "Hong Kong",
-  "iso2": "HK",
-  "lat": 22.2876,
-  "lng": 114.1424,
-  "tz": "Asia/Hong_Kong",
-  "tier": 2,
-  "layers": [
-   "food",
-   "ingredients"
-  ],
-  "smells": [
-   {
-    "label": "Salted and dried seafood",
-    "note": "Salty Notes",
-    "basis": "documented",
-    "sources": [
-     "t2a-scmp-dried-seafood"
-    ],
-    "day": [
-     1,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Fish maw, like seawater",
-    "note": "Sea Water",
-    "basis": "documented",
-    "sources": [
-     "t2a-scmp-dried-seafood"
-    ],
-    "day": [
-     1,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Dried herbs and roots",
-    "note": null,
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     1,
-     2,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "Trams rattle past shopfronts stacked with fish maw, salted fish and other dried goods of the sea.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-scmp-dried-seafood"
-  ]
- },
- {
-  "id": "hong-kong-flower-market",
-  "name": "Flower Market Road, Mong Kok",
-  "city": "Hong Kong",
-  "country": "Hong Kong",
-  "iso2": "HK",
-  "lat": 22.3247,
-  "lng": 114.1707,
-  "tz": "Asia/Hong_Kong",
-  "tier": 2,
-  "layers": [
-   "ingredients",
-   "urban"
-  ],
-  "smells": [
-   {
-    "label": "Cut flowers",
-    "note": null,
-    "basis": "documented",
-    "sources": [
-     "t2a-culturetrip-mongkok",
-     "t2a-wikipedia-mong-kok"
-    ],
-    "day": [
-     2,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Lilies and orchids",
-    "note": "Orchid",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Wet stems and leaves",
-    "note": "Green Leaves",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     3,
-     2,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "Florists crowd a few Kowloon blocks, setting buckets and potted plants out on the pavement.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-culturetrip-mongkok",
-   "t2a-wikipedia-mong-kok"
-  ]
- },
- {
-  "id": "wuhan-hubu-alley",
-  "name": "Hubu Alley",
-  "city": "Wuhan",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 30.5466,
-  "lng": 114.2967,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "food"
-  ],
-  "smells": [
-   {
-    "label": "Sesame paste on hot noodles",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-travelchinaguide-hubu",
-     "t2a-wikipedia-hot-dry-noodles"
-    ],
-    "day": [
-     3,
-     2,
-     1,
-     1
-    ]
-   },
-   {
-    "label": "Fried dough",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-travelchinaguide-hubu"
-    ],
-    "day": [
-     3,
-     2,
-     1,
-     0
-    ]
-   },
-   {
-    "label": "Chili oil",
-    "note": "Chili",
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-hot-dry-noodles"
-    ],
-    "day": [
-     2,
-     2,
-     2,
-     2
-    ]
-   }
-  ],
-  "story": "Breakfast is the draw in this narrow Wuchang lane, from hot dry noodles to fried dough and soup dumplings.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-travelchinaguide-hubu",
-   "t2a-wikipedia-hot-dry-noodles"
-  ]
- },
- {
-  "id": "wuhan-east-lake",
-  "name": "East Lake",
-  "city": "Wuhan",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 30.5583,
-  "lng": 114.4,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "nature"
-  ],
-  "smells": [
-   {
-    "label": "Winter plum blossom",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-travelchinaguide-wuhan"
-    ],
-    "day": [
-     2,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Summer lotus",
-    "note": "Lotus",
-    "basis": "inferred",
-    "sources": [
-     "t2a-travelchinaguide-wuhan",
-     "t2a-wikipedia-east-lake"
-    ],
-    "day": [
-     3,
-     2,
-     1,
-     1
-    ]
-   },
-   {
-    "label": "Lake water",
-    "note": "River Water",
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-east-lake"
-    ],
-    "day": [
-     2,
-     2,
-     2,
-     2
-    ]
-   }
-  ],
-  "story": "A wide lake inside the city, visited for plum blossom in winter and lotus in summer.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-travelchinaguide-wuhan",
-   "t2a-wikipedia-east-lake"
-  ],
-  "season": "Plum in late winter, lotus in summer"
- },
- {
-  "id": "dongguan-liaobu-incense-street",
-  "name": "Yaxiang agarwood street, Liaobu",
-  "city": "Dongguan",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 22.9974,
-  "lng": 113.8747,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "ingredients",
-   "culture"
-  ],
-  "smells": [
-   {
-    "label": "Agarwood",
-    "note": "Agarwood",
-    "basis": "inferred",
-    "sources": [
-     "t2a-abbynews-liaobu"
-    ],
-    "day": [
-     1,
-     2,
-     3,
-     2
-    ]
-   },
-   {
-    "label": "Burning incense",
-    "note": "Incense",
-    "basis": "inferred",
-    "sources": [
-     "t2a-abbynews-liaobu"
-    ],
-    "day": [
-     1,
-     2,
-     2,
-     2
-    ]
-   },
-   {
-    "label": "Wood shavings in workshops",
-    "note": "Dry Wood",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     0,
-     2,
-     2,
-     0
-    ]
-   }
-  ],
-  "story": "Liaobu has traded incense for centuries, and Dongguan agarwood once left from here by river and sea.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-abbynews-liaobu"
-  ]
- },
- {
-  "id": "tianjin-ancient-culture-street",
-  "name": "Ancient Culture Street",
-  "city": "Tianjin",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 39.1422,
-  "lng": 117.193,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "food",
-   "culture"
-  ],
-  "smells": [
-   {
-    "label": "Incense at the Mazu palace",
-    "note": "Incense",
-    "basis": "inferred",
-    "sources": [
-     "t2a-travelchinaguide-tianjin-street"
-    ],
-    "day": [
-     1,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Fried dough twists",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-travelchinaguide-tianjin-street"
-    ],
-    "day": [
-     1,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Sesame",
-    "note": null,
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     1,
-     2,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "Qing-style shopfronts line this walking street by the Hai River, with a palace to the sea goddess Mazu at its centre.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-travelchinaguide-tianjin-street"
-  ]
- },
- {
-  "id": "tianjin-dabei-monastery",
-  "name": "Dabei Monastery",
-  "city": "Tianjin",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 39.15493,
-  "lng": 117.18389,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "culture"
-  ],
-  "smells": [
-   {
-    "label": "Offering incense",
-    "note": "Incense",
-    "basis": "inferred",
-    "sources": [
-     "t2a-travelchinaguide-dabei"
-    ],
-    "day": [
-     2,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Candle wax",
-    "note": "Beeswax",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     1,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Courtyard trees",
-    "note": "Green Leaves",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     2,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "Named for the bodhisattva of compassion it houses, Dabei is a long-standing Buddhist temple in Hebei District.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-travelchinaguide-dabei"
-  ]
- },
- {
-  "id": "alexandria-brazilian-coffee-store",
-  "name": "Brazilian Coffee Stores, Saad Zaghloul Street",
-  "city": "Alexandria",
-  "country": "Egypt",
-  "iso2": "EG",
-  "lat": 31.1992,
-  "lng": 29.9005,
-  "tz": "Africa/Cairo",
-  "tier": 2,
-  "layers": [
-   "food",
-   "urban"
-  ],
-  "smells": [
-   {
-    "label": "Coffee roasting",
-    "note": "Coffee",
-    "basis": "documented",
-    "sources": [
-     "t2a-cairo360-brazilian"
-    ],
-    "day": [
-     3,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Sugar and pastry",
-    "note": "Caramel",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Sea breeze from the Corniche",
-    "note": "Ocean Breeze",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     2,
-     3,
-     2
-    ]
-   }
-  ],
-  "story": "A downtown Alexandria coffee house that roasts and grinds beans, with a counter open to the street.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-cairo360-brazilian"
-  ]
- },
- {
-  "id": "alexandria-montaza-gardens",
-  "name": "Montaza Palace gardens",
-  "city": "Alexandria",
-  "country": "Egypt",
-  "iso2": "EG",
-  "lat": 31.2886,
-  "lng": 30.0159,
-  "tz": "Africa/Cairo",
-  "tier": 2,
-  "layers": [
-   "nature"
-  ],
-  "smells": [
-   {
-    "label": "Flower beds of the royal gardens",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-montaza"
-    ],
-    "day": [
-     2,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Sea air off the beach",
-    "note": "Sea Salt",
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-montaza"
-    ],
-    "day": [
-     3,
-     2,
-     3,
-     2
-    ]
-   },
-   {
-    "label": "Palm and pine shade",
-    "note": "Pine",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     2,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "The former royal gardens at Montaza are open as a public park on a low plateau above a Mediterranean beach.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-wikipedia-montaza"
-  ]
- },
- {
-  "id": "foshan-ancestral-temple",
-  "name": "Foshan Ancestral Temple",
-  "city": "Foshan",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 23.0286,
-  "lng": 113.1125,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "culture"
-  ],
-  "smells": [
-   {
-    "label": "Incense smoke",
-    "note": "Incense",
-    "basis": "inferred",
-    "sources": [
-     "t2a-intotravelchina-foshan"
-    ],
-    "day": [
-     1,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Pond water",
-    "note": "River Water",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     1,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Old trees",
-    "note": "Tree Bark",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     1,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "Old trees ring the pond of this temple complex, known for its Lingnan carving and folk rites.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-intotravelchina-foshan"
-  ]
- },
- {
-  "id": "foshan-nanfeng-kiln",
-  "name": "Nanfeng Ancient Kiln",
-  "city": "Foshan",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 23.00722,
-  "lng": 113.07222,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "culture",
-   "ingredients"
-  ],
-  "smells": [
-   {
-    "label": "Pine wood fire",
-    "note": "Pine",
-    "basis": "inferred",
-    "sources": [
-     "t2a-cgtn-nanfeng"
-    ],
-    "day": [
-     1,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Wet clay",
-    "note": "Clay",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     1,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Warm brick and ash",
-    "note": "Mineral Notes",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     1,
-     2,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "A long dragon kiln in Shiwan has been firing pottery for some 500 years and is still in use.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-cgtn-nanfeng"
-  ]
- },
- {
-  "id": "nagoya-atsuta-shrine",
-  "name": "Atsuta Shrine",
-  "city": "Nagoya",
-  "country": "Japan",
-  "iso2": "JP",
-  "lat": 35.126509,
-  "lng": 136.908698,
-  "tz": "Asia/Tokyo",
-  "tier": 2,
-  "layers": [
-   "nature",
-   "culture"
-  ],
-  "smells": [
-   {
-    "label": "Camphor trees",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-jal-atsuta"
-    ],
-    "day": [
-     2,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Cypress wood of the halls",
-    "note": "Hinoki",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Damp gravel and earth",
-    "note": "Wet Earth",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     3,
-     1,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "Camphor trees said to be a thousand years old stand in the grounds of this long-venerated shrine.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-jal-atsuta"
-  ]
- },
- {
-  "id": "nagoya-osu-kannon",
-  "name": "Osu Kannon and arcade",
-  "city": "Nagoya",
-  "country": "Japan",
-  "iso2": "JP",
-  "lat": 35.1598,
-  "lng": 136.9,
-  "tz": "Asia/Tokyo",
-  "tier": 2,
-  "layers": [
-   "culture",
-   "urban"
-  ],
-  "smells": [
-   {
-    "label": "Antiques at the monthly fair",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-osu-kannon"
-    ],
-    "day": [
-     1,
-     2,
-     1,
-     0
-    ]
-   },
-   {
-    "label": "Temple incense",
-    "note": "Incense",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     1,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Soy-glazed snacks on the grill",
-    "note": null,
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     0,
-     2,
-     3,
-     1
-    ]
-   }
-  ],
-  "story": "A Buddhist temple founded around 1333 and since moved to central Nagoya, where a street fair with antiques is held on the 18th of each month.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-wikipedia-osu-kannon"
-  ]
- },
- {
-  "id": "johannesburg-oriental-plaza",
-  "name": "Oriental Plaza, Fordsburg",
-  "city": "Johannesburg",
-  "country": "South Africa",
-  "iso2": "ZA",
-  "lat": -26.204333,
-  "lng": 28.024611,
-  "tz": "Africa/Johannesburg",
-  "tier": 2,
-  "layers": [
-   "ingredients",
-   "urban"
-  ],
-  "smells": [
-   {
-    "label": "Spice counters",
-    "note": "Spices",
-    "basis": "inferred",
-    "sources": [
-     "t2a-saho-oriental-plaza"
-    ],
-    "day": [
-     0,
-     3,
-     2,
-     0
-    ]
-   },
-   {
-    "label": "Cardamom and cloves",
-    "note": "Cardamom",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     0,
-     2,
-     2,
-     0
-    ]
-   },
-   {
-    "label": "Frying samoosas",
-    "note": null,
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     0,
-     3,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "Fordsburg's shopping centre gathers spice merchants, fabric sellers and small eateries in one place.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-wikipedia-oriental-plaza",
-   "t2a-saho-oriental-plaza"
-  ]
- },
- {
-  "id": "johannesburg-botanical-garden",
-  "name": "Johannesburg Botanical Garden",
-  "city": "Johannesburg",
-  "country": "South Africa",
-  "iso2": "ZA",
-  "lat": -26.1525,
-  "lng": 28.00278,
-  "tz": "Africa/Johannesburg",
-  "tier": 2,
-  "layers": [
-   "nature"
-  ],
-  "smells": [
-   {
-    "label": "Roses",
-    "note": "Rose",
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-jbg"
-    ],
-    "day": [
-     2,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Trees in leaf",
-    "note": "Green Leaves",
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-jbg"
-    ],
-    "day": [
-     2,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Rain on warm soil",
-    "note": "Wet Earth",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     1,
-     1,
-     3,
-     1
-    ]
-   }
-  ],
-  "story": "These Emmarentia gardens grew out of a large rose garden planted in 1964, still known locally as the Rose Garden.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-wikipedia-jbg"
-  ]
- },
- {
-  "id": "chongqing-ciqikou",
-  "name": "Ciqikou old town",
-  "city": "Chongqing",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 29.5812,
-  "lng": 106.4497,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "food",
-   "culture"
-  ],
-  "smells": [
-   {
-    "label": "Chili oil bubbling",
-    "note": "Chili",
-    "basis": "documented",
-    "sources": [
-     "t2a-cq-ciqikou"
-    ],
-    "day": [
-     1,
-     3,
-     3,
-     2
-    ]
-   },
-   {
-    "label": "Sichuan pepper",
-    "note": "Sichuan Pepper",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     1,
-     2,
-     3,
-     2
-    ]
-   },
-   {
-    "label": "River damp",
-    "note": "River Water",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     3,
-     1,
-     2,
-     2
-    ]
-   }
-  ],
-  "story": "In the old streets of Ciqikou, a cook stirs red chili oil with a large scoop while visitors stop to watch.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-cq-ciqikou"
-  ]
- },
- {
-  "id": "chongqing-nanshan-botanical-garden",
-  "name": "Nanshan Botanical Garden",
-  "city": "Chongqing",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 29.5552,
-  "lng": 106.6287,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "nature"
-  ],
-  "smells": [
-   {
-    "label": "Wintersweet blossom",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-ichongqing-wintersweet"
-    ],
-    "day": [
-     2,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Hill woodland",
-    "note": "Green Leaves",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Mist on damp ground",
-    "note": "Wet Earth",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     3,
-     1,
-     1,
-     2
-    ]
-   }
-  ],
-  "story": "The botanical garden on Nanshan keeps a wintersweet area within its plum blossom garden, for flowers that open in deep winter.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-ichongqing-wintersweet"
-  ],
-  "season": "Wintersweet blooms in deep winter"
- },
- {
-  "id": "shenyang-xita-street",
-  "name": "Xita Korean street",
-  "city": "Shenyang",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 41.7966,
-  "lng": 123.4005,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "food",
-   "urban"
-  ],
-  "smells": [
-   {
-    "label": "Meat on table grills",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-chinadaily-xita"
-    ],
-    "day": [
-     0,
-     2,
-     3,
-     3
-    ]
-   },
-   {
-    "label": "Kimchi and pickles",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-chinadaily-xita"
-    ],
-    "day": [
-     1,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Garlic and chili paste",
-    "note": "Chili",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     1,
-     2,
-     3,
-     2
-    ]
-   }
-  ],
-  "story": "Xita is the city's Korean quarter, where barbecue sizzles and pickled vegetables are sold at market.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-chinadaily-xita"
-  ]
- },
- {
-  "id": "shenyang-beiling-park",
-  "name": "Beiling Park",
-  "city": "Shenyang",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 41.8448,
-  "lng": 123.4236,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "nature",
-   "culture"
-  ],
-  "smells": [
-   {
-    "label": "Old pines",
-    "note": "Pine",
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-beiling-park"
-    ],
-    "day": [
-     3,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Lake water",
-    "note": "River Water",
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-beiling-park"
-    ],
-    "day": [
-     2,
-     1,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Cold dry winter air",
-    "note": "Airy Notes",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     3,
-     2,
-     2,
-     2
-    ]
-   }
-  ],
-  "story": "A very large park of pine trees and lakes surrounds historic buildings in the north of Shenyang.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-wikipedia-beiling-park"
-  ]
- },
- {
-  "id": "riyadh-souq-al-zal",
-  "name": "Souq Al Zal",
-  "city": "Riyadh",
-  "country": "Saudi Arabia",
-  "iso2": "SA",
-  "lat": 24.6295,
-  "lng": 46.7118,
-  "tz": "Asia/Riyadh",
-  "tier": 2,
-  "layers": [
-   "ingredients",
-   "culture"
-  ],
-  "smells": [
-   {
-    "label": "Oud smoke",
-    "note": "Oud",
-    "basis": "documented",
-    "sources": [
-     "t2a-lorient-alzal"
-    ],
-    "day": [
-     0,
-     2,
-     3,
-     3
-    ]
-   },
-   {
-    "label": "Amber",
-    "note": "Amber",
-    "basis": "documented",
-    "sources": [
-     "t2a-lorient-alzal"
-    ],
-    "day": [
-     0,
-     2,
-     2,
-     2
-    ]
-   },
-   {
-    "label": "Wool carpets",
-    "note": null,
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     0,
-     2,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "Carpets, cloaks, perfumes and incense are traded in Riyadh's old market, where a seller may hold out a burner.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-lorient-alzal"
-  ]
- },
- {
-  "id": "riyadh-bujairi-diriyah",
-  "name": "Bujairi Terrace, Diriyah",
-  "city": "Riyadh",
-  "country": "Saudi Arabia",
-  "iso2": "SA",
-  "lat": 24.7343,
-  "lng": 46.5756,
-  "tz": "Asia/Riyadh",
-  "tier": 2,
-  "layers": [
-   "food",
-   "culture"
-  ],
-  "smells": [
-   {
-    "label": "Najdi coffee brewing",
-    "note": "Coffee",
-    "basis": "inferred",
-    "sources": [
-     "t2a-arabnews-diriyah-coffee"
-    ],
-    "day": [
-     1,
-     1,
-     3,
-     3
-    ]
-   },
-   {
-    "label": "Cardamom",
-    "note": "Cardamom",
-    "basis": "inferred",
-    "sources": [
-     "t2a-arabnews-diriyah-coffee"
-    ],
-    "day": [
-     1,
-     1,
-     3,
-     3
-    ]
-   },
-   {
-    "label": "Saffron and clove",
-    "note": "Saffron",
-    "basis": "inferred",
-    "sources": [
-     "t2a-arabnews-diriyah-coffee"
-    ],
-    "day": [
-     1,
-     1,
-     2,
-     2
-    ]
-   },
-   {
-    "label": "Palm groves in the valley",
-    "note": "Green Leaves",
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-diriyah"
-    ],
-    "day": [
-     2,
-     1,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "Across the valley from At-Turaif, visitors have been greeted with Najdi coffee and shown how it is spiced.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-arabnews-diriyah-coffee",
-   "t2a-wikipedia-diriyah"
-  ]
- },
- {
-  "id": "surat-chauta-bazaar",
-  "name": "Chauta Bazaar",
-  "city": "Surat",
-  "country": "India",
-  "iso2": "IN",
-  "lat": 21.1975,
-  "lng": 72.8235,
-  "tz": "Asia/Kolkata",
-  "tier": 2,
-  "layers": [
-   "ingredients",
-   "urban"
-  ],
-  "smells": [
-   {
-    "label": "Grocery counters",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-chauta"
-    ],
-    "day": [
-     0,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Spice shops",
-    "note": "Spices",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     0,
-     3,
-     3,
-     2
-    ]
-   },
-   {
-    "label": "Pickles in oil",
-    "note": null,
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     0,
-     2,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "Shops grew up around a temple here in the early 1700s, selling utensils, clothes, cosmetics and groceries to women who came to worship.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-wikipedia-chauta"
-  ]
- },
- {
-  "id": "surabaya-ampel",
-  "name": "Ampel quarter",
-  "city": "Surabaya",
-  "country": "Indonesia",
-  "iso2": "ID",
-  "lat": -7.230306,
-  "lng": 112.742853,
-  "tz": "Asia/Jakarta",
-  "tier": 2,
-  "layers": [
-   "culture",
-   "ingredients"
-  ],
-  "smells": [
-   {
-    "label": "Perfume oils",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-arrivalguides-ampel"
-    ],
-    "day": [
-     0,
-     2,
-     3,
-     2
-    ]
-   },
-   {
-    "label": "Dates",
-    "note": "Date",
-    "basis": "inferred",
-    "sources": [
-     "t2a-arrivalguides-ampel"
-    ],
-    "day": [
-     1,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Grilled lamb",
-    "note": null,
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     0,
-     1,
-     3,
-     2
-    ]
-   }
-  ],
-  "story": "In the Arab quarter, stalls around Pasar Ampel sell dates, perfumes, prayer mats and caps.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-arrivalguides-ampel"
-  ]
- },
- {
-  "id": "surabaya-pabean-market",
-  "name": "Pabean market",
-  "city": "Surabaya",
-  "country": "Indonesia",
-  "iso2": "ID",
-  "lat": -7.2345,
-  "lng": 112.7378,
-  "tz": "Asia/Jakarta",
-  "tier": 2,
-  "layers": [
-   "food",
-   "ingredients"
-  ],
-  "smells": [
-   {
-    "label": "Onions and garlic",
-    "note": null,
-    "basis": "documented",
-    "sources": [
-     "t2a-whiteboard-pabean"
-    ],
-    "day": [
-     2,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Fresh fish",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-lonelyplanet-pabean"
-    ],
-    "day": [
-     2,
-     0,
-     2,
-     3
-    ]
-   },
-   {
-    "label": "Sacks of spices",
-    "note": "Spices",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     3,
-     2,
-     0
-    ]
-   }
-  ],
-  "story": "Dating to 1899, Pabean trades onions and garlic, and from late afternoon part of it turns over to freshly caught fish.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-whiteboard-pabean",
-   "t2a-lonelyplanet-pabean"
-  ]
- },
- {
-  "id": "surabaya-house-of-sampoerna",
-  "name": "House of Sampoerna",
-  "city": "Surabaya",
-  "country": "Indonesia",
-  "iso2": "ID",
-  "lat": -7.230813,
-  "lng": 112.734247,
-  "tz": "Asia/Jakarta",
-  "tier": 2,
-  "layers": [
-   "culture",
-   "ingredients"
-  ],
-  "smells": [
-   {
-    "label": "Cloves",
-    "note": "Clove",
-    "basis": "inferred",
-    "sources": [
-     "t2a-lonelyplanet-sampoerna",
-     "t2a-wikipedia-kretek"
-    ],
-    "day": [
-     0,
-     2,
-     1,
-     0
-    ]
-   },
-   {
-    "label": "Cured tobacco",
-    "note": "Tobacco",
-    "basis": "inferred",
-    "sources": [
-     "t2a-lonelyplanet-sampoerna",
-     "t2a-wikipedia-kretek"
-    ],
-    "day": [
-     0,
-     2,
-     1,
-     0
-    ]
-   },
-   {
-    "label": "Old wood floors",
-    "note": "Teak",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     0,
-     2,
-     1,
-     1
-    ]
-   }
-  ],
-  "story": "A museum here tells the story of kretek, Indonesia's clove cigarette, and shows how it is rolled.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-lonelyplanet-sampoerna",
-   "t2a-wikipedia-kretek"
-  ]
- },
- {
-  "id": "pune-mahatma-phule-mandai",
-  "name": "Mahatma Phule Mandai",
-  "city": "Pune",
-  "country": "India",
-  "iso2": "IN",
-  "lat": 18.512941,
-  "lng": 73.856298,
-  "tz": "Asia/Kolkata",
-  "tier": 2,
-  "layers": [
-   "food",
-   "urban"
-  ],
-  "smells": [
-   {
-    "label": "Fresh vegetables",
-    "note": "Green Leaves",
-    "basis": "inferred",
-    "sources": [
-     "t2a-dna-mandai",
-     "t2a-wikipedia-mandai"
-    ],
-    "day": [
-     3,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Coriander bunches",
-    "note": "Coriander",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     3,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Flower strings",
-    "note": "Marigold",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     3,
-     2,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "A colonial-era market hall remains the city's best-known place for buying vegetables at retail.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-dna-mandai",
-   "t2a-wikipedia-mandai"
-  ]
- },
- {
-  "id": "pune-kayani-bakery",
-  "name": "Kayani Bakery",
-  "city": "Pune",
-  "country": "India",
-  "iso2": "IN",
-  "lat": 18.5143,
-  "lng": 73.8786,
-  "tz": "Asia/Kolkata",
-  "tier": 2,
-  "layers": [
-   "food"
-  ],
-  "smells": [
-   {
-    "label": "Warm butter",
-    "note": null,
-    "basis": "documented",
-    "sources": [
-     "t2a-afar-kayani"
-    ],
-    "day": [
-     0,
-     2,
-     3,
-     0
-    ]
-   },
-   {
-    "label": "Melting sugar",
-    "note": "Caramel",
-    "basis": "documented",
-    "sources": [
-     "t2a-afar-kayani"
-    ],
-    "day": [
-     0,
-     2,
-     3,
-     0
-    ]
-   },
-   {
-    "label": "Vanilla",
-    "note": "Vanilla",
-    "basis": "documented",
-    "sources": [
-     "t2a-afar-kayani"
-    ],
-    "day": [
-     0,
-     2,
-     3,
-     0
-    ]
-   }
-  ],
-  "story": "Queues form morning and afternoon at this 1950s Camp bakery, mostly for its Shrewsbury biscuits.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-afar-kayani"
-  ]
- },
- {
-  "id": "baghdad-mutanabbi-street",
-  "name": "Mutanabbi Street and Shabandar Cafe",
-  "city": "Baghdad",
-  "country": "Iraq",
-  "iso2": "IQ",
-  "lat": 33.340954,
-  "lng": 44.388843,
-  "tz": "Asia/Baghdad",
-  "tier": 2,
-  "layers": [
-   "culture",
-   "urban"
-  ],
-  "smells": [
-   {
-    "label": "Cardamom tea",
-    "note": "Cardamom",
-    "basis": "inferred",
-    "sources": [
-     "t2a-pointsoflife-baghdad"
-    ],
-    "day": [
-     2,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Water-pipe tobacco",
-    "note": "Tobacco",
-    "basis": "inferred",
-    "sources": [
-     "t2a-pointsoflife-baghdad"
-    ],
-    "day": [
-     0,
-     2,
-     2,
-     2
-    ]
-   },
-   {
-    "label": "Old books and newsprint",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-mutanabbi"
-    ],
-    "day": [
-     2,
-     3,
-     2,
-     0
-    ]
-   }
-  ],
-  "story": "Booksellers line this historic street, and the Shabandar cafe fills with people talking over sweet tea.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-pointsoflife-baghdad",
-   "t2a-wikipedia-mutanabbi"
-  ]
- },
- {
-  "id": "baghdad-shorja-market",
-  "name": "Shorja market",
-  "city": "Baghdad",
-  "country": "Iraq",
-  "iso2": "IQ",
-  "lat": 33.33937,
-  "lng": 44.39445,
-  "tz": "Asia/Baghdad",
-  "tier": 2,
-  "layers": [
-   "ingredients"
-  ],
-  "smells": [
-   {
-    "label": "Spice stalls",
-    "note": "Spices",
-    "basis": "inferred",
-    "sources": [
-     "t2a-arrivalguides-baghdad"
-    ],
-    "day": [
-     1,
-     3,
-     2,
-     0
-    ]
-   },
-   {
-    "label": "Dates",
-    "note": "Date",
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-shorja"
-    ],
-    "day": [
-     1,
-     2,
-     2,
-     0
-    ]
-   },
-   {
-    "label": "Dried lime",
-    "note": "Lime",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     1,
-     2,
-     2,
-     0
-    ]
-   }
-  ],
-  "story": "Shorja is an old trading bazaar of the city centre, known for spices, textiles and everyday curios.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-arrivalguides-baghdad",
-   "t2a-wikipedia-shorja"
-  ]
- },
- {
-  "id": "khartoum-tuti-island",
-  "name": "Tuti Island",
-  "city": "Khartoum",
-  "country": "Sudan",
-  "iso2": "SD",
-  "lat": 15.617,
-  "lng": 32.517,
-  "tz": "Africa/Khartoum",
-  "tier": 2,
-  "layers": [
-   "nature",
-   "food"
-  ],
-  "smells": [
-   {
-    "label": "Vegetable fields",
-    "note": "Green Leaves",
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-tuti"
-    ],
-    "day": [
-     3,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Lime groves",
-    "note": "Lime",
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-tuti"
-    ],
-    "day": [
-     2,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "River water",
-    "note": "River Water",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     3,
-     2,
-     2,
-     2
-    ]
-   }
-  ],
-  "story": "Farms and lime groves covered much of this island where the Niles meet. The war that began in April 2023 cut deep into life here; by October 2024 nearly all its residents had left.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-wikipedia-tuti"
-  ],
-  "season": "Smells as recorded before the war that began in April 2023"
- },
- {
-  "id": "khartoum-omdurman-souq",
-  "name": "Omdurman Souq",
-  "city": "Khartoum",
-  "country": "Sudan",
-  "iso2": "SD",
-  "lat": 15.6466,
-  "lng": 32.4777,
-  "tz": "Africa/Khartoum",
-  "tier": 2,
-  "layers": [
-   "ingredients",
-   "culture"
-  ],
-  "smells": [
-   {
-    "label": "Spices",
-    "note": "Spices",
-    "basis": "inferred",
-    "sources": [
-     "t2a-lonelyplanet-omdurman"
-    ],
-    "day": [
-     1,
-     3,
-     2,
-     0
-    ]
-   },
-   {
-    "label": "Gum arabic and incense resins",
-    "note": "Gum Arabic",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     1,
-     2,
-     2,
-     0
-    ]
-   },
-   {
-    "label": "Worked leather",
-    "note": "Leather",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     0,
-     2,
-     2,
-     0
-    ]
-   }
-  ],
-  "story": "Omdurman's great souq has long traded spices, textiles and crafts. In the war that began in April 2023 the city was occupied by the Rapid Support Forces until May 2025.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-lonelyplanet-omdurman",
-   "t2a-wikipedia-omdurman"
-  ],
-  "season": "Described as it was before the war that began in April 2023"
- },
- {
-  "id": "nanjing-linggu-temple",
-  "name": "Linggu Temple",
-  "city": "Nanjing",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 32.054982,
-  "lng": 118.867826,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "nature",
-   "culture"
-  ],
-  "smells": [
-   {
-    "label": "Osmanthus in full bloom",
-    "note": "Osmanthus",
-    "basis": "documented",
-    "sources": [
-     "t2a-asianews-nanjing"
-    ],
-    "day": [
-     2,
-     2,
-     3,
-     2
-    ]
-   },
-   {
-    "label": "Temple incense",
-    "note": "Incense",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     1,
-     2,
-     2,
-     0
-    ]
-   },
-   {
-    "label": "Forest floor",
-    "note": "Wet Earth",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     3,
-     1,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "An osmanthus more than 120 years old draws autumn visitors to this temple in the wooded hills of Zhongshan.",
-  "storyBasis": "documented",
-  "sources": [
-   "t2a-asianews-nanjing"
-  ],
-  "season": "Osmanthus blooms in autumn"
- },
- {
-  "id": "nanjing-plum-blossom-hill",
-  "name": "Plum Blossom Hill",
-  "city": "Nanjing",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 32.058271,
-  "lng": 118.839631,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "nature"
-  ],
-  "smells": [
-   {
-    "label": "Plum blossom",
-    "note": null,
-    "basis": "documented",
-    "sources": [
-     "t2a-lonelyplanet-plum-hill",
-     "t2a-wikipedia-ming-xiaoling"
-    ],
-    "day": [
-     2,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Early spring grass",
-    "note": "Grass",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Damp soil",
-    "note": "Soil",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     3,
-     1,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "Within the Ming tomb grounds, a large stand of plum trees brings crowds out as the cold season ends.",
-  "storyBasis": "documented",
-  "sources": [
-   "t2a-lonelyplanet-plum-hill",
-   "t2a-wikipedia-ming-xiaoling"
-  ],
-  "season": "Late winter to early spring"
- },
- {
-  "id": "santiago-mercado-central",
-  "name": "Mercado Central",
-  "city": "Santiago",
-  "country": "Chile",
-  "iso2": "CL",
-  "lat": -33.43361,
-  "lng": -70.65111,
-  "tz": "America/Santiago",
-  "tier": 2,
-  "layers": [
-   "food"
-  ],
-  "smells": [
-   {
-    "label": "Fresh fish at the entrance",
-    "note": null,
-    "basis": "documented",
-    "sources": [
-     "t2a-jetsettingfools-santiago"
-    ],
-    "day": [
-     2,
-     3,
-     2,
-     0
-    ]
-   },
-   {
-    "label": "Seafood cooking",
-    "note": "Marine Notes",
-    "basis": "inferred",
-    "sources": [
-     "t2a-jetsettingfools-santiago"
-    ],
-    "day": [
-     0,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Lemon squeezed over shellfish",
-    "note": "Lemon",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     0,
-     2,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "Under a cast-iron roof from the nineteenth century, fish on ice rings a floor of seafood restaurants.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-jetsettingfools-santiago",
-   "t2a-wikipedia-santiago-mc"
-  ]
- },
- {
-  "id": "santiago-la-vega-central",
-  "name": "La Vega Central",
-  "city": "Santiago",
-  "country": "Chile",
-  "iso2": "CL",
-  "lat": -33.4302,
-  "lng": -70.6497,
-  "tz": "America/Santiago",
-  "tier": 2,
-  "layers": [
-   "food",
-   "ingredients"
-  ],
-  "smells": [
-   {
-    "label": "Cilantro",
-    "note": "Coriander",
-    "basis": "documented",
-    "sources": [
-     "t2a-biobio-lavega"
-    ],
-    "day": [
-     3,
-     3,
-     2,
-     0
-    ]
-   },
-   {
-    "label": "Strawberries",
-    "note": "Strawberry",
-    "basis": "documented",
-    "sources": [
-     "t2a-biobio-lavega"
-    ],
-    "day": [
-     3,
-     3,
-     2,
-     0
-    ]
-   },
-   {
-    "label": "Ripe peaches and figs",
-    "note": "Peach",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     3,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "Cilantro and strawberries make themselves known among the stalls of Santiago's big produce market.",
-  "storyBasis": "documented",
-  "sources": [
-   "t2a-biobio-lavega",
-   "t2a-wikipedia-la-vega"
-  ]
- },
- {
-  "id": "addis-ababa-tomoca",
-  "name": "Tomoca coffee roastery",
-  "city": "Addis Ababa",
-  "country": "Ethiopia",
-  "iso2": "ET",
-  "lat": 9.0349,
-  "lng": 38.7512,
-  "tz": "Africa/Addis_Ababa",
-  "tier": 2,
-  "layers": [
-   "food",
-   "ingredients"
-  ],
-  "smells": [
-   {
-    "label": "Beans roasting",
-    "note": "Coffee",
-    "basis": "documented",
-    "sources": [
-     "t2a-tripmasters-addis"
-    ],
-    "day": [
-     3,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Ground coffee in paper bags",
-    "note": "Coffee",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Steamed milk",
-    "note": "Milk",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     3,
-     2,
-     1,
-     0
-    ]
-   }
-  ],
-  "story": "Tomoca is one of the city's long-standing coffee names, and it roasts its own beans on the premises.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-tripmasters-addis"
-  ]
- },
- {
-  "id": "addis-ababa-merkato",
-  "name": "Merkato",
-  "city": "Addis Ababa",
-  "country": "Ethiopia",
-  "iso2": "ET",
-  "lat": 9.03056,
-  "lng": 38.73889,
-  "tz": "Africa/Addis_Ababa",
-  "tier": 2,
-  "layers": [
-   "ingredients",
-   "urban"
-  ],
-  "smells": [
-   {
-    "label": "Spice sacks, berbere reds",
-    "note": "Spices",
-    "basis": "inferred",
-    "sources": [
-     "t2a-lonelyplanet-merkato"
-    ],
-    "day": [
-     1,
-     3,
-     2,
-     0
-    ]
-   },
-   {
-    "label": "Green coffee",
-    "note": "Coffee",
-    "basis": "inferred",
-    "sources": [
-     "t2a-lonelyplanet-merkato",
-     "t2a-wikipedia-merkato"
-    ],
-    "day": [
-     1,
-     2,
-     2,
-     0
-    ]
-   },
-   {
-    "label": "Frankincense",
-    "note": "Frankincense",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     1,
-     2,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "Merkato covers a large district, where coffee merchants, spice sellers and fruit traders work its narrow streets.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-lonelyplanet-merkato",
-   "t2a-wikipedia-merkato"
-  ]
- },
- {
-  "id": "madrid-chocolateria-san-gines",
-  "name": "Chocolatería San Ginés",
-  "city": "Madrid",
-  "country": "Spain",
-  "iso2": "ES",
-  "lat": 40.41667,
-  "lng": -3.70694,
-  "tz": "Europe/Madrid",
-  "tier": 2,
-  "layers": [
-   "food"
-  ],
-  "smells": [
-   {
-    "label": "Frying churros",
-    "note": null,
-    "basis": "documented",
-    "sources": [
-     "t2a-independiente-sangines"
-    ],
-    "day": [
-     3,
-     2,
-     2,
-     2
-    ]
-   },
-   {
-    "label": "Thick hot chocolate",
-    "note": "Chocolate",
-    "basis": "inferred",
-    "sources": [
-     "t2a-independiente-sangines"
-    ],
-    "day": [
-     3,
-     2,
-     3,
-     2
-    ]
-   },
-   {
-    "label": "Morning coffee",
-    "note": "Coffee",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     3,
-     2,
-     1,
-     0
-    ]
-   }
-  ],
-  "story": "In a quiet passage away from the city noise, this long-running chocolate house serves crisp churros with cups of chocolate.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-independiente-sangines"
-  ]
- },
- {
-  "id": "madrid-rosaleda-parque-del-oeste",
-  "name": "Rosaleda, Parque del Oeste",
-  "city": "Madrid",
-  "country": "Spain",
-  "iso2": "ES",
-  "lat": 40.42833,
-  "lng": -3.72417,
-  "tz": "Europe/Madrid",
-  "tier": 2,
-  "layers": [
-   "nature"
-  ],
-  "smells": [
-   {
-    "label": "Roses",
-    "note": "Rose",
-    "basis": "inferred",
-    "sources": [
-     "t2a-esmadrid-rosaleda",
-     "t2a-wikipedia-parque-oeste"
-    ],
-    "day": [
-     2,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Clipped hedges",
-    "note": "Green Leaves",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Watered lawn",
-    "note": "Cut Grass",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     3,
-     1,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "A rose garden within the Parque del Oeste, planted with hundreds of varieties.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-esmadrid-rosaleda",
-   "t2a-wikipedia-parque-oeste"
-  ],
-  "season": "Roses peak in May and June"
- },
- {
-  "id": "houston-mcgovern-centennial-gardens",
-  "name": "McGovern Centennial Gardens",
-  "city": "Houston",
-  "country": "United States",
-  "iso2": "US",
-  "lat": 29.721,
-  "lng": -95.387,
-  "tz": "America/Chicago",
-  "tier": 2,
-  "layers": [
-   "nature"
-  ],
-  "smells": [
-   {
-    "label": "Roses",
-    "note": "Rose",
-    "basis": "inferred",
-    "sources": [
-     "t2a-houstontx-gardens",
-     "t2a-wikipedia-mcgovern"
-    ],
-    "day": [
-     2,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Kitchen herbs",
-    "note": "Basil",
-    "basis": "inferred",
-    "sources": [
-     "t2a-houstontx-gardens"
-    ],
-    "day": [
-     2,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Warm lawn after rain",
-    "note": "Cut Grass",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     2,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "Rose beds, a woodland garden and a plot of vegetables and herbs sit together in Hermann Park.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-houstontx-gardens",
-   "t2a-wikipedia-mcgovern"
-  ]
- },
- {
-  "id": "houston-farmers-market-airline",
-  "name": "Houston Farmers Market, Airline Drive",
-  "city": "Houston",
-  "country": "United States",
-  "iso2": "US",
-  "lat": 29.8163,
-  "lng": -95.3798,
-  "tz": "America/Chicago",
-  "tier": 2,
-  "layers": [
-   "food"
-  ],
-  "smells": [
-   {
-    "label": "Fresh and dried chiles",
-    "note": "Chili",
-    "basis": "inferred",
-    "sources": [
-     "t2a-houstonia-markets"
-    ],
-    "day": [
-     2,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Ripe produce",
-    "note": "Melon",
-    "basis": "inferred",
-    "sources": [
-     "t2a-houstonia-markets"
-    ],
-    "day": [
-     2,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Cilantro",
-    "note": "Coriander",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     3,
-     2,
-     0
-    ]
-   }
-  ],
-  "story": "Crates of vegetables and fresh and dried chiles fill the daily produce market on Airline Drive.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-houstonia-markets"
-  ]
- },
- {
-  "id": "harbin-central-street",
-  "name": "Central Street (Zhongyang Dajie)",
-  "city": "Harbin",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 45.7716,
-  "lng": 126.6196,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "food",
-   "urban"
-  ],
-  "smells": [
-   {
-    "label": "Smoked red sausage",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-trip-harbin-food"
-    ],
-    "day": [
-     1,
-     2,
-     3,
-     2
-    ]
-   },
-   {
-    "label": "Sourdough dalieba bread",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-trip-harbin-food"
-    ],
-    "day": [
-     3,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Icy river air",
-    "note": "Airy Notes",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     3,
-     2,
-     3,
-     3
-    ]
-   }
-  ],
-  "story": "Harbin's best-known walking street, where visitors pick up smoked red sausage and big round loaves of bread.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-trip-harbin-food",
-   "t2a-wikipedia-harbin"
-  ]
- },
- {
-  "id": "harbin-lilac-park",
-  "name": "Qunli Lilac Park",
-  "city": "Harbin",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 45.7417,
-  "lng": 126.5646,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "nature"
-  ],
-  "smells": [
-   {
-    "label": "Lilac in bloom",
-    "note": "Lilac",
-    "basis": "inferred",
-    "sources": [
-     "t2a-chinadaily-lilac",
-     "t2a-wikipedia-harbin"
-    ],
-    "day": [
-     2,
-     2,
-     3,
-     2
-    ]
-   },
-   {
-    "label": "New grass",
-    "note": "Grass",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Thawed soil",
-    "note": "Soil",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     3,
-     1,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "Lilac is the city flower, and in May the planted parks and streets of Harbin turn to it.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-chinadaily-lilac",
-   "t2a-wikipedia-harbin"
-  ],
-  "season": "May to early June"
- },
- {
-  "id": "dallas-pecan-lodge",
-  "name": "Pecan Lodge, Deep Ellum",
-  "city": "Dallas",
-  "country": "United States",
-  "iso2": "US",
-  "lat": 32.78444,
-  "lng": -96.78056,
-  "tz": "America/Chicago",
-  "tier": 2,
-  "layers": [
-   "food"
-  ],
-  "smells": [
-   {
-    "label": "Wood smoke, mesquite and oak",
-    "note": "Oak",
-    "basis": "inferred",
-    "sources": [
-     "t2a-texasmonthly-pecan"
-    ],
-    "day": [
-     2,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Brisket crust with black pepper",
-    "note": "Black Pepper",
-    "basis": "inferred",
-    "sources": [
-     "t2a-texasmonthly-pecan"
-    ],
-    "day": [
-     0,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Sweet sauce",
-    "note": "Caramel",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     0,
-     2,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "A barbecue kitchen that began as a market stall now draws weekend lines in Deep Ellum, smoking over wood.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-texasmonthly-pecan"
-  ]
- },
- {
-  "id": "dallas-arboretum",
-  "name": "Dallas Arboretum",
-  "city": "Dallas",
-  "country": "United States",
-  "iso2": "US",
-  "lat": 32.82139,
-  "lng": -96.7175,
-  "tz": "America/Chicago",
-  "tier": 2,
-  "layers": [
-   "nature"
-  ],
-  "smells": [
-   {
-    "label": "Rose garden",
-    "note": "Rose",
-    "basis": "inferred",
-    "sources": [
-     "t2a-dallas-arboretum"
-    ],
-    "day": [
-     2,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Lake air",
-    "note": "River Water",
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-dallas-arboretum"
-    ],
-    "day": [
-     3,
-     1,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Cut lawns",
-    "note": "Cut Grass",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     3,
-     2,
-     0
-    ]
-   }
-  ],
-  "story": "A rose garden is among the named gardens at this Dallas arboretum.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-dallas-arboretum",
-   "t2a-wikipedia-dallas-arboretum"
-  ],
-  "season": "Roses flower mainly in spring and autumn"
- },
- {
-  "id": "toronto-st-lawrence-market",
-  "name": "St. Lawrence Market",
-  "city": "Toronto",
-  "country": "Canada",
-  "iso2": "CA",
-  "lat": 43.6488,
-  "lng": -79.3716,
-  "tz": "America/Toronto",
-  "tier": 2,
-  "layers": [
-   "food"
-  ],
-  "smells": [
-   {
-    "label": "Roasting chickens",
-    "note": null,
-    "basis": "documented",
-    "sources": [
-     "t2a-torontolife-stlawrence"
-    ],
-    "day": [
-     1,
-     3,
-     2,
-     0
-    ]
-   },
-   {
-    "label": "Peameal bacon on the griddle",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-torontolife-stlawrence"
-    ],
-    "day": [
-     3,
-     3,
-     1,
-     0
-    ]
-   },
-   {
-    "label": "Bread and coffee",
-    "note": "Coffee",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     3,
-     3,
-     1,
-     0
-    ]
-   }
-  ],
-  "story": "Roast chickens and peameal bacon sandwiches keep this historic market hall busy, with bakers and coffee sellers alongside.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-torontolife-stlawrence"
-  ]
- },
- {
-  "id": "toronto-sterling-road-chocolate",
-  "name": "Sterling Road chocolate factory",
-  "city": "Toronto",
-  "country": "Canada",
-  "iso2": "CA",
-  "lat": 43.6545,
-  "lng": -79.4456,
-  "tz": "America/Toronto",
-  "tier": 2,
-  "layers": [
-   "urban",
-   "food"
-  ],
-  "smells": [
-   {
-    "label": "Chocolate on the air",
-    "note": "Chocolate",
-    "basis": "documented",
-    "sources": [
-     "t2a-blogto-nestle"
-    ],
-    "day": [
-     2,
-     2,
-     2,
-     2
-    ]
-   },
-   {
-    "label": "Wafer and coffee filling",
-    "note": "Coffee",
-    "basis": "inferred",
-    "sources": [
-     "t2a-blogto-nestle"
-    ],
-    "day": [
-     1,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Rail corridor steel",
-    "note": "Metallic Notes",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     1,
-     1,
-     1,
-     1
-    ]
-   }
-  ],
-  "story": "A confectionery works on Sterling Road lends its sweetness to the streets between Dundas West and the Junction Triangle.",
-  "storyBasis": "documented",
-  "sources": [
-   "t2a-blogto-nestle"
-  ]
- },
- {
-  "id": "miami-calle-ocho",
-  "name": "Calle Ocho, Little Havana",
-  "city": "Miami",
-  "country": "United States",
-  "iso2": "US",
-  "lat": 25.7659,
-  "lng": -80.2196,
-  "tz": "America/New_York",
-  "tier": 2,
-  "layers": [
-   "food",
-   "culture"
-  ],
-  "smells": [
-   {
-    "label": "Tobacco from cigar shops",
-    "note": "Tobacco",
-    "basis": "documented",
-    "sources": [
-     "t2a-timeout-calle-ocho",
-     "t2a-wikipedia-little-havana"
-    ],
-    "day": [
-     0,
-     2,
-     3,
-     2
-    ]
-   },
-   {
-    "label": "Cuban coffee",
-    "note": "Coffee",
-    "basis": "documented",
-    "sources": [
-     "t2a-travelsquire-havana",
-     "t2a-wikipedia-little-havana"
-    ],
-    "day": [
-     3,
-     3,
-     2,
-     2
-    ]
-   },
-   {
-    "label": "Pressed sandwiches",
-    "note": null,
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     0,
-     3,
-     2,
-     2
-    ]
-   }
-  ],
-  "story": "Cigar rollers and strong sweet coffee give Southwest Eighth Street, the spine of Little Havana, its reputation.",
-  "storyBasis": "documented",
-  "sources": [
-   "t2a-timeout-calle-ocho",
-   "t2a-travelsquire-havana",
-   "t2a-wikipedia-little-havana"
-  ]
- },
- {
-  "id": "miami-fairchild-garden",
-  "name": "Fairchild Tropical Botanic Garden",
-  "city": "Miami",
-  "country": "United States",
-  "iso2": "US",
-  "lat": 25.678662,
-  "lng": -80.273742,
-  "tz": "America/New_York",
-  "tier": 2,
-  "layers": [
-   "nature",
-   "ingredients"
-  ],
-  "smells": [
-   {
-    "label": "Ylang-ylang blossom",
-    "note": "Ylang Ylang",
-    "basis": "documented",
-    "sources": [
-     "t2a-fairchild-cananga"
-    ],
-    "day": [
-     1,
-     0,
-     2,
-     3
-    ]
-   },
-   {
-    "label": "Wet palms after a shower",
-    "note": "Rain",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     2,
-     3,
-     1
-    ]
-   },
-   {
-    "label": "Frangipani",
-    "note": "Frangipani",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     2,
-     2,
-     2
-    ]
-   }
-  ],
-  "story": "Ylang-ylang grows freely here and often flowers through the year, its scent building from late afternoon into the night.",
-  "storyBasis": "documented",
-  "sources": [
-   "t2a-fairchild-cananga"
-  ]
- },
- {
-  "id": "belo-horizonte-mercado-central",
-  "name": "Mercado Central",
-  "city": "Belo Horizonte",
-  "country": "Brazil",
-  "iso2": "BR",
-  "lat": -19.9228,
-  "lng": -43.9427,
-  "tz": "America/Sao_Paulo",
-  "tier": 2,
-  "layers": [
-   "food",
-   "ingredients"
-  ],
-  "smells": [
-   {
-    "label": "Minas cheese",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-catraca-bh"
-    ],
-    "day": [
-     2,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Herbs and spices",
-    "note": "Spices",
-    "basis": "inferred",
-    "sources": [
-     "t2a-catraca-bh"
-    ],
-    "day": [
-     2,
-     3,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Coffee at the counter",
-    "note": "Coffee",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     3,
-     3,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "Hundreds of shops under one roof sell Minas cheeses, sweets, herbs, spices and kitchen pots.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-catraca-bh"
-  ]
- },
- {
-  "id": "belo-horizonte-feira-hippie",
-  "name": "Feira Hippie, Avenida Afonso Pena",
-  "city": "Belo Horizonte",
-  "country": "Brazil",
-  "iso2": "BR",
-  "lat": -19.9245,
-  "lng": -43.9353,
-  "tz": "America/Sao_Paulo",
-  "tier": 2,
-  "layers": [
-   "culture",
-   "food"
-  ],
-  "smells": [
-   {
-    "label": "Fair food cooking",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-pbh-feira"
-    ],
-    "day": [
-     2,
-     3,
-     0,
-     0
-    ]
-   },
-   {
-    "label": "Leather goods",
-    "note": "Leather",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     3,
-     0,
-     0
-    ]
-   },
-   {
-    "label": "Park trees beside the avenue",
-    "note": "Green Leaves",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     3,
-     2,
-     0,
-     0
-    ]
-   }
-  ],
-  "story": "On Sunday mornings a very large craft fair with its own food sections fills Avenida Afonso Pena.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-pbh-feira"
-  ],
-  "season": "Sunday mornings"
- },
- {
-  "id": "singapore-little-india-campbell-lane",
-  "name": "Campbell Lane, Little India",
-  "city": "Singapore",
-  "country": "Singapore",
-  "iso2": "SG",
-  "lat": 1.3065,
-  "lng": 103.8518,
-  "tz": "Asia/Singapore",
-  "tier": 2,
-  "layers": [
-   "culture",
-   "ingredients"
-  ],
-  "smells": [
-   {
-    "label": "Flower garlands",
-    "note": null,
-    "basis": "documented",
-    "sources": [
-     "t2a-fodors-little-india",
-     "t2a-wikipedia-little-india-sg"
-    ],
-    "day": [
-     2,
-     3,
-     2,
-     2
-    ]
-   },
-   {
-    "label": "Spice shelves",
-    "note": "Spices",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     1,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Incense sticks",
-    "note": "Incense",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     2,
-     2,
-     2
-    ]
-   }
-  ],
-  "story": "A family flower shop has traded on this short lane since the 1960s, its front hung with garlands.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-fodors-little-india",
-   "t2a-wikipedia-little-india-sg"
-  ]
- },
- {
-  "id": "singapore-kampong-glam",
-  "name": "Kampong Glam perfume shops",
-  "city": "Singapore",
-  "country": "Singapore",
-  "iso2": "SG",
-  "lat": 1.3017417,
-  "lng": 103.8621611,
-  "tz": "Asia/Singapore",
-  "tier": 2,
-  "layers": [
-   "ingredients",
-   "culture"
-  ],
-  "smells": [
-   {
-    "label": "Oud oil",
-    "note": "Oud",
-    "basis": "inferred",
-    "sources": [
-     "t2a-fodors-kampong-glam"
-    ],
-    "day": [
-     0,
-     2,
-     3,
-     2
-    ]
-   },
-   {
-    "label": "Rose and jasmine attars",
-    "note": "Rose",
-    "basis": "inferred",
-    "sources": [
-     "t2a-fodors-kampong-glam"
-    ],
-    "day": [
-     0,
-     2,
-     3,
-     2
-    ]
-   },
-   {
-    "label": "Woven baskets and rattan",
-    "note": null,
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     0,
-     2,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "Small shops in this old quarter carry on a perfume trade tied to its Arab merchant families.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-fodors-kampong-glam"
-  ]
- },
- {
-  "id": "surat-dumas-beach",
-  "name": "Dumas Beach",
-  "city": "Surat",
-  "country": "India",
-  "iso2": "IN",
-  "lat": 21.07917,
-  "lng": 72.71528,
-  "tz": "Asia/Kolkata",
-  "tier": 2,
-  "layers": [
-   "nature",
-   "food"
-  ],
-  "smells": [
-   {
-    "label": "Frying bhajiya",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-dumas"
-    ],
-    "day": [
-     0,
-     1,
-     3,
-     2
-    ]
-   },
-   {
-    "label": "Corn on charcoal",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-dumas"
-    ],
-    "day": [
-     0,
-     1,
-     3,
-     2
-    ]
-   },
-   {
-    "label": "Sea air",
-    "note": "Sea Salt",
-    "basis": "inferred",
-    "sources": [
-     "t2a-wikipedia-dumas"
-    ],
-    "day": [
-     3,
-     2,
-     3,
-     2
-    ]
-   }
-  ],
-  "story": "Stalls along the promenade by the Arabian Sea fry bhajiya and roast sweet corn over charcoal.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-wikipedia-dumas"
-  ]
- },
- {
-  "id": "dongguan-dalingshan-incense-trees",
-  "name": "Guanxiang incense tree park, Dalingshan",
-  "city": "Dongguan",
-  "country": "China",
-  "iso2": "CN",
-  "lat": 22.89997,
-  "lng": 113.84222,
-  "tz": "Asia/Shanghai",
-  "tier": 2,
-  "layers": [
-   "nature",
-   "ingredients"
-  ],
-  "smells": [
-   {
-    "label": "Agarwood resin and wood",
-    "note": "Agarwood",
-    "basis": "inferred",
-    "sources": [
-     "t2a-dongguantoday-dalingshan"
-    ],
-    "day": [
-     1,
-     2,
-     2,
-     1
-    ]
-   },
-   {
-    "label": "Incense tree in flower",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2a-dongguantoday-flowers"
-    ],
-    "day": [
-     2,
-     2,
-     2,
-     2
-    ]
-   },
-   {
-    "label": "Red soil after rain",
-    "note": "Wet Earth",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     3,
-     1,
-     2,
-     1
-    ]
-   }
-  ],
-  "story": "Dalingshan is a main growing area for Guanxiang, the incense tree whose resinous wood is Dongguan's agarwood.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t2a-dongguantoday-dalingshan",
-   "t2a-dongguantoday-flowers"
-  ]
- }
+  {
+    "id": "chengdu-wenshu-monastery",
+    "name": "Wenshu Monastery",
+    "city": "Chengdu",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 30.675,
+    "lng": 104.0728,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "culture"
+    ],
+    "smells": [
+      {
+        "label": "Temple incense",
+        "note": "Incense",
+        "basis": "documented",
+        "sources": [
+          "t2a-wildgreatwall-wenshu"
+        ],
+        "day": [
+          2,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Old timber halls",
+        "note": "Dry Wood",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          1,
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "label": "Tea in the garden",
+        "note": "Green Tea",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          1,
+          2,
+          2,
+          0
+        ]
+      }
+    ],
+    "story": "Still a working Buddhist temple, Wenshu lines up its halls along one axis with quiet courtyards between them.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-wildgreatwall-wenshu"
+    ]
+  },
+  {
+    "id": "chengdu-heming-teahouse",
+    "name": "Heming Teahouse, People's Park",
+    "city": "Chengdu",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 30.6595,
+    "lng": 104.0549,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "food",
+      "culture"
+    ],
+    "smells": [
+      {
+        "label": "Jasmine tea steeping",
+        "note": "Jasmine",
+        "basis": "inferred",
+        "sources": [
+          "t2a-trip-chengdu-teahouses"
+        ],
+        "day": [
+          1,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "label": "Green tea leaves",
+        "note": "Green Tea",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          1,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "label": "Park greenery",
+        "note": "Green Leaves",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          2,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Tea is the point of a visit to Heming, a long-running teahouse in People's Park, and jasmine is an easy order.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-trip-chengdu-teahouses"
+    ]
+  },
+  {
+    "id": "kuala-lumpur-brickfields-garlands",
+    "name": "Garland stalls of Brickfields",
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "iso2": "MY",
+    "lat": 3.1297,
+    "lng": 101.6867,
+    "tz": "Asia/Kuala_Lumpur",
+    "tier": 2,
+    "layers": [
+      "culture",
+      "ingredients"
+    ],
+    "smells": [
+      {
+        "label": "Flower garlands",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-lonelyplanet-garlands"
+        ],
+        "day": [
+          3,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Spice shops and cooking",
+        "note": "Spices",
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-brickfields"
+        ],
+        "day": [
+          1,
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "label": "Marigold strings",
+        "note": "Marigold",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          3,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Along Jalan Tun Sambanthan, stallholders in Little India thread bright flowers into garlands for religious ceremonies.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-lonelyplanet-garlands",
+      "t2a-wikipedia-brickfields"
+    ]
+  },
+  {
+    "id": "kuala-lumpur-chow-kit",
+    "name": "Chow Kit market",
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "iso2": "MY",
+    "lat": 3.163306,
+    "lng": 101.696889,
+    "tz": "Asia/Kuala_Lumpur",
+    "tier": 2,
+    "layers": [
+      "food"
+    ],
+    "smells": [
+      {
+        "label": "Ripe durian",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-lonelyplanet-chowkit"
+        ],
+        "day": [
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Cut herbs and greens",
+        "note": "Green Leaves",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "Ginger and fresh roots",
+        "note": "Ginger",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          2,
+          1,
+          0
+        ]
+      }
+    ],
+    "story": "Narrow lanes of fresh produce make up Chow Kit, where shoppers stop to choose a durian.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-lonelyplanet-chowkit"
+    ]
+  },
+  {
+    "id": "dar-es-salaam-kivukoni-fish-market",
+    "name": "Kivukoni fish market",
+    "city": "Dar es Salaam",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "lat": -6.8142,
+    "lng": 39.2901,
+    "tz": "Africa/Dar_es_Salaam",
+    "tier": 2,
+    "layers": [
+      "food",
+      "urban"
+    ],
+    "smells": [
+      {
+        "label": "Fresh fish",
+        "note": null,
+        "basis": "documented",
+        "sources": [
+          "t2a-frommers-dar"
+        ],
+        "day": [
+          3,
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "Harbour salt air",
+        "note": "Sea Salt",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "label": "Cooking fires",
+        "note": null,
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          3,
+          2,
+          0
+        ]
+      }
+    ],
+    "story": "Fresh catch is sorted and laid out for buyers from early morning, beside the Kivukoni waterfront.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-frommers-dar"
+    ]
+  },
+  {
+    "id": "dar-es-salaam-kariakoo-market",
+    "name": "Kariakoo market",
+    "city": "Dar es Salaam",
+    "country": "Tanzania",
+    "iso2": "TZ",
+    "lat": -6.8197,
+    "lng": 39.273,
+    "tz": "Africa/Dar_es_Salaam",
+    "tier": 2,
+    "layers": [
+      "food",
+      "urban"
+    ],
+    "smells": [
+      {
+        "label": "Heaped fresh produce",
+        "note": "Green Leaves",
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-kariakoo"
+        ],
+        "day": [
+          3,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "label": "Sacks of cloves and spices",
+        "note": "Clove",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          1,
+          2,
+          2,
+          0
+        ]
+      },
+      {
+        "label": "Ripe mangoes",
+        "note": "Mango",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          3,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Kariakoo is the city's oldest shopping district and a large part of how its food moves from trader to kitchen.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-citizen-kariakoo",
+      "t2a-wikipedia-kariakoo"
+    ]
+  },
+  {
+    "id": "suzhou-couples-retreat-garden",
+    "name": "Couple's Retreat Garden",
+    "city": "Suzhou",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 31.3183,
+    "lng": 120.6345,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "nature",
+      "culture"
+    ],
+    "smells": [
+      {
+        "label": "Pond and canal water",
+        "note": "River Water",
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-couple"
+        ],
+        "day": [
+          2,
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Sweet osmanthus in autumn",
+        "note": "Osmanthus",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "label": "Mossy rockery",
+        "note": "Moss",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          1,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Canal water surrounds this walled garden on three sides, in a city that took sweet osmanthus as its flower.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-chinadiscovery-gardens",
+      "t2a-cgtn-osmanthus",
+      "t2a-wikipedia-couple"
+    ],
+    "season": "Osmanthus blooms in autumn"
+  },
+  {
+    "id": "suzhou-tiger-hill",
+    "name": "Tiger Hill",
+    "city": "Suzhou",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 31.337531,
+    "lng": 120.576167,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "nature",
+      "culture"
+    ],
+    "smells": [
+      {
+        "label": "Potted miniature trees",
+        "note": "Green Leaves",
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-tiger-hill"
+        ],
+        "day": [
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Spring magnolia",
+        "note": "Magnolia",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Damp stone paths",
+        "note": "Wet Earth",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          1,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "A historic hill with a temple founded in the year 327, a well linked to the author of the Tea Classic and a large collection of penjing.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-wikipedia-tiger-hill"
+    ]
+  },
+  {
+    "id": "ahmedabad-jamalpur-flower-market",
+    "name": "Jamalpur flower market",
+    "city": "Ahmedabad",
+    "country": "India",
+    "iso2": "IN",
+    "lat": 23.0122,
+    "lng": 72.5776,
+    "tz": "Asia/Kolkata",
+    "tier": 2,
+    "layers": [
+      "ingredients",
+      "culture"
+    ],
+    "smells": [
+      {
+        "label": "Marigold heaps",
+        "note": "Marigold",
+        "basis": "inferred",
+        "sources": [
+          "t2a-knocksense-jamalpur"
+        ],
+        "day": [
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "Desi roses",
+        "note": "Rose",
+        "basis": "inferred",
+        "sources": [
+          "t2a-knocksense-jamalpur"
+        ],
+        "day": [
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "Lilies",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-knocksense-jamalpur"
+        ],
+        "day": [
+          3,
+          2,
+          1,
+          0
+        ]
+      }
+    ],
+    "story": "Trading starts before sunrise at Jamalpur, the city's wholesale home for loose flowers and garlands.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-knocksense-jamalpur"
+    ]
+  },
+  {
+    "id": "ahmedabad-manek-chowk",
+    "name": "Manek Chowk",
+    "city": "Ahmedabad",
+    "country": "India",
+    "iso2": "IN",
+    "lat": 23.02361,
+    "lng": 72.58861,
+    "tz": "Asia/Kolkata",
+    "tier": 2,
+    "layers": [
+      "food",
+      "urban"
+    ],
+    "smells": [
+      {
+        "label": "Buttery pav bhaji",
+        "note": "Spices",
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-manek-chowk"
+        ],
+        "day": [
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      {
+        "label": "Dosa on the griddle",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-manek-chowk"
+        ],
+        "day": [
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      {
+        "label": "Morning vegetables",
+        "note": "Green Leaves",
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-manek-chowk"
+        ],
+        "day": [
+          3,
+          1,
+          0,
+          0
+        ]
+      }
+    ],
+    "story": "One square, several lives: produce in the morning, jewellers by day and food stalls after dark.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-wikipedia-manek-chowk"
+    ]
+  },
+  {
+    "id": "hangzhou-manjuelong-village",
+    "name": "Manjuelong village",
+    "city": "Hangzhou",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 30.2147,
+    "lng": 120.1256,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "nature"
+    ],
+    "smells": [
+      {
+        "label": "Osmanthus blossom",
+        "note": "Osmanthus",
+        "basis": "inferred",
+        "sources": [
+          "t2a-hangzhou-manjuelong"
+        ],
+        "day": [
+          2,
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "label": "Osmanthus-scented Longjing tea",
+        "note": "Green Tea",
+        "basis": "inferred",
+        "sources": [
+          "t2a-hangzhou-manjuelong"
+        ],
+        "day": [
+          0,
+          2,
+          2,
+          0
+        ]
+      },
+      {
+        "label": "Wooded hillside",
+        "note": "Green Leaves",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          2,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Thousands of osmanthus trees, some more than a century old, grow around this Hangzhou village.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-hangzhou-manjuelong"
+    ],
+    "season": "Osmanthus flowers in early autumn"
+  },
+  {
+    "id": "hangzhou-longjing-village",
+    "name": "Longjing village",
+    "city": "Hangzhou",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 30.2216,
+    "lng": 120.1076,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "ingredients",
+      "nature"
+    ],
+    "smells": [
+      {
+        "label": "Tea leaves in the pan",
+        "note": "Green Tea",
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-longjing"
+        ],
+        "day": [
+          1,
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "Roasted chestnut note of new tea",
+        "note": "Chestnut",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          1,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "Tea bushes after rain",
+        "note": "Rain",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          1,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Longjing tea takes its name from this area of Hangzhou, where the leaf is shaped by hand while it is pan-fired.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-lonelyplanet-longjing",
+      "t2a-wikipedia-longjing"
+    ],
+    "season": "Picking and firing peak in spring"
+  },
+  {
+    "id": "xian-muslim-quarter",
+    "name": "Muslim Quarter, Beiyuanmen",
+    "city": "Xi'an",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 34.26414,
+    "lng": 108.93897,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "food",
+      "culture"
+    ],
+    "smells": [
+      {
+        "label": "Lamb and beef skewers",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-xian-quarter"
+        ],
+        "day": [
+          0,
+          2,
+          3,
+          3
+        ]
+      },
+      {
+        "label": "Flat bread and pastry",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-xian-quarter"
+        ],
+        "day": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "label": "Chili and hot oil",
+        "note": "Chili",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          0,
+          2,
+          3,
+          2
+        ]
+      }
+    ],
+    "story": "Known for its Hui food, this quarter near the Bell and Drum Towers sells meat skewers and bowls of lamb broth over torn flat bread.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-chinavigators-muslim-quarter",
+      "t2a-wikipedia-xian-quarter"
+    ]
+  },
+  {
+    "id": "xian-shuyuanmen",
+    "name": "Shuyuanmen calligraphy street",
+    "city": "Xi'an",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 34.2553,
+    "lng": 108.9475,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "culture",
+      "urban"
+    ],
+    "smells": [
+      {
+        "label": "Ink",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-gpsmycity-shuyuanmen"
+        ],
+        "day": [
+          0,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Stacks of paper",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-gpsmycity-shuyuanmen"
+        ],
+        "day": [
+          0,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Old wood shopfronts",
+        "note": "Dry Wood",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          1,
+          2,
+          1,
+          1
+        ]
+      }
+    ],
+    "story": "Brushes, ink and paper fill the shopfronts of Shuyuanmen, a street serving calligraphers.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-gpsmycity-shuyuanmen"
+    ]
+  },
+  {
+    "id": "hong-kong-man-mo-temple",
+    "name": "Man Mo Temple",
+    "city": "Hong Kong",
+    "country": "Hong Kong",
+    "iso2": "HK",
+    "lat": 22.283982,
+    "lng": 114.150239,
+    "tz": "Asia/Hong_Kong",
+    "tier": 2,
+    "layers": [
+      "culture"
+    ],
+    "smells": [
+      {
+        "label": "Incense coils",
+        "note": "Incense",
+        "basis": "documented",
+        "sources": [
+          "t2a-klm-man-mo"
+        ],
+        "day": [
+          2,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Sandalwood",
+        "note": "Sandalwood",
+        "basis": "documented",
+        "sources": [
+          "t2a-klm-man-mo"
+        ],
+        "day": [
+          2,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Lacquered wood",
+        "note": "Dry Wood",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "story": "Incense coils hang in rows from the ceiling of this Sheung Wan temple, each one burning for weeks.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-klm-man-mo"
+    ]
+  },
+  {
+    "id": "hong-kong-dried-seafood-street",
+    "name": "Dried Seafood Street, Des Voeux Road West",
+    "city": "Hong Kong",
+    "country": "Hong Kong",
+    "iso2": "HK",
+    "lat": 22.2876,
+    "lng": 114.1424,
+    "tz": "Asia/Hong_Kong",
+    "tier": 2,
+    "layers": [
+      "food",
+      "ingredients"
+    ],
+    "smells": [
+      {
+        "label": "Salted and dried seafood",
+        "note": "Salty Notes",
+        "basis": "documented",
+        "sources": [
+          "t2a-scmp-dried-seafood"
+        ],
+        "day": [
+          1,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Fish maw, like seawater",
+        "note": "Sea Water",
+        "basis": "documented",
+        "sources": [
+          "t2a-scmp-dried-seafood"
+        ],
+        "day": [
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Dried herbs and roots",
+        "note": null,
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          1,
+          2,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Trams rattle past shopfronts stacked with fish maw, salted fish and other dried goods of the sea.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-scmp-dried-seafood"
+    ]
+  },
+  {
+    "id": "hong-kong-flower-market",
+    "name": "Flower Market Road, Mong Kok",
+    "city": "Hong Kong",
+    "country": "Hong Kong",
+    "iso2": "HK",
+    "lat": 22.3247,
+    "lng": 114.1707,
+    "tz": "Asia/Hong_Kong",
+    "tier": 2,
+    "layers": [
+      "ingredients",
+      "urban"
+    ],
+    "smells": [
+      {
+        "label": "Cut flowers",
+        "note": null,
+        "basis": "documented",
+        "sources": [
+          "t2a-culturetrip-mongkok",
+          "t2a-wikipedia-mong-kok"
+        ],
+        "day": [
+          2,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Lilies and orchids",
+        "note": "Orchid",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Wet stems and leaves",
+        "note": "Green Leaves",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          2,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Florists crowd a few Kowloon blocks, setting buckets and potted plants out on the pavement.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-culturetrip-mongkok",
+      "t2a-wikipedia-mong-kok"
+    ]
+  },
+  {
+    "id": "wuhan-hubu-alley",
+    "name": "Hubu Alley",
+    "city": "Wuhan",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 30.5466,
+    "lng": 114.2967,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "food"
+    ],
+    "smells": [
+      {
+        "label": "Sesame paste on hot noodles",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-travelchinaguide-hubu"
+        ],
+        "day": [
+          3,
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "label": "Fried dough",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-travelchinaguide-hubu"
+        ],
+        "day": [
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "Chili oil",
+        "note": "Chili",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    ],
+    "story": "Breakfast is the draw in this narrow Wuchang lane, from hot dry noodles to fried dough and soup dumplings.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-travelchinaguide-hubu",
+      "t2a-wikipedia-hot-dry-noodles"
+    ]
+  },
+  {
+    "id": "wuhan-east-lake",
+    "name": "East Lake",
+    "city": "Wuhan",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 30.5583,
+    "lng": 114.4,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "nature"
+    ],
+    "smells": [
+      {
+        "label": "Winter plum blossom",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-travelchinaguide-wuhan"
+        ],
+        "day": [
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Summer lotus",
+        "note": "Lotus",
+        "basis": "inferred",
+        "sources": [
+          "t2a-travelchinaguide-wuhan",
+          "t2a-wikipedia-east-lake"
+        ],
+        "day": [
+          3,
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "label": "Lake water",
+        "note": "River Water",
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-east-lake"
+        ],
+        "day": [
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    ],
+    "story": "A wide lake inside the city, visited for plum blossom in winter and lotus in summer.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-travelchinaguide-wuhan",
+      "t2a-wikipedia-east-lake"
+    ],
+    "season": "Plum in late winter, lotus in summer"
+  },
+  {
+    "id": "dongguan-liaobu-incense-street",
+    "name": "Yaxiang agarwood street, Liaobu",
+    "city": "Dongguan",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 22.9974,
+    "lng": 113.8747,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "ingredients",
+      "culture"
+    ],
+    "smells": [
+      {
+        "label": "Agarwood",
+        "note": "Agarwood",
+        "basis": "inferred",
+        "sources": [
+          "t2a-abbynews-liaobu"
+        ],
+        "day": [
+          1,
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "label": "Burning incense",
+        "note": "Incense",
+        "basis": "inferred",
+        "sources": [
+          "t2a-abbynews-liaobu"
+        ],
+        "day": [
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "label": "Wood shavings in workshops",
+        "note": "Dry Wood",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          0,
+          2,
+          2,
+          0
+        ]
+      }
+    ],
+    "story": "Liaobu has traded incense for centuries, and Dongguan agarwood once left from here by river and sea.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-abbynews-liaobu"
+    ]
+  },
+  {
+    "id": "tianjin-ancient-culture-street",
+    "name": "Ancient Culture Street",
+    "city": "Tianjin",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 39.1422,
+    "lng": 117.193,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "food",
+      "culture"
+    ],
+    "smells": [
+      {
+        "label": "Fried dough twists",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-travelchinaguide-tianjin-street"
+        ],
+        "day": [
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Incense at the Mazu palace",
+        "note": "Incense",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Sesame",
+        "note": null,
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          1,
+          2,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Qing-style shopfronts line this walking street by the Hai River, with a palace to the sea goddess Mazu at its centre.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-travelchinaguide-tianjin-street"
+    ]
+  },
+  {
+    "id": "tianjin-water-park",
+    "name": "Tianjin Water Park",
+    "city": "Tianjin",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 39.0863201,
+    "lng": 117.1601773,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "nature"
+    ],
+    "smells": [
+      {
+        "label": "Lake water",
+        "note": "River Water",
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-water-park"
+        ],
+        "day": [
+          3,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "label": "Wet grass on the islands",
+        "note": "Grass",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Willows in leaf",
+        "note": "Green Leaves",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          2,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Nine islands and three lakes make up this Tianjin park, where visitors go out on the water by rowing boat.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-wikipedia-water-park"
+    ]
+  },
+  {
+    "id": "alexandria-brazilian-coffee-store",
+    "name": "Brazilian Coffee Stores, Saad Zaghloul Street",
+    "city": "Alexandria",
+    "country": "Egypt",
+    "iso2": "EG",
+    "lat": 31.1992,
+    "lng": 29.9005,
+    "tz": "Africa/Cairo",
+    "tier": 2,
+    "layers": [
+      "food",
+      "urban"
+    ],
+    "smells": [
+      {
+        "label": "Coffee roasting",
+        "note": "Coffee",
+        "basis": "documented",
+        "sources": [
+          "t2a-cairo360-brazilian"
+        ],
+        "day": [
+          3,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Sugar and pastry",
+        "note": "Caramel",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Sea breeze from the Corniche",
+        "note": "Ocean Breeze",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          2,
+          3,
+          2
+        ]
+      }
+    ],
+    "story": "A downtown Alexandria coffee house that roasts and grinds beans, with a counter open to the street.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-cairo360-brazilian"
+    ]
+  },
+  {
+    "id": "alexandria-montaza-gardens",
+    "name": "Montaza Palace gardens",
+    "city": "Alexandria",
+    "country": "Egypt",
+    "iso2": "EG",
+    "lat": 31.2886,
+    "lng": 30.0159,
+    "tz": "Africa/Cairo",
+    "tier": 2,
+    "layers": [
+      "nature"
+    ],
+    "smells": [
+      {
+        "label": "Flower beds of the royal gardens",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-montaza"
+        ],
+        "day": [
+          2,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Sea air off the beach",
+        "note": "Sea Salt",
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-montaza"
+        ],
+        "day": [
+          3,
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "label": "Palm and pine shade",
+        "note": "Pine",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          2,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "The former royal gardens at Montaza are open as a public park on a low plateau above a Mediterranean beach.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-wikipedia-montaza"
+    ]
+  },
+  {
+    "id": "foshan-ancestral-temple",
+    "name": "Foshan Ancestral Temple",
+    "city": "Foshan",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 23.0286,
+    "lng": 113.1125,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "culture"
+    ],
+    "smells": [
+      {
+        "label": "Incense smoke",
+        "note": "Incense",
+        "basis": "inferred",
+        "sources": [
+          "t2a-intotravelchina-foshan"
+        ],
+        "day": [
+          1,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Pond water",
+        "note": "River Water",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Old trees",
+        "note": "Tree Bark",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          1,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Old trees ring the pond of this temple complex, known for its Lingnan carving and folk rites.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-intotravelchina-foshan"
+    ]
+  },
+  {
+    "id": "foshan-nanfeng-kiln",
+    "name": "Nanfeng Ancient Kiln",
+    "city": "Foshan",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 23.00722,
+    "lng": 113.07222,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "culture",
+      "ingredients"
+    ],
+    "smells": [
+      {
+        "label": "Pine wood fire",
+        "note": "Pine",
+        "basis": "inferred",
+        "sources": [
+          "t2a-cgtn-nanfeng"
+        ],
+        "day": [
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Wet clay",
+        "note": "Clay",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Warm brick and ash",
+        "note": "Mineral Notes",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          1,
+          2,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "A long dragon kiln in Shiwan has been firing pottery for some 500 years and is still in use.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-cgtn-nanfeng"
+    ]
+  },
+  {
+    "id": "nagoya-atsuta-shrine",
+    "name": "Atsuta Shrine",
+    "city": "Nagoya",
+    "country": "Japan",
+    "iso2": "JP",
+    "lat": 35.126509,
+    "lng": 136.908698,
+    "tz": "Asia/Tokyo",
+    "tier": 2,
+    "layers": [
+      "nature",
+      "culture"
+    ],
+    "smells": [
+      {
+        "label": "Camphor trees",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-jal-atsuta"
+        ],
+        "day": [
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Cypress wood of the halls",
+        "note": "Hinoki",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Damp gravel and earth",
+        "note": "Wet Earth",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          1,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Camphor trees said to be a thousand years old stand in the grounds of this long-venerated shrine.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-jal-atsuta"
+    ]
+  },
+  {
+    "id": "nagoya-osu-kannon",
+    "name": "Osu Kannon and arcade",
+    "city": "Nagoya",
+    "country": "Japan",
+    "iso2": "JP",
+    "lat": 35.1598,
+    "lng": 136.9,
+    "tz": "Asia/Tokyo",
+    "tier": 2,
+    "layers": [
+      "culture",
+      "urban"
+    ],
+    "smells": [
+      {
+        "label": "Antiques at the monthly fair",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-osu-kannon"
+        ],
+        "day": [
+          1,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "Temple incense",
+        "note": "Incense",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          1,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Soy-glazed snacks on the grill",
+        "note": null,
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          0,
+          2,
+          3,
+          1
+        ]
+      }
+    ],
+    "story": "A Buddhist temple founded around 1333 and since moved to central Nagoya, where a street fair with antiques is held on the 18th of each month.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-wikipedia-osu-kannon"
+    ]
+  },
+  {
+    "id": "johannesburg-oriental-plaza",
+    "name": "Oriental Plaza, Fordsburg",
+    "city": "Johannesburg",
+    "country": "South Africa",
+    "iso2": "ZA",
+    "lat": -26.204333,
+    "lng": 28.024611,
+    "tz": "Africa/Johannesburg",
+    "tier": 2,
+    "layers": [
+      "ingredients",
+      "urban"
+    ],
+    "smells": [
+      {
+        "label": "Spice counters",
+        "note": "Spices",
+        "basis": "inferred",
+        "sources": [
+          "t2a-saho-oriental-plaza"
+        ],
+        "day": [
+          0,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "label": "Cardamom and cloves",
+        "note": "Cardamom",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          0,
+          2,
+          2,
+          0
+        ]
+      },
+      {
+        "label": "Frying samoosas",
+        "note": null,
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          0,
+          3,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Fordsburg's shopping centre gathers spice merchants, fabric sellers and small eateries in one place.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-wikipedia-oriental-plaza",
+      "t2a-saho-oriental-plaza"
+    ]
+  },
+  {
+    "id": "johannesburg-botanical-garden",
+    "name": "Johannesburg Botanical Garden",
+    "city": "Johannesburg",
+    "country": "South Africa",
+    "iso2": "ZA",
+    "lat": -26.1525,
+    "lng": 28.00278,
+    "tz": "Africa/Johannesburg",
+    "tier": 2,
+    "layers": [
+      "nature"
+    ],
+    "smells": [
+      {
+        "label": "Roses",
+        "note": "Rose",
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-jbg"
+        ],
+        "day": [
+          2,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Trees in leaf",
+        "note": "Green Leaves",
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-jbg"
+        ],
+        "day": [
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Rain on warm soil",
+        "note": "Wet Earth",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          1,
+          1,
+          3,
+          1
+        ]
+      }
+    ],
+    "story": "These Emmarentia gardens grew out of a large rose garden planted in 1964, still known locally as the Rose Garden.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-wikipedia-jbg"
+    ]
+  },
+  {
+    "id": "chongqing-ciqikou",
+    "name": "Ciqikou old town",
+    "city": "Chongqing",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 29.5812,
+    "lng": 106.4497,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "food",
+      "culture"
+    ],
+    "smells": [
+      {
+        "label": "Chili oil bubbling",
+        "note": "Chili",
+        "basis": "documented",
+        "sources": [
+          "t2a-cq-ciqikou"
+        ],
+        "day": [
+          1,
+          3,
+          3,
+          2
+        ]
+      },
+      {
+        "label": "Sichuan pepper",
+        "note": "Sichuan Pepper",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          1,
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "label": "River damp",
+        "note": "River Water",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          1,
+          2,
+          2
+        ]
+      }
+    ],
+    "story": "In the old streets of Ciqikou, a cook stirs red chili oil with a large scoop while visitors stop to watch.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-cq-ciqikou"
+    ]
+  },
+  {
+    "id": "chongqing-nanshan-botanical-garden",
+    "name": "Nanshan Botanical Garden",
+    "city": "Chongqing",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 29.5552,
+    "lng": 106.6287,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "nature"
+    ],
+    "smells": [
+      {
+        "label": "Wintersweet blossom",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-ichongqing-wintersweet"
+        ],
+        "day": [
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Hill woodland",
+        "note": "Green Leaves",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Mist on damp ground",
+        "note": "Wet Earth",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          1,
+          1,
+          2
+        ]
+      }
+    ],
+    "story": "The botanical garden on Nanshan keeps a wintersweet area within its plum blossom garden, for flowers that open in deep winter.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-ichongqing-wintersweet"
+    ],
+    "season": "Wintersweet blooms in deep winter"
+  },
+  {
+    "id": "shenyang-xita-street",
+    "name": "Xita Korean street",
+    "city": "Shenyang",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 41.7966,
+    "lng": 123.4005,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "food",
+      "urban"
+    ],
+    "smells": [
+      {
+        "label": "Meat on table grills",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-chinadaily-xita"
+        ],
+        "day": [
+          0,
+          2,
+          3,
+          3
+        ]
+      },
+      {
+        "label": "Kimchi and pickles",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-chinadaily-xita"
+        ],
+        "day": [
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Garlic and chili paste",
+        "note": "Chili",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          1,
+          2,
+          3,
+          2
+        ]
+      }
+    ],
+    "story": "Xita is the city's Korean quarter, where barbecue sizzles and pickled vegetables are sold at market.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-chinadaily-xita"
+    ]
+  },
+  {
+    "id": "shenyang-beiling-park",
+    "name": "Beiling Park",
+    "city": "Shenyang",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 41.8448,
+    "lng": 123.4236,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "nature",
+      "culture"
+    ],
+    "smells": [
+      {
+        "label": "Old pines",
+        "note": "Pine",
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-beiling-park"
+        ],
+        "day": [
+          3,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Lake water",
+        "note": "River Water",
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-beiling-park"
+        ],
+        "day": [
+          2,
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Cold dry winter air",
+        "note": "Airy Notes",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          2,
+          2,
+          2
+        ]
+      }
+    ],
+    "story": "A very large park of pine trees and lakes surrounds historic buildings in the north of Shenyang.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-wikipedia-beiling-park"
+    ]
+  },
+  {
+    "id": "riyadh-souq-al-zal",
+    "name": "Souq Al Zal",
+    "city": "Riyadh",
+    "country": "Saudi Arabia",
+    "iso2": "SA",
+    "lat": 24.6295,
+    "lng": 46.7118,
+    "tz": "Asia/Riyadh",
+    "tier": 2,
+    "layers": [
+      "ingredients",
+      "culture"
+    ],
+    "smells": [
+      {
+        "label": "Oud smoke",
+        "note": "Oud",
+        "basis": "documented",
+        "sources": [
+          "t2a-lorient-alzal"
+        ],
+        "day": [
+          0,
+          2,
+          3,
+          3
+        ]
+      },
+      {
+        "label": "Amber",
+        "note": "Amber",
+        "basis": "documented",
+        "sources": [
+          "t2a-lorient-alzal"
+        ],
+        "day": [
+          0,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "label": "Wool carpets",
+        "note": null,
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          0,
+          2,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Carpets, cloaks, perfumes and incense are traded in Riyadh's old market, where a seller may hold out a burner.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-lorient-alzal"
+    ]
+  },
+  {
+    "id": "riyadh-bujairi-diriyah",
+    "name": "Bujairi Terrace, Diriyah",
+    "city": "Riyadh",
+    "country": "Saudi Arabia",
+    "iso2": "SA",
+    "lat": 24.7343,
+    "lng": 46.5756,
+    "tz": "Asia/Riyadh",
+    "tier": 2,
+    "layers": [
+      "food",
+      "culture"
+    ],
+    "smells": [
+      {
+        "label": "Najdi coffee brewing",
+        "note": "Coffee",
+        "basis": "inferred",
+        "sources": [
+          "t2a-arabnews-diriyah-coffee"
+        ],
+        "day": [
+          1,
+          1,
+          3,
+          3
+        ]
+      },
+      {
+        "label": "Cardamom",
+        "note": "Cardamom",
+        "basis": "inferred",
+        "sources": [
+          "t2a-arabnews-diriyah-coffee"
+        ],
+        "day": [
+          1,
+          1,
+          3,
+          3
+        ]
+      },
+      {
+        "label": "Saffron and clove",
+        "note": "Saffron",
+        "basis": "inferred",
+        "sources": [
+          "t2a-arabnews-diriyah-coffee"
+        ],
+        "day": [
+          1,
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "label": "Palm groves in the valley",
+        "note": "Green Leaves",
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-diriyah"
+        ],
+        "day": [
+          2,
+          1,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Across the valley from At-Turaif, visitors have been greeted with Najdi coffee and shown how it is spiced.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-arabnews-diriyah-coffee",
+      "t2a-wikipedia-diriyah"
+    ]
+  },
+  {
+    "id": "surat-chauta-bazaar",
+    "name": "Chauta Bazaar",
+    "city": "Surat",
+    "country": "India",
+    "iso2": "IN",
+    "lat": 21.1975,
+    "lng": 72.8235,
+    "tz": "Asia/Kolkata",
+    "tier": 2,
+    "layers": [
+      "ingredients",
+      "urban"
+    ],
+    "smells": [
+      {
+        "label": "Grocery counters",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-chauta"
+        ],
+        "day": [
+          0,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Spice shops",
+        "note": "Spices",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          0,
+          3,
+          3,
+          2
+        ]
+      },
+      {
+        "label": "Pickles in oil",
+        "note": null,
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          0,
+          2,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Shops grew up around a temple here in the early 1700s, selling utensils, clothes, cosmetics and groceries to women who came to worship.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-wikipedia-chauta"
+    ]
+  },
+  {
+    "id": "surabaya-ampel",
+    "name": "Ampel quarter",
+    "city": "Surabaya",
+    "country": "Indonesia",
+    "iso2": "ID",
+    "lat": -7.230306,
+    "lng": 112.742853,
+    "tz": "Asia/Jakarta",
+    "tier": 2,
+    "layers": [
+      "culture",
+      "ingredients"
+    ],
+    "smells": [
+      {
+        "label": "Perfume oils",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-arrivalguides-ampel"
+        ],
+        "day": [
+          0,
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "label": "Dates",
+        "note": "Date",
+        "basis": "inferred",
+        "sources": [
+          "t2a-arrivalguides-ampel"
+        ],
+        "day": [
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Grilled lamb",
+        "note": null,
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          0,
+          1,
+          3,
+          2
+        ]
+      }
+    ],
+    "story": "In the Arab quarter, stalls around Pasar Ampel sell dates, perfumes, prayer mats and caps.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-arrivalguides-ampel"
+    ]
+  },
+  {
+    "id": "surabaya-pabean-market",
+    "name": "Pabean market",
+    "city": "Surabaya",
+    "country": "Indonesia",
+    "iso2": "ID",
+    "lat": -7.2345,
+    "lng": 112.7378,
+    "tz": "Asia/Jakarta",
+    "tier": 2,
+    "layers": [
+      "food",
+      "ingredients"
+    ],
+    "smells": [
+      {
+        "label": "Onions and garlic",
+        "note": null,
+        "basis": "documented",
+        "sources": [
+          "t2a-whiteboard-pabean"
+        ],
+        "day": [
+          2,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Fresh fish",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-lonelyplanet-pabean"
+        ],
+        "day": [
+          2,
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "label": "Sacks of spices",
+        "note": "Spices",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          3,
+          2,
+          0
+        ]
+      }
+    ],
+    "story": "Dating to 1899, Pabean trades onions and garlic, and from late afternoon part of it turns over to freshly caught fish.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-whiteboard-pabean",
+      "t2a-lonelyplanet-pabean"
+    ]
+  },
+  {
+    "id": "surabaya-house-of-sampoerna",
+    "name": "House of Sampoerna",
+    "city": "Surabaya",
+    "country": "Indonesia",
+    "iso2": "ID",
+    "lat": -7.230813,
+    "lng": 112.734247,
+    "tz": "Asia/Jakarta",
+    "tier": 2,
+    "layers": [
+      "culture",
+      "ingredients"
+    ],
+    "smells": [
+      {
+        "label": "Cloves",
+        "note": "Clove",
+        "basis": "inferred",
+        "sources": [
+          "t2a-lonelyplanet-sampoerna",
+          "t2a-wikipedia-kretek"
+        ],
+        "day": [
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "Cured tobacco",
+        "note": "Tobacco",
+        "basis": "inferred",
+        "sources": [
+          "t2a-lonelyplanet-sampoerna",
+          "t2a-wikipedia-kretek"
+        ],
+        "day": [
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "Old wood floors",
+        "note": "Teak",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          0,
+          2,
+          1,
+          1
+        ]
+      }
+    ],
+    "story": "A museum here tells the story of kretek, Indonesia's clove cigarette, and shows how it is rolled.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-lonelyplanet-sampoerna",
+      "t2a-wikipedia-kretek"
+    ]
+  },
+  {
+    "id": "pune-mahatma-phule-mandai",
+    "name": "Mahatma Phule Mandai",
+    "city": "Pune",
+    "country": "India",
+    "iso2": "IN",
+    "lat": 18.512941,
+    "lng": 73.856298,
+    "tz": "Asia/Kolkata",
+    "tier": 2,
+    "layers": [
+      "food",
+      "urban"
+    ],
+    "smells": [
+      {
+        "label": "Fresh vegetables",
+        "note": "Green Leaves",
+        "basis": "inferred",
+        "sources": [
+          "t2a-dna-mandai",
+          "t2a-wikipedia-mandai"
+        ],
+        "day": [
+          3,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Coriander bunches",
+        "note": "Coriander",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Flower strings",
+        "note": "Marigold",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          2,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "A colonial-era market hall remains the city's best-known place for buying vegetables at retail.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-dna-mandai",
+      "t2a-wikipedia-mandai"
+    ]
+  },
+  {
+    "id": "pune-kayani-bakery",
+    "name": "Kayani Bakery",
+    "city": "Pune",
+    "country": "India",
+    "iso2": "IN",
+    "lat": 18.5143,
+    "lng": 73.8786,
+    "tz": "Asia/Kolkata",
+    "tier": 2,
+    "layers": [
+      "food"
+    ],
+    "smells": [
+      {
+        "label": "Warm butter",
+        "note": null,
+        "basis": "documented",
+        "sources": [
+          "t2a-afar-kayani"
+        ],
+        "day": [
+          0,
+          2,
+          3,
+          0
+        ]
+      },
+      {
+        "label": "Melting sugar",
+        "note": "Caramel",
+        "basis": "documented",
+        "sources": [
+          "t2a-afar-kayani"
+        ],
+        "day": [
+          0,
+          2,
+          3,
+          0
+        ]
+      },
+      {
+        "label": "Vanilla",
+        "note": "Vanilla",
+        "basis": "documented",
+        "sources": [
+          "t2a-afar-kayani"
+        ],
+        "day": [
+          0,
+          2,
+          3,
+          0
+        ]
+      }
+    ],
+    "story": "Queues form morning and afternoon at this 1950s Camp bakery, mostly for its Shrewsbury biscuits.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-afar-kayani"
+    ]
+  },
+  {
+    "id": "baghdad-mutanabbi-street",
+    "name": "Mutanabbi Street and Shabandar Cafe",
+    "city": "Baghdad",
+    "country": "Iraq",
+    "iso2": "IQ",
+    "lat": 33.340954,
+    "lng": 44.388843,
+    "tz": "Asia/Baghdad",
+    "tier": 2,
+    "layers": [
+      "culture",
+      "urban"
+    ],
+    "smells": [
+      {
+        "label": "Cardamom tea",
+        "note": "Cardamom",
+        "basis": "inferred",
+        "sources": [
+          "t2a-pointsoflife-baghdad"
+        ],
+        "day": [
+          2,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Water-pipe tobacco",
+        "note": "Tobacco",
+        "basis": "inferred",
+        "sources": [
+          "t2a-pointsoflife-baghdad"
+        ],
+        "day": [
+          0,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "label": "Old books and newsprint",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-mutanabbi"
+        ],
+        "day": [
+          2,
+          3,
+          2,
+          0
+        ]
+      }
+    ],
+    "story": "Booksellers line this historic street, and the Shabandar cafe fills with people talking over sweet tea.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-pointsoflife-baghdad",
+      "t2a-wikipedia-mutanabbi"
+    ]
+  },
+  {
+    "id": "baghdad-shorja-market",
+    "name": "Shorja market",
+    "city": "Baghdad",
+    "country": "Iraq",
+    "iso2": "IQ",
+    "lat": 33.33937,
+    "lng": 44.39445,
+    "tz": "Asia/Baghdad",
+    "tier": 2,
+    "layers": [
+      "ingredients"
+    ],
+    "smells": [
+      {
+        "label": "Spice stalls",
+        "note": "Spices",
+        "basis": "inferred",
+        "sources": [
+          "t2a-arrivalguides-baghdad"
+        ],
+        "day": [
+          1,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "label": "Dates",
+        "note": "Date",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          1,
+          2,
+          2,
+          0
+        ]
+      },
+      {
+        "label": "Dried lime",
+        "note": "Lime",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          1,
+          2,
+          2,
+          0
+        ]
+      }
+    ],
+    "story": "Shorja is an old trading bazaar of the city centre, known for spices, textiles and everyday curios.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-arrivalguides-baghdad",
+      "t2a-wikipedia-shorja"
+    ]
+  },
+  {
+    "id": "khartoum-tuti-island",
+    "name": "Tuti Island",
+    "city": "Khartoum",
+    "country": "Sudan",
+    "iso2": "SD",
+    "lat": 15.617,
+    "lng": 32.517,
+    "tz": "Africa/Khartoum",
+    "tier": 2,
+    "layers": [
+      "nature",
+      "food"
+    ],
+    "smells": [
+      {
+        "label": "Vegetable fields",
+        "note": "Green Leaves",
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-tuti"
+        ],
+        "day": [
+          3,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Lime groves",
+        "note": "Lime",
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-tuti"
+        ],
+        "day": [
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "River water",
+        "note": "River Water",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          2,
+          2,
+          2
+        ]
+      }
+    ],
+    "story": "Farms and lime groves covered much of this island where the Niles meet. The war that began in April 2023 cut deep into life here; by October 2024 nearly all its residents had left.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-wikipedia-tuti"
+    ],
+    "season": "Smells as recorded before the war that began in April 2023"
+  },
+  {
+    "id": "khartoum-omdurman-nile-bank",
+    "name": "Nile bank at Omdurman",
+    "city": "Khartoum",
+    "country": "Sudan",
+    "iso2": "SD",
+    "lat": 15.64028,
+    "lng": 32.48278,
+    "tz": "Africa/Khartoum",
+    "tier": 2,
+    "layers": [
+      "nature",
+      "urban"
+    ],
+    "smells": [
+      {
+        "label": "River water",
+        "note": "River Water",
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-omdurman"
+        ],
+        "day": [
+          3,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "label": "Wet silt on the bank",
+        "note": "Wet Earth",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Dry dust at midday",
+        "note": "Sand",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          1,
+          3,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Omdurman faces Khartoum across the Nile. During the war that began in April 2023, the city was occupied by the Rapid Support Forces until May 2025.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-wikipedia-omdurman"
+    ],
+    "season": "River smells as they are in ordinary times"
+  },
+  {
+    "id": "nanjing-linggu-temple",
+    "name": "Linggu Temple",
+    "city": "Nanjing",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 32.054982,
+    "lng": 118.867826,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "nature",
+      "culture"
+    ],
+    "smells": [
+      {
+        "label": "Osmanthus in full bloom",
+        "note": "Osmanthus",
+        "basis": "documented",
+        "sources": [
+          "t2a-asianews-nanjing"
+        ],
+        "day": [
+          2,
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "label": "Temple incense",
+        "note": "Incense",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          1,
+          2,
+          2,
+          0
+        ]
+      },
+      {
+        "label": "Forest floor",
+        "note": "Wet Earth",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          1,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "An osmanthus more than 120 years old draws autumn visitors to this temple in the wooded hills of Zhongshan.",
+    "storyBasis": "documented",
+    "sources": [
+      "t2a-asianews-nanjing"
+    ],
+    "season": "Osmanthus blooms in autumn"
+  },
+  {
+    "id": "nanjing-plum-blossom-hill",
+    "name": "Plum Blossom Hill",
+    "city": "Nanjing",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 32.058271,
+    "lng": 118.839631,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "nature"
+    ],
+    "smells": [
+      {
+        "label": "Plum blossom",
+        "note": null,
+        "basis": "documented",
+        "sources": [
+          "t2a-lonelyplanet-plum-hill",
+          "t2a-wikipedia-ming-xiaoling"
+        ],
+        "day": [
+          2,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Early spring grass",
+        "note": "Grass",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Damp soil",
+        "note": "Soil",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          1,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Within the Ming tomb grounds, a large stand of plum trees brings crowds out as the cold season ends.",
+    "storyBasis": "documented",
+    "sources": [
+      "t2a-lonelyplanet-plum-hill",
+      "t2a-wikipedia-ming-xiaoling"
+    ],
+    "season": "Late winter to early spring"
+  },
+  {
+    "id": "santiago-mercado-central",
+    "name": "Mercado Central",
+    "city": "Santiago",
+    "country": "Chile",
+    "iso2": "CL",
+    "lat": -33.43361,
+    "lng": -70.65111,
+    "tz": "America/Santiago",
+    "tier": 2,
+    "layers": [
+      "food"
+    ],
+    "smells": [
+      {
+        "label": "Fresh fish at the entrance",
+        "note": null,
+        "basis": "documented",
+        "sources": [
+          "t2a-jetsettingfools-santiago"
+        ],
+        "day": [
+          2,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "label": "Seafood cooking",
+        "note": "Marine Notes",
+        "basis": "inferred",
+        "sources": [
+          "t2a-jetsettingfools-santiago"
+        ],
+        "day": [
+          0,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Lemon squeezed over shellfish",
+        "note": "Lemon",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          0,
+          2,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Under a cast-iron roof from the nineteenth century, fish on ice rings a floor of seafood restaurants.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-jetsettingfools-santiago",
+      "t2a-wikipedia-santiago-mc"
+    ]
+  },
+  {
+    "id": "santiago-la-vega-central",
+    "name": "La Vega Central",
+    "city": "Santiago",
+    "country": "Chile",
+    "iso2": "CL",
+    "lat": -33.4302,
+    "lng": -70.6497,
+    "tz": "America/Santiago",
+    "tier": 2,
+    "layers": [
+      "food",
+      "ingredients"
+    ],
+    "smells": [
+      {
+        "label": "Cilantro",
+        "note": "Coriander",
+        "basis": "documented",
+        "sources": [
+          "t2a-biobio-lavega"
+        ],
+        "day": [
+          3,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "label": "Strawberries",
+        "note": "Strawberry",
+        "basis": "documented",
+        "sources": [
+          "t2a-biobio-lavega"
+        ],
+        "day": [
+          3,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "label": "Ripe peaches and figs",
+        "note": "Peach",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          3,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Cilantro and strawberries make themselves known among the stalls of Santiago's big produce market.",
+    "storyBasis": "documented",
+    "sources": [
+      "t2a-biobio-lavega",
+      "t2a-wikipedia-la-vega"
+    ]
+  },
+  {
+    "id": "addis-ababa-tomoca",
+    "name": "Tomoca coffee roastery",
+    "city": "Addis Ababa",
+    "country": "Ethiopia",
+    "iso2": "ET",
+    "lat": 9.0349,
+    "lng": 38.7512,
+    "tz": "Africa/Addis_Ababa",
+    "tier": 2,
+    "layers": [
+      "food",
+      "ingredients"
+    ],
+    "smells": [
+      {
+        "label": "Beans roasting",
+        "note": "Coffee",
+        "basis": "documented",
+        "sources": [
+          "t2a-tripmasters-addis"
+        ],
+        "day": [
+          3,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Ground coffee in paper bags",
+        "note": "Coffee",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Steamed milk",
+        "note": "Milk",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          2,
+          1,
+          0
+        ]
+      }
+    ],
+    "story": "Tomoca is one of the city's long-standing coffee names, and it roasts its own beans on the premises.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-tripmasters-addis"
+    ]
+  },
+  {
+    "id": "addis-ababa-merkato",
+    "name": "Merkato",
+    "city": "Addis Ababa",
+    "country": "Ethiopia",
+    "iso2": "ET",
+    "lat": 9.03056,
+    "lng": 38.73889,
+    "tz": "Africa/Addis_Ababa",
+    "tier": 2,
+    "layers": [
+      "ingredients",
+      "urban"
+    ],
+    "smells": [
+      {
+        "label": "Spice sacks, berbere reds",
+        "note": "Spices",
+        "basis": "inferred",
+        "sources": [
+          "t2a-lonelyplanet-merkato"
+        ],
+        "day": [
+          1,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "label": "Green coffee",
+        "note": "Coffee",
+        "basis": "inferred",
+        "sources": [
+          "t2a-lonelyplanet-merkato",
+          "t2a-wikipedia-merkato"
+        ],
+        "day": [
+          1,
+          2,
+          2,
+          0
+        ]
+      },
+      {
+        "label": "Frankincense",
+        "note": "Frankincense",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          1,
+          2,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Merkato covers a large district, where coffee merchants, spice sellers and fruit traders work its narrow streets.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-lonelyplanet-merkato",
+      "t2a-wikipedia-merkato"
+    ]
+  },
+  {
+    "id": "madrid-chocolateria-san-gines",
+    "name": "Chocolatería San Ginés",
+    "city": "Madrid",
+    "country": "Spain",
+    "iso2": "ES",
+    "lat": 40.41667,
+    "lng": -3.70694,
+    "tz": "Europe/Madrid",
+    "tier": 2,
+    "layers": [
+      "food"
+    ],
+    "smells": [
+      {
+        "label": "Frying churros",
+        "note": null,
+        "basis": "documented",
+        "sources": [
+          "t2a-independiente-sangines"
+        ],
+        "day": [
+          3,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "label": "Thick hot chocolate",
+        "note": "Chocolate",
+        "basis": "inferred",
+        "sources": [
+          "t2a-independiente-sangines"
+        ],
+        "day": [
+          3,
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "label": "Morning coffee",
+        "note": "Coffee",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          2,
+          1,
+          0
+        ]
+      }
+    ],
+    "story": "In a quiet passage away from the city noise, this long-running chocolate house serves crisp churros with cups of chocolate.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-independiente-sangines"
+    ]
+  },
+  {
+    "id": "madrid-rosaleda-parque-del-oeste",
+    "name": "Rosaleda, Parque del Oeste",
+    "city": "Madrid",
+    "country": "Spain",
+    "iso2": "ES",
+    "lat": 40.42833,
+    "lng": -3.72417,
+    "tz": "Europe/Madrid",
+    "tier": 2,
+    "layers": [
+      "nature"
+    ],
+    "smells": [
+      {
+        "label": "Roses",
+        "note": "Rose",
+        "basis": "inferred",
+        "sources": [
+          "t2a-esmadrid-rosaleda",
+          "t2a-wikipedia-parque-oeste"
+        ],
+        "day": [
+          2,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Clipped hedges",
+        "note": "Green Leaves",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Watered lawn",
+        "note": "Cut Grass",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          1,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "A rose garden within the Parque del Oeste, planted with hundreds of varieties.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-esmadrid-rosaleda",
+      "t2a-wikipedia-parque-oeste"
+    ],
+    "season": "Roses peak in May and June"
+  },
+  {
+    "id": "houston-mcgovern-centennial-gardens",
+    "name": "McGovern Centennial Gardens",
+    "city": "Houston",
+    "country": "United States",
+    "iso2": "US",
+    "lat": 29.721,
+    "lng": -95.387,
+    "tz": "America/Chicago",
+    "tier": 2,
+    "layers": [
+      "nature"
+    ],
+    "smells": [
+      {
+        "label": "Roses",
+        "note": "Rose",
+        "basis": "inferred",
+        "sources": [
+          "t2a-houstontx-gardens",
+          "t2a-wikipedia-mcgovern"
+        ],
+        "day": [
+          2,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Kitchen herbs",
+        "note": "Basil",
+        "basis": "inferred",
+        "sources": [
+          "t2a-houstontx-gardens"
+        ],
+        "day": [
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Warm lawn after rain",
+        "note": "Cut Grass",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          2,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Rose beds, a woodland garden and a plot of vegetables and herbs sit together in Hermann Park.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-houstontx-gardens",
+      "t2a-wikipedia-mcgovern"
+    ]
+  },
+  {
+    "id": "houston-farmers-market-airline",
+    "name": "Houston Farmers Market, Airline Drive",
+    "city": "Houston",
+    "country": "United States",
+    "iso2": "US",
+    "lat": 29.8163,
+    "lng": -95.3798,
+    "tz": "America/Chicago",
+    "tier": 2,
+    "layers": [
+      "food"
+    ],
+    "smells": [
+      {
+        "label": "Fresh and dried chiles",
+        "note": "Chili",
+        "basis": "inferred",
+        "sources": [
+          "t2a-houstonia-markets"
+        ],
+        "day": [
+          2,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Ripe produce",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-houstonia-markets"
+        ],
+        "day": [
+          2,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Cilantro",
+        "note": "Coriander",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          3,
+          2,
+          0
+        ]
+      }
+    ],
+    "story": "Crates of vegetables and fresh and dried chiles fill the daily produce market on Airline Drive.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-houstonia-markets"
+    ]
+  },
+  {
+    "id": "harbin-central-street",
+    "name": "Central Street (Zhongyang Dajie)",
+    "city": "Harbin",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 45.7716,
+    "lng": 126.6196,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "food",
+      "urban"
+    ],
+    "smells": [
+      {
+        "label": "Smoked red sausage",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-trip-harbin-food"
+        ],
+        "day": [
+          1,
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "label": "Sourdough dalieba bread",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-trip-harbin-food"
+        ],
+        "day": [
+          3,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Icy river air",
+        "note": "Airy Notes",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          2,
+          3,
+          3
+        ]
+      }
+    ],
+    "story": "Harbin's best-known walking street, where visitors pick up smoked red sausage and big round loaves of bread.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-trip-harbin-food",
+      "t2a-wikipedia-harbin"
+    ]
+  },
+  {
+    "id": "harbin-lilac-park",
+    "name": "Qunli Lilac Park",
+    "city": "Harbin",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 45.7417,
+    "lng": 126.5646,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "nature"
+    ],
+    "smells": [
+      {
+        "label": "Lilac in bloom",
+        "note": "Lilac",
+        "basis": "inferred",
+        "sources": [
+          "t2a-chinadaily-lilac",
+          "t2a-wikipedia-harbin"
+        ],
+        "day": [
+          2,
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "label": "New grass",
+        "note": "Grass",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Thawed soil",
+        "note": "Soil",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          1,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Lilac is the city flower, and in May the planted parks and streets of Harbin turn to it.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-chinadaily-lilac",
+      "t2a-wikipedia-harbin"
+    ],
+    "season": "May to early June"
+  },
+  {
+    "id": "dallas-pecan-lodge",
+    "name": "Pecan Lodge, Deep Ellum",
+    "city": "Dallas",
+    "country": "United States",
+    "iso2": "US",
+    "lat": 32.78444,
+    "lng": -96.78056,
+    "tz": "America/Chicago",
+    "tier": 2,
+    "layers": [
+      "food"
+    ],
+    "smells": [
+      {
+        "label": "Wood smoke, mesquite and oak",
+        "note": "Oak",
+        "basis": "inferred",
+        "sources": [
+          "t2a-texasmonthly-pecan"
+        ],
+        "day": [
+          2,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Brisket crust with black pepper",
+        "note": "Black Pepper",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          0,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Sweet sauce",
+        "note": "Caramel",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          0,
+          2,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "A barbecue kitchen that began as a market stall now draws weekend lines in Deep Ellum, smoking over wood.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-texasmonthly-pecan"
+    ]
+  },
+  {
+    "id": "dallas-arboretum",
+    "name": "Dallas Arboretum",
+    "city": "Dallas",
+    "country": "United States",
+    "iso2": "US",
+    "lat": 32.82139,
+    "lng": -96.7175,
+    "tz": "America/Chicago",
+    "tier": 2,
+    "layers": [
+      "nature"
+    ],
+    "smells": [
+      {
+        "label": "Rose garden",
+        "note": "Rose",
+        "basis": "inferred",
+        "sources": [
+          "t2a-dallas-arboretum"
+        ],
+        "day": [
+          2,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Lake air",
+        "note": "River Water",
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-dallas-arboretum"
+        ],
+        "day": [
+          3,
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Cut lawns",
+        "note": "Cut Grass",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          3,
+          2,
+          0
+        ]
+      }
+    ],
+    "story": "A rose garden is among the named gardens at this Dallas arboretum.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-dallas-arboretum",
+      "t2a-wikipedia-dallas-arboretum"
+    ],
+    "season": "Roses flower mainly in spring and autumn"
+  },
+  {
+    "id": "toronto-st-lawrence-market",
+    "name": "St. Lawrence Market",
+    "city": "Toronto",
+    "country": "Canada",
+    "iso2": "CA",
+    "lat": 43.6488,
+    "lng": -79.3716,
+    "tz": "America/Toronto",
+    "tier": 2,
+    "layers": [
+      "food"
+    ],
+    "smells": [
+      {
+        "label": "Roasting chickens",
+        "note": null,
+        "basis": "documented",
+        "sources": [
+          "t2a-torontolife-stlawrence"
+        ],
+        "day": [
+          1,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "label": "Peameal bacon on the griddle",
+        "note": null,
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "Bread and coffee",
+        "note": "Coffee",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          3,
+          1,
+          0
+        ]
+      }
+    ],
+    "story": "Roasting chickens are what many visitors notice first in this historic market hall.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-torontolife-stlawrence"
+    ]
+  },
+  {
+    "id": "toronto-sterling-road-chocolate",
+    "name": "Sterling Road chocolate factory",
+    "city": "Toronto",
+    "country": "Canada",
+    "iso2": "CA",
+    "lat": 43.6545,
+    "lng": -79.4456,
+    "tz": "America/Toronto",
+    "tier": 2,
+    "layers": [
+      "urban",
+      "food"
+    ],
+    "smells": [
+      {
+        "label": "Chocolate on the air",
+        "note": "Chocolate",
+        "basis": "documented",
+        "sources": [
+          "t2a-blogto-nestle"
+        ],
+        "day": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "label": "Wafer and coffee filling",
+        "note": "Coffee",
+        "basis": "inferred",
+        "sources": [
+          "t2a-blogto-nestle"
+        ],
+        "day": [
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Rail corridor steel",
+        "note": "Metallic Notes",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "story": "A confectionery works on Sterling Road lends its sweetness to the streets between Dundas West and the Junction Triangle.",
+    "storyBasis": "documented",
+    "sources": [
+      "t2a-blogto-nestle"
+    ]
+  },
+  {
+    "id": "miami-calle-ocho",
+    "name": "Calle Ocho, Little Havana",
+    "city": "Miami",
+    "country": "United States",
+    "iso2": "US",
+    "lat": 25.7659,
+    "lng": -80.2196,
+    "tz": "America/New_York",
+    "tier": 2,
+    "layers": [
+      "food",
+      "culture"
+    ],
+    "smells": [
+      {
+        "label": "Tobacco from cigar shops",
+        "note": "Tobacco",
+        "basis": "documented",
+        "sources": [
+          "t2a-timeout-calle-ocho",
+          "t2a-wikipedia-little-havana"
+        ],
+        "day": [
+          0,
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "label": "Cuban coffee",
+        "note": "Coffee",
+        "basis": "documented",
+        "sources": [
+          "t2a-travelsquire-havana",
+          "t2a-wikipedia-little-havana"
+        ],
+        "day": [
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      {
+        "label": "Pressed sandwiches",
+        "note": null,
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          0,
+          3,
+          2,
+          2
+        ]
+      }
+    ],
+    "story": "Cigar rollers and strong sweet coffee give Southwest Eighth Street, the spine of Little Havana, its reputation.",
+    "storyBasis": "documented",
+    "sources": [
+      "t2a-timeout-calle-ocho",
+      "t2a-travelsquire-havana",
+      "t2a-wikipedia-little-havana"
+    ]
+  },
+  {
+    "id": "miami-fairchild-garden",
+    "name": "Fairchild Tropical Botanic Garden",
+    "city": "Miami",
+    "country": "United States",
+    "iso2": "US",
+    "lat": 25.678662,
+    "lng": -80.273742,
+    "tz": "America/New_York",
+    "tier": 2,
+    "layers": [
+      "nature",
+      "ingredients"
+    ],
+    "smells": [
+      {
+        "label": "Ylang-ylang blossom",
+        "note": "Ylang Ylang",
+        "basis": "documented",
+        "sources": [
+          "t2a-fairchild-cananga"
+        ],
+        "day": [
+          1,
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "label": "Wet palms after a shower",
+        "note": "Rain",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          2,
+          3,
+          1
+        ]
+      },
+      {
+        "label": "Frangipani",
+        "note": "Frangipani",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    ],
+    "story": "Ylang-ylang grows freely here and often flowers through the year, its scent building from late afternoon into the night.",
+    "storyBasis": "documented",
+    "sources": [
+      "t2a-fairchild-cananga"
+    ]
+  },
+  {
+    "id": "belo-horizonte-mercado-central",
+    "name": "Mercado Central",
+    "city": "Belo Horizonte",
+    "country": "Brazil",
+    "iso2": "BR",
+    "lat": -19.9228,
+    "lng": -43.9427,
+    "tz": "America/Sao_Paulo",
+    "tier": 2,
+    "layers": [
+      "food",
+      "ingredients"
+    ],
+    "smells": [
+      {
+        "label": "Minas cheese",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-catraca-bh"
+        ],
+        "day": [
+          2,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Herbs and spices",
+        "note": "Spices",
+        "basis": "inferred",
+        "sources": [
+          "t2a-catraca-bh"
+        ],
+        "day": [
+          2,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Coffee at the counter",
+        "note": "Coffee",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          3,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Hundreds of shops under one roof sell Minas cheeses, sweets, herbs, spices and kitchen pots.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-catraca-bh"
+    ]
+  },
+  {
+    "id": "belo-horizonte-feira-hippie",
+    "name": "Feira Hippie, Avenida Afonso Pena",
+    "city": "Belo Horizonte",
+    "country": "Brazil",
+    "iso2": "BR",
+    "lat": -19.9245,
+    "lng": -43.9353,
+    "tz": "America/Sao_Paulo",
+    "tier": 2,
+    "layers": [
+      "culture",
+      "food"
+    ],
+    "smells": [
+      {
+        "label": "Fair food cooking",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-pbh-feira"
+        ],
+        "day": [
+          2,
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "Leather goods",
+        "note": "Leather",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "Park trees beside the avenue",
+        "note": "Green Leaves",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          2,
+          0,
+          0
+        ]
+      }
+    ],
+    "story": "On Sunday mornings a very large craft fair with its own food sections fills Avenida Afonso Pena.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-pbh-feira"
+    ],
+    "season": "Sunday mornings"
+  },
+  {
+    "id": "singapore-little-india-campbell-lane",
+    "name": "Campbell Lane, Little India",
+    "city": "Singapore",
+    "country": "Singapore",
+    "iso2": "SG",
+    "lat": 1.3065,
+    "lng": 103.8518,
+    "tz": "Asia/Singapore",
+    "tier": 2,
+    "layers": [
+      "culture",
+      "ingredients"
+    ],
+    "smells": [
+      {
+        "label": "Flower garlands",
+        "note": null,
+        "basis": "documented",
+        "sources": [
+          "t2a-fodors-little-india",
+          "t2a-wikipedia-little-india-sg"
+        ],
+        "day": [
+          2,
+          3,
+          2,
+          2
+        ]
+      },
+      {
+        "label": "Spice shelves",
+        "note": "Spices",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Incense sticks",
+        "note": "Incense",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    ],
+    "story": "A family flower shop has traded on this short lane since the 1960s, its front hung with garlands.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-fodors-little-india",
+      "t2a-wikipedia-little-india-sg"
+    ]
+  },
+  {
+    "id": "singapore-kampong-glam",
+    "name": "Kampong Glam shophouses",
+    "city": "Singapore",
+    "country": "Singapore",
+    "iso2": "SG",
+    "lat": 1.3017417,
+    "lng": 103.8621611,
+    "tz": "Asia/Singapore",
+    "tier": 2,
+    "layers": [
+      "ingredients",
+      "culture"
+    ],
+    "smells": [
+      {
+        "label": "New cloth and carpets",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-kampong-glam"
+        ],
+        "day": [
+          0,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Oud oil",
+        "note": "Oud",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          0,
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "label": "Rose and jasmine attars",
+        "note": "Rose",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          0,
+          2,
+          3,
+          2
+        ]
+      }
+    ],
+    "story": "Textile and carpet shops, blacksmiths and sellers of religious goods carry on beside cafes in this old quarter.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-wikipedia-kampong-glam"
+    ]
+  },
+  {
+    "id": "surat-dumas-beach",
+    "name": "Dumas Beach",
+    "city": "Surat",
+    "country": "India",
+    "iso2": "IN",
+    "lat": 21.07917,
+    "lng": 72.71528,
+    "tz": "Asia/Kolkata",
+    "tier": 2,
+    "layers": [
+      "nature",
+      "food"
+    ],
+    "smells": [
+      {
+        "label": "Frying bhajiya",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-dumas"
+        ],
+        "day": [
+          0,
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "label": "Corn on charcoal",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-dumas"
+        ],
+        "day": [
+          0,
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "label": "Sea air",
+        "note": "Sea Salt",
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-dumas"
+        ],
+        "day": [
+          3,
+          2,
+          3,
+          2
+        ]
+      }
+    ],
+    "story": "Stalls along the promenade by the Arabian Sea fry bhajiya and roast sweet corn over charcoal.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-wikipedia-dumas"
+    ]
+  },
+  {
+    "id": "dongguan-dalingshan-incense-trees",
+    "name": "Guanxiang incense tree park, Dalingshan",
+    "city": "Dongguan",
+    "country": "China",
+    "iso2": "CN",
+    "lat": 22.89997,
+    "lng": 113.84222,
+    "tz": "Asia/Shanghai",
+    "tier": 2,
+    "layers": [
+      "nature",
+      "ingredients"
+    ],
+    "smells": [
+      {
+        "label": "Agarwood resin and wood",
+        "note": "Agarwood",
+        "basis": "inferred",
+        "sources": [
+          "t2a-dongguantoday-dalingshan"
+        ],
+        "day": [
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Incense tree in flower",
+        "note": null,
+        "basis": "inferred",
+        "sources": [
+          "t2a-dongguantoday-flowers"
+        ],
+        "day": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "label": "Red soil after rain",
+        "note": "Wet Earth",
+        "basis": "editorial",
+        "sources": [],
+        "day": [
+          3,
+          1,
+          2,
+          1
+        ]
+      }
+    ],
+    "story": "Dalingshan is a main growing area for Guanxiang, the incense tree whose resinous wood is Dongguan's agarwood.",
+    "storyBasis": "inferred",
+    "sources": [
+      "t2a-dongguantoday-dalingshan",
+      "t2a-dongguantoday-flowers"
+    ]
+  },
+  {
+    "id": "singapore-botanic-gardens",
+    "name": "Singapore Botanic Gardens",
+    "city": "Singapore",
+    "country": "Singapore",
+    "iso2": "SG",
+    "lat": 1.3151,
+    "lng": 103.8162,
+    "tz": "Asia/Singapore",
+    "tier": 2,
+    "layers": [
+      "nature"
+    ],
+    "smells": [
+      {
+        "label": "Fragrant orchids in the mist house",
+        "note": "Orchid",
+        "basis": "documented",
+        "sources": [
+          "t2a-wikipedia-sg-botanic"
+        ],
+        "day": [
+          1,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Ginger Garden plants",
+        "note": "Ginger",
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-sg-botanic"
+        ],
+        "day": [
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Rainforest leaves",
+        "note": "Green Leaves",
+        "basis": "inferred",
+        "sources": [
+          "t2a-wikipedia-sg-botanic"
+        ],
+        "day": [
+          3,
+          3,
+          1,
+          2
+        ]
+      }
+    ],
+    "story": "Six hectares of rainforest here are older than the gardens around them, and the orchid mist house keeps a few fragrant kinds such as Vanda Mimi Palmer.",
+    "storyBasis": "documented",
+    "sources": [
+      "t2a-wikipedia-sg-botanic"
+    ]
+  }
 ]

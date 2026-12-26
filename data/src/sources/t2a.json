@@ -1,674 +1,695 @@
 {
- "t2a-wildgreatwall-wenshu": {
-  "title": "Wenshu Monastery: Best Things to See, Eat, and Experience",
-  "publisher": "Wild Great Wall Adventures",
-  "url": "https://wildgreatwall.com/wenshu-monastery/",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-trip-chengdu-teahouses": {
-  "title": "Chengdu tea houses",
-  "publisher": "Trip.com",
-  "url": "https://us.trip.com/blog/chengdu-tea-houses/",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-lonelyplanet-garlands": {
-  "title": "Jalan Tun Sambanthan garland sellers",
-  "publisher": "Lonely Planet",
-  "url": "https://www.lonelyplanet.com/malaysia/kuala-lumpur/attractions/jalan-tun-sambanthan-garland-sellers/a/poi-sig/1547809/356949",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-lonelyplanet-chowkit": {
-  "title": "Bazaar Baru Chow Kit",
-  "publisher": "Lonely Planet",
-  "url": "https://www.lonelyplanet.com/malaysia/kuala-lumpur/attractions/bazaar-baru-chow-kit/a/poi-sig/390633/356949",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-frommers-dar": {
-  "title": "Things To Do in Dar es Salaam",
-  "publisher": "Frommer's",
-  "url": "https://www.frommers.com/destinations/dar-es-salaam/things-to-do/",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-citizen-kariakoo": {
-  "title": "Kariakoo: Why Dar es Salaam's oldest shopping centre still reigns supreme",
-  "publisher": "The Citizen",
-  "url": "https://www.thecitizen.co.tz/tanzania/business/kariakoo-why-dar-es-salaam-s-oldest-shopping-centre-still-reigns-supreme-5221278",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-chinadiscovery-gardens": {
-  "title": "Classical Gardens of Suzhou",
-  "publisher": "China Discovery",
-  "url": "https://chinadiscovery.com/jiangsu/suzhou/classical-gardens-of-suzhou.html",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-cgtn-osmanthus": {
-  "title": "China's Flora Tour: The Sweet city with sweet osmanthus",
-  "publisher": "CGTN",
-  "url": "https://news.cgtn.com/news/2019-08-20/China-s-Flora-Tour-The-Sweet-city-with-sweet-osmanthus-Jjg7DMTLXi/index.html",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-knocksense-jamalpur": {
-  "title": "From the quiet Fulgali to the Jamalpur Flower Market: The tale of Ahmedabad's Phool Bazar",
-  "publisher": "Knocksense",
-  "url": "https://www.knocksense.com/ahmedabad/from-the-quiet-fulgali-to-the-bustling-jamalpur-flower-market-the-tale-of-ahmedabads-phool-bazar",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-wikipedia-manek-chowk": {
-  "title": "Manek Chowk (Ahmedabad)",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Manek_Chowk_(Ahmedabad)",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-hangzhou-manjuelong": {
-  "title": "Hangzhou news report on Manjuelong osmanthus (2024)",
-  "publisher": "Hangzhou.com.cn",
-  "url": "https://en.hangzhou.com.cn/News/content/2024-10/16/content_8806038.html",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-lonelyplanet-longjing": {
-  "title": "Longjing tea, Hangzhou",
-  "publisher": "Lonely Planet",
-  "url": "https://www.lonelyplanet.com/articles/longjing-tea-hangzhou-china",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-chinavigators-muslim-quarter": {
-  "title": "Eating Through the Xi'an Muslim Quarter",
-  "publisher": "China Vigators",
-  "url": "https://www.chinavigators.com/xian-muslim-quarter-food/",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-gpsmycity-shuyuanmen": {
-  "title": "Arts Street (Shu Yuan Men)",
-  "publisher": "GPSmyCity",
-  "url": "https://www.gpsmycity.com/attractions/arts-street-%28shu-yuan-men%29-24065.html",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-klm-man-mo": {
-  "title": "Man Mo Temple: a peaceful oasis",
-  "publisher": "KLM",
-  "url": "https://oman.klm.com/travel-guide/inspiration/man-mo-temple-a-peaceful-oasis",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-scmp-dried-seafood": {
-  "title": "Hong Kong's Dried Seafood Street demystified: the smells, what sells",
-  "publisher": "South China Morning Post",
-  "url": "https://www.scmp.com/lifestyle/food-drink/article/2088882/hong-kongs-dried-seafood-street-demystified-smells-what-sells",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-culturetrip-mongkok": {
-  "title": "How to Explore Mong Kok's Markets",
-  "publisher": "Culture Trip",
-  "url": "https://theculturetrip.com/asia/china/hong-kong/articles/how-to-explore-mong-koks-markets",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-travelchinaguide-hubu": {
-  "title": "Hubu Alley",
-  "publisher": "TravelChinaGuide",
-  "url": "https://www.travelchinaguide.com/attraction/hubei/wuhan/hubu-alley.htm",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-travelchinaguide-wuhan": {
-  "title": "Top 10 Things to Do in Wuhan",
-  "publisher": "TravelChinaGuide",
-  "url": "https://www.travelchinaguide.com/cityguides/hubei/top-10-things-to-do-in-wuhan.htm",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-abbynews-liaobu": {
-  "title": "The 15th Dongguan Agarwood Cultural Industry Expo and Liaobu Incense Market Festival concludes",
-  "publisher": "Press release on abbynews.com",
-  "url": "https://smb.abbynews.com/article/Canada-and-World-Report-The-15th-Dongguan-Agarwood-Cultural-Industry-Expo-and-Liaobu-Incense-Market-Intangible-Heritage-Festival-Concludes-Successfully/695c6b2b1966e70002ac3472",
-  "kind": "trade",
-  "verified": "search"
- },
- "t2a-travelchinaguide-tianjin-street": {
-  "title": "Ancient Cultural Street",
-  "publisher": "TravelChinaGuide",
-  "url": "https://www.travelchinaguide.com/attraction/tianjin/ancient-cultural-street.htm",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-travelchinaguide-dabei": {
-  "title": "Dabei Buddhist Temple",
-  "publisher": "TravelChinaGuide",
-  "url": "https://www.travelchinaguide.com/attraction/tianjin/dabei.htm",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-cairo360-brazilian": {
-  "title": "Brazilian Coffee Houses: Wake Up & Smell the Coffee in Alexandria",
-  "publisher": "Cairo 360",
-  "url": "https://www.cairo360.com/article/cafes/brazilian-coffee-houses-wake-up-smell-the-coffee-in-alexandria/",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-intotravelchina-foshan": {
-  "title": "Foshan Ancestral Temple",
-  "publisher": "Into Travel China",
-  "url": "https://intotravelchina.com/attractions/foshan-attraction/foshan-ancestral-temple.html",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-cgtn-nanfeng": {
-  "title": "500-year-old Nanfeng Ancient Kiln in Foshan still in operation today",
-  "publisher": "CGTN",
-  "url": "https://news.cgtn.com/news/2025-03-29/500-year-old-Nanfeng-Ancient-Kiln-in-Foshan-still-in-operation-today-1C8wS4bZr3i/index.html",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-jal-atsuta": {
-  "title": "Atsuta Jingu's Arboreal Splendor",
-  "publisher": "JAL / Japan Travel",
-  "url": "https://en.jal.japantravel.com/aichi/atsuta-jingu-s-arboreal-splendor/58381",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-wikipedia-oriental-plaza": {
-  "title": "Oriental Plaza",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Oriental_Plaza",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-cq-ciqikou": {
-  "title": "Discover local food",
-  "publisher": "Chongqing Municipal Government",
-  "url": "https://english.cq.gov.cn/specials/Eat/DiscoverLocalFood/202608/t20260818_15947625.html",
-  "kind": "official",
-  "verified": "search"
- },
- "t2a-ichongqing-wintersweet": {
-  "title": "Guide for enjoying Chongqing's blooming wintersweet",
-  "publisher": "iChongqing",
-  "url": "https://www.ichongqing.info/2019/12/31/guide-for-enjoying-chongqings-blooming-wintersweet/",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-chinadaily-xita": {
-  "title": "South Koreans find warm welcome in Shenyang",
-  "publisher": "China Daily",
-  "url": "https://govt.chinadaily.com.cn/s/202411/26/WS67452a4a498eec7e1f728727/south-koreans-find-warm-welcome-in-shenyang.html",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-lorient-alzal": {
-  "title": "Stop 1: Souq al-Zal, the oldest traditional market in Riyadh",
-  "publisher": "L'Orient Today",
-  "url": "https://today.lorientlejour.com/article/1541571/stop-1-souq-al-zal-the-oldest-traditional-market-in-riyadh.html",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-arabnews-diriyah-coffee": {
-  "title": "Ramadan visitors to historic Saudi site learn secrets to coffee making",
-  "publisher": "Arab News",
-  "url": "https://arabnews.com/node/2285611/art-culture",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-wikipedia-chauta": {
-  "title": "Chauta Bazaar",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Chauta_Bazaar",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-lonelyplanet-pabean": {
-  "title": "Pasar Pabean",
-  "publisher": "Lonely Planet",
-  "url": "https://www.lonelyplanet.com/indonesia/java/surabaya/attractions/pasar-pabean/a/poi-sig/1292045/356572",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-lonelyplanet-sampoerna": {
-  "title": "House of Sampoerna",
-  "publisher": "Lonely Planet",
-  "url": "https://www.lonelyplanet.com/indonesia/surabaya/attractions/house-of-sampoerna/a/poi-sig/1189671/356572",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-dna-mandai": {
-  "title": "A stroll through Mandai: a culinary heritage",
-  "publisher": "DNA India",
-  "url": "https://www.dnaindia.com/pune/report-a-stroll-through-mandai-a-culinary-heritage-1978650/amp",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-afar-kayani": {
-  "title": "Kayani Bakery",
-  "publisher": "AFAR",
-  "url": "https://www.afar.com/places/kayani-bakery-pune",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-pointsoflife-baghdad": {
-  "title": "Baghdad, Iraq, day 2",
-  "publisher": "The Points of Life",
-  "url": "https://thepointsoflife.boardingarea.com/baghdad-iraq-day-2-welcome-to-the-jungle",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-arrivalguides-baghdad": {
-  "title": "Souqs and bazaars, Baghdad",
-  "publisher": "ArrivalGuides",
-  "url": "https://www.arrivalguides.com/en/Travelguide/BAGHDAD/shopping/souqs-and-bazaars-98789",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-wikipedia-tuti": {
-  "title": "Tuti Island",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Tuti_Island",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-lonelyplanet-omdurman": {
-  "title": "Omdurman Souq",
-  "publisher": "Lonely Planet",
-  "url": "https://www.nonprod.lonelyplanet.com/points-of-interest/omdurman-souq/1315279",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-asianews-nanjing": {
-  "title": "In China's Nanjing, autumn arrives with the scent of osmanthus",
-  "publisher": "Asia News Network",
-  "url": "https://asianews.network/in-chinas-nanjing-autumn-arrives-with-the-scent-of-osmanthus/",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-lonelyplanet-plum-hill": {
-  "title": "Plum Blossom Hill",
-  "publisher": "Lonely Planet",
-  "url": "https://www.lonelyplanet.com/points-of-interest/plum-blossom-hill/1497026",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-jetsettingfools-santiago": {
-  "title": "4 Must-Visit Markets in Santiago, Chile",
-  "publisher": "Jetsetting Fools",
-  "url": "https://jetsettingfools.com/the-markets-of-santiago/",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-biobio-lavega": {
-  "title": "La Vega Central, el mercado capitalino que aún se resiste",
-  "publisher": "BioBioChile",
-  "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2022/12/29/la-vega-central-el-mercado-capitalino-que-aun-se-resiste-a-tendencia-mundial-del-turismo-gastronomico.shtml",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-tripmasters-addis": {
-  "title": "Experience Addis Ababa",
-  "publisher": "Tripmasters",
-  "url": "https://www.tripmasters.com/experience_addis_ababa/cms?cms=12549&wF=0&wH=0",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-lonelyplanet-merkato": {
-  "title": "Merkato",
-  "publisher": "Lonely Planet",
-  "url": "https://www.lonelyplanet.com/points-of-interest/merkato/455955",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-independiente-sangines": {
-  "title": "San Ginés: los churros con chocolate con más historia de Madrid",
-  "publisher": "El Independiente",
-  "url": "https://www.elindependiente.com/tendencias/2021/10/04/san-gines-los-churros-con-chocolate-con-mas-historia-de-madrid/amp/",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-esmadrid-rosaleda": {
-  "title": "Rose garden in Oeste Park",
-  "publisher": "Madrid Destino",
-  "url": "https://www.esmadrid.com/en/tourist-information/rose-garden-oeste-park",
-  "kind": "official",
-  "verified": "search"
- },
- "t2a-houstontx-gardens": {
-  "title": "Parks: gardens",
-  "publisher": "City of Houston",
-  "url": "https://houstontx.gov/parks/gardens.html",
-  "kind": "official",
-  "verified": "search"
- },
- "t2a-houstonia-markets": {
-  "title": "Best farmers markets in Houston",
-  "publisher": "Houstonia",
-  "url": "https://www.houstoniamag.com/travel-and-outdoors/best-farmers-markets-houston/",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-trip-harbin-food": {
-  "title": "What to Eat in Harbin That's Worth the Freeze",
-  "publisher": "Trip.com",
-  "url": "https://sg.trip.com/guide/food/what-to-eat-in-harbin.html",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-chinadaily-lilac": {
-  "title": "Lilac blossoms add color to Harbin",
-  "publisher": "China Daily",
-  "url": "https://govt.chinadaily.com.cn/s/201805/09/WS5b789b69498e855160e902b8/lilac-blossoms-add-color-to-harbin.html",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-texasmonthly-pecan": {
-  "title": "Pecan Lodge",
-  "publisher": "Texas Monthly",
-  "url": "https://www.texasmonthly.com/restaurant/pecan-lodge/",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-dallas-arboretum": {
-  "title": "Dallas Arboretum and Botanical Garden",
-  "publisher": "Dallas Arboretum",
-  "url": "https://www.dallasarboretum.org/?p=3854",
-  "kind": "official",
-  "verified": "search"
- },
- "t2a-torontolife-stlawrence": {
-  "title": "The eight best bets in St. Lawrence Market",
-  "publisher": "Toronto Life",
-  "url": "https://torontolife.com/food/the-eight-best-bets-in-st-lawrence-market/",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-blogto-nestle": {
-  "title": "This is why a Toronto neighbourhood often smells like chocolate",
-  "publisher": "blogTO",
-  "url": "https://blogto.com/eat_drink/2018/01/inside-nestle-chocolate-factory-toronto",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-timeout-calle-ocho": {
-  "title": "Calle Ocho, Little Havana, Miami",
-  "publisher": "Time Out",
-  "url": "https://timeout.com/miami/little-havana",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-fairchild-cananga": {
-  "title": "Cananga odorata",
-  "publisher": "Fairchild Tropical Botanic Garden",
-  "url": "https://fairchildgarden.org/?p=84772",
-  "kind": "official",
-  "verified": "search"
- },
- "t2a-catraca-bh": {
-  "title": "4 lugares que você precisa conhecer no Mercado Central de BH",
-  "publisher": "Catraca Livre",
-  "url": "https://catracalivre.com.br/gira/mercado-central-de-bh/",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-pbh-feira": {
-  "title": "Feira da Afonso Pena terá mesas e cadeiras no setor de alimentação",
-  "publisher": "Prefeitura de Belo Horizonte",
-  "url": "https://prefeitura.pbh.gov.br/noticias/feira-da-afonso-pena-tera-mesas-e-cadeiras-no-setor-de-alimentacao",
-  "kind": "official",
-  "verified": "search"
- },
- "t2a-fodors-little-india": {
-  "title": "5 Best Places to Shop in Little India, Singapore",
-  "publisher": "Fodor's",
-  "url": "https://www.fodors.com/world/asia/singapore/places/little-india/things-to-do/shopping",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-fodors-kampong-glam": {
-  "title": "8 Best Places to Shop in Kampong Glam, Singapore",
-  "publisher": "Fodor's",
-  "url": "https://www.fodors.com/world/asia/singapore/places/kampong-glam/things-to-do/shopping",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-arrivalguides-ampel": {
-  "title": "Pasar Ampel",
-  "publisher": "ArrivalGuides",
-  "url": "https://www.arrivalguides.com/en/Travelguide/SURABAYA/shopping/pasar-ampel-105173",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-whiteboard-pabean": {
-  "title": "The Scent of Surabaya's Arab Village",
-  "publisher": "Whiteboard Journal",
-  "url": "https://whiteboardjournal.com/focus/living/the-scent-of-surabayas-arab-village/",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-saho-oriental-plaza": {
-  "title": "Oriental Plaza, Fordsburg, Johannesburg",
-  "publisher": "South African History Online",
-  "url": "https://sahistory.org.za/place/oriental-plaza-fordsburg-johannesburg",
-  "kind": "reference",
-  "verified": "search"
- },
- "t2a-dongguantoday-dalingshan": {
-  "title": "Guanxiang culture in Dalingshan, applying for agricultural heritage status",
-  "publisher": "Dongguan Today",
-  "url": "https://www.dongguantoday.com/news/dongguan/202407/t20240711_16359980.shtml",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-dongguantoday-flowers": {
-  "title": "Appreciate Guanxiang flowers in bloom",
-  "publisher": "Dongguan Today",
-  "url": "https://www.dongguantoday.com/city/attractions/202104/t20210422_16171003.shtml",
-  "kind": "journalism",
-  "verified": "search"
- },
- "t2a-wikipedia-dumas": {
-  "title": "Dumas Beach",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Dumas_Beach",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-travelsquire-havana": {
-  "title": "Cuban Cigars, Coffee & Unwavering Culture",
-  "publisher": "Travelsquire",
-  "url": "https://travelsquire.com/little-havana-highlights/",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2a-wikipedia-brickfields": {
-  "title": "Brickfields, Kuala Lumpur",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Brickfields,_Kuala_Lumpur",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-hot-dry-noodles": {
-  "title": "Hot dry noodles",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Hot_dry_noodles",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-east-lake": {
-  "title": "East Lake (Wuhan)",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/East_Lake_(Wuhan)",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-kretek": {
-  "title": "Kretek",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Kretek",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-mandai": {
-  "title": "Mahatma Phule Mandai",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Mahatma_Phule_Mandai",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-little-havana": {
-  "title": "Little Havana",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Little_Havana",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-little-india-sg": {
-  "title": "Little India, Singapore",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Little_India,_Singapore",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-mong-kok": {
-  "title": "Mong Kok",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Mong_Kok",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-dallas-arboretum": {
-  "title": "Dallas Arboretum and Botanical Garden",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Dallas_Arboretum_and_Botanical_Garden",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-mcgovern": {
-  "title": "McGovern Centennial Gardens",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/McGovern_Centennial_Gardens",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-parque-oeste": {
-  "title": "Parque del Oeste",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Parque_del_Oeste",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-ming-xiaoling": {
-  "title": "Ming Xiaoling",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Ming_Xiaoling",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-diriyah": {
-  "title": "Diriyah",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Diriyah",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-shorja": {
-  "title": "Shorja",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Shorja",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-mutanabbi": {
-  "title": "Mutanabbi Street",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Mutanabbi_Street",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-merkato": {
-  "title": "Merkato",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Merkato",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-harbin": {
-  "title": "Harbin",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Harbin",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-santiago-mc": {
-  "title": "Mercado Central de Santiago",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Mercado_Central_de_Santiago",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-la-vega": {
-  "title": "La Vega Central Market",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/La_Vega_Central_Market",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-beiling-park": {
-  "title": "Beiling Park",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Beiling_Park",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-tiger-hill": {
-  "title": "Tiger Hill, Suzhou",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Tiger_Hill,_Suzhou",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-osu-kannon": {
-  "title": "Ōsu Kannon",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Osu_Kannon",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-kariakoo": {
-  "title": "Kariakoo",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Kariakoo",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-montaza": {
-  "title": "Montaza Palace",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Montaza_Palace",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-jbg": {
-  "title": "Johannesburg Botanical Garden",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Johannesburg_Botanical_Garden",
-  "kind": "reference",
-  "verified": "page"
- },
- "t2a-wikipedia-omdurman": {
-  "title": "Omdurman",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Omdurman",
-  "kind": "reference",
-  "verified": "page"
- }
+  "t2a-wildgreatwall-wenshu": {
+    "title": "Wenshu Monastery: Best Things to See, Eat, and Experience",
+    "publisher": "Wild Great Wall Adventures",
+    "url": "https://wildgreatwall.com/wenshu-monastery/",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-trip-chengdu-teahouses": {
+    "title": "Chengdu tea houses",
+    "publisher": "Trip.com",
+    "url": "https://us.trip.com/blog/chengdu-tea-houses/",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-lonelyplanet-garlands": {
+    "title": "Jalan Tun Sambanthan garland sellers",
+    "publisher": "Lonely Planet",
+    "url": "https://www.lonelyplanet.com/malaysia/kuala-lumpur/attractions/jalan-tun-sambanthan-garland-sellers/a/poi-sig/1547809/356949",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-lonelyplanet-chowkit": {
+    "title": "Bazaar Baru Chow Kit",
+    "publisher": "Lonely Planet",
+    "url": "https://www.lonelyplanet.com/malaysia/kuala-lumpur/attractions/bazaar-baru-chow-kit/a/poi-sig/390633/356949",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-frommers-dar": {
+    "title": "Things To Do in Dar es Salaam",
+    "publisher": "Frommer's",
+    "url": "https://www.frommers.com/destinations/dar-es-salaam/things-to-do/",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-citizen-kariakoo": {
+    "title": "Kariakoo: Why Dar es Salaam's oldest shopping centre still reigns supreme",
+    "publisher": "The Citizen",
+    "url": "https://www.thecitizen.co.tz/tanzania/business/kariakoo-why-dar-es-salaam-s-oldest-shopping-centre-still-reigns-supreme-5221278",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-chinadiscovery-gardens": {
+    "title": "Classical Gardens of Suzhou",
+    "publisher": "China Discovery",
+    "url": "https://chinadiscovery.com/jiangsu/suzhou/classical-gardens-of-suzhou.html",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-cgtn-osmanthus": {
+    "title": "China's Flora Tour: The Sweet city with sweet osmanthus",
+    "publisher": "CGTN",
+    "url": "https://news.cgtn.com/news/2019-08-20/China-s-Flora-Tour-The-Sweet-city-with-sweet-osmanthus-Jjg7DMTLXi/index.html",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-knocksense-jamalpur": {
+    "title": "From the quiet Fulgali to the Jamalpur Flower Market: The tale of Ahmedabad's Phool Bazar",
+    "publisher": "Knocksense",
+    "url": "https://www.knocksense.com/ahmedabad/from-the-quiet-fulgali-to-the-bustling-jamalpur-flower-market-the-tale-of-ahmedabads-phool-bazar",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-wikipedia-manek-chowk": {
+    "title": "Manek Chowk (Ahmedabad)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Manek_Chowk_(Ahmedabad)",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-hangzhou-manjuelong": {
+    "title": "Hangzhou news report on Manjuelong osmanthus (2024)",
+    "publisher": "Hangzhou.com.cn",
+    "url": "https://en.hangzhou.com.cn/News/content/2024-10/16/content_8806038.html",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-lonelyplanet-longjing": {
+    "title": "Longjing tea, Hangzhou",
+    "publisher": "Lonely Planet",
+    "url": "https://www.lonelyplanet.com/articles/longjing-tea-hangzhou-china",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-chinavigators-muslim-quarter": {
+    "title": "Eating Through the Xi'an Muslim Quarter",
+    "publisher": "China Vigators",
+    "url": "https://www.chinavigators.com/xian-muslim-quarter-food/",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-gpsmycity-shuyuanmen": {
+    "title": "Arts Street (Shu Yuan Men)",
+    "publisher": "GPSmyCity",
+    "url": "https://www.gpsmycity.com/attractions/arts-street-%28shu-yuan-men%29-24065.html",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-klm-man-mo": {
+    "title": "Man Mo Temple: a peaceful oasis",
+    "publisher": "KLM",
+    "url": "https://oman.klm.com/travel-guide/inspiration/man-mo-temple-a-peaceful-oasis",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-scmp-dried-seafood": {
+    "title": "Hong Kong's Dried Seafood Street demystified: the smells, what sells",
+    "publisher": "South China Morning Post",
+    "url": "https://www.scmp.com/lifestyle/food-drink/article/2088882/hong-kongs-dried-seafood-street-demystified-smells-what-sells",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-culturetrip-mongkok": {
+    "title": "How to Explore Mong Kok's Markets",
+    "publisher": "Culture Trip",
+    "url": "https://theculturetrip.com/asia/china/hong-kong/articles/how-to-explore-mong-koks-markets",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-travelchinaguide-hubu": {
+    "title": "Hubu Alley",
+    "publisher": "TravelChinaGuide",
+    "url": "https://www.travelchinaguide.com/attraction/hubei/wuhan/hubu-alley.htm",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-travelchinaguide-wuhan": {
+    "title": "Top 10 Things to Do in Wuhan",
+    "publisher": "TravelChinaGuide",
+    "url": "https://www.travelchinaguide.com/cityguides/hubei/top-10-things-to-do-in-wuhan.htm",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-abbynews-liaobu": {
+    "title": "The 15th Dongguan Agarwood Cultural Industry Expo and Liaobu Incense Market Festival concludes",
+    "publisher": "Press release on abbynews.com",
+    "url": "https://smb.abbynews.com/article/Canada-and-World-Report-The-15th-Dongguan-Agarwood-Cultural-Industry-Expo-and-Liaobu-Incense-Market-Intangible-Heritage-Festival-Concludes-Successfully/695c6b2b1966e70002ac3472",
+    "kind": "trade",
+    "verified": "search"
+  },
+  "t2a-travelchinaguide-tianjin-street": {
+    "title": "Ancient Cultural Street",
+    "publisher": "TravelChinaGuide",
+    "url": "https://www.travelchinaguide.com/attraction/tianjin/ancient-cultural-street.htm",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-cairo360-brazilian": {
+    "title": "Brazilian Coffee Houses: Wake Up & Smell the Coffee in Alexandria",
+    "publisher": "Cairo 360",
+    "url": "https://www.cairo360.com/article/cafes/brazilian-coffee-houses-wake-up-smell-the-coffee-in-alexandria/",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-intotravelchina-foshan": {
+    "title": "Foshan Ancestral Temple",
+    "publisher": "Into Travel China",
+    "url": "https://intotravelchina.com/attractions/foshan-attraction/foshan-ancestral-temple.html",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-cgtn-nanfeng": {
+    "title": "500-year-old Nanfeng Ancient Kiln in Foshan still in operation today",
+    "publisher": "CGTN",
+    "url": "https://news.cgtn.com/news/2025-03-29/500-year-old-Nanfeng-Ancient-Kiln-in-Foshan-still-in-operation-today-1C8wS4bZr3i/index.html",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-jal-atsuta": {
+    "title": "Atsuta Jingu's Arboreal Splendor",
+    "publisher": "JAL / Japan Travel",
+    "url": "https://en.jal.japantravel.com/aichi/atsuta-jingu-s-arboreal-splendor/58381",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-wikipedia-oriental-plaza": {
+    "title": "Oriental Plaza",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Oriental_Plaza",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-cq-ciqikou": {
+    "title": "Discover local food",
+    "publisher": "Chongqing Municipal Government",
+    "url": "https://english.cq.gov.cn/specials/Eat/DiscoverLocalFood/202608/t20260818_15947625.html",
+    "kind": "official",
+    "verified": "search"
+  },
+  "t2a-ichongqing-wintersweet": {
+    "title": "Guide for enjoying Chongqing's blooming wintersweet",
+    "publisher": "iChongqing",
+    "url": "https://www.ichongqing.info/2019/12/31/guide-for-enjoying-chongqings-blooming-wintersweet/",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-chinadaily-xita": {
+    "title": "South Koreans find warm welcome in Shenyang",
+    "publisher": "China Daily",
+    "url": "https://govt.chinadaily.com.cn/s/202411/26/WS67452a4a498eec7e1f728727/south-koreans-find-warm-welcome-in-shenyang.html",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-lorient-alzal": {
+    "title": "Stop 1: Souq al-Zal, the oldest traditional market in Riyadh",
+    "publisher": "L'Orient Today",
+    "url": "https://today.lorientlejour.com/article/1541571/stop-1-souq-al-zal-the-oldest-traditional-market-in-riyadh.html",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-arabnews-diriyah-coffee": {
+    "title": "Ramadan visitors to historic Saudi site learn secrets to coffee making",
+    "publisher": "Arab News",
+    "url": "https://arabnews.com/node/2285611/art-culture",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-wikipedia-chauta": {
+    "title": "Chauta Bazaar",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chauta_Bazaar",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-lonelyplanet-pabean": {
+    "title": "Pasar Pabean",
+    "publisher": "Lonely Planet",
+    "url": "https://www.lonelyplanet.com/indonesia/java/surabaya/attractions/pasar-pabean/a/poi-sig/1292045/356572",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-lonelyplanet-sampoerna": {
+    "title": "House of Sampoerna",
+    "publisher": "Lonely Planet",
+    "url": "https://www.lonelyplanet.com/indonesia/surabaya/attractions/house-of-sampoerna/a/poi-sig/1189671/356572",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-dna-mandai": {
+    "title": "A stroll through Mandai: a culinary heritage",
+    "publisher": "DNA India",
+    "url": "https://www.dnaindia.com/pune/report-a-stroll-through-mandai-a-culinary-heritage-1978650/amp",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-afar-kayani": {
+    "title": "Kayani Bakery",
+    "publisher": "AFAR",
+    "url": "https://www.afar.com/places/kayani-bakery-pune",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-pointsoflife-baghdad": {
+    "title": "Baghdad, Iraq, day 2",
+    "publisher": "The Points of Life",
+    "url": "https://thepointsoflife.boardingarea.com/baghdad-iraq-day-2-welcome-to-the-jungle",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-arrivalguides-baghdad": {
+    "title": "Souqs and bazaars, Baghdad",
+    "publisher": "ArrivalGuides",
+    "url": "https://www.arrivalguides.com/en/Travelguide/BAGHDAD/shopping/souqs-and-bazaars-98789",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-wikipedia-tuti": {
+    "title": "Tuti Island",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tuti_Island",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-asianews-nanjing": {
+    "title": "In China's Nanjing, autumn arrives with the scent of osmanthus",
+    "publisher": "Asia News Network",
+    "url": "https://asianews.network/in-chinas-nanjing-autumn-arrives-with-the-scent-of-osmanthus/",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-lonelyplanet-plum-hill": {
+    "title": "Plum Blossom Hill",
+    "publisher": "Lonely Planet",
+    "url": "https://www.lonelyplanet.com/points-of-interest/plum-blossom-hill/1497026",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-jetsettingfools-santiago": {
+    "title": "4 Must-Visit Markets in Santiago, Chile",
+    "publisher": "Jetsetting Fools",
+    "url": "https://jetsettingfools.com/the-markets-of-santiago/",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-biobio-lavega": {
+    "title": "La Vega Central, el mercado capitalino que aún se resiste",
+    "publisher": "BioBioChile",
+    "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2022/12/29/la-vega-central-el-mercado-capitalino-que-aun-se-resiste-a-tendencia-mundial-del-turismo-gastronomico.shtml",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-tripmasters-addis": {
+    "title": "Experience Addis Ababa",
+    "publisher": "Tripmasters",
+    "url": "https://www.tripmasters.com/experience_addis_ababa/cms?cms=12549&wF=0&wH=0",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-lonelyplanet-merkato": {
+    "title": "Merkato",
+    "publisher": "Lonely Planet",
+    "url": "https://www.lonelyplanet.com/points-of-interest/merkato/455955",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-independiente-sangines": {
+    "title": "San Ginés: los churros con chocolate con más historia de Madrid",
+    "publisher": "El Independiente",
+    "url": "https://www.elindependiente.com/tendencias/2021/10/04/san-gines-los-churros-con-chocolate-con-mas-historia-de-madrid/amp/",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-esmadrid-rosaleda": {
+    "title": "Rose garden in Oeste Park",
+    "publisher": "Madrid Destino",
+    "url": "https://www.esmadrid.com/en/tourist-information/rose-garden-oeste-park",
+    "kind": "official",
+    "verified": "search"
+  },
+  "t2a-houstontx-gardens": {
+    "title": "Parks: gardens",
+    "publisher": "City of Houston",
+    "url": "https://houstontx.gov/parks/gardens.html",
+    "kind": "official",
+    "verified": "search"
+  },
+  "t2a-houstonia-markets": {
+    "title": "Best farmers markets in Houston",
+    "publisher": "Houstonia",
+    "url": "https://www.houstoniamag.com/travel-and-outdoors/best-farmers-markets-houston/",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-trip-harbin-food": {
+    "title": "What to Eat in Harbin That's Worth the Freeze",
+    "publisher": "Trip.com",
+    "url": "https://sg.trip.com/guide/food/what-to-eat-in-harbin.html",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-chinadaily-lilac": {
+    "title": "Lilac blossoms add color to Harbin",
+    "publisher": "China Daily",
+    "url": "https://govt.chinadaily.com.cn/s/201805/09/WS5b789b69498e855160e902b8/lilac-blossoms-add-color-to-harbin.html",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-texasmonthly-pecan": {
+    "title": "Pecan Lodge",
+    "publisher": "Texas Monthly",
+    "url": "https://www.texasmonthly.com/restaurant/pecan-lodge/",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-dallas-arboretum": {
+    "title": "Dallas Arboretum and Botanical Garden",
+    "publisher": "Dallas Arboretum",
+    "url": "https://www.dallasarboretum.org/?p=3854",
+    "kind": "official",
+    "verified": "search"
+  },
+  "t2a-torontolife-stlawrence": {
+    "title": "The eight best bets in St. Lawrence Market",
+    "publisher": "Toronto Life",
+    "url": "https://torontolife.com/food/the-eight-best-bets-in-st-lawrence-market/",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-blogto-nestle": {
+    "title": "This is why a Toronto neighbourhood often smells like chocolate",
+    "publisher": "blogTO",
+    "url": "https://blogto.com/eat_drink/2018/01/inside-nestle-chocolate-factory-toronto",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-timeout-calle-ocho": {
+    "title": "Calle Ocho, Little Havana, Miami",
+    "publisher": "Time Out",
+    "url": "https://timeout.com/miami/little-havana",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-fairchild-cananga": {
+    "title": "Cananga odorata",
+    "publisher": "Fairchild Tropical Botanic Garden",
+    "url": "https://fairchildgarden.org/?p=84772",
+    "kind": "official",
+    "verified": "search"
+  },
+  "t2a-catraca-bh": {
+    "title": "4 lugares que você precisa conhecer no Mercado Central de BH",
+    "publisher": "Catraca Livre",
+    "url": "https://catracalivre.com.br/gira/mercado-central-de-bh/",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-pbh-feira": {
+    "title": "Feira da Afonso Pena terá mesas e cadeiras no setor de alimentação",
+    "publisher": "Prefeitura de Belo Horizonte",
+    "url": "https://prefeitura.pbh.gov.br/noticias/feira-da-afonso-pena-tera-mesas-e-cadeiras-no-setor-de-alimentacao",
+    "kind": "official",
+    "verified": "search"
+  },
+  "t2a-fodors-little-india": {
+    "title": "5 Best Places to Shop in Little India, Singapore",
+    "publisher": "Fodor's",
+    "url": "https://www.fodors.com/world/asia/singapore/places/little-india/things-to-do/shopping",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-arrivalguides-ampel": {
+    "title": "Pasar Ampel",
+    "publisher": "ArrivalGuides",
+    "url": "https://www.arrivalguides.com/en/Travelguide/SURABAYA/shopping/pasar-ampel-105173",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-whiteboard-pabean": {
+    "title": "The Scent of Surabaya's Arab Village",
+    "publisher": "Whiteboard Journal",
+    "url": "https://whiteboardjournal.com/focus/living/the-scent-of-surabayas-arab-village/",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-saho-oriental-plaza": {
+    "title": "Oriental Plaza, Fordsburg, Johannesburg",
+    "publisher": "South African History Online",
+    "url": "https://sahistory.org.za/place/oriental-plaza-fordsburg-johannesburg",
+    "kind": "reference",
+    "verified": "search"
+  },
+  "t2a-dongguantoday-dalingshan": {
+    "title": "Guanxiang culture in Dalingshan, applying for agricultural heritage status",
+    "publisher": "Dongguan Today",
+    "url": "https://www.dongguantoday.com/news/dongguan/202407/t20240711_16359980.shtml",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-dongguantoday-flowers": {
+    "title": "Appreciate Guanxiang flowers in bloom",
+    "publisher": "Dongguan Today",
+    "url": "https://www.dongguantoday.com/city/attractions/202104/t20210422_16171003.shtml",
+    "kind": "journalism",
+    "verified": "search"
+  },
+  "t2a-wikipedia-dumas": {
+    "title": "Dumas Beach",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dumas_Beach",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-travelsquire-havana": {
+    "title": "Cuban Cigars, Coffee & Unwavering Culture",
+    "publisher": "Travelsquire",
+    "url": "https://travelsquire.com/little-havana-highlights/",
+    "kind": "travel",
+    "verified": "search"
+  },
+  "t2a-wikipedia-brickfields": {
+    "title": "Brickfields, Kuala Lumpur",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Brickfields,_Kuala_Lumpur",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-hot-dry-noodles": {
+    "title": "Hot dry noodles",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hot_dry_noodles",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-east-lake": {
+    "title": "East Lake (Wuhan)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/East_Lake_(Wuhan)",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-kretek": {
+    "title": "Kretek",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Kretek",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-mandai": {
+    "title": "Mahatma Phule Mandai",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mahatma_Phule_Mandai",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-little-havana": {
+    "title": "Little Havana",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Little_Havana",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-little-india-sg": {
+    "title": "Little India, Singapore",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Little_India,_Singapore",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-mong-kok": {
+    "title": "Mong Kok",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mong_Kok",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-dallas-arboretum": {
+    "title": "Dallas Arboretum and Botanical Garden",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dallas_Arboretum_and_Botanical_Garden",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-mcgovern": {
+    "title": "McGovern Centennial Gardens",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/McGovern_Centennial_Gardens",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-parque-oeste": {
+    "title": "Parque del Oeste",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Parque_del_Oeste",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-ming-xiaoling": {
+    "title": "Ming Xiaoling",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ming_Xiaoling",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-diriyah": {
+    "title": "Diriyah",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Diriyah",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-shorja": {
+    "title": "Shorja",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Shorja",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-mutanabbi": {
+    "title": "Mutanabbi Street",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mutanabbi_Street",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-merkato": {
+    "title": "Merkato",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Merkato",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-harbin": {
+    "title": "Harbin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Harbin",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-santiago-mc": {
+    "title": "Mercado Central de Santiago",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mercado_Central_de_Santiago",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-la-vega": {
+    "title": "La Vega Central Market",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/La_Vega_Central_Market",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-beiling-park": {
+    "title": "Beiling Park",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Beiling_Park",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-tiger-hill": {
+    "title": "Tiger Hill, Suzhou",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tiger_Hill,_Suzhou",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-osu-kannon": {
+    "title": "Ōsu Kannon",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Osu_Kannon",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-kariakoo": {
+    "title": "Kariakoo",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Kariakoo",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-montaza": {
+    "title": "Montaza Palace",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Montaza_Palace",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-jbg": {
+    "title": "Johannesburg Botanical Garden",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Johannesburg_Botanical_Garden",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-omdurman": {
+    "title": "Omdurman",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Omdurman",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-couple": {
+    "title": "Couple's Retreat Garden",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Couple%27s_Retreat_Garden",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-longjing": {
+    "title": "Longjing tea",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Longjing_tea",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-xian-quarter": {
+    "title": "Xi'an Muslim Quarter",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Xi%27an_Muslim_Quarter",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-kampong-glam": {
+    "title": "Kampong Glam",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Kampong_Glam",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-water-park": {
+    "title": "Tianjin Water Park",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tianjin_Water_Park",
+    "kind": "reference",
+    "verified": "page"
+  },
+  "t2a-wikipedia-sg-botanic": {
+    "title": "Singapore Botanic Gardens",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Singapore_Botanic_Gardens",
+    "kind": "reference",
+    "verified": "page"
+  }
 }

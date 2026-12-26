@@ -251,7 +251,7 @@
     "lat": 32.6525,
     "lng": 51.6746,
     "role": "grown",
-    "text": "Damask roses are picked here and distilled into rose water. Iran is one of the three main producers of rose oil.",
+    "text": "Damask roses are harvested here. Iran is one of the three main producers of rose oil.",
     "basis": "inferred",
     "src": [
      "o1-wikipedia-damask-rose"
@@ -1003,7 +1003,7 @@
     "lat": 40.7128,
     "lng": -74.006,
     "role": "made",
-    "text": "Chemists at IFF, headquartered in New York, developed Galaxolide in the 1960s. It went into fabric softeners and detergents and became a familiar clean musk.",
+    "text": "IFF, headquartered in New York, sells Galaxolide, a clean, sweet musk first synthesised in 1956. By the late 1960s it was in some fabric softeners and detergents.",
     "basis": "inferred",
     "src": [
      "o1-wikipedia-galaxolide",
@@ -1306,7 +1306,7 @@
     "lat": 31.5016,
     "lng": 34.4667,
     "role": "traded",
-    "text": "Gaza held a prized position at the Mediterranean end of the incense trade, and the Assyrian king Tiglath-Pileser III attacked it to control that trade.",
+    "text": "Gaza stood at the Mediterranean end of the incense route, and the Assyrian king Tiglath-Pileser III attacked it to gain control of that trade.",
     "basis": "inferred",
     "src": [
      "o1-wikipedia-incense-route"
@@ -1350,7 +1350,7 @@
     "lat": 15.8801,
     "lng": 108.338,
     "role": "traded",
-    "text": "From 1580 the lord Nguyễn Hoàng encouraged trade from central Vietnam, and agarwood went out to China and Japan in three grades.",
+    "text": "From 1580 the lord Nguyễn Hoàng encouraged trade from central Vietnam, and agarwood went out to China and Japan in three varieties.",
     "basis": "inferred",
     "src": [
      "o1-wikipedia-agarwood"

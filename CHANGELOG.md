@@ -9,7 +9,7 @@ All notable changes to ScentWorld will be documented in this file.
 - **Discover**: a sourced profile for every note, plus the perfumery lessons.
 - Evidence labels on every claim, and source lists beside them.
 - Data pipeline with validation (`data/src` to `data/*.json`).
-- Unit, browser and accessibility tests, size budgets, a weekly link check, and CI on every pull request.
+- Unit, browser and accessibility tests, size budgets, a monthly link report, and CI on every pull request.
 
 ### Changed
 - ScentWorld and ScentWorld AI are now one app. `gemini.html` and `/scentworldai/` redirect, and `?formula=` links still work.

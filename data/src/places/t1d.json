@@ -2760,10 +2760,8 @@
    {
     "label": "Dried seafood",
     "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t1d-wikipedia-dihua"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      2,
@@ -3432,10 +3430,8 @@
    {
     "label": "Sun-warmed stone",
     "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t1d-wikipedia-fortaleza"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      0,
      3,
@@ -4191,10 +4187,8 @@
    {
     "label": "Seasonal flower show",
     "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t1d-wikipedia-garfield"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      1,
      3,

@@ -1,0 +1,1374 @@
+[
+ {
+  "note": "Jasmine",
+  "rank": 1,
+  "catalogueCount": 17,
+  "intro": "A night-scented flower grown from Tamil Nadu to the Nile delta, and a crop long tied to Grasse.",
+  "stops": [
+   {
+    "place": "Madurai",
+    "country": "India",
+    "lat": 9.919,
+    "lng": 78.1195,
+    "role": "grown",
+    "text": "Madurai malli, a jasmine grown around this Tamil Nadu city, is known for its distinctive fragrance and was registered as a geographical indication in 2012-13.",
+    "basis": "documented",
+    "src": [
+     "o1-wikipedia-madurai-malli"
+    ]
+   },
+   {
+    "place": "Grasse",
+    "country": "France",
+    "lat": 43.6578,
+    "lng": 6.9254,
+    "role": "grown",
+    "text": "Jasmine reached southern France in the 16th century, credited to the Moors, and became a key crop for the perfume town of Grasse.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-grasse"
+    ]
+   },
+   {
+    "place": "Shubra Beloula, Gharbia",
+    "country": "Egypt",
+    "lat": 30.9723,
+    "lng": 30.9561,
+    "role": "grown",
+    "text": "Pickers in this Nile delta village gather jasmine by hand, much of it before and around dawn. The village is reported to grow most of the jasmine used by the world perfume industry.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-jasmine",
+     "o1-almonitor-shubra"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Amber",
+  "rank": 2,
+  "catalogueCount": 16,
+  "intro": "The perfume note called amber is an accord, usually labdanum with benzoin and vanilla. Fossil amber itself gives very little scent.",
+  "stops": [
+   {
+    "place": "Baltic coast near Gdańsk",
+    "country": "Poland",
+    "lat": 54.3523,
+    "lng": 18.6491,
+    "role": "gathered",
+    "text": "Amber the stone is fossil tree resin. Burned it smells of pine, but perfumers do not normally use it; the note borrows its name and warm image.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-amber"
+    ]
+   },
+   {
+    "place": "Crete",
+    "country": "Greece",
+    "lat": 35.24,
+    "lng": 24.81,
+    "role": "gathered",
+    "text": "Labdanum, now the backbone of most amber accords, was raked from cistus shrubs in 19th century Crete with a tool hung with leather thongs.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-labdanum",
+     "o1-wikipedia-amber"
+    ]
+   },
+   {
+    "place": "North Sumatra",
+    "country": "Indonesia",
+    "lat": 2.11,
+    "lng": 99.54,
+    "role": "gathered",
+    "text": "Benzoin resin, with a sweet vanilla-like smell, is tapped from Styrax trees that grow mainly on Sumatra. It is usually part of an amber recipe.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-benzoin",
+     "o1-wikipedia-amber"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Bergamot",
+  "rank": 3,
+  "catalogueCount": 15,
+  "intro": "A sour, aromatic citrus, probably a cross of lemon and bitter orange, grown above all on the coast of southern Calabria.",
+  "stops": [
+   {
+    "place": "Melito di Porto Salvo",
+    "country": "Italy",
+    "lat": 37.917,
+    "lng": 15.783,
+    "role": "grown",
+    "text": "Bergamot groves line the Ionian side of the province of Reggio Calabria. Calabria's south coast is reported to grow about 90 percent of the world's bergamots.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-bergamot",
+     "o1-wikipedia-calabria"
+    ]
+   },
+   {
+    "place": "Reggio Calabria",
+    "country": "Italy",
+    "lat": 38.1105,
+    "lng": 15.6613,
+    "role": "extracted",
+    "text": "The oil is pressed from the peel: about 100 fruit give 85 grams. A research station in the city checks the quality of the protected Bergamotto di Reggio Calabria oil.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-bergamot"
+    ]
+   },
+   {
+    "place": "Cologne",
+    "country": "Germany",
+    "lat": 50.9333,
+    "lng": 6.95,
+    "role": "made",
+    "text": "In 1709 the Italian perfumer Giovanni Maria Farina launched Eau de Cologne here, a light spirit of citrus oils that includes bergamot.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-cologne"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Musk",
+  "rank": 4,
+  "catalogueCount": 15,
+  "intro": "Once cut from a Himalayan deer, now almost always made in a factory.",
+  "stops": [
+   {
+    "place": "Himalayas, central Nepal",
+    "country": "Nepal",
+    "lat": 28.6,
+    "lng": 84.0,
+    "role": "gathered",
+    "text": "Male musk deer carry a scent gland that was taken by killing the animal. Musk deer are now protected and trade in natural musk is controlled under CITES, though poaching continues.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-musk",
+     "o1-wikipedia-musk-deer"
+    ]
+   },
+   {
+    "place": "Lhasa",
+    "country": "China",
+    "lat": 29.6539,
+    "lng": 91.1175,
+    "role": "traded",
+    "text": "Tibetan musk travelled to the Islamic world from at least the 8th century, and Arabic writers praised its quality from the 9th.",
+    "basis": "inferred",
+    "src": [
+     "o1-oxford-musk-routes"
+    ]
+   },
+   {
+    "place": "Gispersleben, near Erfurt",
+    "country": "Germany",
+    "lat": 50.9773,
+    "lng": 11.0354,
+    "role": "invented",
+    "text": "In 1888 Albert Baur, trying to make a better explosive, got a compound that smelled of musk. It began the family of synthetic nitro musks.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-synthetic-musk",
+     "o1-google-baur-patent"
+    ]
+   },
+   {
+    "place": "Zurich",
+    "country": "Switzerland",
+    "lat": 47.3667,
+    "lng": 8.55,
+    "role": "invented",
+    "text": "Leopold Ružička's group showed that muscone, the main scent of deer musk, is a large ring of carbon atoms. He made it in small amounts in 1926.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-ruzicka",
+     "o1-wikipedia-synthetic-musk"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Patchouli",
+  "rank": 5,
+  "catalogueCount": 14,
+  "intro": "A leaf from island Southeast Asia that reached European wardrobes folded into shawls.",
+  "stops": [
+   {
+    "place": "Sumatra",
+    "country": "Indonesia",
+    "lat": -0.95,
+    "lng": 100.35,
+    "role": "grown",
+    "text": "The most common commercial patchouli varieties are native to Sumatra and Sulawesi. Indonesia produced over 90 percent of the world's oil as of 2023.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-patchouli"
+    ]
+   },
+   {
+    "place": "Srinagar, Kashmir",
+    "country": "India",
+    "lat": 34.0837,
+    "lng": 74.7973,
+    "role": "traded",
+    "text": "Shawls shipped from Kashmir to Europe in the 19th century were packed with dried patchouli leaves against moths, and arrived carrying the smell.",
+    "basis": "inferred",
+    "src": [
+     "o1-herbsociety-patchouli"
+    ]
+   },
+   {
+    "place": "Makassar, Sulawesi",
+    "country": "Indonesia",
+    "lat": -5.1486,
+    "lng": 119.4319,
+    "role": "extracted",
+    "text": "Sulawesi is now a main source. Leaves are dried, which brings out the smell, then steam distilled.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-patchouli",
+     "o1-herbsociety-patchouli"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Rose",
+  "rank": 6,
+  "catalogueCount": 13,
+  "intro": "The damask rose, a hybrid with likely roots in Central Asia or Iran, is distilled into rose water, otto and absolute.",
+  "stops": [
+   {
+    "place": "Isfahan Province",
+    "country": "Iran",
+    "lat": 32.6525,
+    "lng": 51.6746,
+    "role": "grown",
+    "text": "Damask roses are picked here and distilled into rose water. Iran is one of the three main producers of rose oil.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-damask-rose"
+    ]
+   },
+   {
+    "place": "Kazanlak",
+    "country": "Bulgaria",
+    "lat": 42.617,
+    "lng": 25.4,
+    "role": "extracted",
+    "text": "The Rose Valley around Kazanlak has grown oil roses for centuries. Bulgarian rose oil has been a protected geographical indication since 2014.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-rose-valley",
+     "o1-wikipedia-damask-rose"
+    ]
+   },
+   {
+    "place": "Isparta",
+    "country": "Turkey",
+    "lat": 37.7647,
+    "lng": 30.5567,
+    "role": "extracted",
+    "text": "Refugees from Bulgaria brought rose water know-how to Isparta, now called the city of roses. Families still run small stills.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-isparta",
+     "o1-wikipedia-damask-rose"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Vetiver",
+  "rank": 7,
+  "catalogueCount": 12,
+  "intro": "The oil comes from the roots of a tropical grass, known in north India as khus.",
+  "stops": [
+   {
+    "place": "Kannauj",
+    "country": "India",
+    "lat": 27.0552,
+    "lng": 79.9188,
+    "role": "traded",
+    "text": "Kannauj was a great centre of the aromatics trade under King Harsha in the 7th century, when a tax on vetiver was introduced. The city still distils scents.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-vetiver",
+     "o1-wikipedia-kannauj"
+    ]
+   },
+   {
+    "place": "Saint-Denis, Réunion",
+    "country": "France",
+    "lat": -20.88,
+    "lng": 55.45,
+    "role": "grown",
+    "text": "Réunion, in the Indian Ocean, is listed among the major vetiver producers, beside Haiti, India and Indonesia.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-vetiver"
+    ]
+   },
+   {
+    "place": "Les Cayes",
+    "country": "Haiti",
+    "lat": 18.192,
+    "lng": -73.7495,
+    "role": "extracted",
+    "text": "Growers in the hills dig the roots for distilleries around Les Cayes, reported to supply more than half the world's vetiver oil.",
+    "basis": "inferred",
+    "src": [
+     "o1-yahoo-haiti-vetiver"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Cedar",
+  "rank": 8,
+  "catalogueCount": 12,
+  "intro": "Perfume cedar is several trees: true cedars of the Mediterranean mountains, and an American juniper.",
+  "stops": [
+   {
+    "place": "Byblos",
+    "country": "Lebanon",
+    "lat": 34.12,
+    "lng": 35.65,
+    "role": "traded",
+    "text": "Phoenicians shipped Lebanon cedar wood to Egypt, Greece and Mesopotamia.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-lebanon-cedar"
+    ]
+   },
+   {
+    "place": "Azrou, Middle Atlas",
+    "country": "Morocco",
+    "lat": 33.4417,
+    "lng": -5.2247,
+    "role": "grown",
+    "text": "Cedar forest surrounds Azrou. The Middle Atlas holds most of Morocco's Atlas cedar, a tree native to the mountains of Morocco and Algeria.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-azrou",
+     "o1-wikipedia-atlas-cedar"
+    ]
+   },
+   {
+    "place": "Nashville, Tennessee",
+    "country": "United States",
+    "lat": 36.1659,
+    "lng": -86.7844,
+    "role": "extracted",
+    "text": "Virginia cedarwood oil comes from a juniper, eastern red cedar. An early reference names Tennessee the main centre, distilling sawdust, waste and knots.",
+    "basis": "inferred",
+    "src": [
+     "o1-chestofbooks-cedarwood"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Sandalwood",
+  "rank": 9,
+  "catalogueCount": 11,
+  "intro": "Indian sandalwood was cut so hard that the wild tree is now rated vulnerable.",
+  "stops": [
+   {
+    "place": "Kupang, Timor",
+    "country": "Indonesia",
+    "lat": -10.1702,
+    "lng": 123.6078,
+    "role": "gathered",
+    "text": "Santalum album is native to Java and the Lesser Sunda Islands, which include Timor, and elsewhere in the region. It is the traditional source of sandalwood oil.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-santalum-album"
+    ]
+   },
+   {
+    "place": "Mysuru",
+    "country": "India",
+    "lat": 12.2979,
+    "lng": 76.6393,
+    "role": "extracted",
+    "text": "With exports to Europe stopped by the First World War, the Mysore kingdom turned its sandalwood into oil and, from 1916, soap. Over-harvesting has since left the wild tree vulnerable.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-mysore-soap",
+     "o1-wikipedia-santalum-album"
+    ]
+   },
+   {
+    "place": "Fremantle",
+    "country": "Australia",
+    "lat": -32.0569,
+    "lng": 115.7439,
+    "role": "traded",
+    "text": "Western Australia has exported millions of trees of its own species, Santalum spicatum, since the 1840s, pushing it towards extinction in the wild.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-santalum-spicatum"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Vanilla",
+  "rank": 10,
+  "catalogueCount": 11,
+  "intro": "An orchid pod from Mexico whose main scent molecule is now mostly made without the orchid.",
+  "stops": [
+   {
+    "place": "Papantla, Veracruz",
+    "country": "Mexico",
+    "lat": 20.447,
+    "lng": -97.324,
+    "role": "grown",
+    "text": "The Totonac people of this coast were among the first to farm vanilla, and used it to scent temples.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-vanilla"
+    ]
+   },
+   {
+    "place": "Sainte-Suzanne, Réunion",
+    "country": "France",
+    "lat": -20.906,
+    "lng": 55.607,
+    "role": "invented",
+    "text": "In 1841 Edmond Albius, a 12-year-old enslaved child on Réunion, found how to pollinate vanilla by hand.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-vanilla"
+    ]
+   },
+   {
+    "place": "Sambava",
+    "country": "Madagascar",
+    "lat": -14.267,
+    "lng": 50.167,
+    "role": "grown",
+    "text": "Vanilla is the chief crop around Sambava. Madagascar and Indonesia together grow two thirds of the world's supply.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-sambava",
+     "o1-wikipedia-vanilla"
+    ]
+   },
+   {
+    "place": "Holzminden",
+    "country": "Germany",
+    "lat": 51.828,
+    "lng": 9.4455,
+    "role": "made",
+    "text": "Tiemann and Haarmann made vanillin from pine bark chemistry in 1874, then began the first industrial production here.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-vanillin",
+     "o1-wikipedia-holzminden"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Lemon",
+  "rank": 11,
+  "catalogueCount": 8,
+  "intro": "A citrus of uncertain origin that travelled west and is now pressed for its peel oil.",
+  "stops": [
+   {
+    "place": "Guwahati, Assam",
+    "country": "India",
+    "lat": 26.1844,
+    "lng": 91.7458,
+    "role": "gathered",
+    "text": "Where lemons began is uncertain. Some evidence points to northeastern India in the 1st millennium BC.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-lemon"
+    ]
+   },
+   {
+    "place": "Genoa",
+    "country": "Italy",
+    "lat": 44.4048,
+    "lng": 8.9444,
+    "role": "grown",
+    "text": "Europe's first substantial lemon growing began around Genoa in the middle of the 15th century.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-lemon"
+    ]
+   },
+   {
+    "place": "San Miguel de Tucumán",
+    "country": "Argentina",
+    "lat": -26.816,
+    "lng": -65.2105,
+    "role": "extracted",
+    "text": "Tucumán is described as the world's leading lemon processor, exporting cold-pressed peel oil along with juice and dried peel.",
+    "basis": "inferred",
+    "src": [
+     "o1-fructidor-tucuman"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Oakmoss",
+  "rank": 12,
+  "catalogueCount": 7,
+  "intro": "A lichen gathered from trees, the base of chypre and fougère perfumes, and now tightly restricted.",
+  "stops": [
+   {
+    "place": "Samokov hills",
+    "country": "North Macedonia",
+    "lat": 41.683,
+    "lng": 21.15,
+    "role": "gathered",
+    "text": "Oakmoss is picked wild from oak trunks and branches. One perfume house says its supply is foraged in these hills and sent to Grasse.",
+    "basis": "inferred",
+    "src": [
+     "o1-ffern-oakmoss",
+     "o1-wikipedia-oakmoss"
+    ]
+   },
+   {
+    "place": "Grasse",
+    "country": "France",
+    "lat": 43.6578,
+    "lng": 6.9254,
+    "role": "extracted",
+    "text": "Lichen harvested in south-central Europe is mostly sent to the Grasse region to be turned into absolutes and extracts. IFRA rules now restrict its use heavily.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-oakmoss"
+    ]
+   },
+   {
+    "place": "Azrou, Middle Atlas",
+    "country": "Morocco",
+    "lat": 33.4417,
+    "lng": -5.2247,
+    "role": "gathered",
+    "text": "Morocco is also named as a source of oakmoss, from hills between about 600 and 1,100 metres. The town marks the region, not a named picking ground.",
+    "basis": "inferred",
+    "src": [
+     "o1-biolandes-oakmoss"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Mandarin",
+  "rank": 13,
+  "catalogueCount": 5,
+  "intro": "One of the ancestral citrus species, long grown in China and only brought to Europe in the 19th century.",
+  "stops": [
+   {
+    "place": "Guangzhou",
+    "country": "China",
+    "lat": 23.1167,
+    "lng": 113.25,
+    "role": "grown",
+    "text": "The mandarin is one of the original citrus species. China grew about half the world crop in 2024, and the first trees for Europe came from Canton.",
+    "basis": "inferred",
+    "src": [
+     "o1-mdpi-mandarin",
+     "o1-wikipedia-mandarin"
+    ]
+   },
+   {
+    "place": "London",
+    "country": "United Kingdom",
+    "lat": 51.5085,
+    "lng": -0.1257,
+    "role": "traded",
+    "text": "In 1805 two mandarin varieties were carried from Canton to England, their first recorded arrival in Europe.",
+    "basis": "inferred",
+    "src": [
+     "o1-mdpi-mandarin"
+    ]
+   },
+   {
+    "place": "Palermo",
+    "country": "Italy",
+    "lat": 38.1166,
+    "lng": 13.3636,
+    "role": "grown",
+    "text": "From England the fruit moved on to Malta and Sicily, and by the 1840s it grew on the plain around Palermo. Its peel is pressed for oil.",
+    "basis": "inferred",
+    "src": [
+     "o1-mdpi-mandarin"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Apple",
+  "rank": 14,
+  "catalogueCount": 5,
+  "intro": "The fruit comes from Central Asia. The perfume note is composed from aroma molecules.",
+  "stops": [
+   {
+    "place": "Ili valley",
+    "country": "Kazakhstan",
+    "lat": 43.9,
+    "lng": 78.5,
+    "role": "gathered",
+    "text": "Malus sieversii, the main wild ancestor of the apple, grows mainly in the Ili valley and the Tian Shan mountains.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-malus-sieversii"
+    ]
+   },
+   {
+    "place": "Almaty",
+    "country": "Kazakhstan",
+    "lat": 43.2525,
+    "lng": 76.9115,
+    "role": "grown",
+    "text": "The city's name may come from the Kazakh word for apple, and forests of wild apples surround it.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-malus-sieversii"
+    ]
+   },
+   {
+    "place": "Geneva",
+    "country": "Switzerland",
+    "lat": 46.2022,
+    "lng": 6.1457,
+    "role": "made",
+    "text": "Perfumers build apple from molecules. The Geneva house Firmenich lists one of them, damascenone, as adding a cooked apple facet.",
+    "basis": "inferred",
+    "src": [
+     "o1-firmenich-damascenone",
+     "o1-wikipedia-firmenich"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Ambroxan",
+  "rank": 15,
+  "catalogueCount": 5,
+  "intro": "A molecule first prized inside ambergris, then made from clary sage, and now also by fermentation.",
+  "stops": [
+   {
+    "place": "Malé",
+    "country": "Maldives",
+    "lat": 4.1753,
+    "lng": 73.5089,
+    "role": "gathered",
+    "text": "Ambergris, formed inside sperm whales, washes up on coasts including the Maldives. Its oxidation gives ambroxide, one of its main odour components.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-ambergris"
+    ]
+   },
+   {
+    "place": "Bertie County, North Carolina",
+    "country": "United States",
+    "lat": 36.07,
+    "lng": -76.96,
+    "role": "grown",
+    "text": "Farms in this corner of North Carolina grow clary sage, from which sclareol is extracted as the usual starting material for ambroxide.",
+    "basis": "inferred",
+    "src": [
+     "o1-carolinacountry-clary",
+     "o1-wikipedia-ambroxide"
+    ]
+   },
+   {
+    "place": "Geneva",
+    "country": "Switzerland",
+    "lat": 46.2022,
+    "lng": 6.1457,
+    "role": "made",
+    "text": "The first synthesis from sclareol was reported in 1950. The Geneva house Firmenich sells the molecule as Ambrox; newer routes start from fermented feedstocks.",
+    "basis": "inferred",
+    "src": [
+     "o1-chimia-ambrox",
+     "o1-wikipedia-firmenich",
+     "o1-wikipedia-ambroxide"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Nutmeg",
+  "rank": 16,
+  "catalogueCount": 4,
+  "intro": "For centuries a spice of one small island group, and the cause of colonial bargains.",
+  "stops": [
+   {
+    "place": "Banda Neira",
+    "country": "Indonesia",
+    "lat": -4.525,
+    "lng": 129.9,
+    "role": "gathered",
+    "text": "The nutmeg tree is native to the Banda Islands, which were the world's only source of nutmeg and mace until the mid-19th century.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-banda",
+     "o1-wikipedia-nutmeg"
+    ]
+   },
+   {
+    "place": "Run Island",
+    "country": "Indonesia",
+    "lat": -4.55,
+    "lng": 129.67,
+    "role": "traded",
+    "text": "In the 17th century this tiny nutmeg island was part of an exchange between England and the Netherlands for Manhattan.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-banda"
+    ]
+   },
+   {
+    "place": "Gouyave",
+    "country": "Grenada",
+    "lat": 12.1664,
+    "lng": -61.73,
+    "role": "grown",
+    "text": "On the main road the air carries nutmeg from a large old processing station where workers sort the crop.",
+    "basis": "documented",
+    "src": [
+     "o1-lonelyplanet-gouyave",
+     "o1-wikipedia-gouyave"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Lily-of-the-valley",
+  "rank": 17,
+  "catalogueCount": 4,
+  "intro": "The flower yields no usable extract, so every lily-of-the-valley perfume is a reconstruction.",
+  "stops": [
+   {
+    "place": "Paris",
+    "country": "France",
+    "lat": 48.8534,
+    "lng": 2.3488,
+    "role": "traded",
+    "text": "The plant is native to Europe and much of Asia. From the early 20th century it became a French custom to sell sprigs of muguet on 1 May.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-lily"
+    ]
+   },
+   {
+    "place": "Grasse",
+    "country": "France",
+    "lat": 43.6578,
+    "lng": 6.9254,
+    "role": "made",
+    "text": "Edmond Roudnitska began training in Grasse in 1926. His Diorissimo rebuilt the flower with synthetics including hydroxycitronellal, now classed as a skin sensitiser.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-roudnitska",
+     "o1-wikipedia-lily"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Geranium",
+  "rank": 18,
+  "catalogueCount": 4,
+  "intro": "Perfumery geranium is a rose-scented pelargonium from southern Africa, distilled from its leaves.",
+  "stops": [
+   {
+    "place": "Cape Town",
+    "country": "South Africa",
+    "lat": -33.9258,
+    "lng": 18.4232,
+    "role": "gathered",
+    "text": "Pelargonium graveolens is native to southern Africa, including the Cape and northern provinces of South Africa, Zimbabwe and Mozambique.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-pelargonium"
+    ]
+   },
+   {
+    "place": "Grasse",
+    "country": "France",
+    "lat": 43.6578,
+    "lng": 6.9254,
+    "role": "grown",
+    "text": "Plants grown around Grasse are said to be the stock later passed to North Africa and Réunion.",
+    "basis": "inferred",
+    "src": [
+     "o1-reunion-geranium"
+    ]
+   },
+   {
+    "place": "Saint-Denis, Réunion",
+    "country": "France",
+    "lat": -20.88,
+    "lng": 55.45,
+    "role": "extracted",
+    "text": "Farmers in the highlands of Réunion distil leaves and stems in small field stills. The island's Bourbon oil long set the standard, though China now produces most.",
+    "basis": "inferred",
+    "src": [
+     "o1-cirad-geranium",
+     "o1-reunion-geranium"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Tobacco",
+  "rank": 19,
+  "catalogueCount": 4,
+  "intro": "A leaf from the Americas. Its perfume absolute is drawn with solvents from the cured leaf.",
+  "stops": [
+   {
+    "place": "Mexico City",
+    "country": "Mexico",
+    "lat": 19.4285,
+    "lng": -99.1277,
+    "role": "grown",
+    "text": "Tobacco has long been used in the Americas; some cultivation sites in Mexico date to 1400 to 1000 BCE.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-tobacco"
+    ]
+   },
+   {
+    "place": "Jamestown, Virginia",
+    "country": "United States",
+    "lat": 37.2092,
+    "lng": -76.7775,
+    "role": "traded",
+    "text": "John Rolfe's tobacco crop of the 1610s set off an export boom for the English colony. The first enslaved Africans were brought to Virginia in 1619, as it grew.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-jamestown", "o1-wikipedia-rolfe"
+    ]
+   },
+   {
+    "place": "Vuelta Abajo",
+    "country": "Cuba",
+    "lat": 22.417,
+    "lng": -83.7,
+    "role": "grown",
+    "text": "This district of Pinar del Río has grown tobacco since around 1830 and is prized for cigar leaf, cured before use.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-vuelta-abajo",
+     "o1-wikipedia-tobacco"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Neroli",
+  "rank": 20,
+  "catalogueCount": 4,
+  "intro": "The oil steam distilled from bitter orange blossom, named for an Italian princess.",
+  "stops": [
+   {
+    "place": "Nerola",
+    "country": "Italy",
+    "lat": 42.1608,
+    "lng": 12.7869,
+    "role": "traded",
+    "text": "By the end of the 17th century Anne Marie Orsini, princess of Nerola, had made bitter orange essence fashionable by scenting gloves and baths with it.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-neroli"
+    ]
+   },
+   {
+    "place": "Nabeul",
+    "country": "Tunisia",
+    "lat": 36.4542,
+    "lng": 10.7347,
+    "role": "extracted",
+    "text": "In spring the scent of bitter orange blossom fills the lanes and orchards of Nabeul, where the flowers are distilled for neroli and flower water.",
+    "basis": "documented",
+    "src": [
+     "o1-allafrica-nabeul",
+     "o1-wikipedia-nabeul"
+    ]
+   },
+   {
+    "place": "Cologne",
+    "country": "Germany",
+    "lat": 50.9333,
+    "lng": 6.95,
+    "role": "made",
+    "text": "Neroli is one of the citrus materials of eau de cologne, the style Farina launched in this city in 1709.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-cologne"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Violet",
+  "rank": 21,
+  "catalogueCount": 4,
+  "intro": "Natural violet flower extract was very costly; since 1893 chemistry has supplied the scent through ionones.",
+  "stops": [
+   {
+    "place": "Tourrettes-sur-Loup",
+    "country": "France",
+    "lat": 43.7169,
+    "lng": 7.0606,
+    "role": "grown",
+    "text": "Violets have been the village crop since the 1880s, picked from autumn to spring.",
+    "basis": "inferred",
+    "src": [
+     "o1-cotedazur-violets",
+     "o1-wikipedia-viola"
+    ]
+   },
+   {
+    "place": "Berlin",
+    "country": "Germany",
+    "lat": 52.5244,
+    "lng": 13.4105,
+    "role": "invented",
+    "text": "Ferdinand Tiemann of the University of Berlin, working with Krüger on orris root in search of the violet smell, arrived at ionone in 1893.",
+    "basis": "inferred",
+    "src": [
+     "o1-bristol-irone",
+     "o1-wikipedia-tiemann"
+    ]
+   },
+   {
+    "place": "Holzminden",
+    "country": "Germany",
+    "lat": 51.828,
+    "lng": 9.4455,
+    "role": "made",
+    "text": "Haarmann and Reimer began making ionone here in 1893, and it displaced the very costly natural violet flower oil.",
+    "basis": "inferred",
+    "src": [
+     "o1-chemistryviews-haarmann",
+     "o1-wikipedia-holzminden"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "White Musk",
+  "rank": 22,
+  "catalogueCount": 4,
+  "intro": "White musk has no animal or plant behind it. It is a family of synthetic molecules with a clean smell.",
+  "stops": [
+   {
+    "place": "Gispersleben, near Erfurt",
+    "country": "Germany",
+    "lat": 50.9773,
+    "lng": 11.0354,
+    "role": "invented",
+    "text": "Baur's artificial musk of 1888 started the synthetics that replaced deer musk. Those early nitro musks break down poorly in nature.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-synthetic-musk",
+     "o1-google-baur-patent"
+    ]
+   },
+   {
+    "place": "Zurich",
+    "country": "Switzerland",
+    "lat": 47.3667,
+    "lng": 8.55,
+    "role": "invented",
+    "text": "Ružička's work on muscone opened the way to large-ring musks, which were not made commercially on any scale until the late 1990s.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-ruzicka",
+     "o1-wikipedia-synthetic-musk"
+    ]
+   },
+   {
+    "place": "New York",
+    "country": "United States",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "role": "made",
+    "text": "Chemists at IFF, headquartered in New York, developed Galaxolide in the 1960s. It went into fabric softeners and detergents and became a familiar clean musk.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-galaxolide",
+     "o1-wikipedia-iff"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Tonka Bean",
+  "rank": 23,
+  "catalogueCount": 4,
+  "intro": "A South American seed rich in coumarin, the molecule behind a whole family of perfumes.",
+  "stops": [
+   {
+    "place": "Caura River, Bolívar",
+    "country": "Venezuela",
+    "lat": 7.6289,
+    "lng": -64.8979,
+    "role": "gathered",
+    "text": "Communities along the Caura earn income by gathering and selling tonka beans from the forest.",
+    "basis": "inferred",
+    "src": [
+     "o1-mongabay-caura"
+    ]
+   },
+   {
+    "place": "London",
+    "country": "United Kingdom",
+    "lat": 51.5085,
+    "lng": -0.1257,
+    "role": "invented",
+    "text": "William Henry Perkin, a London-born chemist, first synthesised coumarin, the sweet-smelling compound of the bean, in 1868.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-coumarin",
+     "o1-wikipedia-perkin"
+    ]
+   },
+   {
+    "place": "Paris",
+    "country": "France",
+    "lat": 48.8534,
+    "lng": 2.3488,
+    "role": "made",
+    "text": "Houbigant's Fougère Royale of 1882 used coumarin and set the pattern for fougère perfumes.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-coumarin"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Leather",
+  "rank": 24,
+  "catalogueCount": 4,
+  "intro": "Leather in perfume is an accord. It recalls tanned hides, birch tar oil and the scented gloves of Grasse.",
+  "stops": [
+   {
+    "place": "Fez",
+    "country": "Morocco",
+    "lat": 34.0661,
+    "lng": -4.971,
+    "role": "made",
+    "text": "At the Chouara tannery hides still soak in stone vats, and visitors are handed sprigs of mint to hold against the smell.",
+    "basis": "documented",
+    "src": [
+     "o1-wikipedia-chouara",
+     "o1-barcelo-chouara"
+    ]
+   },
+   {
+    "place": "Grasse",
+    "country": "France",
+    "lat": 43.6578,
+    "lng": 6.9254,
+    "role": "made",
+    "text": "Grasse tanned leather from the 12th century and later made gloves; in 1614 the crown recognised its corporation of glover-perfumers.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-grasse"
+    ]
+   },
+   {
+    "place": "Moscow",
+    "country": "Russia",
+    "lat": 55.7522,
+    "lng": 37.6156,
+    "role": "traded",
+    "text": "Russia leather was worked with birch oil, which gave it a distinctive smell. It was a major export in the 17th and 18th centuries.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-russia-leather"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Cardamom",
+  "rank": 25,
+  "catalogueCount": 4,
+  "intro": "A seed pod from south India that Guatemala now grows in quantity.",
+  "stops": [
+   {
+    "place": "Idukki, Kerala",
+    "country": "India",
+    "lat": 9.85,
+    "lng": 76.94,
+    "role": "grown",
+    "text": "The plant is native to the Malabar Coast. Idukki, in the Cardamom Hills of the Western Ghats, is among Kerala's main growing districts.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-cardamom",
+     "o1-wikipedia-idukki"
+    ]
+   },
+   {
+    "place": "Cobán, Alta Verapaz",
+    "country": "Guatemala",
+    "lat": 15.4703,
+    "lng": -90.3746,
+    "role": "grown",
+    "text": "A German coffee planter brought cardamom before the First World War. Alta Verapaz now grows about 70 percent of the country's crop.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-cardamom"
+    ]
+   },
+   {
+    "place": "Riyadh",
+    "country": "Saudi Arabia",
+    "lat": 24.6877,
+    "lng": 46.7219,
+    "role": "traded",
+    "text": "Saudi Arabia is listed first among the leading importers of cardamom.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-cardamom"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Iris",
+  "rank": 26,
+  "catalogueCount": 4,
+  "intro": "Perfume iris is the root, not the flower: orris must age for years before it smells.",
+  "stops": [
+   {
+    "place": "Split, Dalmatian coast",
+    "country": "Croatia",
+    "lat": 43.5089,
+    "lng": 16.4392,
+    "role": "gathered",
+    "text": "Iris pallida, one of the two main orris plants, is native to the Dalmatian coast.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-iris-pallida",
+     "o1-wikipedia-orris"
+    ]
+   },
+   {
+    "place": "Chianti, Tuscany",
+    "country": "Italy",
+    "lat": 43.52,
+    "lng": 11.3,
+    "role": "grown",
+    "text": "Iris pallida is cultivated in Chianti. The harvested roots are dried, sometimes for five years or more, before grinding.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-iris-pallida",
+     "o1-wikipedia-orris"
+    ]
+   },
+   {
+    "place": "Berlin",
+    "country": "Germany",
+    "lat": 52.5244,
+    "lng": 13.4105,
+    "role": "invented",
+    "text": "In 1893 Tiemann and Krüger studied orris root and isolated irone, the molecule behind its violet-like smell.",
+    "basis": "inferred",
+    "src": [
+     "o1-bristol-irone"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Lavender",
+  "rank": 27,
+  "catalogueCount": 4,
+  "intro": "A Mediterranean shrub that once gave an outer London village its name for scent.",
+  "stops": [
+   {
+    "place": "Mitcham",
+    "country": "United Kingdom",
+    "lat": 51.4009,
+    "lng": -0.1517,
+    "role": "grown",
+    "text": "Mitcham was once known for its many lavender fields, and lavender oil was distilled there.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-mitcham"
+    ]
+   },
+   {
+    "place": "Sault",
+    "country": "France",
+    "lat": 44.0919,
+    "lng": 5.408,
+    "role": "extracted",
+    "text": "On this high plateau the harvest runs into August, and tractors bring the cut plants to local distilleries.",
+    "basis": "inferred",
+    "src": [
+     "o1-france-voyage-ventoux"
+    ]
+   },
+   {
+    "place": "Valensole",
+    "country": "France",
+    "lat": 43.8389,
+    "lng": 5.9844,
+    "role": "grown",
+    "text": "Fields on the lower Valensole plateau are typically cut in mid to late July, ahead of Sault.",
+    "basis": "inferred",
+    "src": [
+     "o1-france-voyage-ventoux"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Labdanum",
+  "rank": 28,
+  "catalogueCount": 4,
+  "intro": "A sticky resin from Mediterranean rockrose that stands in for ambergris.",
+  "stops": [
+   {
+    "place": "Crete",
+    "country": "Greece",
+    "lat": 35.24,
+    "lng": 24.81,
+    "role": "gathered",
+    "text": "Labdanum was once combed from the coats of goats that grazed the shrubs, and in 19th century Crete raked off with leather thongs.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-labdanum"
+    ]
+   },
+   {
+    "place": "Beja, southern Portugal",
+    "country": "Portugal",
+    "lat": 38.0147,
+    "lng": -7.8628,
+    "role": "gathered",
+    "text": "Gum rockrose, a western Mediterranean native, has taken over much former farmland in southern Portugal and central Spain.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-cistus"
+    ]
+   },
+   {
+    "place": "Andévalo, Huelva",
+    "country": "Spain",
+    "lat": 37.733,
+    "lng": -7.25,
+    "role": "extracted",
+    "text": "Wild cistus is cut in the Andévalo, and a producer has run labdanum extraction in Huelva province since 1988.",
+    "basis": "inferred",
+    "src": [
+     "o1-uebt-cistus",
+     "o1-biolandes-ambreine"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Incense",
+  "rank": 29,
+  "catalogueCount": 4,
+  "intro": "Resins and woods burned for their smoke, carried from Arabia to the Mediterranean and further east.",
+  "stops": [
+   {
+    "place": "Wadi Dawkah, Dhofar",
+    "country": "Oman",
+    "lat": 18.2533,
+    "lng": 53.6476,
+    "role": "gathered",
+    "text": "Frankincense trees grow in the park at Wadi Dawkah, part of the Land of Frankincense World Heritage Site on the old incense road.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-frankincense-land"
+    ]
+   },
+   {
+    "place": "Gaza",
+    "country": "Palestine",
+    "lat": 31.5016,
+    "lng": 34.4667,
+    "role": "traded",
+    "text": "Gaza held a prized position at the Mediterranean end of the incense trade, and the Assyrian king Tiglath-Pileser III attacked it to control that trade.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-incense-route"
+    ]
+   },
+   {
+    "place": "Awaji Island",
+    "country": "Japan",
+    "lat": 34.35,
+    "lng": 134.87,
+    "role": "traded",
+    "text": "By legend, a log of agarwood drifted ashore here in 595 and gave off a pleasant smell near the fire, an opening scene for Japanese incense culture.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-kodo"
+    ]
+   }
+  ]
+ },
+ {
+  "note": "Oud",
+  "rank": 30,
+  "catalogueCount": 3,
+  "intro": "Oud forms only when an Aquilaria tree is infected and lays down dark, fragrant resin in its heartwood.",
+  "stops": [
+   {
+    "place": "Hue, central Vietnam",
+    "country": "Vietnam",
+    "lat": 16.4637,
+    "lng": 107.5909,
+    "role": "gathered",
+    "text": "A Chinese chronicle of the 3rd century already records agarwood from what is now central Vietnam.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-agarwood"
+    ]
+   },
+   {
+    "place": "Hoi An",
+    "country": "Vietnam",
+    "lat": 15.8801,
+    "lng": 108.338,
+    "role": "traded",
+    "text": "From 1580 the lord Nguyễn Hoàng encouraged trade from central Vietnam, and agarwood went out to China and Japan in three grades.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-agarwood"
+    ]
+   },
+   {
+    "place": "Jorhat, Assam",
+    "country": "India",
+    "lat": 26.7575,
+    "lng": 94.2031,
+    "role": "grown",
+    "text": "Seventh century texts mention aloe oil in Assam. Today the trees survive largely in plantations and home gardens, and trade is regulated under CITES.",
+    "basis": "inferred",
+    "src": [
+     "o1-wikipedia-agarwood",
+     "o1-bsi-agarwood"
+    ]
+   }
+  ]
+ }
+]

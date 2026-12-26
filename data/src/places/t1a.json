@@ -42,6 +42,18 @@
      2,
      0
     ]
+   },
+   {
+    "label": "Snack stalls frying in the alleys",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
    }
   ],
   "story": "Jakarta's Chinatown dates its designation to 1740. Along Jalan Pancoran, herbal shops have mixed Chinese remedies to measure, and Kim Tek Ie temple was founded here in 1650.",
@@ -410,10 +422,8 @@
    {
     "label": "Grilling kebabs",
     "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t1a-dailystar-chawkbazar"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      0,
      2,
@@ -446,9 +456,10 @@
     ]
    }
   ],
-  "story": "Every Ramadan the lanes of Chawkbazar in Old Dhaka turn over to iftar, and cooks set out kebabs and fried snacks in the afternoon for the meal that breaks the fast.",
+  "story": "Each Ramadan hundreds of temporary stalls go up near the Shahi Mosque in Chawkbazar, selling food for iftar, the evening meal that breaks the day's fast.",
   "storyBasis": "documented",
   "sources": [
+   "t1a-wiki-chawkbazar",
    "t1a-dailystar-chawkbazar"
   ],
   "season": "Ramadan"
@@ -459,8 +470,8 @@
   "city": "Dhaka",
   "country": "Bangladesh",
   "iso2": "BD",
-  "lat": 23.7381,
-  "lng": 90.3956,
+  "lat": 23.7383,
+  "lng": 90.39583,
   "tz": "Asia/Dhaka",
   "tier": 1,
   "layers": [
@@ -769,6 +780,1093 @@
   "storyBasis": "documented",
   "sources": [
    "t1a-wiki-dhakeshwari"
+  ]
+ },
+ {
+  "id": "tokyo-sensoji",
+  "name": "Senso-ji temple",
+  "city": "Tokyo",
+  "country": "Japan",
+  "iso2": "JP",
+  "lat": 35.71472,
+  "lng": 139.79675,
+  "tz": "Asia/Tokyo",
+  "tier": 1,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Incense smoke from the great burner",
+    "note": "Incense",
+    "basis": "documented",
+    "sources": [
+     "t1a-gotokyo-sensoji"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Snacks cooking along Nakamise",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Old timber halls",
+    "note": "Dry Wood",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Before reaching the main hall in Asakusa, visitors stop at the large incense burner and draw its smoke over themselves, a gesture said to ease ailments.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-gotokyo-sensoji"
+  ]
+ },
+ {
+  "id": "tokyo-jimbocho",
+  "name": "Jimbocho book town",
+  "city": "Tokyo",
+  "country": "Japan",
+  "iso2": "JP",
+  "lat": 35.69549,
+  "lng": 139.75812,
+  "tz": "Asia/Tokyo",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Old paper",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1a-atlasobscura-jimbocho"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Coffee from reading cafes",
+    "note": "Coffee",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Curry from lunch counters",
+    "note": "Cumin",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Used-book dealers and publishers cluster in this corner of Chiyoda. Many shops set bargain volumes on open shelves outside, where browsers stop to leaf through them.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-jimbocho",
+   "t1a-atlasobscura-jimbocho"
+  ]
+ },
+ {
+  "id": "tokyo-meiji-shrine",
+  "name": "Meiji Shrine forest",
+  "city": "Tokyo",
+  "country": "Japan",
+  "iso2": "JP",
+  "lat": 35.67611,
+  "lng": 139.69917,
+  "tz": "Asia/Tokyo",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Evergreen forest",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-meiji"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Cypress timber",
+    "note": "Hinoki",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-meiji"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Damp gravel and earth",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "An evergreen forest of 120,000 trees, donated from all over Japan, surrounds this shrine in Shibuya. The shrine buildings were raised mainly in Japanese cypress and copper.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-meiji"
+  ]
+ },
+ {
+  "id": "tokyo-shinjuku-gyoen",
+  "name": "Shinjuku Gyoen",
+  "city": "Tokyo",
+  "country": "Japan",
+  "iso2": "JP",
+  "lat": 35.685,
+  "lng": 139.71,
+  "tz": "Asia/Tokyo",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Cherry blossom",
+    "note": "Cherry Blossom",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-gyoen"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Himalayan cedar",
+    "note": "Cedar",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-gyoen"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Cut lawn",
+    "note": "Cut Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Autumn chrysanthemum displays",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-gyoen"
+    ],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Some 1,500 cherry trees make this national garden a favourite for blossom viewing, with weeping varieties opening first and late ones running into April. Himalayan cedars rise above the rest.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-gyoen"
+  ],
+  "season": "Cherry blossom in late March and April; chrysanthemums in early November"
+ },
+ {
+  "id": "tokyo-toyosu",
+  "name": "Toyosu wholesale market",
+  "city": "Tokyo",
+  "country": "Japan",
+  "iso2": "JP",
+  "lat": 35.64333,
+  "lng": 139.78167,
+  "tz": "Asia/Tokyo",
+  "tier": 1,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Fresh seafood on ice",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-toyosu"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Bay air",
+    "note": "Sea Salt",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Fruit and vegetables",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-toyosu"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Opened in 2018 on reclaimed land in Tokyo Bay to replace the Tsukiji fish market, Toyosu lets visitors watch the auctions from a viewing deck upstairs.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-toyosu"
+  ]
+ },
+ {
+  "id": "tokyo-tsukiji-outer",
+  "name": "Tsukiji Outer Market",
+  "city": "Tokyo",
+  "country": "Japan",
+  "iso2": "JP",
+  "lat": 35.6654,
+  "lng": 139.7707,
+  "tz": "Asia/Tokyo",
+  "tier": 1,
+  "layers": [
+   "food",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Seafood on the grill",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-gotokyo-tsukiji"
+    ],
+    "day": [
+     2,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Dried bonito and dashi",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-gotokyo-tsukiji"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Green tea from merchants",
+    "note": "Green Tea",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "The wholesale fish auctions left Tsukiji in 2018, but the outer market's shops and food counters stayed, drawing cooks and visitors from the morning on.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-gotokyo-tsukiji",
+   "t1a-wiki-toyosu"
+  ]
+ },
+ {
+  "id": "delhi-khari-baoli",
+  "name": "Khari Baoli spice market",
+  "city": "Delhi",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 28.6588423,
+  "lng": 77.2211152,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Dried chilli",
+    "note": "Chili",
+    "basis": "documented",
+    "sources": [
+     "t1a-homegrown-khari"
+    ],
+    "day": [
+     2,
+     3,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Turmeric",
+    "note": "Turmeric",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-khari"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Cardamom and whole spices",
+    "note": "Cardamom",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-khari"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Loose tea",
+    "note": "Black Tea",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-khari"
+    ],
+    "day": [
+     1,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "At the western end of Chandni Chowk, a whole street deals in spices, nuts, herbs and tea by the sack. Gadodia Market on its south side dates from the 1920s.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-khari"
+  ]
+ },
+ {
+  "id": "delhi-johrimal",
+  "name": "Gulab Singh Johrimal perfumery",
+  "city": "Delhi",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 28.656,
+  "lng": 77.2327,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Rose attar",
+    "note": "Rose",
+    "basis": "documented",
+    "sources": [
+     "t1a-homegrown-johrimal"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Wet-earth attar",
+    "note": "Wet Earth",
+    "basis": "documented",
+    "sources": [
+     "t1a-homegrown-johrimal"
+    ],
+    "day": [
+     0,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Khus",
+    "note": "Vetiver",
+    "basis": "inferred",
+    "sources": [
+     "t1a-homegrown-johrimal"
+    ],
+    "day": [
+     0,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Motia jasmine",
+    "note": "Jasmine",
+    "basis": "inferred",
+    "sources": [
+     "t1a-homegrown-johrimal"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     1
+    ]
+   }
+  ],
+  "story": "Attar has been sold from this Dariba Kalan shop since 1816, distilled the old way in sealed copper pots. Its shelves hold painted glass vials of rose, jasmine, khus and wet-earth scents.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-homegrown-johrimal"
+  ]
+ },
+ {
+  "id": "delhi-nizamuddin",
+  "name": "Nizamuddin Dargah",
+  "city": "Delhi",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 28.5914,
+  "lng": 77.24197,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Rose petals for the tomb",
+    "note": "Rose",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Incense",
+    "note": "Incense",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Food from the lanes around",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "Qawwals sing at the tomb of the Sufi saint Nizamuddin Auliya after the evening prayer, and Thursday nights draw the largest gatherings.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-nizamuddin"
+  ]
+ },
+ {
+  "id": "delhi-lodi-gardens",
+  "name": "Lodi Gardens",
+  "city": "Delhi",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 28.593,
+  "lng": 77.22,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Roses in the garden",
+    "note": "Rose",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-lodhi"
+    ],
+    "day": [
+     2,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Cut lawns",
+    "note": "Cut Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Warm old stone",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     3,
+     1
+    ]
+   }
+  ],
+  "story": "Walkers and runners share these 90 acres with domed tombs from the Sayyid and Lodi periods. The grounds include rose gardens and are open all year.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-lodhi"
+  ]
+ },
+ {
+  "id": "delhi-paranthe-wali",
+  "name": "Gali Paranthe Wali",
+  "city": "Delhi",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 28.65583,
+  "lng": 77.22972,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Parathas frying",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-paranthe"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Spiced fillings",
+    "note": "Spices",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Pickles and chutneys",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "A narrow lane off Chandni Chowk is named for its trade: a row of shops frying stuffed flatbreads to order.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-paranthe"
+  ]
+ },
+ {
+  "id": "delhi-ghazipur-flowers",
+  "name": "Ghazipur flower market",
+  "city": "Delhi",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 28.6243,
+  "lng": 77.327,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Marigolds",
+    "note": "Marigold",
+    "basis": "inferred",
+    "sources": [
+     "t1a-quint-ghazipur"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Tuberose stems",
+    "note": "Tuberose",
+    "basis": "inferred",
+    "sources": [
+     "t1a-quint-ghazipur"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     2
+    ]
+   },
+   {
+    "label": "Roses",
+    "note": "Rose",
+    "basis": "inferred",
+    "sources": [
+     "t1a-quint-ghazipur"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Long before sunrise, sellers at Delhi's wholesale flower market are unwrapping new consignments, sorting marigolds and trimming tuberose stems.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-quint-ghazipur"
+  ]
+ },
+ {
+  "id": "shanghai-city-god-temple",
+  "name": "City God Temple",
+  "city": "Shanghai",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 31.22778,
+  "lng": 121.48806,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Incense in the courtyard",
+    "note": "Incense",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-citygod"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Steamed dumplings and snacks",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-citygod"
+    ],
+    "day": [
+     1,
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Tea houses",
+    "note": "Green Tea",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Trade grew up around this Taoist temple to the city's gods until the streets became a market. Today it sits in a pedestrian quarter of restaurants and shops.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-citygod"
+  ]
+ },
+ {
+  "id": "shanghai-longhua",
+  "name": "Longhua Temple",
+  "city": "Shanghai",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 31.172658,
+  "lng": 121.451261,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Incense offerings",
+    "note": "Incense",
+    "basis": "documented",
+    "sources": [
+     "t1a-wiki-longhua"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Peach blossom",
+    "note": "Peach Blossom",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-longhua"
+    ],
+    "day": [
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Candles",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "The ticket to this Buddhist temple, dedicated to Maitreya, comes with incense to offer. Its season of peach blossom is shared with the park next door.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-longhua"
+  ],
+  "season": "Peach blossom in spring"
+ },
+ {
+  "id": "shanghai-guilin-park",
+  "name": "Guilin Park",
+  "city": "Shanghai",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 31.167644,
+  "lng": 121.413292,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Osmanthus in bloom",
+    "note": "Osmanthus",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-guilin",
+     "t1a-shanghaigov-osmanthus"
+    ],
+    "day": [
+     2,
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Bamboo and old trees",
+    "note": "Bamboo",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Pond water",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "A walled former private garden in Xuhui, named for osmanthus. More than a thousand of the trees grow here, and they are at their best in early autumn.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1a-wiki-guilin",
+   "t1a-shanghaigov-osmanthus"
+  ],
+  "season": "Osmanthus, September and October"
+ },
+ {
+  "id": "shanghai-jingan",
+  "name": "Jing'an Temple",
+  "city": "Shanghai",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 31.223493,
+  "lng": 121.445314,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Incense smoke",
+    "note": "Incense",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-jingan"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Carved camphor wood",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-jingan"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Plane trees along the road",
+    "note": "Green Leaves",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "One hall of this Buddhist temple in Shanghai holds a statue of a goddess carved from camphor wood.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-jingan"
+  ]
+ },
+ {
+  "id": "shanghai-starbucks-roastery",
+  "name": "Starbucks Reserve Roastery",
+  "city": "Shanghai",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 31.2327,
+  "lng": 121.4577,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Roasting coffee",
+    "note": "Coffee",
+    "basis": "inferred",
+    "sources": [
+     "t1a-starbucks-shanghai"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Espresso",
+    "note": "Coffee",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Baked bread",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Coffee is roasted in view of customers at 789 Nanjing West Road, beside a copper cask two storeys tall. It opened in December 2017.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-starbucks-shanghai"
   ]
  }
 ]

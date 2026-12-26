@@ -15,6 +15,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 /** Places whose zone legitimately differs from the lookup: place id -> reason. */
 export const TZ_EXCEPTIONS = {
+  'nida-curonian-spit': 'a few hundred metres from the Kaliningrad border; the lookup grid is too coarse',
   // 'xinjiang-example': 'Local people use Asia/Urumqi; the lookup returns Asia/Shanghai.',
 };
 

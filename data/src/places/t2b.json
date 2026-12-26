@@ -362,7 +362,7 @@
     ]
    }
   ],
-  "story": "Hakata's guardian shrine sits in the old merchant district, a short walk from the Nakasu riverside.",
+  "story": "Hakata's guardian shrine, known locally as Okushida-san, is dedicated in part to Amaterasu and Susanoo.",
   "storyBasis": "inferred",
   "sources": [
    "t2b-wiki-kushida"
@@ -424,7 +424,7 @@
     ]
    }
   ],
-  "story": "After dark, food stalls line the Naka River, and diners sit close to the cooking with the water at their backs.",
+  "story": "Yatai food stalls set up along the Naka River, within sight of the neon signs of Nakasu.",
   "storyBasis": "inferred",
   "sources": [
    "t2b-wiki-nakasu"
@@ -563,7 +563,7 @@
     ]
    }
   ],
-  "story": "Flower sellers keep their own market on La Rambla, so passers-by walk between buckets of cut stems on the way to the port.",
+  "story": "Flower sellers keep their own market on La Rambla, trading cut stems in the open on one of the city’s best known walks.",
   "storyBasis": "inferred",
   "sources": [
    "t2b-bcn-flors",
@@ -704,7 +704,7 @@
     ]
    }
   ],
-  "story": "Peter I set this up in 1714 as a garden for medicinal herbs. Today it has glasshouses and an arboretum on the same side of the city.",
+  "story": "Peter I set this up in 1714 as a garden for medicinal herbs. Today it has glasshouses and an arboretum.",
   "storyBasis": "inferred",
   "sources": [
    "t2b-wiki-spbbotanic"
@@ -768,7 +768,7 @@
     ]
    }
   ],
-  "story": "Exhibits follow the brew from raw grain to glass inside the old brewery, and the smell of hops is noticeable all through the visit.",
+  "story": "At the Tsingtao Beer Museum the aroma of hops follows visitors through the exhibits.",
   "storyBasis": "documented",
   "sources": [
    "t2b-lonelyplanet-tsingtao"
@@ -1214,7 +1214,7 @@
     ]
    }
   ],
-  "story": "Pilgrims climbing the covered stairways can buy flowers and candles from vendors before making offerings on the terrace of the golden stupa.",
+  "story": "Pilgrims climbing the entrance stairways can buy flowers and candles from vendors before making offerings on the terrace of the golden stupa.",
   "storyBasis": "inferred",
   "sources": [
    "t2b-wiki-shwedagon"
@@ -1236,11 +1236,11 @@
   ],
   "smells": [
    {
-    "label": "Traditional herbal remedies",
+    "label": "Herbs",
     "note": null,
     "basis": "inferred",
     "sources": [
-     "t2b-wiki-theingyi"
+     "t2b-accor-yangon"
     ],
     "day": [
      2,
@@ -1274,10 +1274,11 @@
     ]
    }
   ],
-  "story": "This downtown market is known for traditional remedies, so bundles of dried plant material are part of the trade alongside everyday goods.",
+  "story": "Surati merchants founded this downtown market in 1854. It now holds more than a thousand shops selling dry and wet goods.",
   "storyBasis": "inferred",
   "sources": [
-   "t2b-wiki-theingyi"
+   "t2b-wiki-theingyi",
+   "t2b-accor-yangon"
   ]
  },
  {
@@ -1326,10 +1327,8 @@
    {
     "label": "Willow leaves",
     "note": "Green Leaves",
-    "basis": "inferred",
-    "sources": [
-     "t2b-wiki-daming"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      2,
@@ -1338,7 +1337,7 @@
     ]
    }
   ],
-  "story": "Spring water feeds this lake in the old city, where lotus covers parts of the surface in summer and willows line the shore.",
+  "story": "Artesian karst springs feed this lake north of the historic centre, keeping its level steady through the year. Lotus is its summer sight.",
   "storyBasis": "inferred",
   "sources": [
    "t2b-wiki-daming",
@@ -1568,10 +1567,8 @@
    {
     "label": "Dried bark and roots",
     "note": "Dry Wood",
-    "basis": "inferred",
-    "sources": [
-     "t2b-vietnamplus-lanong"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      3,
@@ -1618,6 +1615,7 @@
     "note": null,
     "basis": "inferred",
     "sources": [
+     "t2b-aaa-quangba",
      "t2b-vov-quangba"
     ],
     "day": [
@@ -1652,9 +1650,10 @@
     ]
    }
   ],
-  "story": "Trading here runs through the night, when growers and buyers meet over bundles of fresh flowers before the city wakes.",
+  "story": "Trading in flowers here starts around ten in the evening and winds down after sunrise.",
   "storyBasis": "inferred",
   "sources": [
+   "t2b-aaa-quangba",
    "t2b-vov-quangba"
   ]
  },
@@ -2273,7 +2272,7 @@
     ]
    }
   ],
-  "story": "On the slope above the centre, cumin, cinnamon and cardamom drift past painted houses, and a long-running spice shop supplies Cape Malay kitchens.",
+  "story": "Cumin, cinnamon and cardamom drift past the candy-coloured house fronts, and Atlas Trading stocks the spices for a Cape Malay curry.",
   "storyBasis": "documented",
   "sources": [
    "t2b-timeout-bokaap"
@@ -2294,21 +2293,7 @@
   ],
   "smells": [
    {
-    "label": "Scented pelargonium leaves",
-    "note": "Geranium Leaf",
-    "basis": "inferred",
-    "sources": [
-     "t2b-sanbi-pelargonium"
-    ],
-    "day": [
-     2,
-     3,
-     2,
-     0
-    ]
-   },
-   {
-    "label": "Fynbos shrubs",
+    "label": "Indigenous herbs",
     "note": null,
     "basis": "inferred",
     "sources": [
@@ -2319,6 +2304,21 @@
      3,
      2,
      1
+    ]
+   },
+   {
+    "label": "Scented pelargonium leaves",
+    "note": "Geranium Leaf",
+    "basis": "inferred",
+    "sources": [
+     "t2b-sanbi-pelargonium",
+     "t2b-wiki-kirstenbosch"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     0
     ]
    },
    {
@@ -2334,7 +2334,7 @@
     ]
    }
   ],
-  "story": "The garden below Table Mountain grows the country’s own flora, including pelargoniums with scented leaves.",
+  "story": "This botanical garden lies at the foot of Table Mountain and includes a herb garden of indigenous plants.",
   "storyBasis": "inferred",
   "sources": [
    "t2b-wiki-kirstenbosch",
@@ -2357,20 +2357,6 @@
   ],
   "smells": [
    {
-    "label": "Kelp",
-    "note": "Seaweed",
-    "basis": "inferred",
-    "sources": [
-     "t2b-wiki-seapoint"
-    ],
-    "day": [
-     3,
-     2,
-     2,
-     2
-    ]
-   },
-   {
     "label": "Salt spray",
     "note": "Sea Salt",
     "basis": "inferred",
@@ -2381,6 +2367,18 @@
      3,
      2,
      3,
+     2
+    ]
+   },
+   {
+    "label": "Kelp on the rocks",
+    "note": "Seaweed",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
      2
     ]
    },
@@ -2397,7 +2395,7 @@
     ]
    }
   ],
-  "story": "A long seafront walk follows a rocky Atlantic shore, with kelp beds just off the edge.",
+  "story": "A seafront promenade follows the Atlantic here, with Lion’s Head rising behind the buildings.",
   "storyBasis": "inferred",
   "sources": [
    "t2b-wiki-seapoint"
@@ -2661,7 +2659,7 @@
     ]
    }
   ],
-  "story": "Tall old houses with carved wooden screens stand close together in the historic district near the Red Sea port.",
+  "story": "Traditional Hijazi houses in the old district are known for their wooden roshan windows and carved doors.",
   "storyBasis": "inferred",
   "sources": [
    "t2b-wiki-albalad"
@@ -2867,61 +2865,63 @@
   ]
  },
  {
-  "id": "nairobi-city-market",
-  "name": "Nairobi City Market",
+  "id": "nairobi-arboretum",
+  "name": "Nairobi Arboretum",
   "city": "Nairobi",
   "country": "Kenya",
   "iso2": "KE",
-  "lat": -1.2838,
-  "lng": 36.8189,
+  "lat": -1.2743,
+  "lng": 36.8131,
   "tz": "Africa/Nairobi",
   "tier": 2,
   "layers": [
-   "food",
+   "nature",
    "urban"
   ],
   "smells": [
    {
-    "label": "Ripe fruit",
-    "note": "Mango",
-    "basis": "editorial",
-    "sources": [],
+    "label": "Tree canopy",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t2b-wiki-arboretum"
+    ],
     "day": [
-     2,
      3,
      2,
-     0
-    ]
-   },
-   {
-    "label": "Roasting meat",
-    "note": null,
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     0,
-     3,
      2,
      1
     ]
    },
    {
-    "label": "Cut flowers",
-    "note": null,
+    "label": "Damp leaf litter",
+    "note": "Wet Earth",
     "basis": "editorial",
     "sources": [],
     "day": [
      3,
+     1,
+     1,
+     2
+    ]
+   },
+   {
+    "label": "Grassy clearings",
+    "note": "Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
      2,
      2,
-     0
+     2,
+     1
     ]
    }
   ],
-  "story": "The central market hall brings butchers, fruit sellers and craft stalls together in one building.",
+  "story": "Founded in 1907 to try out new forestry trees, this arboretum on State House Road gives walkers a collection to wander among.",
   "storyBasis": "inferred",
   "sources": [
-   "t2b-lonelyplanet-nairobi"
+   "t2b-wiki-arboretum"
   ]
  },
  {
@@ -3019,10 +3019,8 @@
    {
     "label": "Carved wood",
     "note": "Dry Wood",
-    "basis": "inferred",
-    "sources": [
-     "t2b-wikivoyage-bamako"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      1,
      2,
@@ -3031,22 +3029,24 @@
     ]
    },
    {
-    "label": "Cooking smoke",
+    "label": "Craft stalls",
     "note": null,
-    "basis": "editorial",
-    "sources": [],
+    "basis": "inferred",
+    "sources": [
+     "t2b-kayak-bamako"
+    ],
     "day": [
      1,
-     3,
      2,
-     1
+     2,
+     0
     ]
    }
   ],
-  "story": "Traditional and modern craft goods are sold at this market, and cooks prepare rice over fires nearby.",
+  "story": "Craftwork old and new is sold at this market, a place a travel guide points visitors to for Malian handmade goods.",
   "storyBasis": "inferred",
   "sources": [
-   "t2b-wikivoyage-bamako"
+   "t2b-kayak-bamako"
   ]
  },
  {
@@ -3165,7 +3165,7 @@
     ]
    }
   ],
-  "story": "South of the port city the shore faces the Bay of Bengal, near the mouth of the Karnaphuli, and people gather there towards sunset.",
+  "story": "Fourteen kilometres south of Chattogram, this beach faces the Bay of Bengal near the mouth of the Karnaphuli River.",
   "storyBasis": "inferred",
   "sources": [
    "t2b-wiki-patenga"
@@ -3289,7 +3289,7 @@
     ]
    }
   ],
-  "story": "A university devoted to farming sits close to the old centre of the city.",
+  "story": "This university began in 1906 as the Punjab Agricultural College and Research Institute.",
   "storyBasis": "inferred",
   "sources": [
    "t2b-wiki-uaf"
@@ -3339,8 +3339,8 @@
     ]
    },
    {
-    "label": "Saffron",
-    "note": "Saffron",
+    "label": "Frankincense",
+    "note": "Frankincense",
     "basis": "inferred",
     "sources": [
      "t2b-wiki-spicesouk"
@@ -3353,8 +3353,8 @@
     ]
    },
    {
-    "label": "Cardamom",
-    "note": "Cardamom",
+    "label": "Dried herbs for cooking",
+    "note": null,
     "basis": "inferred",
     "sources": [
      "t2b-wiki-spicesouk"
@@ -3367,7 +3367,7 @@
     ]
    }
   ],
-  "story": "In the lanes of Deira, sacks of cardamom, saffron and dried herbs stand open and their aroma marks the market out.",
+  "story": "Stalls here hold mounds of aromatic herbs and spices, and their old scents are part of the reason to stop.",
   "storyBasis": "documented",
   "sources": [
    "t2b-gulfnews-spicesouk",
@@ -3556,7 +3556,7 @@
     ]
    }
   ],
-  "story": "The central market in the downtown streets sells baskets, antiques and herbs, and has food stalls where people sit down to eat.",
+  "story": "The central market in the downtown streets is a place to look for baskets, handcrafts, antiques, herbs and spices.",
   "storyBasis": "inferred",
   "sources": [
    "t2b-culturetrip-casasouks"
@@ -3592,10 +3592,12 @@
     ]
    },
    {
-    "label": "Dried peppers",
+    "label": "Peppers",
     "note": "Chili",
-    "basis": "editorial",
-    "sources": [],
+    "basis": "inferred",
+    "sources": [
+     "t2b-wiki-bodija"
+    ],
     "day": [
      2,
      3,
@@ -3616,7 +3618,7 @@
     ]
    }
   ],
-  "story": "Foodstuffs arrive at Bodija from farming areas and are sold on in bulk and in small measures across a large open market.",
+  "story": "Each kind of produce at Bodija, from pepper and beans to rice and yam, has its own rows of stalls.",
   "storyBasis": "inferred",
   "sources": [
    "t2b-wiki-bodija"
@@ -3878,7 +3880,7 @@
     ]
    }
   ],
-  "story": "On Tuesdays and Fridays stalls stretch along the canal in Neukölln, offering sesame simit, köfte rolls and produce.",
+  "story": "Stalls line the canal bank in Neukölln, where sesame simit and köfte rolls are among the things to eat.",
   "storyBasis": "inferred",
   "sources": [
    "t2b-saveur-turkenmarkt"
@@ -4314,7 +4316,7 @@
     ]
    }
   ],
-  "story": "A wooded park in central Pyongyang whose name means Peony Hill, with paths and views down to the river.",
+  "story": "A park in central Pyongyang whose name means Peony Hill, with walking paths and views over the river.",
   "storyBasis": "inferred",
   "sources": [
    "t2b-wiki-moran",
@@ -4353,8 +4355,10 @@
    {
     "label": "Tea in the courtyard",
     "note": "Black Tea",
-    "basis": "editorial",
-    "sources": [],
+    "basis": "inferred",
+    "sources": [
+     "t2b-wiki-kozahan"
+    ],
     "day": [
      1,
      3,

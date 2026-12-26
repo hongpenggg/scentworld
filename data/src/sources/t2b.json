@@ -69,6 +69,34 @@
   "kind": "official",
   "verified": "search"
  },
+ "t2b-accor-yangon": {
+  "title": "Myanmar's best textiles, homeware and herbs: exploring markets in Yangon",
+  "publisher": "Accor",
+  "url": "https://all.accor.com/gb/thailand/magazine/one-hour-one-day-one-week/myanmars-best-textiles-homeware-and-herbs-exploring-markets-in-yangon-1404f.shtml",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2b-wiki-arboretum": {
+  "title": "Nairobi Arboretum",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nairobi_Arboretum",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2b-aaa-quangba": {
+  "title": "Quang Ba Flower Market",
+  "publisher": "AAA",
+  "url": "https://www.aaa.com/tripcanvas/attraction/quang-ba-flower-market-VA22246",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2b-kayak-bamako": {
+  "title": "Bamako travel guide",
+  "publisher": "KAYAK",
+  "url": "https://www.ca.kayak.com/Bamako.5361.guide",
+  "kind": "travel",
+  "verified": "search"
+ },
  "t2b-tripadvisor-marsfield": {
   "title": "Lilacs everywhere!! Review of Field of Mars",
   "publisher": "Tripadvisor",
@@ -363,13 +391,6 @@
   "kind": "travel",
   "verified": "search"
  },
- "t2b-lonelyplanet-nairobi": {
-  "title": "Nairobi, Kenya: here are the best places to experience this capital",
-  "publisher": "Lonely Planet",
-  "url": "https://www.lonelyplanet.com/articles/nairobi-kenya-where-we-went-premiere-video",
-  "kind": "travel",
-  "verified": "search"
- },
  "t2b-fao-bamako": {
   "title": "FAO study of market gardens at Niamakoroni",
   "publisher": "FAO",
@@ -382,13 +403,6 @@
   "publisher": "Pulitzer Center",
   "url": "https://pulitzercenter.org/stories/guerrilla-gardening-takes-root-hunger-hit-mali",
   "kind": "journalism",
-  "verified": "search"
- },
- "t2b-wikivoyage-bamako": {
-  "title": "Bamako",
-  "publisher": "Wikivoyage",
-  "url": "https://en.wikivoyage.org/wiki/Bamako",
-  "kind": "travel",
   "verified": "search"
  },
  "t2b-dailystar-shutki": {

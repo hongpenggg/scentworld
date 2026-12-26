@@ -46,7 +46,7 @@ export function originTour(ctx, origin, step) {
       el('h3', { text: `${s.place}, ${s.country}` }),
       el('p', { class: 'at-role', text: ROLES[s.role] || s.role }),
       el('p', { text: s.text }),
-      el('p', {}, basisBadge(s.basis)),
+      el('p', {}, basisBadge(s.src?.length ? 'sourced' : s.basis)),
       sourceList(s.src, ctx.sources));
     ctx.showStop(stops, step);
   }

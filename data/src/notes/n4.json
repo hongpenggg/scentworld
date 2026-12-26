@@ -2114,6 +2114,88 @@
   }
  },
  {
+  "id": "cassia",
+  "name": "Cassia",
+  "family": "Warm Spices",
+  "material": "natural",
+  "summary": "Bark of the Chinese cinnamon tree, hotter and rougher than true cinnamon. Not to be confused with cassie, a flower.",
+  "fields": {
+   "botanical": {
+    "value": "Cinnamomum cassia (Lauraceae), also called Chinese cinnamon",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-cassia"
+    ]
+   },
+   "extraction": {
+    "value": "Bark is stripped and dried in the shade; essential oil is also made from the stripped bark",
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-cassia"
+    ]
+   },
+   "character": {
+    "value": [
+     "hot",
+     "sweet",
+     "woody",
+     "spicy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Medium, carries the middle",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "molecules": {
+    "value": [
+     "cinnamaldehyde",
+     "coumarin"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-cassia"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Native to southern China",
+     "Produced in China and Vietnam"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n4-wikipedia-cassia"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "No standard found for cassia itself. The library lists a restriction for cinnamic aldehyde, which is found in the bark and its oil.",
+    "src": [
+     "n4-ifra-library",
+     "n4-wikipedia-cassia"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Cinnamomum Cassia Leaf Oil"
+    ],
+    "src": [
+     "n4-eurlex-2023-1545"
+    ]
+   }
+  },
+  "aliases": [
+   "Cassia bark",
+   "Chinese cinnamon"
+  ]
+ },
+ {
   "id": "cardamom",
   "name": "Cardamom",
   "family": "Warm Spices",

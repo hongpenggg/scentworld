@@ -383,5 +383,12 @@
   "url": "https://en.wikipedia.org/wiki/Tamarind",
   "kind": "reference",
   "verified": "page"
+ },
+ "n4-wikipedia-cassia": {
+  "title": "Cinnamomum cassia",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cinnamomum_cassia",
+  "kind": "reference",
+  "verified": "page"
  }
 }

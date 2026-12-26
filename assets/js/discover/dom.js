@@ -9,7 +9,7 @@ export function h(tag, props = {}, ...children) {
     else if (key === 'style') for (const [p, v] of Object.entries(value)) el.style.setProperty(p, v);
     else el.setAttribute(key, value === true ? '' : value);
   }
-  el.append(...children.flat().filter((c) => c !== null && c !== undefined && c !== false));
+  el.append(...children.flat(Infinity).filter((c) => c !== null && c !== undefined && c !== false));
   return el;
 }
 

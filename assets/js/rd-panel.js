@@ -304,7 +304,7 @@ export function initPanel(root) {
         return el('li', { class: 'finding' }, el('strong', { text: `${name}: ` }), found.length ? `can contain ${listText(found)}. ` : 'no declarable allergen listed in the named source. ', basisBadge('sourced'), sourceList(src, sources));
       })));
     }
-    out.allergens.append(line('A finished product needs a supplier\u2019s allergen declaration.', 'hint'));
+    out.allergens.append(line('These lists are partial. A finished product needs a supplier\u2019s allergen declaration.', 'hint'));
   }
 
   function renderPairs() {

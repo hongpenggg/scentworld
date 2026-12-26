@@ -90,7 +90,7 @@ export function renderProfile(model, note, { origins, places, sources }) {
         !checked
           ? h('p', { class: 'notice notice-not-checked' }, h('strong', {}, 'Not checked. '), 'We have not checked which EU-declarable allergens this material can contain.')
           : allergens.names.length
-            ? [h('p', {}, 'This material can contain these EU-declarable allergens:'), h('ul', { class: 'values' }, allergens.names.map((a) => h('li', {}, a)))]
+            ? [h('p', {}, 'This material can contain these EU-declarable allergens. The list is partial, so there may be others.'), h('ul', { class: 'values' }, allergens.names.map((a) => h('li', {}, a)))]
             : h('p', {}, 'No EU-declarable allergen was identified in the source checked. People can still react to it.'),
         checked ? h('div', { class: 'claim-foot' }, basisBadge('sourced'), cite(allergens.src)) : null)),
     h('p', { class: 'aside' }, 'This is not a safety assessment. ',

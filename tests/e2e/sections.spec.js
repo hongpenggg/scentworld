@@ -2,6 +2,7 @@ import { test, expect, expectAccessible, place, otherPlace, notes } from './help
 
 const heading = (page, name) => page.getByRole('heading', { name, exact: true });
 const note = notes.find((n) => n.name === 'Sandalwood') || notes[0];
+const allergenNote = notes.find((n) => n.safety.allergens.names.length);
 
 const VIEWS = [
   ['Explore', '#explore', 'Explore the scent atlas'],
@@ -63,4 +64,11 @@ test('a note profile can add its note to the formula', async ({ page }) => {
   await page.getByRole('button', { name: 'Add to formula' }).click();
   await page.getByRole('navigation', { name: 'Sections' }).getByRole('link', { name: 'Compose' }).click();
   await expect(page.getByRole('button', { name: new RegExp(`^Remove ${note.name} from`) })).toBeVisible();
+});
+
+test('safety lists the allergens found and never prints raw objects', async ({ page }) => {
+  await page.goto(`/#discover/note/${allergenNote.id}`);
+  const safety = page.getByRole('region', { name: 'Safety' });
+  await expect(safety.getByRole('listitem').filter({ hasText: allergenNote.safety.allergens.names[0] }).first()).toBeVisible();
+  await expect(page.locator('main')).not.toContainText('[object');
 });

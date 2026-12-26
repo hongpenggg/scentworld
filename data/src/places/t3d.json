@@ -228,7 +228,7 @@
    },
    {
     "label": "Sweets on the stalls",
-    "note": "Caramel",
+    "note": null,
     "basis": "editorial",
     "sources": [],
     "day": [
@@ -621,8 +621,8 @@
   "city": "Almaty",
   "country": "Kazakhstan",
   "iso2": "KZ",
-  "lat": 43.2645,
-  "lng": 76.954,
+  "lat": 43.25249,
+  "lng": 76.9115,
   "tz": "Asia/Almaty",
   "tier": 3,
   "layers": [
@@ -758,8 +758,8 @@
   "city": "Khujand",
   "country": "Tajikistan",
   "iso2": "TJ",
-  "lat": 40.285,
-  "lng": 69.625,
+  "lat": 40.28256,
+  "lng": 69.62216,
   "tz": "Asia/Dushanbe",
   "tier": 3,
   "layers": [
@@ -819,8 +819,8 @@
   "city": "Ashgabat",
   "country": "Turkmenistan",
   "iso2": "TM",
-  "lat": 37.94,
-  "lng": 58.383,
+  "lat": 37.9375,
+  "lng": 58.38,
   "tz": "Asia/Ashgabat",
   "tier": 3,
   "layers": [
@@ -866,7 +866,7 @@
     ]
    }
   ],
-  "story": "The Russian Bazaar, also called Gulistan, is one of the central produce markets of Ashgabat.",
+  "story": "The Russian Bazaar is a produce market in central Ashgabat.",
   "storyBasis": "inferred",
   "sources": [
    "t3d-orexca-bazaar"
@@ -1048,7 +1048,7 @@
     ]
    }
   ],
-  "story": "Very large tuna, along with octopus and grouper, can be seen at the fish market on the harbour side of Malé.",
+  "story": "Very large tuna, along with octopus and grouper, can be seen at the Malé fish market.",
   "storyBasis": "inferred",
   "sources": [
    "t3d-lonelyplanet-male-fish"
@@ -1384,8 +1384,8 @@
   "city": "Rotorua",
   "country": "New Zealand",
   "iso2": "NZ",
-  "lat": -38.137,
-  "lng": 176.2585,
+  "lat": -38.13778,
+  "lng": 176.25139,
   "tz": "Pacific/Auckland",
   "tier": 3,
   "layers": [
@@ -1637,8 +1637,8 @@
   "city": "Port Vila",
   "country": "Vanuatu",
   "iso2": "VU",
-  "lat": -17.74,
-  "lng": 168.312,
+  "lat": -17.733,
+  "lng": 168.317,
   "tz": "Pacific/Efate",
   "tier": 3,
   "layers": [
@@ -1699,8 +1699,8 @@
   "city": "Apia",
   "country": "Samoa",
   "iso2": "WS",
-  "lat": -13.835,
-  "lng": -171.77,
+  "lat": -13.833,
+  "lng": -171.75,
   "tz": "Pacific/Apia",
   "tier": 3,
   "layers": [
@@ -1884,7 +1884,6 @@
   "story": "Betio sits on Tarawa atoll, in a country where copra, the dried coconut meat pressed for oil, is a mainstay of island income.",
   "storyBasis": "inferred",
   "sources": [
-   "t3d-wiki-betio",
    "t3d-worldbank-kiribati"
   ]
  },
@@ -2028,7 +2027,7 @@
  },
  {
   "id": "kolonia-sakau",
-  "name": "Kolonia sakau bars",
+  "name": "Kolonia town",
   "city": "Kolonia",
   "region": "Pohnpei",
   "country": "Micronesia",
@@ -2142,7 +2141,7 @@
     ]
    }
   ],
-  "story": "Copra has shaped Majuro since trading stations for it opened in the 1870s, and the Tobolar plant still works it into coconut oil.",
+  "story": "Copra has shaped Majuro since trading stations for it opened in the 1870s, and the Tobolar plant turns it into coconut oil.",
   "storyBasis": "inferred",
   "sources": [
    "t3d-rnz-copra",
@@ -2265,7 +2264,7 @@
     ]
    }
   ],
-  "story": "Stalls in the Haffa district sell resin, incense and perfume, and the smoke of frankincense hangs about the souq.",
+  "story": "Stalls sell resin, incense and perfume, and the smoke of frankincense hangs about the souq.",
   "storyBasis": "documented",
   "sources": [
    "t3d-afar-salalah",
@@ -2371,8 +2370,7 @@
     "note": "Rose",
     "basis": "inferred",
     "sources": [
-     "t3d-tehrantimes-rosewater",
-     "t3d-wiki-ghamsar"
+     "t3d-tehrantimes-rosewater"
     ],
     "day": [
      3,
@@ -2397,8 +2395,7 @@
   "story": "During the spring rosewater festival, petals are simmered and distilled in Ghamsar and neighbouring villages near Kashan.",
   "storyBasis": "inferred",
   "sources": [
-   "t3d-tehrantimes-rosewater",
-   "t3d-wiki-ghamsar"
+   "t3d-tehrantimes-rosewater"
   ],
   "season": "May and June"
  },
@@ -2616,7 +2613,7 @@
     ]
    }
   ],
-  "story": "On Sayyaji Rao Road, stalls of flowers, fruit and bright cones of kumkum powder stand near sellers of sandalwood, essential oils and incense.",
+  "story": "On Sayaji Rao Road, stalls of flowers, fruit and bright cones of kumkum powder stand near sellers of sandalwood, essential oils and incense.",
   "storyBasis": "documented",
   "sources": [
    "t3d-wiki-devaraja"
@@ -2630,7 +2627,7 @@
   "country": "India",
   "iso2": "IN",
   "lat": 9.945,
-  "lng": 78.157,
+  "lng": 78.1557,
   "tz": "Asia/Kolkata",
   "tier": 3,
   "layers": [
@@ -2831,8 +2828,8 @@
   "region": "Kyoto Prefecture",
   "country": "Japan",
   "iso2": "JP",
-  "lat": 34.8905,
-  "lng": 135.806,
+  "lat": 34.89044,
+  "lng": 135.80325,
   "tz": "Asia/Tokyo",
   "tier": 3,
   "layers": [
@@ -2940,7 +2937,7 @@
     ]
    }
   ],
-  "story": "Striped summer flower fields in Nakafurano, next to Furano, where lavender is as much for the nose as the eyes.",
+  "story": "In summer the lavender fields at Nakafurano, in the Furano area, are visited for their scent as well as their colour.",
   "storyBasis": "documented",
   "sources": [
    "t3d-nippon-nakafurano"
@@ -3015,8 +3012,8 @@
   "region": "Gunma",
   "country": "Japan",
   "iso2": "JP",
-  "lat": 36.6228,
-  "lng": 138.5964,
+  "lat": 36.62069,
+  "lng": 138.59608,
   "tz": "Asia/Tokyo",
   "tier": 3,
   "layers": [
@@ -3063,7 +3060,7 @@
     ]
    }
   ],
-  "story": "Acidic hot spring water carrying sulphur and aluminium sulphate spills through wooden channels in the middle of this mountain spa town.",
+  "story": "The hot spring water here is strongly acidic, with a pH of about 2, and carries sulphur, aluminium sulphate and chloride.",
   "storyBasis": "inferred",
   "sources": [
    "t3d-mlit-kusatsu"
@@ -3076,8 +3073,8 @@
   "region": "Hyogo",
   "country": "Japan",
   "iso2": "JP",
-  "lat": 34.53,
-  "lng": 135.0,
+  "lat": 34.433,
+  "lng": 134.917,
   "tz": "Asia/Tokyo",
   "tier": 3,
   "layers": [
@@ -3190,7 +3187,7 @@
   "sources": [
    "t3d-chinadaily-guilin"
   ],
-  "season": "Late September to early November"
+  "season": "Autumn"
  },
  {
   "id": "hue-thuy-xuan-incense",
@@ -3198,8 +3195,8 @@
   "city": "Huế",
   "country": "Vietnam",
   "iso2": "VN",
-  "lat": 16.433,
-  "lng": 107.57,
+  "lat": 16.4639,
+  "lng": 107.5867,
   "tz": "Asia/Ho_Chi_Minh",
   "tier": 3,
   "layers": [
@@ -3250,7 +3247,7 @@
     ]
    }
   ],
-  "story": "Roadside workshops southwest of the old citadel roll incense and fan the coloured sticks out to dry, a craft said to have once supplied the royal court.",
+  "story": "Workshops about 7 km from central Huế make incense with cinnamon, agarwood and other scents, a craft said to go back to the Nguyen dynasty, when the village supplied the royal court.",
   "storyBasis": "inferred",
   "sources": [
    "t3d-vntourism-thuyxuan"
@@ -3262,8 +3259,8 @@
   "city": "Phu Quoc",
   "country": "Vietnam",
   "iso2": "VN",
-  "lat": 10.217,
-  "lng": 103.96,
+  "lat": 10.233,
+  "lng": 103.95,
   "tz": "Asia/Ho_Chi_Minh",
   "tier": 3,
   "layers": [
@@ -3382,7 +3379,8 @@
   "story": "Old mansions, boat-building huts and spice smokehouses line the streets behind the sheltered harbour of a port once fought over for nutmeg.",
   "storyBasis": "documented",
   "sources": [
-   "t3d-afar-banda"
+   "t3d-afar-banda",
+   "t3d-wiki-bandaneira"
   ]
  },
  {
@@ -3516,8 +3514,8 @@
   "region": "New South Wales",
   "country": "Australia",
   "iso2": "AU",
-  "lat": -33.732,
-  "lng": 150.312,
+  "lat": -33.71,
+  "lng": 150.31,
   "tz": "Australia/Sydney",
   "tier": 3,
   "layers": [

@@ -312,10 +312,8 @@
    {
     "label": "Fresh catch being cleaned",
     "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t1d-oceana-lima-fishers"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      3,
      2,
@@ -362,10 +360,9 @@
     ]
    }
   ],
-  "story": "Chorrillos began as a fishing settlement and took Saint Peter, patron of fishermen, as its own. Small boats still belong to the picture of its shoreline.",
+  "story": "Chorrillos began as a fishing settlement and was named too for Saint Peter, the patron saint of its fishermen. It lies on the southern stretch of Lima's coast.",
   "storyBasis": "inferred",
   "sources": [
-   "t1d-oceana-lima-fishers",
    "t1d-wikipedia-chorrillos"
   ]
  },
@@ -463,10 +460,8 @@
    {
     "label": "Coffee being brewed",
     "note": "Coffee",
-    "basis": "inferred",
-    "sources": [
-     "t1d-eating-europe-borough"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      3,
@@ -493,7 +488,7 @@
     "note": null,
     "basis": "inferred",
     "sources": [
-     "t1d-eating-europe-borough"
+     "t1d-wikipedia-borough"
     ],
     "day": [
      1,
@@ -505,10 +500,8 @@
    {
     "label": "Frying onions and hot food",
     "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t1d-audiala-borough"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      0,
      3,
@@ -520,9 +513,7 @@
   "story": "A market has stood on or near this spot since at least the twelfth century. The present buildings date from the 1850s, and today's stalls mostly sell speciality food to the public.",
   "storyBasis": "documented",
   "sources": [
-   "t1d-eating-europe-borough",
-   "t1d-wikipedia-borough",
-   "t1d-audiala-borough"
+   "t1d-wikipedia-borough"
   ]
  },
  {
@@ -597,7 +588,7 @@
     ]
    }
   ],
-  "story": "On Sundays a short East End street fills with stalls of flowers, houseplants, herbs, bulbs and shrubs, and the shops on either side open to meet the crowd.",
+  "story": "On Sundays a short East End street fills with stalls of flowers, houseplants, herbs, bulbs and shrubs.",
   "storyBasis": "inferred",
   "sources": [
    "t1d-atlas-obscura-columbia",
@@ -678,7 +669,7 @@
     ]
    }
   ],
-  "story": "Curry houses and round-the-clock beigel bakeries share one East London street, a record in food of the Jewish and Bangladeshi families who have made a living here.",
+  "story": "Curry houses and beigel bakeries share one East London street, and the street is still as well known for its beigels as for its bhajis.",
   "storyBasis": "inferred",
   "sources": [
    "t1d-wikipedia-brick-lane",
@@ -775,7 +766,7 @@
    {
     "label": "Roses in bloom",
     "note": "Rose",
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
      "t1d-royalparks-queen-marys"
     ],
@@ -824,7 +815,7 @@
    }
   ],
   "story": "Within the Inner Circle of Regent's Park, rose beds and benches invite people to sit among the flowers. The Royal Parks names the scents along with the sights as part of a visit.",
-  "storyBasis": "documented",
+  "storyBasis": "inferred",
   "sources": [
    "t1d-royalparks-queen-marys"
   ],
@@ -1007,7 +998,7 @@
   "smells": [
    {
     "label": "Spices along the Spice Trail",
-    "note": "Cinnamon",
+    "note": null,
     "basis": "documented",
     "sources": [
      "t1d-jbrj-spice-trail"
@@ -1293,8 +1284,8 @@
     ]
    }
   ],
-  "story": "A long curve of sand faces the Atlantic, edged by a promenade paved in black and white waves. Mornings belong to walkers and swimmers, evenings to the kiosks.",
-  "storyBasis": "editorial",
+  "story": "The long beach of this Rio neighbourhood faces the Atlantic, edged by a Portuguese pavement laid in a wave pattern.",
+  "storyBasis": "documented",
   "sources": [
    "t1d-wikipedia-copacabana"
   ]
@@ -1516,7 +1507,7 @@
     ]
    }
   ],
-  "story": "A narrow street in the Marais, long a centre of Jewish life in Paris. Falafel counters draw queues here, while fashion shops have taken many of the older storefronts.",
+  "story": "At the heart of the Marais's old Jewish quarter, the Pletzl, falafel counters and bakeries now share a street that has also filled with fashion shops.",
   "storyBasis": "inferred",
   "sources": [
    "t1d-francetoday-rosiers",
@@ -1553,7 +1544,7 @@
    },
    {
     "label": "Butter biscuits",
-    "note": "Vanilla",
+    "note": null,
     "basis": "documented",
     "sources": [
      "t1d-poilane-saint-germain"
@@ -1808,19 +1799,21 @@
     ]
    },
    {
-    "label": "Old trees and their bark",
-    "note": "Tree Bark",
-    "basis": "editorial",
-    "sources": [],
+    "label": "Rose garden",
+    "note": "Rose",
+    "basis": "inferred",
+    "sources": [
+     "t1d-wikipedia-jardin-des-plantes"
+    ],
     "day": [
      1,
-     1,
-     1,
+     2,
+     2,
      1
     ]
    }
   ],
-  "story": "France's main botanical garden lies on the Left Bank, part of the national natural history museum, with planted beds and glasshouses open to anyone out for a walk.",
+  "story": "On the left bank of the Seine, the natural history museum keeps a botanical garden of more than ten thousand species, with tropical greenhouses and an alpine garden.",
   "storyBasis": "inferred",
   "sources": [
    "t1d-wikipedia-jardin-des-plantes"
@@ -1898,7 +1891,7 @@
     ]
    }
   ],
-  "story": "Trading starts before sunrise at this wholesale market, where marigold, jasmine, tuberose and rose arrive from across South India and leave for garlands and weddings.",
+  "story": "Trading starts before sunrise at this wholesale market, where marigold, jasmine, tuberose and rose arrive from across South India.",
   "storyBasis": "inferred",
   "sources": [
    "t1d-siasat-gudimalkapur"
@@ -2069,7 +2062,7 @@
     ]
    }
   ],
-  "story": "Built as a fruit market, this stone arcade is now known for hand-made ice cream. The fruit wholesale moved out in the 1980s, though produce and grocery shops remain.",
+  "story": "Built as a fruit market, this granite building is now known for hand-made ice cream. The fruit wholesale moved out in the 1980s, though produce and grocery shops remain.",
   "storyBasis": "documented",
   "sources": [
    "t1d-siasat-famous-icecream",
@@ -2287,7 +2280,7 @@
     ]
    }
   ],
-  "story": "Ibrahim Quli Qutb Shah had this heart-shaped lake made in 1562. A large statue carved from a single stone now stands out in the water, and the embankment road is a favourite evening drive.",
+  "story": "Ibrahim Quli Qutb Shah had this heart-shaped lake made in 1562. A large statue carved from a single stone now stands out in the water.",
   "storyBasis": "inferred",
   "sources": [
    "t1d-wikipedia-hussain-sagar"
@@ -2362,7 +2355,7 @@
     ]
    }
   ],
-  "story": "In the north of the city, lanes of food stalls and apothecary shops make up a neighbourhood bazaar, where herbal remedies are sold a short walk from the fresh produce.",
+  "story": "A traditional bazaar in the north of Tehran, where apothecary shops called attari sell herbs and spices alongside food and dairy stalls.",
   "storyBasis": "inferred",
   "sources": [
    "t1d-culturetrip-tehran-markets"
@@ -2515,7 +2508,7 @@
     ]
    }
   ],
-  "story": "Opposite the University of Tehran, shopfront after shopfront is stacked with books, new and secondhand, and students thread between them on the way to class.",
+  "story": "Opposite the University of Tehran, shopfront after shopfront is stacked with books, new and secondhand, within easy wandering distance of the student cafés.",
   "storyBasis": "inferred",
   "sources": [
    "t1d-culturetrip-tehran-books"
@@ -2537,12 +2530,10 @@
   ],
   "smells": [
    {
-    "label": "Roses in the central garden",
+    "label": "Roses in bloom",
     "note": "Rose",
-    "basis": "inferred",
-    "sources": [
-     "t1d-wikipedia-nbgi"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      3,
@@ -2551,12 +2542,10 @@
     ]
    },
    {
-    "label": "Medicinal herbs",
+    "label": "Garden herbs",
     "note": "Thyme",
-    "basis": "inferred",
-    "sources": [
-     "t1d-visitiran-nbgi"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      1,
      2,
@@ -2589,11 +2578,10 @@
     ]
    }
   ],
-  "story": "On the slopes below the Alborz, west of the city centre, plant collections are laid out over a large site that includes gardens of roses and of medicinal herbs.",
-  "storyBasis": "inferred",
+  "story": "A large garden on the western side of Tehran, planned as a main centre for horticulture and plant taxonomy, where a herbarium of Iranian plants has been gradually built up.",
+  "storyBasis": "documented",
   "sources": [
-   "t1d-wikipedia-nbgi",
-   "t1d-visitiran-nbgi"
+   "t1d-wikipedia-nbgi"
   ]
  },
  {
@@ -2733,7 +2721,7 @@
     ]
    }
   ],
-  "story": "One of the largest green spaces in Tehran runs beside Valiasr Street in the north of the city, a place for morning exercise and long evening walks.",
+  "story": "One of the largest green spaces in Tehran runs beside Valiasr Street in the north of the city, at the foot of the Alborz.",
   "storyBasis": "inferred",
   "sources": [
    "t1d-wikipedia-mellat"
@@ -2912,7 +2900,7 @@
     "note": null,
     "basis": "inferred",
     "sources": [
-     "t1d-culturetrip-stinky"
+     "t1d-culturetrip-fermented-tofu"
     ],
     "day": [
      0,
@@ -2958,10 +2946,10 @@
     ]
    }
   ],
-  "story": "Evenings bring crowds to the food lanes around Yangming theatre and Cixian temple in Shilin, one of the best-known night markets in Taipei.",
+  "story": "Food lanes spread around Cixian Temple, founded in 1796, at what is often called the largest and best-known night market in Taiwan.",
   "storyBasis": "inferred",
   "sources": [
-   "t1d-culturetrip-stinky",
+   "t1d-culturetrip-fermented-tofu",
    "t1d-wikipedia-shilin"
   ]
  },
@@ -3035,7 +3023,7 @@
     ]
    }
   ],
-  "story": "Open at weekends only, this market sets out rows of orchids and garden plants. Moth orchids are a favourite, carried home as wishes for a happy household.",
+  "story": "Open at weekends only, this market sets out rows of orchids and garden plants. Moth orchids in particular are thought to draw happiness toward their owner.",
   "storyBasis": "inferred",
   "sources": [
    "t1d-huffpost-taipei-orchid",
@@ -3049,8 +3037,8 @@
   "city": "Taipei",
   "country": "Taiwan",
   "iso2": "TW",
-  "lat": 25.1367,
-  "lng": 121.5082,
+  "lat": 25.1167,
+  "lng": 121.5,
   "tz": "Asia/Taipei",
   "tier": 1,
   "layers": [
@@ -3111,7 +3099,7 @@
     ]
    }
   ],
-  "story": "Hot water from volcanic ground made this northern district a bathing place. A sulphur merchant opened its first hot spring club shortly before Japanese rule.",
+  "story": "Hot springs made this northern district a bathing place. A German sulphur merchant opened its first hot spring club shortly before Japanese rule.",
   "storyBasis": "documented",
   "sources": [
    "t1d-wikipedia-beitou",
@@ -3266,7 +3254,7 @@
     ]
    }
   ],
-  "story": "A low spit of sand shelters the bay of Luanda. Fish is sold from the beach and the boats, and restaurants along the shore look out to sea.",
+  "story": "Ilha do Cabo is a low spit of sand off the shore of Luanda. Fish is sold from the beach and the boats, and restaurants along the shore look out to sea.",
   "storyBasis": "inferred",
   "sources": [
    "t1d-verangola-ilha-peixe",
@@ -3641,7 +3629,7 @@
     ]
    }
   ],
-  "story": "The city's waterfront avenue follows the curve of the bay, with the working port at one end. People walk and jog here once the heat of the day eases.",
+  "story": "Luanda's working port sits on the bay, so the city's waterfront looks out on cargo traffic as well as open water.",
   "storyBasis": "inferred",
   "sources": [
    "t1d-wikipedia-port-luanda"
@@ -3794,7 +3782,7 @@
     ]
    }
   ],
-  "story": "North of the city, a road climbs to the rim of an active volcano. Its craters are closed or reopened as activity changes, and the wind decides how much of the mountain's breath reaches visitors.",
+  "story": "North of the city, a road climbs to the rim of an active volcano. Sulphur can carry well beyond the crater: in 2019 strong winds brought the smell as far as Cimahi.",
   "storyBasis": "inferred",
   "sources": [
    "t1d-smithsonian-gvp-tangkuban",
@@ -3947,7 +3935,7 @@
     ]
    }
   ],
-  "story": "A conservation forest and botanical garden climbs from about 770 to 1,330 metres above sea level in the hills of the Dago area, named for Indonesia's last prime minister.",
+  "story": "A conservation forest and botanical garden climbs from about 770 to 1,330 metres above sea level, named for Indonesia's last prime minister.",
   "storyBasis": "inferred",
   "sources": [
    "t1d-wikipedia-djuanda",
@@ -4092,7 +4080,7 @@
     ]
    }
   ],
-  "story": "Florists here sell single stems and simple bouquets, and build the large standing arrangements and flower boards that are sent to weddings, openings and funerals.",
+  "story": "Florists here sell single stems and simple bouquets, and also take orders for large standing arrangements and flower boards.",
   "storyBasis": "inferred",
   "sources": [
    "t1d-idalamat-wastukencana"
@@ -4165,7 +4153,7 @@
     ]
    }
   ],
-  "story": "An apothecary-style shopfront in Old Town sells spices and blends from jars, the sort of place where cooks open a lid and compare before they buy.",
+  "story": "An apothecary-style shopfront in Old Town sells spices and blends from jars.",
   "storyBasis": "inferred",
   "sources": [
    "t1d-fodors-spice-house",
@@ -4395,7 +4383,7 @@
     ]
    }
   ],
-  "story": "Grocers, sweet shops, sari stores and jewellers line this stretch of the far North Side, a shopping street that South Asian families travel to from well beyond the city.",
+  "story": "Grocers, sweet shops, sari stores and jewellers line this stretch of the far North Side, a centre of South Asian shopping in Chicago.",
   "storyBasis": "inferred",
   "sources": [
    "t1d-islands-devon",

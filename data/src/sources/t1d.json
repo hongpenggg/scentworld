@@ -34,13 +34,6 @@
   "kind": "reference",
   "verified": "page"
  },
- "t1d-oceana-lima-fishers": {
-  "title": "Dispatch: In a city of 10 million, a community of traditional fishers faces big changes",
-  "publisher": "Oceana",
-  "url": "https://oceana.org/blog/dispatch-city-10-million-community-traditional-fishers-faces-big-changes/",
-  "kind": "journalism",
-  "verified": "search"
- },
  "t1d-wikipedia-costa-verde": {
   "title": "Costa Verde (Lima)",
   "publisher": "Wikipedia",
@@ -54,20 +47,6 @@
   "url": "https://en.wikipedia.org/wiki/Borough_Market",
   "kind": "reference",
   "verified": "page"
- },
- "t1d-audiala-borough": {
-  "title": "Borough Market",
-  "publisher": "Audiala",
-  "url": "https://audiala.com/en/united-kingdom/london/borough-market",
-  "kind": "travel",
-  "verified": "search"
- },
- "t1d-eating-europe-borough": {
-  "title": "London Borough Market guide",
-  "publisher": "Eating Europe",
-  "url": "https://www.eatingeurope.com/blog/london-borough-market/",
-  "kind": "travel",
-  "verified": "search"
  },
  "t1d-wikipedia-columbia": {
   "title": "Columbia Road Flower Market",
@@ -417,13 +396,6 @@
   "kind": "reference",
   "verified": "page"
  },
- "t1d-visitiran-nbgi": {
-  "title": "National Botanical Garden of Iran",
-  "publisher": "VisitIran",
-  "url": "https://360.visitiran.ir/attraction/national-botanical-garden-iran",
-  "kind": "official",
-  "verified": "search"
- },
  "t1d-wikipedia-grand-bazaar": {
   "title": "Grand Bazaar, Tehran",
   "publisher": "Wikipedia",
@@ -474,7 +446,7 @@
   "kind": "reference",
   "verified": "page"
  },
- "t1d-culturetrip-stinky": {
+ "t1d-culturetrip-fermented-tofu": {
   "title": "The best places to try stinky tofu for the first time",
   "publisher": "Culture Trip",
   "url": "https://theculturetrip.com/asia/taiwan/articles/the-best-places-to-try-stinky-tofu-for-the-first-time",

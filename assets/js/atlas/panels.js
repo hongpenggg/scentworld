@@ -33,7 +33,7 @@ export function placeView(ctx, place) {
     el('p', { class: 'at-where', text: where }),
     el('p', { class: 'at-layers' }, place.layers.map((l) => el('span', {}, glyphIcon(l, 12), layerById.get(l).label))),
     el('p', { class: 'at-story', text: place.story }),
-    el('p', {}, basisBadge(place.storyBasis), place.season ? el('span', { class: 'at-season', text: ` Season: ${place.season}` }) : null),
+    el('p', {}, basisBadge(place.sources.length ? 'sourced' : 'editorial'), place.season ? el('span', { class: 'at-season', text: ` Season: ${place.season}` }) : null),
     el('div', { class: 'at-actions' },
       notes.length ? el('button', {
         type: 'button', class: 'btn-primary', text: 'Compose this place',

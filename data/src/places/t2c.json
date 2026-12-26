@@ -3087,8 +3087,8 @@
   ],
   "smells": [
    {
-    "label": "Garlic and onion",
-    "note": null,
+    "label": "Mangoes and guavas",
+    "note": "Mango",
     "basis": "documented",
     "sources": [
      "t2c-inmobiliario-mella"
@@ -3101,8 +3101,8 @@
     ]
    },
    {
-    "label": "Crushed coriander leaves",
-    "note": "Coriander",
+    "label": "Cinnamon bark",
+    "note": "Cinnamon",
     "basis": "documented",
     "sources": [
      "t2c-inmobiliario-mella"
@@ -3143,7 +3143,7 @@
     ]
    }
   ],
-  "story": "On Avenida Mella, one writer finds garlic, onion, crushed coriander, fresh fish and incense among the smells of this market.",
+  "story": "One writer describes the market on Avenida Mella as a place of smells from early morning: fresh fish, cinnamon bark, incense, mangoes and guavas.",
   "storyBasis": "documented",
   "sources": [
    "t2c-inmobiliario-mella",

@@ -1,4 +1,11 @@
 {
+ "t3d-wiki-bandaneira": {
+  "title": "Banda Neira",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Banda_Neira",
+  "kind": "reference",
+  "verified": "page"
+ },
  "t3d-wiki-socotra": {
   "title": "Socotra",
   "publisher": "Wikipedia",
@@ -216,13 +223,6 @@
   "kind": "official",
   "verified": "search"
  },
- "t3d-wiki-betio": {
-  "title": "Betio",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Betio",
-  "kind": "reference",
-  "verified": "page"
- },
  "t3d-wiki-funafuti": {
   "title": "Funafuti",
   "publisher": "Wikipedia",
@@ -299,13 +299,6 @@
   "url": "https://www.tehrantimes.com/news/514186/Tehran%20Times",
   "kind": "journalism",
   "verified": "search"
- },
- "t3d-wiki-ghamsar": {
-  "title": "Qamsar",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Qamsar",
-  "kind": "reference",
-  "verified": "page"
  },
  "t3d-dailysabah-isparta": {
   "title": "Sweet-smelling flowers of Isparta lure tourists",

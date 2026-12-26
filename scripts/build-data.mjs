@@ -16,7 +16,12 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 /** Places whose zone legitimately differs from the lookup: place id -> reason. */
 export const TZ_EXCEPTIONS = {
   'nida-curonian-spit': 'a few hundred metres from the Kaliningrad border; the lookup grid is too coarse',
-  // 'xinjiang-example': 'Local people use Asia/Urumqi; the lookup returns Asia/Shanghai.',
+  'aileu-coffee-hills': 'Timor-Leste keeps Asia/Dili; the lookup grid returns Indonesian Asia/Makassar',
+};
+
+/** Real islands missing from the 1:50m map: place id -> reason. Fix the pin instead whenever it is wrong. */
+export const COUNTRY_EXCEPTIONS = {
+  'banda-neira-spice-port': 'the Banda Islands are too small for the map',
 };
 
 const LAYERS = ['nature', 'food', 'ingredients', 'culture', 'urban'];
@@ -281,7 +286,7 @@ function validatePlaces(records, ctx, report) {
     if (!isCountryCode(place.iso2)) check.fail(`iso2 "${place.iso2}" is not an ISO 3166-1 code`);
     else if (point) {
       const result = checkCountry(place.iso2, place.lat, place.lng);
-      if (!result.ok) check.fail(result.message);
+      if (!result.ok && !Object.hasOwn(COUNTRY_EXCEPTIONS, place.id)) check.fail(result.message);
       else if (result.unverified) check.warn(result.message);
     }
     if (point) checkZone(place, check);

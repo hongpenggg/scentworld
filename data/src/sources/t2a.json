@@ -488,5 +488,187 @@
   "url": "https://travelsquire.com/little-havana-highlights/",
   "kind": "travel",
   "verified": "search"
+ },
+ "t2a-wikipedia-brickfields": {
+  "title": "Brickfields, Kuala Lumpur",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Brickfields,_Kuala_Lumpur",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-hot-dry-noodles": {
+  "title": "Hot dry noodles",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Hot_dry_noodles",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-east-lake": {
+  "title": "East Lake (Wuhan)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/East_Lake_(Wuhan)",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-kretek": {
+  "title": "Kretek",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kretek",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-mandai": {
+  "title": "Mahatma Phule Mandai",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mahatma_Phule_Mandai",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-little-havana": {
+  "title": "Little Havana",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Little_Havana",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-little-india-sg": {
+  "title": "Little India, Singapore",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Little_India,_Singapore",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-mong-kok": {
+  "title": "Mong Kok",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mong_Kok",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-dallas-arboretum": {
+  "title": "Dallas Arboretum and Botanical Garden",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Dallas_Arboretum_and_Botanical_Garden",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-mcgovern": {
+  "title": "McGovern Centennial Gardens",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/McGovern_Centennial_Gardens",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-parque-oeste": {
+  "title": "Parque del Oeste",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Parque_del_Oeste",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-ming-xiaoling": {
+  "title": "Ming Xiaoling",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ming_Xiaoling",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-diriyah": {
+  "title": "Diriyah",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Diriyah",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-shorja": {
+  "title": "Shorja",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Shorja",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-mutanabbi": {
+  "title": "Mutanabbi Street",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mutanabbi_Street",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-merkato": {
+  "title": "Merkato",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Merkato",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-harbin": {
+  "title": "Harbin",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Harbin",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-santiago-mc": {
+  "title": "Mercado Central de Santiago",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mercado_Central_de_Santiago",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-la-vega": {
+  "title": "La Vega Central Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/La_Vega_Central_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-beiling-park": {
+  "title": "Beiling Park",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Beiling_Park",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-tiger-hill": {
+  "title": "Tiger Hill, Suzhou",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Tiger_Hill,_Suzhou",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-osu-kannon": {
+  "title": "Ōsu Kannon",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Osu_Kannon",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-kariakoo": {
+  "title": "Kariakoo",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kariakoo",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-montaza": {
+  "title": "Montaza Palace",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Montaza_Palace",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-jbg": {
+  "title": "Johannesburg Botanical Garden",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Johannesburg_Botanical_Garden",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2a-wikipedia-omdurman": {
+  "title": "Omdurman",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Omdurman",
+  "kind": "reference",
+  "verified": "page"
  }
 }

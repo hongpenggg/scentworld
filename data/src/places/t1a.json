@@ -304,7 +304,7 @@
     ]
    }
   ],
-  "story": "Sellers here thread jasmine into strings for weddings, rituals and funerals, while tuberose arrives by the stalk. In 2018 the traders built a Garuda out of thousands of tuberoses.",
+  "story": "Sellers here offer strings of jasmine used for weddings, rituals and funerals, and tuberose is a major trade. In 2018 West Jakarta's flower sellers set a record with a Garuda statue made of tuberose.",
   "storyBasis": "documented",
   "sources": [
    "t1a-jakpost-rawa-belong",
@@ -1158,7 +1158,7 @@
     ]
    }
   ],
-  "story": "The wholesale fish auctions left Tsukiji in 2018, but the outer market's shops and food counters stayed, drawing cooks and visitors from the morning on.",
+  "story": "The wholesale fish market moved from Tsukiji to Toyosu in 2018. The shops and food counters of the outer market stayed where they were.",
   "storyBasis": "documented",
   "sources": [
    "t1a-gotokyo-tsukiji",
@@ -1237,7 +1237,7 @@
     ]
    }
   ],
-  "story": "At the western end of Chandni Chowk, a whole street deals in spices, nuts, herbs and tea by the sack. Gadodia Market on its south side dates from the 1920s.",
+  "story": "At the western end of Chandni Chowk, a whole street deals in spices, nuts, herbs and tea. Gadodia Market on its south side dates from the 1920s.",
   "storyBasis": "documented",
   "sources": [
    "t1a-wiki-khari"
@@ -1490,7 +1490,7 @@
     ]
    }
   ],
-  "story": "A narrow lane off Chandni Chowk is named for its trade: a row of shops frying stuffed flatbreads to order.",
+  "story": "A narrow lane off Chandni Chowk takes its name from paratha, the flatbread that its row of shops is known for.",
   "storyBasis": "documented",
   "sources": [
    "t1a-wiki-paranthe"
@@ -1554,7 +1554,7 @@
     ]
    }
   ],
-  "story": "Long before sunrise, sellers at Delhi's wholesale flower market are unwrapping new consignments, sorting marigolds and trimming tuberose stems.",
+  "story": "Work at this wholesale flower market in Ghazipur goes on through the night, and the rush comes in the early morning.",
   "storyBasis": "documented",
   "sources": [
    "t1a-quint-ghazipur"
@@ -2368,68 +2368,10 @@
     ]
    }
   ],
-  "story": "A covered and open souq in historic Cairo, where trade dates to the 1380s. Small traditional coffee shops serve Arabic coffee between the stalls.",
+  "story": "Trade at this souq in historic Cairo goes back to the 1380s. Small, traditional coffee shops among the stalls serve Arabic coffee.",
   "storyBasis": "documented",
   "sources": [
    "t1a-wiki-khan"
-  ]
- },
- {
-  "id": "cairo-el-fishawy",
-  "name": "El-Fishawy cafe",
-  "city": "Cairo",
-  "country": "Egypt",
-  "iso2": "EG",
-  "lat": 30.0475,
-  "lng": 31.2623,
-  "tz": "Africa/Cairo",
-  "tier": 1,
-  "layers": [
-   "food",
-   "culture"
-  ],
-  "smells": [
-   {
-    "label": "Mint tea",
-    "note": "Mint",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     2,
-     3,
-     3
-    ]
-   },
-   {
-    "label": "Coffee",
-    "note": "Coffee",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     2,
-     2,
-     2,
-     2
-    ]
-   },
-   {
-    "label": "Shisha tobacco",
-    "note": "Tobacco",
-    "basis": "editorial",
-    "sources": [],
-    "day": [
-     0,
-     1,
-     3,
-     3
-    ]
-   }
-  ],
-  "story": "The Fishawy family's cafe in Khan el-Khalili dates itself to 1797 and is known for its tea.",
-  "storyBasis": "documented",
-  "sources": [
-   "t1a-wiki-fishawy"
   ]
  },
  {
@@ -2665,7 +2607,7 @@
     ]
    }
   ],
-  "story": "Stalls and street sellers in Sampaloc trade fresh flowers both wholesale and retail, usually well below florists' prices, which is why Manila calls it the city's flower market.",
+  "story": "Stalls and street sellers in Sampaloc trade fresh flowers wholesale and retail, usually well below the prices of the city's flower shops.",
   "storyBasis": "documented",
   "sources": [
    "t1a-wiki-dangwa"
@@ -3104,10 +3046,11 @@
     ]
    }
   ],
-  "story": "Booksellers line College Street, the neighbourhood Bengalis call Boi Para, where second-hand copies and old editions change hands near the Indian Coffee House.",
+  "story": "Bookshops line College Street in central Kolkata, a stretch readers know as Boi Para.",
   "storyBasis": "documented",
   "sources": [
-   "t1a-dailystar-boipara"
+   "t1a-dailystar-boipara",
+   "t1a-wiki-collegestreet"
   ]
  },
  {
@@ -3299,8 +3242,8 @@
     ]
    }
   ],
-  "story": "This old quarter of central Kolkata is known for a Chinese community whose morning stalls serve breakfast on the street.",
-  "storyBasis": "editorial",
+  "story": "Known as the Old China Market, this quarter near Lalbazar takes its name from Edoardo Tiretta, a Venetian surveyor who owned land here in the late 1700s.",
+  "storyBasis": "documented",
   "sources": [
    "t1a-wiki-tiretta"
   ]
@@ -3729,6 +3672,126 @@
   "storyBasis": "documented",
   "sources": [
    "t1a-wiki-namsan"
+  ]
+ },
+ {
+  "id": "cairo-muizz-street",
+  "name": "Al-Muizz Street",
+  "city": "Cairo",
+  "country": "Egypt",
+  "iso2": "EG",
+  "lat": 30.04667,
+  "lng": 31.26,
+  "tz": "Africa/Cairo",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Incense from shopfronts",
+    "note": "Incense",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Spices and dried herbs",
+    "note": "Spices",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-muizz"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Flatbread baking",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "The street dates to the Fatimid founding of Cairo and runs about a kilometre between two old city gates, past mosques and monuments. Souks were long concentrated along it.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-muizz"
+  ]
+ },
+ {
+  "id": "cairo-roda-island",
+  "name": "Roda Island on the Nile",
+  "city": "Cairo",
+  "country": "Egypt",
+  "iso2": "EG",
+  "lat": 30.02083,
+  "lng": 31.22556,
+  "tz": "Africa/Cairo",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Nile water",
+    "note": "River Water",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-roda"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Riverside greenery",
+    "note": "Green Leaves",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Roasting corn from street carts",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     1,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "An island neighbourhood in the Nile, where a nilometer to measure the yearly flood was built in AD 715 and replaced in 861.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-roda"
   ]
  }
 ]

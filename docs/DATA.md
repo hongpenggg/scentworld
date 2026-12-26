@@ -77,3 +77,13 @@ Warnings do not block: unused sources, places very close together, stories that 
 ## Checking links
 
 `npm run check:links` requests every source URL and lists the ones that fail. GitHub runs it monthly and writes the result to the job summary. Many sites refuse automated requests, so open the link before changing anything.
+
+## How the cities were chosen
+
+- **Tier 1, 40 cities, six places each**: ranks 1 to 40 by urban population in the UN World Urbanization Prospects 2025, as listed on Wikipedia's "List of largest cities".
+- **Tier 2, 100 cities, two or three places each**: UN ranks 41 to 85, the end of that list. The other 55 come from GeoNames population, at most two per country and more than 60 km apart. GeoNames counts whole prefectures for some cities, so a few were swapped by judgement. Dropped: Hefei, Weifang, Haiphong, Kanpur, Daegu, Mbuji-Mayi. Added: Montréal, Vienna, Kathmandu, Tashkent, Athens, Lisbon.
+- **Tier 3, one place each**: a place for each remaining country or territory, plus states, provinces and towns known for a smell.
+
+## Choosing the origin tours
+
+The 30 most used notes in the app's perfume catalogue. Twenty-nine appear at least four times. Oud is one of several notes that appear three times, and was picked from that tie.

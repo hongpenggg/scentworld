@@ -1,0 +1,750 @@
+{
+ "t1d-wikipedia-barrio-chino": {
+  "title": "Barrio Chino (Lima)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Barrio_Chino_(Lima)",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-afar-surquillo": {
+  "title": "Mercado de Surquillo",
+  "publisher": "AFAR",
+  "url": "https://www.afar.com/places/mercado-de-surquillo-lima",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-wikipedia-el-olivar": {
+  "title": "El Olivar, Peru",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/El_Olivar,_Peru",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-wikipedia-pantanos": {
+  "title": "Pantanos de Villa Wildlife Refuge",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pantanos_de_Villa_Wildlife_Refuge",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-wikipedia-chorrillos": {
+  "title": "Chorrillos District",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Chorrillos_District",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-oceana-lima-fishers": {
+  "title": "Dispatch: In a city of 10 million, a community of traditional fishers faces big changes",
+  "publisher": "Oceana",
+  "url": "https://oceana.org/blog/dispatch-city-10-million-community-traditional-fishers-faces-big-changes/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1d-wikipedia-costa-verde": {
+  "title": "Costa Verde (Lima)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Costa_Verde_(Lima)",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-wikipedia-borough": {
+  "title": "Borough Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Borough_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-audiala-borough": {
+  "title": "Borough Market",
+  "publisher": "Audiala",
+  "url": "https://audiala.com/en/united-kingdom/london/borough-market",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-eating-europe-borough": {
+  "title": "London Borough Market guide",
+  "publisher": "Eating Europe",
+  "url": "https://www.eatingeurope.com/blog/london-borough-market/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-wikipedia-columbia": {
+  "title": "Columbia Road Flower Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Columbia_Road_Flower_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-atlas-obscura-columbia": {
+  "title": "Columbia Road shops and flower market",
+  "publisher": "Atlas Obscura",
+  "url": "https://www.atlasobscura.com/places/columbia-road-shops-and-flower-market",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-timeout-columbia": {
+  "title": "Columbia Road Flower Market",
+  "publisher": "Time Out",
+  "url": "https://timeout.com/london/shopping/columbia-road-flower-market",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-wikipedia-beigel": {
+  "title": "Beigel Bake",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Beigel_Bake",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-irishtimes-beigel": {
+  "title": "The more the East End changes, the more its beigel bakeries stay the same",
+  "publisher": "The Irish Times",
+  "url": "https://www.irishtimes.com/world/uk/2023/08/09/the-more-the-east-end-changes-the-more-its-beigel-bakeries-stay-the-same",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2023
+ },
+ "t1d-wikipedia-brick-lane": {
+  "title": "Brick Lane",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Brick_Lane",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-wikipedia-palm-house": {
+  "title": "Palm House, Kew Gardens",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Palm_House,_Kew_Gardens",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-royalparks-queen-marys": {
+  "title": "Queen Mary's Gardens",
+  "publisher": "The Royal Parks",
+  "url": "https://www.royalparks.org.uk/parks/the-regents-park/things-to-see-and-do/gardens-and-landscapes/queen-marys-gardens",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1d-wikipedia-griffin": {
+  "title": "Griffin Brewery",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Griffin_Brewery",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-morningadvertiser-fullers": {
+  "title": "The Fuller's Griffin Brewery tour",
+  "publisher": "The Morning Advertiser",
+  "url": "https://morningadvertiser.co.uk/Article/2006/04/11/The-Fuller-s-Griffin-Brewery-Tour",
+  "kind": "trade",
+  "verified": "search",
+  "year": 2006
+ },
+ "t1d-drinksbusiness-fullers": {
+  "title": "db tours Fuller's brewery in Chiswick",
+  "publisher": "The Drinks Business",
+  "url": "https://www.thedrinksbusiness.com/2018/01/db-tours-fullers-brewery-chiswick/",
+  "kind": "trade",
+  "verified": "search",
+  "year": 2018
+ },
+ "t1d-culturetrip-rio-markets": {
+  "title": "The 10 best markets in Rio de Janeiro",
+  "publisher": "Culture Trip",
+  "url": "https://theculturetrip.com/articles/the-best-markets-in-rio-de-janeiro",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-riotur-madureira": {
+  "title": "Mercadão de Madureira",
+  "publisher": "Riotur",
+  "url": "https://riotur.rio/es/que_fazer/mercadao-de-madureira-2/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1d-pucrio-madureira": {
+  "title": "Ethnographic thesis on the Mercadão de Madureira",
+  "publisher": "PUC-Rio",
+  "url": "https://www.maxwell.vrac.puc-rio.br/23098/23098_5.PDF",
+  "kind": "scholarly",
+  "verified": "search"
+ },
+ "t1d-wikipedia-jardim-botanico": {
+  "title": "Rio de Janeiro Botanical Garden",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Rio_de_Janeiro_Botanical_Garden",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-jbrj-sensory": {
+  "title": "Rio Botanical Garden reopens area for multisensory experiences",
+  "publisher": "Jardim Botânico do Rio de Janeiro",
+  "url": "https://www.gov.br/jbrj/en/subjects/news/rio-botanical-garden-reopens-area-for-multisensory-experiences-this-friday-14",
+  "kind": "official",
+  "verified": "search",
+  "year": 2024
+ },
+ "t1d-jbrj-spice-trail": {
+  "title": "Enjoy the aromas and stories of the Spice Trail on Fridays in January",
+  "publisher": "Jardim Botânico do Rio de Janeiro",
+  "url": "https://www.gov.br/jbrj/en/subjects/news/enjoy-the-aromas-and-stories-of-the-spice-trail-on-fridays-in-january",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1d-wikipedia-tijuca": {
+  "title": "Tijuca Forest",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Tijuca_Forest",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-correiodamanha-tijuca": {
+  "title": "Fotocrônica: aromas cariocas",
+  "publisher": "Correio da Manhã",
+  "url": "https://www.correiodamanha.com.br/cultura/fotocronica/2026/10/327969-fotocronica-aromas-cariocas.html",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2026
+ },
+ "t1d-wikipedia-colombo": {
+  "title": "Confeitaria Colombo",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Confeitaria_Colombo",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-timeout-colombo": {
+  "title": "Confeitaria Colombo",
+  "publisher": "Time Out",
+  "url": "https://www.timeout.com/pt/rio-de-janeiro/restaurantes/confeitaria-colombo",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-wikipedia-copacabana": {
+  "title": "Copacabana, Rio de Janeiro",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Copacabana,_Rio_de_Janeiro",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-wikipedia-paqueta": {
+  "title": "Paquetá Island",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Paquet%C3%A1_Island",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-wikipedia-marche-fleurs": {
+  "title": "Marché aux fleurs Reine-Elizabeth-II",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/March%C3%A9_aux_fleurs_Reine-Elizabeth-II",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-paris-marche-fleurs": {
+  "title": "De Napoléon à Elizabeth II, l'éclosion du marché aux fleurs de la Cité",
+  "publisher": "Ville de Paris",
+  "url": "https://www.paris.fr/pages/de-napoleon-a-elisabeth-ii-l-eclosion-du-marche-aux-fleurs-de-la-cite-16565",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1d-wikipedia-rosiers": {
+  "title": "Rue des Rosiers",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Rue_des_Rosiers",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-francetoday-rosiers": {
+  "title": "Parisian Walkways: Rue des Rosiers",
+  "publisher": "France Today",
+  "url": "https://francetoday.com/food-drink/parisian_walkways_rue_des_rosiers/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-poilane-saint-germain": {
+  "title": "Poilâne Saint-Germain-des-Prés",
+  "publisher": "Poilâne",
+  "url": "https://poilane.com/en/blogs/store/saint-germain-des-pres",
+  "kind": "brand",
+  "verified": "search"
+ },
+ "t1d-dailybeast-poilane": {
+  "title": "Poilâne: the pleasures of Paris' most famous bread bakery",
+  "publisher": "The Daily Beast",
+  "url": "https://www.thedailybeast.com/poilane-the-pleasures-of-paris-most-famous-bread-bakery",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1d-parisfr-aligre": {
+  "title": "Un petit tour au marché couvert Beauvau (Aligre)",
+  "publisher": "Ville de Paris",
+  "url": "https://www.paris.fr/pages/un-petit-tour-au-marche-couvert-beauvau-aligre-34125",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1d-visitparisregion-aligre": {
+  "title": "Marché d’Aligre",
+  "publisher": "Visit Paris Region",
+  "url": "https://www.visitparisregion.com/fr/marche-d-aligre",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1d-lebovitz-aligre": {
+  "title": "Marché d'Aligre: Aligre outdoor market, Paris",
+  "publisher": "David Lebovitz",
+  "url": "https://www.davidlebovitz.com/marche-daligre-aligre-outdoor-market-paris/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-paris-bagatelle": {
+  "title": "5 raisons de visiter le parc de Bagatelle",
+  "publisher": "Ville de Paris",
+  "url": "https://www.paris.fr/pages/5-raisons-de-visiter-le-parc-de-bagatelle-27269",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1d-wikipedia-jardin-des-plantes": {
+  "title": "Jardin des Plantes",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jardin_des_Plantes",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-siasat-gudimalkapur": {
+  "title": "Inside Hyderabad’s busiest flower market in Gudimalkapur",
+  "publisher": "The Siasat Daily",
+  "url": "https://www.siasat.com/inside-hyderabads-busiest-flower-market-in-gudimalkapur-3245196/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1d-wikipedia-laad": {
+  "title": "Laad Bazaar",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Laad_Bazaar",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-incredibleindia-hyd-shop": {
+  "title": "The best places to shop in Hyderabad for every budget",
+  "publisher": "Incredible India",
+  "url": "https://incredibleindia.gov.in/en/telangana/hyderabad/the-best-places-to-shop-in-hyderabad-for-every-budget",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1d-newsminute-ittar": {
+  "title": "A whiff of ittar: this 50-year-old Hyd perfumery is a pioneer at blending fragrances",
+  "publisher": "The News Minute",
+  "url": "https://www.thenewsminute.com/telangana/whiff-ittar-50-year-old-hyd-perfumery-pioneer-blending-fragrances-101706",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1d-wikipedia-moazzam": {
+  "title": "Moazzam Jahi Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Moazzam_Jahi_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-siasat-famous-icecream": {
+  "title": "Mashoor since 1951: inside Hyderabad’s beloved Famous Ice Cream",
+  "publisher": "The Siasat Daily",
+  "url": "https://www.siasat.com/mashoor-since-1951-inside-hyderabads-beloved-famous-ice-cream-3209504/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1d-wikipedia-begum": {
+  "title": "Begum Bazaar",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Begum_Bazaar",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-wikipedia-kbr": {
+  "title": "Kasu Brahmananda Reddy National Park",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kasu_Brahmananda_Reddy_National_Park",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-incredibleindia-kbr": {
+  "title": "KBR National Park",
+  "publisher": "Incredible India",
+  "url": "https://www.incredibleindia.gov.in/en/telangana/hyderabad/kbr-national-park",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1d-wikipedia-hussain-sagar": {
+  "title": "Hussain Sagar",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Hussain_Sagar",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-culturetrip-tehran-markets": {
+  "title": "The best food markets in Tehran",
+  "publisher": "Culture Trip",
+  "url": "https://theculturetrip.com/middle-east/iran/articles/the-best-food-markets-in-tehran",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-wikipedia-darband": {
+  "title": "Darband, Tehran",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Darband,_Tehran",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-atc-darband": {
+  "title": "Darband: escaping from Tehran traffic and pollution",
+  "publisher": "Against the Compass",
+  "url": "https://againstthecompass.com/en/darband-escape-traffic-polluted-tehran/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-culturetrip-tehran-books": {
+  "title": "The 6 best bookshops in Tehran you should visit",
+  "publisher": "Culture Trip",
+  "url": "https://theculturetrip.com/asia/iran/articles/the-6-best-bookshops-in-tehran-you-should-visit",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-wikipedia-nbgi": {
+  "title": "National Botanical Garden of Iran",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/National_Botanical_Garden_of_Iran",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-visitiran-nbgi": {
+  "title": "National Botanical Garden of Iran",
+  "publisher": "VisitIran",
+  "url": "https://360.visitiran.ir/attraction/national-botanical-garden-iran",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1d-wikipedia-grand-bazaar": {
+  "title": "Grand Bazaar, Tehran",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Grand_Bazaar,_Tehran",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-wikipedia-mellat": {
+  "title": "Mellat Park",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mellat_Park",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-wikipedia-dihua": {
+  "title": "Dihua Street",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Dihua_Street",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-traveltaipei-dihua": {
+  "title": "Dihua Street (Travel Taipei featured article)",
+  "publisher": "Taipei City Government",
+  "url": "https://www.travel.taipei/en/featured/details/18881",
+  "kind": "official",
+  "verified": "search",
+  "year": 2018
+ },
+ "t1d-wikipedia-longshan": {
+  "title": "Longshan Temple (Taipei)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Longshan_Temple_(Taipei)",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-smithsonian-longshan": {
+  "title": "Longshan Temple",
+  "publisher": "Smithsonian Magazine",
+  "url": "https://www.smithsonianmag.com/travel/longshan-temple-180952606/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1d-wikipedia-shilin": {
+  "title": "Shilin Night Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Shilin_Night_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-culturetrip-stinky": {
+  "title": "The best places to try stinky tofu for the first time",
+  "publisher": "Culture Trip",
+  "url": "https://theculturetrip.com/asia/taiwan/articles/the-best-places-to-try-stinky-tofu-for-the-first-time",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-foreignersintaiwan-jianguo": {
+  "title": "Jianguo Holiday Flower Market",
+  "publisher": "Foreigners in Taiwan",
+  "url": "https://foreignersintaiwan.com/blog/jianguo-holiday-flower-market",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-huffpost-taipei-orchid": {
+  "title": "Taipei's weekend orchid market",
+  "publisher": "HuffPost",
+  "url": "https://www.huffingtonpost.com/kim-dramer-/taipeis-weekend-orchid-ma_b_8246338.html",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1d-wikipedia-beitou": {
+  "title": "Beitou District",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Beitou_District",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-broadsheet-taipei": {
+  "title": "48 hours in Taipei",
+  "publisher": "Broadsheet",
+  "url": "https://www.broadsheet.com.au/national/travel/article/48-hours-taipei-best-restaurants-bars",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-wikipedia-maokong": {
+  "title": "Maokong",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Maokong",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-aaa-maokong": {
+  "title": "Sip and Savor: Maokong tea and Shenkeng stinky tofu private day tour",
+  "publisher": "AAA Trip Canvas",
+  "url": "https://www.aaa.com/tripcanvas/thing-to-do/sip-%26-savor%3A-maokong-tea-%26-shenkeng-stinky-tofu-private-day-tour-59236P19",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-wikipedia-ilha-luanda": {
+  "title": "Luanda Island",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Luanda_Island",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-verangola-caribe": {
+  "title": "Caribe Luanda: um paraíso gastronómico com um cenário à beira-mar",
+  "publisher": "Ver Angola",
+  "url": "https://www.verangola.net/va/pt/102016/Gastronomia/6054/Caribe-Luanda-um-para%C3%ADso-gastron%C3%B3mico-com-um-cen%C3%A1rio-%C3%A0-beira-mar.htm",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2016
+ },
+ "t1d-verangola-ilha-peixe": {
+  "title": "Praia e barcos são palcos de venda de peixe fresco em Luanda",
+  "publisher": "Ver Angola",
+  "url": "https://www.verangola.net/va/pt/122016/ComercioIndustria/6691/Praia-e-barcos-s%C3%A3o-palcos-de-venda-de-peixe-fresco-em-Luanda.htm",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2016
+ },
+ "t1d-wikipedia-mussulo": {
+  "title": "Mussulo",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mussulo",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-afar-mussulo": {
+  "title": "Ilha do Mussulo",
+  "publisher": "AFAR",
+  "url": "https://www.afar.com/places/mussulo-island-luanda",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-welcometoangola-benfica": {
+  "title": "Benfica handicraft market",
+  "publisher": "Welcome to Angola",
+  "url": "https://welcometoangola.co.ao/en/?p=3244",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-taag-benfica": {
+  "title": "Benfica crafts market",
+  "publisher": "TAAG Angola Airlines",
+  "url": "https://fly.taag.com/en-gb/destinations/destination-guide/destination/luanda/benfica-crafts-market",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-wikipedia-fortaleza": {
+  "title": "Fortress of São Miguel",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Fortress_of_S%C3%A3o_Miguel",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-verangola-mabunda": {
+  "title": "Mercado da Mabunda reabre com nova ‘cara’ após cinco meses em requalificação",
+  "publisher": "Ver Angola",
+  "url": "https://www.verangola.net/va/pt/072025/Comercio/45064/Mercado-da-Mabunda-reabre-com-nova-%E2%80%98cara%E2%80%99-ap%C3%B3s-cinco-meses-em-requalifica%C3%A7%C3%A3o.htm",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2025
+ },
+ "t1d-wikipedia-port-luanda": {
+  "title": "Port of Luanda",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Port_of_Luanda",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-detik-kopi": {
+  "title": "5 kopi legendaris di Kota Bandung",
+  "publisher": "detikJabar",
+  "url": "https://www.detik.com/jabar/kuliner/d-6089761/5-kopi-legendaris-di-kota-bandung",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1d-gnfi-kopi": {
+  "title": "Kopi Aroma, kopi legendaris yang memikat hati Kota Priangan sejak 1930",
+  "publisher": "Good News From Indonesia",
+  "url": "https://www.goodnewsfromindonesia.id/2025/04/25/kopi-aroma-kopi-legendaris-yang-memikat-hati-kota-priangan-sejak-1930",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2025
+ },
+ "t1d-metrotv-kopi": {
+  "title": "Kopi Aroma Bandung jaga tradisi racikan sejak 1930",
+  "publisher": "Metro TV News",
+  "url": "https://www.metrotvnews.com/play/bzGC2Xed-kopi-aroma-bandung-jaga-tradisi-racikan-sejak-1930",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1d-wikipedia-tangkuban": {
+  "title": "Tangkuban Perahu",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Tangkuban_Perahu",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-smithsonian-gvp-tangkuban": {
+  "title": "Tangkuban Parahu",
+  "publisher": "Smithsonian Global Volcanism Program",
+  "url": "https://volcano.si.edu/volcano.cfm?vn=263090",
+  "kind": "dataset",
+  "verified": "search"
+ },
+ "t1d-wikipedia-braga": {
+  "title": "Braga Street",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Braga_Street",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-seasia-sumber-hidangan": {
+  "title": "Sumber Hidangan Bakery: preserving Bandung’s culinary legacy through timeless bread",
+  "publisher": "Seasia.co",
+  "url": "https://seasia.co/2024/12/07/sumber-hidangan-bakery-preserving-bandungs-culinary-legacy-through-timeless-bread",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2024
+ },
+ "t1d-wikipedia-djuanda": {
+  "title": "Djuanda Forest Park",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Djuanda_Forest_Park",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-rri-djuanda": {
+  "title": "Enjoying the natural beauty and history of Djuanda Forest Park",
+  "publisher": "RRI",
+  "url": "https://rri.co.id/en/tourism/1968364/enjoying-the-natural-beauty-and-history-of-djuanda-forest-park",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1d-detik-pandu": {
+  "title": "Semerbak wangi bunga di Pasar Pandu Bandung",
+  "publisher": "detikJabar",
+  "url": "https://www.detik.com/jabar/berita/d-6603994/semerbak-wangi-bunga-di-pasar-pandu-bandung",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2023
+ },
+ "t1d-idalamat-wastukencana": {
+  "title": "Pasar Bunga Wastukencana, Bandung",
+  "publisher": "idalamat",
+  "url": "https://idalamat.com/alamat/184034/pasar-bunga-wastukencana-bandung-jawa-barat",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "t1d-fodors-spice-house": {
+  "title": "The Spice House (expert review)",
+  "publisher": "Fodor's",
+  "url": "https://www.fodors.com:443/world/north-america/usa/illinois/chicago/things-to-do/shopping/reviews/the-spice-house-s686597",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-timeout-spice-house": {
+  "title": "The Spice House",
+  "publisher": "Time Out",
+  "url": "https://www.timeout.com/chicago/shopping/the-spice-house-1",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-wikipedia-garfield": {
+  "title": "Garfield Park Conservatory",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Garfield_Park_Conservatory",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-atlasobscura-garfield": {
+  "title": "Garfield Park Conservatory",
+  "publisher": "Atlas Obscura",
+  "url": "https://atlasobscura.com/places/garfield-park-conservatory",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-wikipedia-chinatown-chicago": {
+  "title": "Chinatown, Chicago",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Chinatown,_Chicago",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-timeout-chiu-quon": {
+  "title": "Chiu Quon Bakery",
+  "publisher": "Time Out",
+  "url": "https://www.timeout.com/chicago/restaurants/chiu-quon-bakery-chinatown",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-wbez-devon": {
+  "title": "How did Devon Avenue become Chicago's Little India?",
+  "publisher": "WBEZ",
+  "url": "https://www.wbez.org/curious-city/2022/11/17/how-did-devon-avenue-become-chicagos-little-india",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2022
+ },
+ "t1d-islands-devon": {
+  "title": "Chicago's vibrant avenue with diverse shopping and dining is known as Little India",
+  "publisher": "Islands",
+  "url": "https://www.islands.com/1996814/diverse-shops-dining-devon-avenue-chicago-little-india/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1d-wikipedia-green-city": {
+  "title": "Green City Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Green_City_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1d-wikipedia-chicago-beaches": {
+  "title": "Beaches in Chicago",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Montrose_Beach",
+  "kind": "reference",
+  "verified": "page"
+ }
+}

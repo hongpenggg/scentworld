@@ -313,13 +313,6 @@
   "kind": "travel",
   "verified": "search"
  },
- "t1a-wiki-fishawy": {
-  "title": "El-Fishawy",
-  "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/El_Fishawy",
-  "kind": "reference",
-  "verified": "page"
- },
  "t1a-wiki-azhar": {
   "title": "Al-Azhar Park",
   "publisher": "Wikipedia",
@@ -466,6 +459,27 @@
   "title": "Namsan (Seoul)",
   "publisher": "Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Namsan_(Seoul)",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-muizz": {
+  "title": "Muizz Street",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Muizz_Street",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-roda": {
+  "title": "Roda Island",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Roda_Island",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-collegestreet": {
+  "title": "College Street (Kolkata)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/College_Street_(Kolkata)",
   "kind": "reference",
   "verified": "page"
  }

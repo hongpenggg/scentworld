@@ -1,0 +1,443 @@
+{
+ "t3d-wiki-socotra": {
+  "title": "Socotra",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Socotra",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3d-wiki-muttrah": {
+  "title": "Muttrah",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Muttrah",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3d-wiki-waqif": {
+  "title": "Souq Waqif",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Souq_Waqif",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3d-wiki-manama-souq": {
+  "title": "Manama Souq",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Manama_Souq",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3d-wiki-mubarakiya": {
+  "title": "Souq Al-Mubarakiya",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Souq_Al-Mubarakiya",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3d-yahoo-amman": {
+  "title": "Amman travel guide: Where to visit, stay and eat in the cultural heart of Jordan",
+  "publisher": "Yahoo News",
+  "url": "https://www.yahoo.com/news/amman-travel-guide-where-visit-154016271.html",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3d-lorient-soap": {
+  "title": "Tripoli soap factory keeps tradition alive as long as the building remains standing",
+  "publisher": "L'Orient Today",
+  "url": "https://today.lorientlejour.com/article/1333301/tripoli-soap-factory-keeps-tradition-alive-as-long-as-the-building-remains-standing.html",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3d-afar-mahane": {
+  "title": "Mahane Yehuda Market",
+  "publisher": "AFAR",
+  "url": "https://www.afar.com/places/mahane-yehuda-market-jerusalem",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3d-wiki-jericho": {
+  "title": "Jericho",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jericho",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3d-visitpalestine-jericho": {
+  "title": "Nature & Landscapes of Jericho",
+  "publisher": "Visit Palestine",
+  "url": "https://visitpalestine.ps/nature-landscapes-of-jericho/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3d-atlasobscura-greenbazaar": {
+  "title": "Zelionyj Bazaar",
+  "publisher": "Atlas Obscura",
+  "url": "https://atlasobscura.com/places/zelionyj-green-bazaar",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3d-centralasia-bishkek": {
+  "title": "Bazars of Bishkek",
+  "publisher": "Central Asia Guide",
+  "url": "https://central-asia.guide/kyrgyzstan/destinations-kg/bishkek/bazars-of-bishkek/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3d-advantour-tajikistan": {
+  "title": "Top 10 Places to Visit in Tajikistan",
+  "publisher": "Advantour",
+  "url": "https://www.advantour.com/tajikistan/places-to-visit.htm",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3d-orexca-bazaar": {
+  "title": "Russian Bazaar",
+  "publisher": "OrexCA",
+  "url": "https://turkmenistan.orexca.com/russian_bazaar.shtml",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3d-national-bhutan-incense": {
+  "title": "The cleansing and purifying tradition of incense in Bhutan",
+  "publisher": "The National",
+  "url": "https://www.thenationalnews.com/weekend/2023/12/08/incense-bhutan-thimphu-nado-poizokhang/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3d-wiki-taktsang": {
+  "title": "Paro Taktsang",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Paro_Taktsang",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3d-jetwing-koggala": {
+  "title": "Top Lagoons in Sri Lanka: Hidden Waters Worth Exploring",
+  "publisher": "Jetwing Hotels",
+  "url": "https://www.jetwinghotels.com/islandinsider/top-lagoons-in-sri-lanka-hidden-waters-worth-exploring/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3d-lonelyplanet-male-fish": {
+  "title": "Fish Market",
+  "publisher": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/points-of-interest/fish-market/1509789",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3d-gogo-gandan": {
+  "title": "Morning at Gandan",
+  "publisher": "gogo.mn",
+  "url": "https://mongolia.gogo.mn/r/4l6jk",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3d-npr-kampot": {
+  "title": "Cambodia's prized Kampot pepper, nearly wiped out by Khmer Rouge, makes a comeback",
+  "publisher": "NPR",
+  "url": "https://www.npr.org/2020/03/14/813608491/cambodias-prized-kampot-pepper-nearly-wiped-out-by-khmer-rouge-makes-a-comeback",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3d-afar-lp-market": {
+  "title": "The Morning Market",
+  "publisher": "AFAR",
+  "url": "https://www.afar.com/places/the-morning-market-luang-prabang",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3d-fmt-kianggeh": {
+  "title": "Heritage endures at Brunei's Tamu Kianggeh",
+  "publisher": "Free Malaysia Today",
+  "url": "https://www.freemalaysiatoday.com/category/leisure/2025/12/05/heritage-endures-at-bruneis-tamu-kianggeh",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3d-timorleste-coffee": {
+  "title": "Coffee",
+  "publisher": "Timor-Leste Tourism",
+  "url": "https://timorleste.tl/experiences/coffee",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3d-wiki-rotorua": {
+  "title": "Rotorua",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Rotorua",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3d-wiki-goroka": {
+  "title": "Goroka",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Goroka",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3d-fijitraveller-suva": {
+  "title": "A tour of Suva market",
+  "publisher": "Fiji Traveller",
+  "url": "https://fijitraveller.com/eat-and-drink/a-tour-of-suva-market/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3d-wiki-honiara-market": {
+  "title": "Honiara Central Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Honiara_Central_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3d-wiki-portvila-market": {
+  "title": "Port Vila Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Port_Vila_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3d-lonelyplanet-maketi": {
+  "title": "Maketi Fou",
+  "publisher": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/points-of-interest/maketi-fou/1077150",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3d-lonelyplanet-talamahu": {
+  "title": "Talamahu Market",
+  "publisher": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/points-of-interest/talamahu-market/1077187",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3d-worldbank-kiribati": {
+  "title": "Beyond Copra: Saving Money, Reducing Poverty, and Diversifying Agriculture in Kiribati",
+  "publisher": "World Bank",
+  "url": "https://www.worldbank.org/en/brief/2024/11/26/beyond-copra-saving-money-reducing-poverty-and-diversifying-agriculture-in-kiribati",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3d-wiki-betio": {
+  "title": "Betio",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Betio",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3d-wiki-funafuti": {
+  "title": "Funafuti",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Funafuti",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3d-wiki-buada": {
+  "title": "Buada Lagoon",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Buada_Lagoon",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3d-wiki-kava": {
+  "title": "Kava",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Sakau",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3d-wiki-majuro": {
+  "title": "Majuro",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Majuro",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3d-rnz-copra": {
+  "title": "Marshall copra processing plant looks to the future",
+  "publisher": "RNZ",
+  "url": "https://www.rnz.co.nz/international/pacific-news/189454/marshall%27s-copra-processing-plant-looks-to-the-future",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3d-pristine-palau-oil": {
+  "title": "A sustainable tradition: handmade coconut oil in Palau",
+  "publisher": "Pristine Paradise Palau",
+  "url": "https://pristineparadisepalau.com/a-sustainable-tradition-handmade-coconut-oil-in-palau/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3d-lonelyplanet-alhusn": {
+  "title": "Al Husn Souq",
+  "publisher": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/oman/salalah/attractions/al-husn-souq/a/poi-sig/1307505/361114",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3d-afar-salalah": {
+  "title": "Salalah",
+  "publisher": "AFAR",
+  "url": "https://www.afar.com/places/salalah-salalah-2",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3d-wiki-taif": {
+  "title": "Taif",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Taif",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3d-aramcoworld-taif": {
+  "title": "The Roses of Taif",
+  "publisher": "AramcoWorld",
+  "url": "https://archive.aramcoworld.com/issue/199706/the.roses.of.taif.htm",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3d-tehrantimes-rosewater": {
+  "title": "Rosewater Festival: When desert breathes in fragrance",
+  "publisher": "Tehran Times",
+  "url": "https://www.tehrantimes.com/news/514186/Tehran%20Times",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3d-wiki-ghamsar": {
+  "title": "Qamsar",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Qamsar",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3d-dailysabah-isparta": {
+  "title": "Sweet-smelling flowers of Isparta lure tourists",
+  "publisher": "Daily Sabah",
+  "url": "https://www.dailysabah.com/travel/2017/06/21/sweet-smelling-flowers-of-isparta-lure-tourists",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3d-wiki-kannauj": {
+  "title": "Kannauj",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kannauj",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3d-outlook-mitti": {
+  "title": "Kannauj's Mitti Attar: The Scent of Rain",
+  "publisher": "Outlook Traveller",
+  "url": "https://www.outlooktraveller.com/experiences/heritage/petrichor-in-a-bottle",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3d-wiki-devaraja": {
+  "title": "Devaraja Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Devaraja_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3d-bstandard-madurai": {
+  "title": "The money plant",
+  "publisher": "Business Standard",
+  "url": "https://www.business-standard.com/article/specials/the-money-plant-114061901095_1.html",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3d-keralatourism-kumily": {
+  "title": "Spice tourism, Kumily",
+  "publisher": "Kerala Tourism",
+  "url": "https://www.keralatourism.org/periyar/spice-tourism-kumily.php",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3d-incredibleindia-happyvalley": {
+  "title": "Happy Valley Tea Estate",
+  "publisher": "Incredible India",
+  "url": "https://www.incredibleindia.gov.in/en/west-bengal/darjeeling/happy-valley-tea-estate",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3d-gltjp-omotesando": {
+  "title": "Byodoin Omotesando",
+  "publisher": "Good Luck Trip",
+  "url": "https://www.gltjp.com/en/directory/item/14605/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3d-nippon-nakafurano": {
+  "title": "The Soothing Sight and Scent of Lavender: Nakafurano, Hokkaido",
+  "publisher": "Nippon.com",
+  "url": "https://www.nippon.com/en/japan-video/ct010100007/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3d-jnto-yuasa": {
+  "title": "Yuasa",
+  "publisher": "Japan National Tourism Organization",
+  "url": "https://www.japan.travel/en/spot/95/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3d-mlit-kusatsu": {
+  "title": "Kusatsu Onsen multilingual commentary",
+  "publisher": "Japan Ministry of Land, Infrastructure, Transport and Tourism",
+  "url": "https://www.mlit.go.jp/tagengo-db/common/001559340.pdf",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3d-hyogo-ei": {
+  "title": "The Birthplace of Incense Culture in Japan: Ei Area, Awaji Island",
+  "publisher": "Visit Hyogo",
+  "url": "https://www.hyogo-tourism.jp/world/review/detail_216.html",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3d-chinadaily-guilin": {
+  "title": "Sweet-smelling osmanthus trees blossom in Guilin",
+  "publisher": "China Daily",
+  "url": "https://regional.chinadaily.com.cn/guangxi/2021-11/06/c_1033086.htm",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3d-vntourism-thuyxuan": {
+  "title": "Thuy Xuan incense-making village: An interesting place to visit in Hue City",
+  "publisher": "Vietnam Tourism",
+  "url": "https://ats.vietnamtourism.gov.vn/thuy-xuan-incense-making-village-an-interesting-place-to-visit-in-hue-city/?lang=en",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3d-localvietnam-fishsauce": {
+  "title": "Phu Quoc Fish Sauce Factory: What to Expect & Where to Go",
+  "publisher": "Local Vietnam",
+  "url": "https://localvietnam.com/phu-quoc/phu-quoc-fish-sauce-factory/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3d-afar-banda": {
+  "title": "A Cruise to Indonesia's Spice Islands",
+  "publisher": "AFAR",
+  "url": "https://www.afar.com/magazine/aqua-blu-cruise-to-indonesia-spice-islands",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3d-visitjeju-spring": {
+  "title": "Travel Jeju along its blossoming paths: Springtime in Jeju is always fragrant",
+  "publisher": "Visit Jeju",
+  "url": "https://www.visitjeju.net/en/detail/view?contentsid=CNTS_200000000008411",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3d-discovertas-bridestowe": {
+  "title": "Bridestowe Lavender Estate",
+  "publisher": "Discover Tasmania",
+  "url": "https://www.discovertasmania.com.au/attraction/bridestowelavenderestate",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3d-wiki-bluemountains": {
+  "title": "Blue Mountains (New South Wales)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Blue_Mountains_(New_South_Wales)",
+  "kind": "reference",
+  "verified": "page"
+ }
+}

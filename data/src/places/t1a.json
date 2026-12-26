@@ -1868,5 +1868,1867 @@
   "sources": [
    "t1a-starbucks-shanghai"
   ]
+ },
+ {
+  "id": "shanghai-bund",
+  "name": "The Bund waterfront",
+  "city": "Shanghai",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 31.238028,
+  "lng": 121.486139,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "urban",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "River air off the Huangpu",
+    "note": "River Water",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-bund"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Damp stone after rain",
+    "note": "Rain",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Traffic on the riverside road",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     3,
+     1
+    ]
+   }
+  ],
+  "story": "An embanked quay along the Huangpu, lined with dozens of historic buildings that once housed banks, trading houses and consulates.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-bund"
+  ]
+ },
+ {
+  "id": "guangzhou-qingping",
+  "name": "Qingping medicine market",
+  "city": "Guangzhou",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 23.1117,
+  "lng": 113.245,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Dried roots and ginseng",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-lonelyplanet-qingping"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Sichuan peppercorns",
+    "note": "Sichuan Pepper",
+    "basis": "inferred",
+    "sources": [
+     "t1a-lonelyplanet-qingping"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Dried mushrooms",
+    "note": "Mushroom",
+    "basis": "inferred",
+    "sources": [
+     "t1a-lonelyplanet-qingping"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Traders here sell the makings of tonics: ginseng, goji berries, giant mushrooms and Sichuan peppercorns, among other dried goods.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-lonelyplanet-qingping"
+  ]
+ },
+ {
+  "id": "guangzhou-fangcun",
+  "name": "Fangcun tea market",
+  "city": "Guangzhou",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 23.099,
+  "lng": 113.235,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Pu-erh and dark teas",
+    "note": "Black Tea",
+    "basis": "inferred",
+    "sources": [
+     "t1a-gzgov-fangcun"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Oolong being brewed for tasting",
+    "note": "Oolong Tea",
+    "basis": "inferred",
+    "sources": [
+     "t1a-gzgov-fangcun"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Green tea",
+    "note": "Green Tea",
+    "basis": "inferred",
+    "sources": [
+     "t1a-gzgov-fangcun"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Thousands of tea shops in Fangcun make up south China's largest market for gathering and distributing tea, much of it sold wholesale.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-gzgov-fangcun"
+  ]
+ },
+ {
+  "id": "guangzhou-six-banyan",
+  "name": "Temple of the Six Banyan Trees",
+  "city": "Guangzhou",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 23.128185,
+  "lng": 113.260642,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Incense",
+    "note": "Incense",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-banyan"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Candle flames",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Banyan leaves",
+    "note": "Green Leaves",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "First built in AD 537 to house Buddhist relics, the temple burned and was rebuilt under the Song. Its present name honours a poem Su Shi wrote after a visit.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-banyan"
+  ]
+ },
+ {
+  "id": "guangzhou-shamian",
+  "name": "Shamian Island",
+  "city": "Guangzhou",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 23.10944,
+  "lng": 113.23944,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "urban",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Shade under old trees",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-shamian"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Pearl River air",
+    "note": "River Water",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-shamian"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Coffee from terrace cafes",
+    "note": "Coffee",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "A sandbank in the Liwan district, once split between French and British concessions, now offers quiet walks under trees beside old buildings on the Pearl River.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-shamian"
+  ]
+ },
+ {
+  "id": "guangzhou-yuexiu",
+  "name": "Yuexiu Park",
+  "city": "Guangzhou",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 23.1429,
+  "lng": 113.2603,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Wooded hillside",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-yuexiu"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Earth after rain",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Flowers set out for festivals",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "The hill that once closed the north end of the walled city is now a park, with the Five-storied Pagoda on top and a sculpture of the five rams of Guangzhou legend.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-yuexiu"
+  ]
+ },
+ {
+  "id": "guangzhou-chen-clan",
+  "name": "Chen Clan Ancestral Hall",
+  "city": "Guangzhou",
+  "country": "China",
+  "iso2": "CN",
+  "lat": 23.1297583,
+  "lng": 113.2405,
+  "tz": "Asia/Shanghai",
+  "tier": 1,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Old carved timber",
+    "note": "Dry Wood",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-chen"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Stone courtyards after rain",
+    "note": "Rain",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Tea from nearby shops",
+    "note": "Black Tea",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Carvers and plasterers covered this 1890s clan hall with flowers, birds, figures from opera and Cantonese fruit.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-chen"
+  ]
+ },
+ {
+  "id": "cairo-khan-el-khalili",
+  "name": "Khan el-Khalili",
+  "city": "Cairo",
+  "country": "Egypt",
+  "iso2": "EG",
+  "lat": 30.0475,
+  "lng": 31.26222,
+  "tz": "Africa/Cairo",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Spice sacks",
+    "note": "Spices",
+    "basis": "inferred",
+    "sources": [
+     "t1a-accor-khan"
+    ],
+    "day": [
+     1,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Perfume oils",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-accor-khan"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Arabic coffee",
+    "note": "Coffee",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-khan"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Shisha smoke",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-khan"
+    ],
+    "day": [
+     0,
+     1,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "A covered and open souq in historic Cairo, where trade dates to the 1380s. Small traditional coffee shops serve Arabic coffee between the stalls.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-khan"
+  ]
+ },
+ {
+  "id": "cairo-el-fishawy",
+  "name": "El-Fishawy cafe",
+  "city": "Cairo",
+  "country": "Egypt",
+  "iso2": "EG",
+  "lat": 30.0475,
+  "lng": 31.2623,
+  "tz": "Africa/Cairo",
+  "tier": 1,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Mint tea",
+    "note": "Mint",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Coffee",
+    "note": "Coffee",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Shisha tobacco",
+    "note": "Tobacco",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     1,
+     3,
+     3
+    ]
+   }
+  ],
+  "story": "The Fishawy family's cafe in Khan el-Khalili dates itself to 1797 and is known for its tea.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-fishawy"
+  ]
+ },
+ {
+  "id": "cairo-al-azhar-park",
+  "name": "Al-Azhar Park",
+  "city": "Cairo",
+  "country": "Egypt",
+  "iso2": "EG",
+  "lat": 30.040523,
+  "lng": 31.264631,
+  "tz": "Africa/Cairo",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Watered lawns",
+    "note": "Cut Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Garden flowers",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-azhar"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Citrus in leaf and bloom",
+    "note": "Orange Blossom",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "On a hilly site that had long been a rubble dump, the Aga Khan Trust for Culture made a 31 hectare park with gardens recalling historic Islamic design. The Citadel lies to the south.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-azhar"
+  ]
+ },
+ {
+  "id": "cairo-hanging-church",
+  "name": "Hanging Church",
+  "city": "Cairo",
+  "country": "Egypt",
+  "iso2": "EG",
+  "lat": 30.0054,
+  "lng": 31.2301,
+  "tz": "Africa/Cairo",
+  "tier": 1,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Frankincense at the liturgy",
+    "note": "Frankincense",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Candle wax",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Old wooden screens",
+    "note": "Dry Wood",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Its nave is suspended over a passage above a Roman gatehouse of Babylon Fortress. Twenty-nine steps lead up to this Coptic church in Old Cairo.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-hanging"
+  ]
+ },
+ {
+  "id": "cairo-orman-garden",
+  "name": "Orman Garden",
+  "city": "Cairo",
+  "country": "Egypt",
+  "iso2": "EG",
+  "lat": 30.02917,
+  "lng": 31.21306,
+  "tz": "Africa/Cairo",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Spring flower displays",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-orman"
+    ],
+    "day": [
+     1,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Potted herbs and plants",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-orman"
+    ],
+    "day": [
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Soil in clay pots",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Founded in 1875 as part of the Khedive's palace grounds, this Giza garden has held a spring flower show since 1920, usually opening in March.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-orman"
+  ],
+  "season": "Spring flower exhibition from March"
+ },
+ {
+  "id": "manila-dangwa",
+  "name": "Dangwa flower market",
+  "city": "Manila",
+  "country": "Philippines",
+  "iso2": "PH",
+  "lat": 14.615302,
+  "lng": 120.98864,
+  "tz": "Asia/Manila",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Cut roses",
+    "note": "Rose",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Fresh flowers in buckets",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-dangwa"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     3
+    ]
+   },
+   {
+    "label": "Stripped leaves and stems",
+    "note": "Green Leaves",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     2
+    ]
+   }
+  ],
+  "story": "Stalls and street sellers in Sampaloc trade fresh flowers both wholesale and retail, usually well below florists' prices, which is why Manila calls it the city's flower market.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-dangwa"
+  ]
+ },
+ {
+  "id": "manila-quiapo",
+  "name": "Quiapo Church",
+  "city": "Manila",
+  "country": "Philippines",
+  "iso2": "PH",
+  "lat": 14.598782,
+  "lng": 120.983783,
+  "tz": "Asia/Manila",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Incense",
+    "note": "Incense",
+    "basis": "documented",
+    "sources": [
+     "t1a-mtbeacon-quiapo"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Candle smoke",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1a-mtbeacon-quiapo"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Frying lumpia",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1a-mtbeacon-quiapo"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Around the basilica, sellers offer candles, religious objects, herbs and folk remedies, and food stalls work close by.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-mtbeacon-quiapo"
+  ]
+ },
+ {
+  "id": "manila-binondo",
+  "name": "Binondo Chinatown",
+  "city": "Manila",
+  "country": "Philippines",
+  "iso2": "PH",
+  "lat": 14.6,
+  "lng": 120.967,
+  "tz": "Asia/Manila",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Noodle and dumpling shops",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Temple incense",
+    "note": "Incense",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Roasted meats",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     3,
+     1
+    ]
+   }
+  ],
+  "story": "Spanish authorities founded Binondo across the Pasig in 1594 as a settlement for Chinese Catholics. It is often called the oldest Chinatown in the world.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-binondo"
+  ]
+ },
+ {
+  "id": "manila-rizal-park",
+  "name": "Rizal Park",
+  "city": "Manila",
+  "country": "Philippines",
+  "iso2": "PH",
+  "lat": 14.5825,
+  "lng": 120.97833,
+  "tz": "Asia/Manila",
+  "tier": 1,
+  "layers": [
+   "nature",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Sea breeze off the bay",
+    "note": "Sea Water",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-rizal"
+    ],
+    "day": [
+     1,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Cut grass",
+    "note": "Cut Grass",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Street snacks",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "This 58 hectare park by Manila Bay grew from a promenade laid out in 1820 south of the old walls. José Rizal's monument stands at its centre.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-rizal"
+  ]
+ },
+ {
+  "id": "manila-divisoria",
+  "name": "Divisoria",
+  "city": "Manila",
+  "country": "Philippines",
+  "iso2": "PH",
+  "lat": 14.60667,
+  "lng": 120.97333,
+  "tz": "Asia/Manila",
+  "tier": 1,
+  "layers": [
+   "urban",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Night market grills",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-divisoria"
+    ],
+    "day": [
+     0,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Fresh fruit stalls",
+    "note": "Mango",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "New cloth and plastic goods",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "The name means dividing line: it once separated walled Intramuros from the Chinese quarter. Today it is a district of bazaars and bargain shops with a night market.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-divisoria"
+  ]
+ },
+ {
+  "id": "manila-san-agustin",
+  "name": "San Agustin Church",
+  "city": "Manila",
+  "country": "Philippines",
+  "iso2": "PH",
+  "lat": 14.58889,
+  "lng": 120.97528,
+  "tz": "Asia/Manila",
+  "tier": 1,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Old stone interior",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-sanagustin"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Candle wax",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Flowers for weddings",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Built in Intramuros during the Spanish period, this church is one of four in the Philippines listed together by UNESCO as a World Heritage Site in 1993.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-sanagustin"
+  ]
+ },
+ {
+  "id": "kolkata-mullick-ghat",
+  "name": "Mullick Ghat flower market",
+  "city": "Kolkata",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 22.583,
+  "lng": 88.349,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Fragrance of fresh blooms",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1a-gna-mullick"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Marigolds",
+    "note": "Marigold",
+    "basis": "inferred",
+    "sources": [
+     "t1a-gna-mullick"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Tuberose",
+    "note": "Tuberose",
+    "basis": "inferred",
+    "sources": [
+     "t1a-gna-mullick"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "River air off the Hooghly",
+    "note": "River Water",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Beside the Hooghly near Howrah Bridge, flower sellers gather from about four in the morning. Marigolds for worship and tuberose, known as rajanigandha, are among the big sellers.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-gna-mullick"
+  ]
+ },
+ {
+  "id": "kolkata-college-street",
+  "name": "College Street book market",
+  "city": "Kolkata",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 22.575514,
+  "lng": 88.363354,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Old books",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1a-dailystar-boipara"
+    ],
+    "day": [
+     1,
+     3,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Rain on the pavement",
+    "note": "Rain",
+    "basis": "inferred",
+    "sources": [
+     "t1a-dailystar-boipara"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Coffee House coffee",
+    "note": "Coffee",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     3,
+     1
+    ]
+   }
+  ],
+  "story": "Booksellers line College Street, the neighbourhood Bengalis call Boi Para, where second-hand copies and old editions change hands near the Indian Coffee House.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-dailystar-boipara"
+  ]
+ },
+ {
+  "id": "kolkata-kumortuli",
+  "name": "Kumortuli potters' quarter",
+  "city": "Kolkata",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 22.6,
+  "lng": 88.3614,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Wet river clay",
+    "note": "Clay",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-kumortuli"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Straw frames",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fresh paint",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "In this north Kolkata quarter, potters shape clay images of the gods for the city's festivals, and some are sent abroad.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-kumortuli"
+  ],
+  "season": "Busiest before the autumn festivals"
+ },
+ {
+  "id": "kolkata-new-market",
+  "name": "New Market",
+  "city": "Kolkata",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 22.5603,
+  "lng": 88.3531,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Spices",
+    "note": "Spices",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-newmarket"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Florist section",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-newmarket"
+    ],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fish counters",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-newmarket"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Bakery cakes",
+    "note": "Vanilla",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Under one set of roofs, shoppers find clothes and jewellery alongside fish, vegetables, fruit, spices and a florist section.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-newmarket"
+  ]
+ },
+ {
+  "id": "kolkata-tiretta",
+  "name": "Tiretta Bazaar",
+  "city": "Kolkata",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 22.57389,
+  "lng": 88.355,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Steamed buns and dumplings",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "label": "Frying sausages",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "label": "Ginger in the broth",
+    "note": "Ginger",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     0,
+     0
+    ]
+   }
+  ],
+  "story": "This old quarter of central Kolkata is known for a Chinese community whose morning stalls serve breakfast on the street.",
+  "storyBasis": "editorial",
+  "sources": [
+   "t1a-wiki-tiretta"
+  ]
+ },
+ {
+  "id": "kolkata-kalighat",
+  "name": "Kalighat temple",
+  "city": "Kolkata",
+  "country": "India",
+  "iso2": "IN",
+  "lat": 22.52,
+  "lng": 88.34194,
+  "tz": "Asia/Kolkata",
+  "tier": 1,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Hibiscus garlands",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Incense",
+    "note": "Incense",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-kalighat"
+    ],
+    "day": [
+     3,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Sweets for offering",
+    "note": "Condensed Milk",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Pilgrims come to this Kali temple in south Kolkata, one of the city's best known places of worship.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t1a-wiki-kalighat"
+  ]
+ },
+ {
+  "id": "seoul-gyeongdong",
+  "name": "Gyeongdong herbal medicine market",
+  "city": "Seoul",
+  "country": "South Korea",
+  "iso2": "KR",
+  "lat": 37.581,
+  "lng": 127.037,
+  "tz": "Asia/Seoul",
+  "tier": 1,
+  "layers": [
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Dried medicinal herbs",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-koreaherald-gyeongdong"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Ginseng roots",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-koreaherald-gyeongdong"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Cinnamon bark",
+    "note": "Cinnamon",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Around Jegi-dong, traders deal in the roots, barks and dried plants of Korean traditional medicine, a short walk from the subway.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-koreaherald-gyeongdong"
+  ]
+ },
+ {
+  "id": "seoul-gwangjang",
+  "name": "Gwangjang Market",
+  "city": "Seoul",
+  "country": "South Korea",
+  "iso2": "KR",
+  "lat": 37.57,
+  "lng": 126.999,
+  "tz": "Asia/Seoul",
+  "tier": 1,
+  "layers": [
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Mung bean pancakes frying",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-koreatimes-gwangjang"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Kimchi in the batter",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-koreatimes-gwangjang"
+    ],
+    "day": [
+     0,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Sesame oil",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "Cooks grind mung beans and fry them into bindaetteok in generously oiled pans while customers watch.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-koreatimes-gwangjang"
+  ]
+ },
+ {
+  "id": "seoul-noryangjin",
+  "name": "Noryangjin fish market",
+  "city": "Seoul",
+  "country": "South Korea",
+  "iso2": "KR",
+  "lat": 37.5152306,
+  "lng": 126.9410639,
+  "tz": "Asia/Seoul",
+  "tier": 1,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Fresh seafood",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-noryangjin"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Sea water in the tanks",
+    "note": "Sea Water",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-noryangjin"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Seafood stew upstairs",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "Just south of the Han River, this fish market never closes. It opened in 1927 near Seoul Station and moved to its present site in 1971.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-noryangjin"
+  ]
+ },
+ {
+  "id": "seoul-jogyesa",
+  "name": "Jogyesa temple",
+  "city": "Seoul",
+  "country": "South Korea",
+  "iso2": "KR",
+  "lat": 37.5739139,
+  "lng": 126.9819028,
+  "tz": "Asia/Seoul",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Incense",
+    "note": "Incense",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-jogyesa"
+    ],
+    "day": [
+     3,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Pine",
+    "note": "Pine",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-jogyesa"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Lotus displays",
+    "note": "Lotus",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "An old white pine grows in the temple grounds in central Seoul, and the main Buddha hall, finished in 1938, was built of pine from Mount Baekdu.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-jogyesa"
+  ]
+ },
+ {
+  "id": "seoul-insadong",
+  "name": "Insa-dong",
+  "city": "Seoul",
+  "country": "South Korea",
+  "iso2": "KR",
+  "lat": 37.572972,
+  "lng": 126.98618,
+  "tz": "Asia/Seoul",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Tea being brewed",
+    "note": "Green Tea",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-insadong"
+    ],
+    "day": [
+     1,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Old books",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-insadong"
+    ],
+    "day": [
+     0,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Ink and paper",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Alleys branch off the main street toward galleries and tea shops. Among them are the oldest bookstore in Seoul and its oldest tea house.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-insadong"
+  ]
+ },
+ {
+  "id": "seoul-namsan",
+  "name": "Namsan Park",
+  "city": "Seoul",
+  "country": "South Korea",
+  "iso2": "KR",
+  "lat": 37.54972,
+  "lng": 126.99194,
+  "tz": "Asia/Seoul",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Pine woods",
+    "note": "Pine",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Damp soil on the paths",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Leaves on the slopes",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-namsan"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "A public park covers the mountain in the middle of Seoul, with wide views and an old beacon station once used to signal by smoke.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-namsan"
+  ]
  }
 ]

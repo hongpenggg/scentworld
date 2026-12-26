@@ -249,5 +249,224 @@
   "kind": "official",
   "verified": "search",
   "year": 2024
+ },
+ "t1a-wiki-bund": {
+  "title": "The Bund",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/The_Bund",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-banyan": {
+  "title": "Temple of the Six Banyan Trees",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Temple_of_the_Six_Banyan_Trees",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-shamian": {
+  "title": "Shamian Island",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Shamian_Island",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-yuexiu": {
+  "title": "Yuexiu Hill",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Yuexiu_Park",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-chen": {
+  "title": "Chen Clan Ancestral Hall",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Chen_Clan_Ancestral_Hall",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-gzgov-fangcun": {
+  "title": "Fangcun Tea Markets",
+  "publisher": "Guangzhou Municipal Government",
+  "url": "https://www.gz.gov.cn/guangzhouinternational/visitors/whattodo/shopping/characteristicstreets/content/post_2998280.html",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1a-lonelyplanet-qingping": {
+  "title": "Qingping Chinese Medicine Market",
+  "publisher": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/china/guangzhou/attractions/qingping-chinese-medicine-market/a/poi-sig/1537024/355940",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1a-wiki-khan": {
+  "title": "Khan el-Khalili",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Khan_el-Khalili",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-accor-khan": {
+  "title": "Khan el-Khalili Bazaar: Where Cairo's History and Colours Collide",
+  "publisher": "Accor",
+  "url": "https://all.accor.com/a/en/limitless/thematics/shopping/khan-el-khalili-cairo.html",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1a-wiki-fishawy": {
+  "title": "El-Fishawy",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/El_Fishawy",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-azhar": {
+  "title": "Al-Azhar Park",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Al-Azhar_Park",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-hanging": {
+  "title": "Hanging Church",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Hanging_Church",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-orman": {
+  "title": "Orman Garden",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Orman_Garden",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-dangwa": {
+  "title": "Dangwa flower market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Dangwa_flower_market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-rizal": {
+  "title": "Rizal Park",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Rizal_Park",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-divisoria": {
+  "title": "Divisoria",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Divisoria",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-binondo": {
+  "title": "Binondo",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Binondo",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-sanagustin": {
+  "title": "San Agustin Church (Manila)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/San_Agustin_Church_(Manila)",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-mtbeacon-quiapo": {
+  "title": "Quiapo In My Mind: Of Faith, Folklore, and Food",
+  "publisher": "Mountain Beacon (Rappler)",
+  "url": "https://mtbeacon.rappler.com/397/quiapo-in-my-mind-of-faith-folklore-and-food/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1a-gna-mullick": {
+  "title": "The Mullick Ghat Flower Market: Kolkata's destination for blooms and fragrances",
+  "publisher": "Ghana News Agency",
+  "url": "https://gna.org.gh/2024/07/the-mullick-ghat-flower-market-kolkatas-destination-for-blooms-and-fragrances/",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2024
+ },
+ "t1a-dailystar-boipara": {
+  "title": "boi para rain and the smell old books",
+  "publisher": "The Daily Star",
+  "url": "https://www.thedailystar.net/shout/news/boi-para-rain-and-the-smell-old-books-3124866",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1a-wiki-kumortuli": {
+  "title": "Kumortuli",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kumortuli",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-newmarket": {
+  "title": "New Market, Kolkata",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/New_Market,_Kolkata",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-tiretta": {
+  "title": "Tiretta Bazaar",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Tiretta_Bazaar",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-kalighat": {
+  "title": "Kalighat Kali Temple",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kalighat_Kali_Temple",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-koreaherald-gyeongdong": {
+  "title": "Traditional medicine's healing legacy lives on at Jegi-dong",
+  "publisher": "The Korea Herald",
+  "url": "https://www.koreaherald.com/article/3246089",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1a-koreatimes-gwangjang": {
+  "title": "Gwangjang Market: Seoul's quirky foodie paradise",
+  "publisher": "The Korea Times",
+  "url": "https://www.koreatimes.co.kr/lifestyle/travel-food/20130214/gwangjang-market-seouls-quirky-foodie-paradise",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2013
+ },
+ "t1a-wiki-noryangjin": {
+  "title": "Noryangjin Fisheries Wholesale Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Noryangjin_Fisheries_Wholesale_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-jogyesa": {
+  "title": "Jogyesa",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jogyesa",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-insadong": {
+  "title": "Insa-dong",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Insa-dong",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-namsan": {
+  "title": "Namsan (Seoul)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Namsan_(Seoul)",
+  "kind": "reference",
+  "verified": "page"
  }
 }

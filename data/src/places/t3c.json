@@ -2344,39 +2344,26 @@
   ]
  },
  {
-  "id": "reunion-petite-france-geranium",
-  "name": "Geranium stills of Petite France",
-  "city": "Saint-Paul",
+  "id": "reunion-saint-philippe-spice-garden",
+  "name": "Saint-Philippe spice gardens",
+  "city": "Saint-Philippe",
   "country": "Réunion",
   "iso2": "RE",
-  "lat": -21.00961,
-  "lng": 55.27134,
+  "lat": -21.3594,
+  "lng": 55.7678,
   "tz": "Indian/Reunion",
   "tier": 3,
   "layers": [
-   "ingredients"
+   "ingredients",
+   "nature"
   ],
   "smells": [
    {
-    "label": "Rose geranium leaves",
-    "note": "Geranium Leaf",
+    "label": "Vanilla vines and pods",
+    "note": "Vanilla",
     "basis": "inferred",
     "sources": [
-     "t3c-reunion-geranium"
-    ],
-    "day": [
-     3,
-     2,
-     1,
-     1
-    ]
-   },
-   {
-    "label": "Geranium steam from the still",
-    "note": "Geranium",
-    "basis": "inferred",
-    "sources": [
-     "t3c-reunion-maison-geranium"
+     "t3c-reunion-jardin-parfums"
     ],
     "day": [
      1,
@@ -2386,11 +2373,11 @@
     ]
    },
    {
-    "label": "Aromatic garden",
-    "note": null,
+    "label": "Clove trees",
+    "note": "Clove",
     "basis": "inferred",
     "sources": [
-     "t3c-reunion-maison-geranium"
+     "t3c-reunion-jardin-parfums"
     ],
     "day": [
      2,
@@ -2398,13 +2385,41 @@
      2,
      1
     ]
+   },
+   {
+    "label": "Geranium leaves",
+    "note": "Geranium Leaf",
+    "basis": "inferred",
+    "sources": [
+     "t3c-reunion-jardin-parfums"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Ylang-ylang flowers",
+    "note": "Ylang Ylang",
+    "basis": "inferred",
+    "sources": [
+     "t3c-reunion-jardin-parfums"
+    ],
+    "day": [
+     2,
+     1,
+     3,
+     3
+    ]
    }
   ],
-  "story": "High above Saint-Paul, small craft distilleries still turn Bourbon geranium into essential oil, and some open their stills and gardens to visitors.",
+  "story": "Just outside Saint-Philippe, at Mare Longue, a garden on an old lava flow in the forest grows vanilla, cloves, cardamom, vetiver, geranium and ylang-ylang.",
   "storyBasis": "inferred",
   "sources": [
-   "t3c-reunion-geranium",
-   "t3c-reunion-maison-geranium"
+   "t3c-reunion-jardin-parfums",
+   "t3c-wikipedia-saint-philippe"
   ]
  },
  {
@@ -2923,26 +2938,27 @@
   ]
  },
  {
-  "id": "kirstenbosch-pelargonium-koppie",
-  "name": "Kirstenbosch pelargonium koppie",
-  "city": "Cape Town",
+  "id": "knysna-timber-lagoon",
+  "name": "Knysna timber town and lagoon",
+  "city": "Knysna",
   "country": "South Africa",
   "iso2": "ZA",
-  "lat": -33.9875,
-  "lng": 18.4325,
+  "lat": -34.03556,
+  "lng": 23.04889,
   "tz": "Africa/Johannesburg",
   "tier": 3,
   "layers": [
+   "culture",
    "nature"
   ],
   "smells": [
    {
-    "label": "Brushed pelargonium leaves",
-    "note": "Geranium Leaf",
+    "label": "Freshly worked hardwood",
+    "note": "Dry Wood",
     "basis": "inferred",
     "sources": [
-     "t3c-sanbi-pelargonium-koppie",
-     "t3c-sanbi-fragrant-plants"
+     "t3c-knysna-museums-trees",
+     "t3c-knysna-museums-timber"
     ],
     "day": [
      1,
@@ -2952,25 +2968,11 @@
     ]
    },
    {
-    "label": "Lemon-scented foliage",
-    "note": "Lemon Verbena",
+    "label": "Lagoon water",
+    "note": "Sea Water",
     "basis": "inferred",
     "sources": [
-     "t3c-sanbi-fragrant-plants"
-    ],
-    "day": [
-     1,
-     3,
-     2,
-     0
-    ]
-   },
-   {
-    "label": "Fynbos scrub",
-    "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t3c-sanbi-pelargonium-koppie"
+     "t3c-wikipedia-knysna"
     ],
     "day": [
      2,
@@ -2978,14 +2980,26 @@
      2,
      1
     ]
+   },
+   {
+    "label": "Forest floor",
+    "note": "Moss",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
    }
   ],
-  "story": "A rocky knoll in Kirstenbosch holds scented pelargoniums among fynbos and bulbs. Most aromatic plants let go of their scent when touched.",
+  "story": "Timber from the surrounding forests was shipped out of this lagoon town, and local cabinet makers have long worked the same woods into furniture.",
   "storyBasis": "inferred",
   "sources": [
-   "t3c-sanbi-pelargonium-koppie",
-   "t3c-sanbi-fragrant-plants",
-   "t3c-wikipedia-kirstenbosch"
+   "t3c-knysna-museums-trees",
+   "t3c-knysna-museums-timber",
+   "t3c-wikipedia-knysna"
   ]
  },
  {

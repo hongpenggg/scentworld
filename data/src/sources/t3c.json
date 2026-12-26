@@ -433,19 +433,19 @@
   "kind": "travel",
   "verified": "search"
  },
- "t3c-reunion-geranium": {
-  "title": "Bourbon geranium",
+ "t3c-reunion-jardin-parfums": {
+  "title": "Jardin des Parfums et des Épices",
   "publisher": "Réunion Island Tourism",
-  "url": "https://en.reunion.fr/discover/gastronomy/fragrances-and-spices/bourbon-geranium/",
+  "url": "https://en.reunion.fr/offers/jardin-des-parfums-et-des-epices-le-saint-philippe-en-558499",
   "kind": "official",
   "verified": "search"
  },
- "t3c-reunion-maison-geranium": {
-  "title": "La Maison du Géranium",
-  "publisher": "Réunion Island Tourism",
-  "url": "https://en.reunion.fr/offers/maison-du-geranium-la-saint-paul-en-559909/",
-  "kind": "official",
-  "verified": "search"
+ "t3c-wikipedia-saint-philippe": {
+  "title": "Saint-Philippe, Réunion",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Saint-Philippe,_R%C3%A9union",
+  "kind": "reference",
+  "verified": "page"
  },
  "t3c-aramco-zanzibar-cloves": {
   "title": "Zanzibar: cloves and stone",
@@ -566,26 +566,26 @@
   "kind": "reference",
   "verified": "page"
  },
- "t3c-sanbi-pelargonium-koppie": {
-  "title": "Pelargonium betulinum on the Koppie",
-  "publisher": "South African National Biodiversity Institute",
-  "url": "https://www.sanbi.org/gardens/kirstenboch/history/kirstenbosch-nbg-pelargonium-koppie/",
-  "kind": "official",
-  "verified": "search"
- },
- "t3c-sanbi-fragrant-plants": {
-  "title": "Fragrant plants in the garden",
-  "publisher": "South African National Biodiversity Institute",
-  "url": "https://pza.sanbi.org/sites/default/files/info_library/Fragrant%20plants%20in%20the%20garden%20PZA%20web%20article.pdf",
-  "kind": "official",
-  "verified": "search"
- },
- "t3c-wikipedia-kirstenbosch": {
-  "title": "Kirstenbosch National Botanical Garden",
+ "t3c-wikipedia-knysna": {
+  "title": "Knysna",
   "publisher": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Kirstenbosch_National_Botanical_Garden",
+  "url": "https://en.wikipedia.org/wiki/Knysna",
   "kind": "reference",
   "verified": "page"
+ },
+ "t3c-knysna-museums-trees": {
+  "title": "The trees they harvested",
+  "publisher": "Knysna Museums",
+  "url": "https://www.knysnamuseums.co.za/pages/the-trees-they-harvested/",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "t3c-knysna-museums-timber": {
+  "title": "Timber products in the early days",
+  "publisher": "Knysna Museums",
+  "url": "https://knysnamuseums.co.za/pages/timber-products-in-the-early-days",
+  "kind": "reference",
+  "verified": "search"
  },
  "t3c-standard-kericho-tea": {
   "title": "Tasting is my cup of tea",

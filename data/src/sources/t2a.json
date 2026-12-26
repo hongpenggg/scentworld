@@ -481,5 +481,12 @@
   "url": "https://en.wikipedia.org/wiki/Dumas_Beach",
   "kind": "reference",
   "verified": "page"
+ },
+ "t2a-travelsquire-havana": {
+  "title": "Cuban Cigars, Coffee & Unwavering Culture",
+  "publisher": "Travelsquire",
+  "url": "https://travelsquire.com/little-havana-highlights/",
+  "kind": "travel",
+  "verified": "search"
  }
 }

@@ -293,7 +293,7 @@
   ],
   "smells": [
    {
-    "label": "Fresh and frying fish",
+    "label": "Fresh fish",
     "note": null,
     "basis": "documented",
     "sources": [
@@ -2154,7 +2154,7 @@
    {
     "label": "Wintersweet blossom",
     "note": null,
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
      "t2a-ichongqing-wintersweet"
     ],
@@ -2190,12 +2190,12 @@
     ]
    }
   ],
-  "story": "The botanical garden on Nanshan has an area planted with wintersweet, whose scent visitors notice in the cold months.",
-  "storyBasis": "documented",
+  "story": "The botanical garden on Nanshan keeps a wintersweet area within its plum blossom garden, for flowers that open in deep winter.",
+  "storyBasis": "inferred",
   "sources": [
    "t2a-ichongqing-wintersweet"
   ],
-  "season": "Wintersweet blooms from December to February"
+  "season": "Wintersweet blooms in deep winter"
  },
  {
   "id": "shenyang-xita-street",
@@ -4281,7 +4281,7 @@
     "note": "Coffee",
     "basis": "documented",
     "sources": [
-     "t2a-timeout-calle-ocho"
+     "t2a-travelsquire-havana"
     ],
     "day": [
      3,
@@ -4306,7 +4306,8 @@
   "story": "Cigar rollers and strong sweet coffee give Southwest Eighth Street, the spine of Little Havana, its reputation.",
   "storyBasis": "documented",
   "sources": [
-   "t2a-timeout-calle-ocho"
+   "t2a-timeout-calle-ocho",
+   "t2a-travelsquire-havana"
   ]
  },
  {
@@ -4533,7 +4534,7 @@
   "smells": [
    {
     "label": "Flower garlands",
-    "note": "Jasmine",
+    "note": null,
     "basis": "documented",
     "sources": [
      "t2a-fodors-little-india"

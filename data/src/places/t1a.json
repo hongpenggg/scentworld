@@ -1,0 +1,774 @@
+[
+ {
+  "id": "jakarta-glodok",
+  "name": "Glodok Chinatown",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "iso2": "ID",
+  "lat": -6.15,
+  "lng": 106.817,
+  "tz": "Asia/Jakarta",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "ingredients",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Temple incense",
+    "note": "Incense",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-glodok"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Weighed medicinal herbs",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-jakpost-chinese-medicine"
+    ],
+    "day": [
+     0,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Jakarta's Chinatown dates its designation to 1740. Along Jalan Pancoran, herbal shops have mixed Chinese remedies to measure, and Kim Tek Ie temple was founded here in 1650.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-glodok",
+   "t1a-jakpost-chinese-medicine"
+  ]
+ },
+ {
+  "id": "jakarta-sunda-kelapa",
+  "name": "Sunda Kelapa harbour",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "iso2": "ID",
+  "lat": -6.123871,
+  "lng": 106.80861,
+  "tz": "Asia/Jakarta",
+  "tier": 1,
+  "layers": [
+   "urban",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Salt air off the Java Sea",
+    "note": "Sea Salt",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "River meeting the sea",
+    "note": "River Water",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-sunda-kelapa"
+    ],
+    "day": [
+     1,
+     1,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Weathered ship timber",
+    "note": "Dry Wood",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-sunda-kelapa"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Wooden two-masted pinisi still tie up at Jakarta's old port on the mouth of the Ciliwung, carrying freight between islands. Pepper once made the harbour matter.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-sunda-kelapa"
+  ]
+ },
+ {
+  "id": "jakarta-muara-angke",
+  "name": "Muara Angke fishing port",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "iso2": "ID",
+  "lat": -6.10926,
+  "lng": 106.772072,
+  "tz": "Asia/Jakarta",
+  "tier": 1,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Fresh catch at auction",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-muara-angke"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Sea water at the quay",
+    "note": "Sea Water",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-muara-angke"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Grilled fish",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     1,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "Boats land their catch where the Angke River reaches the Java Sea. A fish auction has been held at Muara Angke since 1846, and a modern fish market opened in 2018.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-muara-angke"
+  ]
+ },
+ {
+  "id": "jakarta-ragunan",
+  "name": "Ragunan Zoological Park",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "iso2": "ID",
+  "lat": -6.3115875,
+  "lng": 106.8199182,
+  "tz": "Asia/Jakarta",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Damp tropical greenery",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-ragunan"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Soil after watering",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Hay and animal enclosures",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-ragunan"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Across 140 hectares in South Jakarta, the city's largest park keeps more than two thousand animals in tropical planting, with a separate centre for primates.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-ragunan"
+  ]
+ },
+ {
+  "id": "jakarta-rawa-belong",
+  "name": "Rawa Belong flower market",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "iso2": "ID",
+  "lat": -6.2023,
+  "lng": 106.7826,
+  "tz": "Asia/Jakarta",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Strung jasmine",
+    "note": "Jasmine",
+    "basis": "inferred",
+    "sources": [
+     "t1a-jakpost-rawa-belong"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     3
+    ]
+   },
+   {
+    "label": "Tuberose stems",
+    "note": "Tuberose",
+    "basis": "inferred",
+    "sources": [
+     "t1a-jakpost-tuberose"
+    ],
+    "day": [
+     2,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Cut stalks and wet leaves",
+    "note": "Green Leaves",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     2
+    ]
+   }
+  ],
+  "story": "Sellers here thread jasmine into strings for weddings, rituals and funerals, while tuberose arrives by the stalk. In 2018 the traders built a Garuda out of thousands of tuberoses.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-jakpost-rawa-belong",
+   "t1a-jakpost-tuberose"
+  ]
+ },
+ {
+  "id": "jakarta-setu-babakan",
+  "name": "Setu Babakan Betawi Cultural Village",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "iso2": "ID",
+  "lat": -6.341667,
+  "lng": 106.823889,
+  "tz": "Asia/Jakarta",
+  "tier": 1,
+  "layers": [
+   "culture",
+   "food",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Kerak telor over the fire",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-setu-babakan"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Coconut",
+    "note": "Coconut",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-setu-babakan"
+    ],
+    "day": [
+     0,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Guava and banana gardens",
+    "note": "Guava",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-setu-babakan"
+    ],
+    "day": [
+     1,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Lake water",
+    "note": "River Water",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-setu-babakan"
+    ],
+    "day": [
+     2,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Two natural lakes sit inside this Betawi cultural village, ringed by banana, coconut and guava. Food stalls cook kerak telor, a thin omelette with glutinous rice.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-setu-babakan"
+  ]
+ },
+ {
+  "id": "dhaka-chawkbazar",
+  "name": "Chawkbazar iftar market",
+  "city": "Dhaka",
+  "country": "Bangladesh",
+  "iso2": "BD",
+  "lat": 23.7162,
+  "lng": 90.396,
+  "tz": "Asia/Dhaka",
+  "tier": 1,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Iftar cooking",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1a-dailystar-chawkbazar"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Grilling kebabs",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t1a-dailystar-chawkbazar"
+    ],
+    "day": [
+     0,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Frying oil and batter",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Whole spices",
+    "note": "Spices",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Every Ramadan the lanes of Chawkbazar in Old Dhaka turn over to iftar, and cooks set out kebabs and fried snacks in the afternoon for the meal that breaks the fast.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-dailystar-chawkbazar"
+  ],
+  "season": "Ramadan"
+ },
+ {
+  "id": "dhaka-shahbagh-flowers",
+  "name": "Shahbagh flower market",
+  "city": "Dhaka",
+  "country": "Bangladesh",
+  "iso2": "BD",
+  "lat": 23.7381,
+  "lng": 90.3956,
+  "tz": "Asia/Dhaka",
+  "tier": 1,
+  "layers": [
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Fresh cut flowers",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t1a-ann-dhaka-flowers"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     2
+    ]
+   },
+   {
+    "label": "Roses",
+    "note": "Rose",
+    "basis": "inferred",
+    "sources": [
+     "t1a-ann-dhaka-flowers"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Tuberose",
+    "note": "Tuberose",
+    "basis": "inferred",
+    "sources": [
+     "t1a-ann-dhaka-flowers"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     3
+    ]
+   },
+   {
+    "label": "Marigold heads",
+    "note": "Marigold",
+    "basis": "inferred",
+    "sources": [
+     "t1a-ann-dhaka-flowers"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Trade at Shahbagh starts in the dark. Around 3 am the street fills with sellers, some of them growers who have driven their own blooms in by pickup.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-ann-dhaka-flowers"
+  ]
+ },
+ {
+  "id": "dhaka-sadarghat",
+  "name": "Sadarghat river port",
+  "city": "Dhaka",
+  "country": "Bangladesh",
+  "iso2": "BD",
+  "lat": 23.7,
+  "lng": 90.41,
+  "tz": "Asia/Dhaka",
+  "tier": 1,
+  "layers": [
+   "urban",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "River water",
+    "note": "River Water",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-sadarghat"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "label": "Diesel from launches",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Fruit and tea from quayside sellers",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Dhaka's river port at Sadarghat dates to the 17th century. It still works the Buriganga, where the boats tie up at the edge of the old city.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-sadarghat"
+  ]
+ },
+ {
+  "id": "dhaka-karwan-bazar",
+  "name": "Karwan Bazar",
+  "city": "Dhaka",
+  "country": "Bangladesh",
+  "iso2": "BD",
+  "lat": 23.75389,
+  "lng": 90.3925,
+  "tz": "Asia/Dhaka",
+  "tier": 1,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Ripe mangoes and local fruit",
+    "note": "Mango",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-karwan"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     2
+    ]
+   },
+   {
+    "label": "Bananas in bunches",
+    "note": "Banana",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-karwan"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Wet vegetables and greens",
+    "note": "Green Leaves",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     2
+    ]
+   }
+  ],
+  "story": "Traders have sold in this spot since the 17th century. Today it is one of Dhaka's largest wholesale markets and the country's biggest local wholesaler of fruit.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-karwan"
+  ]
+ },
+ {
+  "id": "dhaka-baldha-garden",
+  "name": "Baldha Garden",
+  "city": "Dhaka",
+  "country": "Bangladesh",
+  "iso2": "BD",
+  "lat": 23.71833,
+  "lng": 90.41778,
+  "tz": "Asia/Dhaka",
+  "tier": 1,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Leafy shade",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-baldha"
+    ],
+    "day": [
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Damp garden soil",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     1,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Flowering shrubs",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     2,
+     2
+    ]
+   }
+  ],
+  "story": "Narendra Narayan Roy Chaudhury began planting this small corner of Wari in 1909 and kept adding to it until 1943. It now holds 672 species.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-baldha"
+  ]
+ },
+ {
+  "id": "dhaka-dhakeshwari",
+  "name": "Dhakeshwari Temple",
+  "city": "Dhaka",
+  "country": "Bangladesh",
+  "iso2": "BD",
+  "lat": 23.7226056,
+  "lng": 90.3900222,
+  "tz": "Asia/Dhaka",
+  "tier": 1,
+  "layers": [
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Incense at prayer",
+    "note": "Incense",
+    "basis": "inferred",
+    "sources": [
+     "t1a-wiki-dhakeshwari"
+    ],
+    "day": [
+     3,
+     1,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Offered marigolds",
+    "note": "Marigold",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Oil lamps",
+    "note": null,
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "Bangladesh's national temple stands on Dhakeshwari Road in the old city. The goddess it honours shares her name with Dhaka itself.",
+  "storyBasis": "documented",
+  "sources": [
+   "t1a-wiki-dhakeshwari"
+  ]
+ }
+]

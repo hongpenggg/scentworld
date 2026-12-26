@@ -1,0 +1,3627 @@
+[
+ {
+  "id": "white-musk",
+  "name": "White Musk",
+  "family": "Musks",
+  "material": "synthetic",
+  "summary": "The clean, soft, laundry-like musk built from synthetic molecules. It has no animal source.",
+  "fields": {
+   "character": {
+    "value": [
+     "clean",
+     "soft",
+     "smooth",
+     "sweet"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-smusk"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Synthesis",
+    "basis": "sourced",
+    "src": [
+     "n5-smusk"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "Galaxolide",
+     "other polycyclic and macrocyclic musks"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-smusk",
+     "n5-galax"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "A blend of synthetic musks that varies by supplier, so no single standard applies.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "musk",
+  "name": "Musk",
+  "family": "Musks",
+  "material": "both",
+  "summary": "Once a gland secretion of the musk deer, now almost always synthetic. A soft, warm base that helps a perfume last.",
+  "fields": {
+   "character": {
+    "value": [
+     "warm",
+     "soft",
+     "skin-like",
+     "slightly sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Synthetic today; natural musk was tinctured from the gland of the musk deer",
+    "basis": "sourced",
+    "src": [
+     "n5-musk"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "muscone",
+     "synthetic musks"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-musk",
+     "n5-smusk"
+    ]
+   },
+   "sustainability": {
+    "value": "Trade in natural musk is controlled under CITES; illegal poaching continues.",
+    "basis": "sourced",
+    "src": [
+     "n5-musk"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "A family of materials; individual musks have their own status.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "amber",
+  "name": "Amber",
+  "family": "Musks",
+  "material": "accord",
+  "summary": "Not fossil resin: a warm, sweet, resinous accord usually built on labdanum, benzoin and vanilla.",
+  "fields": {
+   "character": {
+    "value": [
+     "warm",
+     "resinous",
+     "sweet",
+     "balsamic"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-amber"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Blended by the perfumer from resins and aroma chemicals",
+    "basis": "sourced",
+    "src": [
+     "n5-amber"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Amber is an accord whose resins and vanilla materials vary by perfume, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "ambergris",
+  "name": "Ambergris",
+  "family": "Musks",
+  "material": "both",
+  "summary": "A waxy substance from the sperm whale gut that mellows as it ages at sea. Perfumes now mostly use ambroxide instead.",
+  "fields": {
+   "character": {
+    "value": [
+     "marine",
+     "sweet",
+     "earthy",
+     "animalic"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-ambergris"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Found material, traditionally tinctured; largely replaced by synthetic ambroxide",
+    "basis": "sourced",
+    "src": [
+     "n5-ambergris"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "ambrein",
+     "ambroxide",
+     "ambrinol"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-ambergris"
+    ]
+   },
+   "sustainability": {
+    "value": "Naturally excreted ambergris is not covered by CITES, but some countries, including the US, Australia and India, ban trade in it.",
+    "basis": "sourced",
+    "src": [
+     "n5-ambergris"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "cashmeran",
+  "name": "Cashmeran",
+  "family": "Musks",
+  "material": "synthetic",
+  "summary": "A trade-named molecule, also called DPMI, with a musky, woody, spicy and clean smell.",
+  "fields": {
+   "character": {
+    "value": [
+     "musky",
+     "woody",
+     "spicy",
+     "clean"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-cashm"
+    ]
+   },
+   "volatility": {
+    "value": "Boiling point reported as 256 °C",
+    "basis": "measured",
+    "src": [
+     "n5-cashm"
+    ],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Synthesis",
+    "basis": "sourced",
+    "src": [
+     "n5-cashm"
+    ]
+   },
+   "molecules": {
+    "value": "DPMI, an alicyclic ketone",
+    "basis": "sourced",
+    "src": [
+     "n5-cashm"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "restricted",
+    "detail": "The library restricts DPMI (CAS 33704-61-9), the material sold as Cashmeran.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "galaxolide",
+  "name": "Galaxolide",
+  "family": "Musks",
+  "material": "synthetic",
+  "summary": "A widely used polycyclic musk with a clean, sweet, floral and woody smell, first made in the 1950s.",
+  "fields": {
+   "character": {
+    "value": [
+     "clean",
+     "sweet",
+     "floral",
+     "woody musk"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-galax"
+    ]
+   },
+   "volatility": {
+    "value": "Boiling point 160 °C at 4 hPa",
+    "basis": "measured",
+    "src": [
+     "n5-galax"
+    ],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Synthesis",
+    "basis": "sourced",
+    "src": [
+     "n5-galax"
+    ]
+   },
+   "molecules": {
+    "value": "HHCB (CAS 1222-05-5)",
+    "basis": "sourced",
+    "src": [
+     "n5-galax"
+    ]
+   },
+   "origins": {
+    "value": "First synthesised in 1956",
+    "basis": "sourced",
+    "src": [
+     "n5-galax"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "muscone",
+  "name": "Muscone",
+  "family": "Musks",
+  "material": "both",
+  "summary": "The main odour molecule of deer musk, a large-ring ketone now made synthetically.",
+  "fields": {
+   "character": {
+    "value": [
+     "musky",
+     "soft",
+     "warm",
+     "powdery"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Boiling point 328 °C",
+    "basis": "measured",
+    "src": [
+     "n5-muscone"
+    ],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Synthesis; natural muscone comes from deer musk",
+    "basis": "sourced",
+    "src": [
+     "n5-muscone"
+    ]
+   },
+   "molecules": {
+    "value": "Muscone, a macrocyclic ketone",
+    "basis": "sourced",
+    "src": [
+     "n5-muscone"
+    ]
+   },
+   "sustainability": {
+    "value": "Obtaining natural musk requires killing the endangered musk deer.",
+    "basis": "sourced",
+    "src": [
+     "n5-muscone"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "civetone",
+  "name": "Civetone",
+  "family": "Musks",
+  "material": "both",
+  "summary": "The main odour molecule of civet, strongly musky and pleasant only when very dilute. It can be made from palm oil chemicals.",
+  "fields": {
+   "character": {
+    "value": [
+     "musky",
+     "dry",
+     "animalic",
+     "sweet"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-civetone"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Synthesis, including from precursors found in palm oil",
+    "basis": "sourced",
+    "src": [
+     "n5-civetone"
+    ]
+   },
+   "molecules": {
+    "value": "Civetone, a macrocyclic ketone",
+    "basis": "sourced",
+    "src": [
+     "n5-civetone"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "musk-ketone",
+  "name": "Musk Ketone",
+  "family": "Musks",
+  "material": "synthetic",
+  "summary": "One of the older nitro musks, sweet and powdery. It survives under a purity specification while several relatives are banned.",
+  "fields": {
+   "character": {
+    "value": [
+     "sweet",
+     "powdery",
+     "musky"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Synthesis",
+    "basis": "sourced",
+    "src": [
+     "n5-smusk"
+    ]
+   },
+   "molecules": {
+    "value": "A dinitro acetophenone derivative",
+    "basis": "sourced",
+    "src": [
+     "n5-smusk"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "specification",
+    "detail": "The library lists a specification standard for musk ketone. Related nitro musks such as musk xylene and musk ambrette are prohibited.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "celestolide",
+  "name": "Celestolide",
+  "family": "Musks",
+  "material": "synthetic",
+  "summary": "A polycyclic musk, also sold as Crysolide, with a musky, powdery, slightly woody smell.",
+  "fields": {
+   "character": {
+    "value": [
+     "musky",
+     "powdery",
+     "woody"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-celestolide"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Synthesis",
+    "basis": "sourced",
+    "src": [
+     "n5-smusk"
+    ]
+   },
+   "molecules": {
+    "value": "An indane-based polycyclic musk ketone",
+    "basis": "sourced",
+    "src": [
+     "n5-celestolide"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "habanolide",
+  "name": "Habanolide",
+  "family": "Musks",
+  "material": "synthetic",
+  "summary": "A Firmenich macrocyclic musk, described as substantive with a warm, slightly woody undertone.",
+  "fields": {
+   "character": {
+    "value": [
+     "elegant musk",
+     "warm",
+     "slightly woody"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-habanolide"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Synthesis",
+    "basis": "sourced",
+    "src": [
+     "n5-smusk"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "helvetolide",
+  "name": "Helvetolide",
+  "family": "Musks",
+  "material": "synthetic",
+  "summary": "A Firmenich musk with a pear-like side that recalls ambrette seed and shows early in a fragrance.",
+  "fields": {
+   "character": {
+    "value": [
+     "musky",
+     "pear-like",
+     "ambrette-like"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-helvetolide"
+    ]
+   },
+   "volatility": {
+    "value": "Moderate, through the middle of the wear",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "extraction": {
+    "value": "Synthesis",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "tonkin-musk",
+  "name": "Tonkin Musk",
+  "family": "Musks",
+  "material": "both",
+  "summary": "The old trade name for prized deer musk. Today the effect is recreated with synthetics.",
+  "fields": {
+   "character": {
+    "value": [
+     "animalic",
+     "warm",
+     "sweet",
+     "earthy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Recreated with synthetic musks; historically tinctured deer musk",
+    "basis": "sourced",
+    "src": [
+     "n5-musk",
+     "n5-smusk"
+    ]
+   },
+   "sustainability": {
+    "value": "Trade in natural musk is controlled under CITES.",
+    "basis": "sourced",
+    "src": [
+     "n5-musk"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Natural deer musk is a wildlife trade matter and modern versions are accords, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "deer-musk",
+  "name": "Deer Musk",
+  "family": "Musks",
+  "material": "both",
+  "summary": "Secretion from the gland of the male musk deer. Perfumery has almost entirely replaced it with synthetics.",
+  "fields": {
+   "character": {
+    "value": [
+     "animalic",
+     "warm",
+     "earthy",
+     "woody"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Historically dried and tinctured; now replaced by synthetics",
+    "basis": "sourced",
+    "src": [
+     "n5-musk"
+    ]
+   },
+   "molecules": {
+    "value": "muscone",
+    "basis": "sourced",
+    "src": [
+     "n5-muscone"
+    ]
+   },
+   "origins": {
+    "value": "Musk deer are seven species of the genus Moschus",
+    "basis": "sourced",
+    "src": [
+     "n5-mdeer"
+    ]
+   },
+   "sustainability": {
+    "value": "Trade is controlled under CITES and poaching continues.",
+    "basis": "sourced",
+    "src": [
+     "n5-musk"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "beeswax",
+  "name": "Beeswax",
+  "family": "Musks",
+  "material": "natural",
+  "summary": "The wax of honey bees. Its absolute gives a soft, honeyed, hay-like warmth.",
+  "fields": {
+   "character": {
+    "value": [
+     "honeyed",
+     "warm",
+     "waxy",
+     "hay-like"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Absolute made by treating yellow beeswax with alcohol",
+    "basis": "sourced",
+    "src": [
+     "n5-beeswax"
+    ]
+   },
+   "botanical": {
+    "value": "Wax of honey bees, genus Apis (an animal product)",
+    "basis": "sourced",
+    "src": [
+     "n5-beeswax"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "honey-wax",
+  "name": "Honey Wax",
+  "family": "Musks",
+  "material": "accord",
+  "summary": "A perfumer's blend of honey and beeswax effects rather than one standard raw material.",
+  "fields": {
+   "character": {
+    "value": [
+     "honeyed",
+     "waxy",
+     "warm"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "milk",
+  "name": "Milk",
+  "family": "Musks",
+  "material": "accord",
+  "summary": "Not extracted from dairy: perfumers build the creamy effect mainly from lactones.",
+  "fields": {
+   "character": {
+    "value": [
+     "creamy",
+     "soft",
+     "lactonic",
+     "sweet"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-milkg"
+    ]
+   },
+   "volatility": {
+    "value": "Moderate, through the middle of the wear",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "extraction": {
+    "value": "Recreated with synthetic aroma chemicals, mainly lactones",
+    "basis": "sourced",
+    "src": [
+     "n5-milkg"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "skin-musk",
+  "name": "Skin Musk",
+  "family": "Musks",
+  "material": "accord",
+  "summary": "A brand term for soft, close-wearing musk blends meant to smell like warm skin. Recipes differ by house.",
+  "fields": {
+   "character": {
+    "value": [
+     "soft",
+     "warm",
+     "clean",
+     "close to the skin"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Blend of synthetic musks",
+    "basis": "sourced",
+    "src": [
+     "n5-smusk"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "ambrette",
+  "name": "Ambrette",
+  "family": "Musks",
+  "material": "natural",
+  "summary": "Musk mallow seed, a plant source of musk-like scent with a sweet, floral, heavy fragrance.",
+  "fields": {
+   "character": {
+    "value": [
+     "musky",
+     "sweet",
+     "floral",
+     "heavy"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-ambrette"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "botanical": {
+    "value": "Abelmoschus moschatus, family Malvaceae",
+    "basis": "sourced",
+    "src": [
+     "n5-ambrette"
+    ]
+   },
+   "extraction": {
+    "value": "Seed oil or absolute; costly, so often replaced by synthetic musks",
+    "basis": "sourced",
+    "src": [
+     "n5-ambrette"
+    ]
+   },
+   "origins": {
+    "value": [
+     "native to Asia and Australia"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-ambrette"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted. The banned musk ambrette is an unrelated synthetic.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "civet-musk",
+  "name": "Civet Musk",
+  "family": "Musks",
+  "material": "both",
+  "summary": "The musky secretion of the civet, sharp when neat and warm when diluted. Modern versions are usually synthetic.",
+  "fields": {
+   "character": {
+    "value": [
+     "animalic",
+     "musky",
+     "warm",
+     "sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Natural civet is a secretion of the perineal glands; recreated synthetically",
+    "basis": "sourced",
+    "src": [
+     "n5-civet",
+     "n5-civetone"
+    ]
+   },
+   "molecules": {
+    "value": "civetone",
+    "basis": "sourced",
+    "src": [
+     "n5-civetone"
+    ]
+   },
+   "origins": {
+    "value": [
+     "civets are kept in Ethiopia to collect the secretion"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-civet"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "ambroxan",
+  "name": "Ambroxan",
+  "family": "Synthetic",
+  "material": "synthetic",
+  "summary": "Kao's name for ambroxide, a key smell of ambergris, woody, musky and ambery. Usually made from clary sage sclareol.",
+  "fields": {
+   "character": {
+    "value": [
+     "ambery",
+     "woody",
+     "musky"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-ambrox"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Synthesis from sclareol, found in clary sage oil",
+    "basis": "sourced",
+    "src": [
+     "n5-ambrox"
+    ]
+   },
+   "molecules": {
+    "value": "Ambroxide",
+    "basis": "sourced",
+    "src": [
+     "n5-ambrox"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "hedione",
+  "name": "Hedione",
+  "family": "Synthetic",
+  "material": "synthetic",
+  "summary": "Methyl dihydrojasmonate, a light jasmine-like material that adds a dewy lift. Famous from Eau Sauvage (1966).",
+  "fields": {
+   "character": {
+    "value": [
+     "jasmine-like",
+     "fresh",
+     "citrusy",
+     "airy"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-hedione"
+    ]
+   },
+   "volatility": {
+    "value": "Moderate, through the middle of the wear",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "extraction": {
+    "value": "Synthesis",
+    "basis": "sourced",
+    "src": [
+     "n5-hedione"
+    ]
+   },
+   "molecules": {
+    "value": "Methyl dihydrojasmonate",
+    "basis": "sourced",
+    "src": [
+     "n5-hedione"
+    ]
+   },
+   "origins": {
+    "value": "Related jasmonate chemistry was worked out at Firmenich between 1957 and 1962",
+    "basis": "sourced",
+    "src": [
+     "n5-hedione"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "calone",
+  "name": "Calone",
+  "family": "Synthetic",
+  "material": "synthetic",
+  "summary": "The watery, marine, melon-like molecule found by Pfizer in 1966 that shaped the aquatic perfumes of the 1990s.",
+  "fields": {
+   "character": {
+    "value": [
+     "watery",
+     "marine",
+     "fresh",
+     "melon-like"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-calone",
+     "n5-seawater"
+    ]
+   },
+   "volatility": {
+    "value": "Moderate, through the middle of the wear",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "extraction": {
+    "value": "Synthesis",
+    "basis": "sourced",
+    "src": [
+     "n5-calone"
+    ]
+   },
+   "molecules": {
+    "value": "Methylbenzodioxepinone",
+    "basis": "sourced",
+    "src": [
+     "n5-calone"
+    ]
+   },
+   "origins": {
+    "value": "Discovered by Pfizer in 1966",
+    "basis": "sourced",
+    "src": [
+     "n5-calone"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "aldehyde",
+  "name": "Aldehyde",
+  "family": "Synthetic",
+  "material": "synthetic",
+  "summary": "A broad chemical class. In perfume it usually means fatty aldehydes that add a waxy, soapy, citrus-peel sparkle.",
+  "fields": {
+   "character": {
+    "value": [
+     "waxy",
+     "soapy",
+     "sparkling",
+     "citrus-peel"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, fades within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "extraction": {
+    "value": "Synthesis; many aldehydes also occur in essential oils",
+    "basis": "sourced",
+    "src": [
+     "n5-aldehyde"
+    ]
+   },
+   "molecules": {
+    "value": [
+     "decanal",
+     "undecanal",
+     "dodecanal"
+    ],
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "A chemical class; several individual aldehydes have their own IFRA standards, so check the specific molecule.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "ozonic-notes",
+  "name": "Ozonic Notes",
+  "family": "Synthetic",
+  "material": "accord",
+  "summary": "An effect suggesting fresh air after a storm, built from synthetics. It does not contain ozone gas.",
+  "fields": {
+   "character": {
+    "value": [
+     "airy",
+     "fresh",
+     "watery",
+     "sharp"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, fades within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "extraction": {
+    "value": "Recreated with synthetics such as Calone",
+    "basis": "sourced",
+    "src": [
+     "n5-aquatic"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "aquatic-notes",
+  "name": "Aquatic Notes",
+  "family": "Synthetic",
+  "material": "accord",
+  "summary": "A built impression of water, sea air or rain. No essence of water exists to extract.",
+  "fields": {
+   "character": {
+    "value": [
+     "watery",
+     "fresh",
+     "clean",
+     "marine"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-aquatic"
+    ]
+   },
+   "volatility": {
+    "value": "Moderate, through the middle of the wear",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "extraction": {
+    "value": "Synthetic accord, often with Calone",
+    "basis": "sourced",
+    "src": [
+     "n5-aquatic"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "marine-notes",
+  "name": "Marine Notes",
+  "family": "Synthetic",
+  "material": "accord",
+  "summary": "A sea-spray effect with salty, mineral and ozonic facets, assembled from synthetics.",
+  "fields": {
+   "character": {
+    "value": [
+     "salty",
+     "ozonic",
+     "watery",
+     "mineral"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-seawater"
+    ]
+   },
+   "volatility": {
+    "value": "Moderate, through the middle of the wear",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "extraction": {
+    "value": "Accord, typically around Calone and dihydromyrcenol",
+    "basis": "sourced",
+    "src": [
+     "n5-seawater"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "mineral-notes",
+  "name": "Mineral Notes",
+  "family": "Synthetic",
+  "material": "accord",
+  "summary": "An impression of stone, salt or wet pavement. Nothing is distilled from rock; it is composed.",
+  "fields": {
+   "character": {
+    "value": [
+     "stony",
+     "cool",
+     "salty",
+     "chalky"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-mineral"
+    ]
+   },
+   "volatility": {
+    "value": "Moderate, through the middle of the wear",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "extraction": {
+    "value": "Synthetic accord",
+    "basis": "sourced",
+    "src": [
+     "n5-mineral"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "metallic-notes",
+  "name": "Metallic Notes",
+  "family": "Synthetic",
+  "material": "accord",
+  "summary": "A cool, sharp, polished-surface effect made with a few synthetic molecules, aldehydes among them.",
+  "fields": {
+   "character": {
+    "value": [
+     "cool",
+     "sharp",
+     "metallic"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-metallic"
+    ]
+   },
+   "volatility": {
+    "value": "High, fades within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   },
+   "extraction": {
+    "value": "Synthetic accord",
+    "basis": "sourced",
+    "src": [
+     "n5-metallic"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "salty-notes",
+  "name": "Salty Notes",
+  "family": "Synthetic",
+  "material": "accord",
+  "summary": "Salt itself has almost no smell; the note suggests dried sea spray on skin with marine and ambery materials.",
+  "fields": {
+   "character": {
+    "value": [
+     "salty",
+     "mineral",
+     "marine",
+     "skin-like"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, through the middle of the wear",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "extraction": {
+    "value": "Accord, for example with ambroxide",
+    "basis": "sourced",
+    "src": [
+     "n5-seawater"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "airy-notes",
+  "name": "Airy Notes",
+  "family": "Synthetic",
+  "material": "accord",
+  "summary": "A marketing word for light, transparent, diffusive effects rather than a specific ingredient.",
+  "fields": {
+   "character": {
+    "value": [
+     "light",
+     "transparent",
+     "fresh"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "High, fades within the first hour or so",
+    "basis": "estimate",
+    "src": [],
+    "layer": "top"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "clean-notes",
+  "name": "Clean Notes",
+  "family": "Synthetic",
+  "material": "accord",
+  "summary": "The smell of fresh laundry as perfumers build it, mostly from synthetic musks and aldehydes.",
+  "fields": {
+   "character": {
+    "value": [
+     "clean",
+     "fresh",
+     "soft",
+     "soapy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Accord built with synthetic musks, which are widely used in detergents",
+    "basis": "sourced",
+    "src": [
+     "n5-smusk"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "soapy-notes",
+  "name": "Soapy Notes",
+  "family": "Synthetic",
+  "material": "accord",
+  "summary": "A toilet-soap impression, usually from fatty aldehydes, musks and florals.",
+  "fields": {
+   "character": {
+    "value": [
+     "soapy",
+     "clean",
+     "waxy",
+     "floral"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, through the middle of the wear",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "powder-notes",
+  "name": "Powder Notes",
+  "family": "Synthetic",
+  "material": "accord",
+  "summary": "A soft, dry, cosmetic effect like face powder, usually composed from iris, violet, heliotrope and musk materials.",
+  "fields": {
+   "character": {
+    "value": [
+     "powdery",
+     "soft",
+     "dry",
+     "sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "amyl-salicylate",
+  "name": "Amyl Salicylate",
+  "family": "Synthetic",
+  "material": "synthetic",
+  "summary": "A salicylate ester with a green, floral, slightly herbal smell long used in soaps and fougères.",
+  "fields": {
+   "character": {
+    "value": [
+     "green",
+     "floral",
+     "herbal",
+     "sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, through the middle of the wear",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "extraction": {
+    "value": "Synthesis",
+    "basis": "estimate",
+    "src": []
+   },
+   "molecules": {
+    "value": "Pentyl 2-hydroxybenzoate",
+    "basis": "sourced",
+    "src": [
+     "n5-eu"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Amyl Salicylate"
+    ],
+    "src": [
+     "n5-eu"
+    ]
+   }
+  }
+ },
+ {
+  "id": "cetalox",
+  "name": "Cetalox",
+  "family": "Synthetic",
+  "material": "synthetic",
+  "summary": "Firmenich's racemic ambroxide, a powerful ambery material with a strong woody side.",
+  "fields": {
+   "character": {
+    "value": [
+     "ambery",
+     "woody",
+     "dry"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-cetalox"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Synthesis",
+    "basis": "sourced",
+    "src": [
+     "n5-cetalox"
+    ]
+   },
+   "molecules": {
+    "value": "Racemic ambroxide",
+    "basis": "sourced",
+    "src": [
+     "n5-cetalox",
+     "n5-ambrox"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "ambrettolide",
+  "name": "Ambrettolide",
+  "family": "Synthetic",
+  "material": "synthetic",
+  "summary": "A large-ring musk lactone with a soft, fruity, ambrette-like smell.",
+  "fields": {
+   "character": {
+    "value": [
+     "musky",
+     "fruity",
+     "soft"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Synthesis",
+    "basis": "estimate",
+    "src": []
+   },
+   "molecules": {
+    "value": "A macrocyclic musk lactone",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "vanilla",
+  "name": "Vanilla",
+  "family": "Gourmand",
+  "material": "both",
+  "summary": "Cured pods of an orchid. Real vanilla holds many aroma compounds; most vanilla in scent is synthetic vanillin.",
+  "fields": {
+   "character": {
+    "value": [
+     "sweet",
+     "warm",
+     "creamy",
+     "balsamic"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "botanical": {
+    "value": "Vanilla planifolia and related species, family Orchidaceae",
+    "basis": "sourced",
+    "src": [
+     "n5-vanilla"
+    ]
+   },
+   "extraction": {
+    "value": "Pods are cured, then extracted; vanillin is also made from guaiacol or lignin",
+    "basis": "sourced",
+    "src": [
+     "n5-vanilla",
+     "n5-vanillin"
+    ]
+   },
+   "molecules": {
+    "value": "vanillin",
+    "basis": "sourced",
+    "src": [
+     "n5-vanillin"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Madagascar",
+     "Indonesia",
+     "Mexico and Central America"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-vanilla"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found for vanilla or vanillin; other constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Vanillin"
+    ],
+    "src": [
+     "n5-eu",
+     "n5-vanillin"
+    ]
+   }
+  }
+ },
+ {
+  "id": "tonka-bean",
+  "name": "Tonka Bean",
+  "family": "Gourmand",
+  "material": "natural",
+  "summary": "Seed of a South American tree, rich in coumarin: hay, almond and vanilla in one.",
+  "fields": {
+   "character": {
+    "value": [
+     "sweet",
+     "almond-like",
+     "hay-like",
+     "vanillic"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-dipteryx",
+     "n5-coumarin"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "botanical": {
+    "value": "Dipteryx odorata, family Fabaceae",
+    "basis": "sourced",
+    "src": [
+     "n5-dipteryx"
+    ]
+   },
+   "extraction": {
+    "value": "Solvent extraction of the cured seeds to an absolute",
+    "basis": "estimate",
+    "src": []
+   },
+   "molecules": {
+    "value": "coumarin",
+    "basis": "sourced",
+    "src": [
+     "n5-dipteryx"
+    ]
+   },
+   "origins": {
+    "value": [
+     "northern South America"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-dipteryx"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "The library lists a restriction for coumarin, the main odour constituent of tonka.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "chocolate",
+  "name": "Chocolate",
+  "family": "Gourmand",
+  "material": "accord",
+  "summary": "A gourmand effect of roasted cocoa, sugar and milk, often built from cocoa extracts and sweet aroma chemicals.",
+  "fields": {
+   "character": {
+    "value": [
+     "sweet",
+     "roasted",
+     "creamy",
+     "rich"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Accord; may include cocoa absolute",
+    "basis": "estimate",
+    "src": []
+   },
+   "origins": {
+    "value": [
+     "cocoa mostly from West Africa, chiefly Ivory Coast and Ghana"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-choc"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "caramel",
+  "name": "Caramel",
+  "family": "Gourmand",
+  "material": "accord",
+  "summary": "Burnt-sugar warmth, usually built with molecules such as ethyl maltol.",
+  "fields": {
+   "character": {
+    "value": [
+     "burnt sugar",
+     "sweet",
+     "buttery",
+     "warm"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Accord; ethyl maltol is widely used for gourmand effects",
+    "basis": "sourced",
+    "src": [
+     "n5-emaltol"
+    ]
+   },
+   "molecules": {
+    "value": "ethyl maltol",
+    "basis": "sourced",
+    "src": [
+     "n5-emaltol"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "coffee",
+  "name": "Coffee",
+  "family": "Gourmand",
+  "material": "both",
+  "summary": "Roasted seeds of the coffee plant. Roasting creates the bitter, dark aroma perfumers borrow.",
+  "fields": {
+   "character": {
+    "value": [
+     "roasted",
+     "bitter",
+     "dark",
+     "warm"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, through the middle of the wear",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Coffea arabica and Coffea canephora, family Rubiaceae",
+    "basis": "sourced",
+    "src": [
+     "n5-coffee"
+    ]
+   },
+   "extraction": {
+    "value": "Absolute or CO2 extract of roasted beans, often boosted with aroma chemicals",
+    "basis": "estimate",
+    "src": []
+   },
+   "origins": {
+    "value": [
+     "Brazil",
+     "Vietnam"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-coffee"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "cocoa",
+  "name": "Cocoa",
+  "family": "Gourmand",
+  "material": "both",
+  "summary": "Fermented and roasted cacao seeds, giving a dry, bitter, powdery chocolate smell.",
+  "fields": {
+   "character": {
+    "value": [
+     "dry",
+     "bitter",
+     "roasted",
+     "powdery"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "botanical": {
+    "value": "Theobroma cacao, family Malvaceae",
+    "basis": "sourced",
+    "src": [
+     "n5-cocoa"
+    ]
+   },
+   "extraction": {
+    "value": "Beans are fermented, dried and roasted; perfumery uses an absolute or extract",
+    "basis": "sourced",
+    "src": [
+     "n5-choc"
+    ]
+   },
+   "origins": {
+    "value": [
+     "native to the Amazon; West Africa now grows most"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-cocoa"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "honey",
+  "name": "Honey",
+  "family": "Gourmand",
+  "material": "both",
+  "summary": "Sweet, floral and faintly animalic, varying with the flowers the bees visit. Often recreated with aroma chemicals.",
+  "fields": {
+   "character": {
+    "value": [
+     "sweet",
+     "floral",
+     "waxy",
+     "animalic"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Recreated with aroma chemicals, sometimes with beeswax absolute",
+    "basis": "estimate",
+    "src": []
+   },
+   "molecules": {
+    "value": [
+     "2-phenylacetaldehyde",
+     "linalool oxide"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-honey"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "The library lists a restriction for phenylacetaldehyde, one aroma compound reported in some honeys.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "praline",
+  "name": "Praline",
+  "family": "Gourmand",
+  "material": "accord",
+  "summary": "Nuts cooked with sugar, evoked by nutty and caramel materials. There is no praline extract in the usual palette.",
+  "fields": {
+   "character": {
+    "value": [
+     "nutty",
+     "caramelised",
+     "sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Accord",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "almond",
+  "name": "Almond",
+  "family": "Gourmand",
+  "material": "accord",
+  "summary": "The marzipan-like smell comes from benzaldehyde, found in bitter almond oil and mostly made synthetically.",
+  "fields": {
+   "character": {
+    "value": [
+     "marzipan-like",
+     "cherry",
+     "sweet",
+     "bitter"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-benz"
+    ]
+   },
+   "volatility": {
+    "value": "Moderate, through the middle of the wear",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Prunus dulcis (syn. Prunus amygdalus), family Rosaceae",
+    "basis": "sourced",
+    "src": [
+     "n5-almond"
+    ]
+   },
+   "extraction": {
+    "value": "Benzaldehyde from bitter almond oil, or made from toluene",
+    "basis": "sourced",
+    "src": [
+     "n5-benz"
+    ]
+   },
+   "molecules": {
+    "value": "benzaldehyde",
+    "basis": "sourced",
+    "src": [
+     "n5-benz"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "The library lists a restriction for benzaldehyde, the main odorant of bitter almond.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Benzaldehyde"
+    ],
+    "src": [
+     "n5-eu",
+     "n5-benz"
+    ]
+   }
+  }
+ },
+ {
+  "id": "hazelnut",
+  "name": "Hazelnut",
+  "family": "Gourmand",
+  "material": "accord",
+  "summary": "A toasted-nut effect. Filbertone, the key flavour compound of hazelnuts, is used in perfumery.",
+  "fields": {
+   "character": {
+    "value": [
+     "nutty",
+     "toasted",
+     "sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, through the middle of the wear",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Corylus avellana, family Betulaceae",
+    "basis": "sourced",
+    "src": [
+     "n5-hazel"
+    ]
+   },
+   "extraction": {
+    "value": "Accord with synthetic nutty molecules",
+    "basis": "estimate",
+    "src": []
+   },
+   "molecules": {
+    "value": "filbertone",
+    "basis": "sourced",
+    "src": [
+     "n5-filb"
+    ]
+   },
+   "origins": {
+    "value": [
+     "Turkey is the largest producer of the nut"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-hazel"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "pistachio",
+  "name": "Pistachio",
+  "family": "Gourmand",
+  "material": "accord",
+  "summary": "A creamy green-nut fantasy, composed with almond-like and nutty materials.",
+  "fields": {
+   "character": {
+    "value": [
+     "nutty",
+     "creamy",
+     "green",
+     "sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, through the middle of the wear",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Pistacia vera, family Anacardiaceae",
+    "basis": "sourced",
+    "src": [
+     "n5-pist"
+    ]
+   },
+   "extraction": {
+    "value": "Accord",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "chestnut",
+  "name": "Chestnut",
+  "family": "Gourmand",
+  "material": "accord",
+  "summary": "A warm, floury, roasted-nut impression, recreated rather than extracted.",
+  "fields": {
+   "character": {
+    "value": [
+     "roasted",
+     "sweet",
+     "floury",
+     "woody"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, through the middle of the wear",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Castanea sativa and related species, family Fagaceae",
+    "basis": "sourced",
+    "src": [
+     "n5-chestnut"
+    ]
+   },
+   "extraction": {
+    "value": "Accord",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "marzipan",
+  "name": "Marzipan",
+  "family": "Gourmand",
+  "material": "accord",
+  "summary": "Sugar and almond paste, evoked mainly through the bitter-almond molecule benzaldehyde.",
+  "fields": {
+   "character": {
+    "value": [
+     "almond",
+     "sweet",
+     "soft"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, through the middle of the wear",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "extraction": {
+    "value": "Accord built around almond notes",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "Versions built on benzaldehyde fall under the library's restriction for it.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Benzaldehyde"
+    ],
+    "src": [
+     "n5-eu",
+     "n5-benz"
+    ]
+   }
+  }
+ },
+ {
+  "id": "nougat",
+  "name": "Nougat",
+  "family": "Gourmand",
+  "material": "accord",
+  "summary": "Honey, sugar, egg white and nuts as one gourmand accord.",
+  "fields": {
+   "character": {
+    "value": [
+     "honeyed",
+     "nutty",
+     "sweet",
+     "creamy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Accord",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "toffee",
+  "name": "Toffee",
+  "family": "Gourmand",
+  "material": "accord",
+  "summary": "Cooked sugar and butter, a chewy caramel effect composed from sweet molecules.",
+  "fields": {
+   "character": {
+    "value": [
+     "buttery",
+     "burnt sugar",
+     "rich"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Accord",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "butterscotch",
+  "name": "Butterscotch",
+  "family": "Gourmand",
+  "material": "accord",
+  "summary": "Brown sugar and butter, rendered with caramel and creamy materials.",
+  "fields": {
+   "character": {
+    "value": [
+     "buttery",
+     "brown sugar",
+     "sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Accord",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "maple-syrup",
+  "name": "Maple Syrup",
+  "family": "Gourmand",
+  "material": "accord",
+  "summary": "Boiled tree sap, whose flavour leans on furanones and maltol. Perfumers recreate it.",
+  "fields": {
+   "character": {
+    "value": [
+     "sweet",
+     "woody",
+     "burnt sugar"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Accord",
+    "basis": "estimate",
+    "src": []
+   },
+   "molecules": {
+    "value": [
+     "maple furanone",
+     "strawberry furanone",
+     "maltol"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-maple"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "constituent",
+    "detail": "The library lists a restriction for 4-hydroxy-2,5-dimethyl-3(2H)-furanone (strawberry furanone), one of the flavour compounds named for maple syrup.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "condensed-milk",
+  "name": "Condensed Milk",
+  "family": "Gourmand",
+  "material": "accord",
+  "summary": "Thick, cooked, sweetened milk, composed with lactones and caramel materials.",
+  "fields": {
+   "character": {
+    "value": [
+     "milky",
+     "sweet",
+     "cooked",
+     "creamy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Accord",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "whipped-cream",
+  "name": "Whipped Cream",
+  "family": "Gourmand",
+  "material": "accord",
+  "summary": "A light, sweet dairy effect made from lactones and vanillic materials.",
+  "fields": {
+   "character": {
+    "value": [
+     "creamy",
+     "airy",
+     "sweet",
+     "vanillic"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, through the middle of the wear",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "extraction": {
+    "value": "Accord",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "custard",
+  "name": "Custard",
+  "family": "Gourmand",
+  "material": "accord",
+  "summary": "Milk and egg yolk with vanilla, suggested by creamy and vanillic materials.",
+  "fields": {
+   "character": {
+    "value": [
+     "creamy",
+     "vanillic",
+     "soft",
+     "sweet"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Accord",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "creme-brulee",
+  "name": "Crème Brûlée",
+  "family": "Gourmand",
+  "material": "accord",
+  "summary": "Vanilla custard under a burnt-sugar crust, built as a two-part creamy and caramel accord.",
+  "fields": {
+   "character": {
+    "value": [
+     "creamy",
+     "burnt sugar",
+     "vanillic"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Accord",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "cotton-candy",
+  "name": "Cotton Candy",
+  "family": "Gourmand",
+  "material": "accord",
+  "summary": "Spun sugar, commonly evoked with ethyl maltol.",
+  "fields": {
+   "character": {
+    "value": [
+     "spun sugar",
+     "sweet",
+     "fruity-jammy"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Accord around ethyl maltol",
+    "basis": "sourced",
+    "src": [
+     "n5-emaltol"
+    ]
+   },
+   "molecules": {
+    "value": "ethyl maltol",
+    "basis": "sourced",
+    "src": [
+     "n5-emaltol"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "marshmallow",
+  "name": "Marshmallow",
+  "family": "Gourmand",
+  "material": "accord",
+  "summary": "The soft sugar confection, not the marsh-mallow plant that inspired it.",
+  "fields": {
+   "character": {
+    "value": [
+     "sweet",
+     "soft",
+     "powdery",
+     "vanillic"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Accord of vanillic, sugary and musky materials",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "licorice",
+  "name": "Licorice",
+  "family": "Gourmand",
+  "material": "both",
+  "summary": "Sweet, aromatic root of a legume; the anise-like side is often reinforced with anethole.",
+  "fields": {
+   "character": {
+    "value": [
+     "sweet",
+     "anise-like",
+     "dark",
+     "woody"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Moderate, through the middle of the wear",
+    "basis": "estimate",
+    "src": [],
+    "layer": "heart"
+   },
+   "botanical": {
+    "value": "Glycyrrhiza glabra, family Fabaceae",
+    "basis": "sourced",
+    "src": [
+     "n5-liq"
+    ]
+   },
+   "extraction": {
+    "value": "Root extract, often with synthetic support",
+    "basis": "estimate",
+    "src": []
+   },
+   "molecules": {
+    "value": "anethole among a complex mix of volatiles",
+    "basis": "sourced",
+    "src": [
+     "n5-liq"
+    ]
+   },
+   "origins": {
+    "value": [
+     "native to West and tropical Asia, North Africa and southern Europe"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-liq"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found for liquorice or anethole; other constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "checked",
+    "names": [
+     "Anethole"
+    ],
+    "src": [
+     "n5-eu",
+     "n5-liq"
+    ]
+   }
+  }
+ },
+ {
+  "id": "dark-chocolate",
+  "name": "Dark Chocolate",
+  "family": "Gourmand",
+  "material": "accord",
+  "summary": "The bitter, cocoa-heavy side of chocolate with little milk or sugar.",
+  "fields": {
+   "character": {
+    "value": [
+     "bitter",
+     "roasted",
+     "dense",
+     "dry"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Accord, often with cocoa absolute",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "leather",
+  "name": "Leather",
+  "family": "Animalic",
+  "material": "accord",
+  "summary": "The smell of tanned hide, composed in perfume from smoky, tarry and green-bitter materials.",
+  "fields": {
+   "character": {
+    "value": [
+     "smoky",
+     "dry",
+     "tarry",
+     "warm"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Accord; isobutyl quinoline, birch tar and castoreum effects are typical",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Formula varies by supplier. The library does list standards for birch wood pyrolysate, cade oil and styrax, materials that may be used for leather effects.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "suede",
+  "name": "Suede",
+  "family": "Animalic",
+  "material": "accord",
+  "summary": "A softer, velvety leather effect. It is composed, not extracted from hides.",
+  "fields": {
+   "character": {
+    "value": [
+     "soft",
+     "velvety",
+     "powdery",
+     "warm"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-suedeg"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Synthetic accord",
+    "basis": "sourced",
+    "src": [
+     "n5-suedeg"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "castoreum",
+  "name": "Castoreum",
+  "family": "Animalic",
+  "material": "both",
+  "summary": "Secretion from the castor sacs of beavers, used for leathery warmth. Now often recreated.",
+  "fields": {
+   "character": {
+    "value": [
+     "leathery",
+     "warm",
+     "animalic",
+     "smoky"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-castor"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "botanical": {
+    "value": "From beavers, genus Castor (animal material)",
+    "basis": "sourced",
+    "src": [
+     "n5-castor"
+    ]
+   },
+   "extraction": {
+    "value": "Alcohol extraction of dried, aged castor sacs",
+    "basis": "sourced",
+    "src": [
+     "n5-castor"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "civet",
+  "name": "Civet",
+  "family": "Animalic",
+  "material": "both",
+  "summary": "The secretion of the African civet, intense when neat and radiant when very dilute. Mostly replaced by synthetics.",
+  "fields": {
+   "character": {
+    "value": [
+     "animalic",
+     "musky",
+     "warm"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "botanical": {
+    "value": "From the African civet, Civettictis civetta (animal material)",
+    "basis": "sourced",
+    "src": [
+     "n5-civet"
+    ]
+   },
+   "extraction": {
+    "value": "Collected from the perineal glands; recreated synthetically",
+    "basis": "sourced",
+    "src": [
+     "n5-civet"
+    ]
+   },
+   "molecules": {
+    "value": "civetone",
+    "basis": "sourced",
+    "src": [
+     "n5-civetone"
+    ]
+   },
+   "origins": {
+    "value": [
+     "civets are kept in Ethiopia to collect the secretion"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-civet"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "hyraceum",
+  "name": "Hyraceum",
+  "family": "Animalic",
+  "material": "natural",
+  "summary": "Fossilised urine and faeces of the rock hyrax, tinctured for a deep musky, fermented note.",
+  "fields": {
+   "character": {
+    "value": [
+     "fermented",
+     "musky",
+     "leathery",
+     "tobacco-like"
+    ],
+    "basis": "sourced",
+    "src": [
+     "n5-hyrax"
+    ]
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "botanical": {
+    "value": "From the Cape hyrax, Procavia capensis (animal deposit)",
+    "basis": "sourced",
+    "src": [
+     "n5-castor"
+    ]
+   },
+   "extraction": {
+    "value": "Tincture in alcohol",
+    "basis": "estimate",
+    "src": []
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "none-found",
+    "detail": "No standard found under this name; constituents may still be restricted.",
+    "src": [
+     "n5-ifra"
+    ]
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "musk-animalic",
+  "name": "Musk (animalic)",
+  "family": "Animalic",
+  "material": "accord",
+  "summary": "The warm, dirty side of old natural musk, rebuilt with synthetic musks and animal-like materials.",
+  "fields": {
+   "character": {
+    "value": [
+     "animalic",
+     "warm",
+     "earthy",
+     "salty-skin"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   },
+   "extraction": {
+    "value": "Accord; natural musk has been largely replaced by synthetics",
+    "basis": "sourced",
+    "src": [
+     "n5-musk"
+    ]
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "hide",
+  "name": "Hide",
+  "family": "Animalic",
+  "material": "accord",
+  "summary": "A raw, untreated-skin take on leather. A fantasy note with no single material.",
+  "fields": {
+   "character": {
+    "value": [
+     "raw",
+     "leathery",
+     "animalic",
+     "dry"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "fur",
+  "name": "Fur",
+  "family": "Animalic",
+  "material": "accord",
+  "summary": "An impression of warm pelt, usually musk, castoreum-like and amber materials together.",
+  "fields": {
+   "character": {
+    "value": [
+     "warm",
+     "musky",
+     "animalic",
+     "soft"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ },
+ {
+  "id": "horse-saddle",
+  "name": "Horse Saddle",
+  "family": "Animalic",
+  "material": "accord",
+  "summary": "Worn leather with a suggestion of warm animal and hay, composed by the perfumer.",
+  "fields": {
+   "character": {
+    "value": [
+     "leathery",
+     "animalic",
+     "hay-like",
+     "warm"
+    ],
+    "basis": "estimate",
+    "src": []
+   },
+   "volatility": {
+    "value": "Low, lasts into the dry-down",
+    "basis": "estimate",
+    "src": [],
+    "layer": "base"
+   }
+  },
+  "safety": {
+   "ifra": {
+    "status": "not-checked",
+    "detail": "Accord or fantasy note with no defined material; the formula varies by supplier, so it was not checked.",
+    "src": []
+   },
+   "allergens": {
+    "status": "not-checked",
+    "names": [],
+    "src": []
+   }
+  }
+ }
+]

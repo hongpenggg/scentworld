@@ -230,13 +230,6 @@
   "kind": "journalism",
   "verified": "search"
  },
- "t2c-lorenzigo-mercado": {
-  "title": "Mercado Central de Fortaleza: Honest Shopping Guide",
-  "publisher": "LorenziGo",
-  "url": "https://lorenzigo.com/mercado-central-fortaleza-shopping-guide/",
-  "kind": "travel",
-  "verified": "search"
- },
  "t2c-opovo-mercados": {
   "title": "Mercados públicos de Fortaleza proporcionam vivência cultural na cidade",
   "publisher": "O Povo",
@@ -263,13 +256,6 @@
   "publisher": "Alcaldía de Santiago de Cali",
   "url": "https://www.cali.gov.co/turismo/publicaciones/178038/jardin-botanico-de-cali-un-nuevo-atractivo-natural-en-la-sucursal-del-cielo/",
   "kind": "official",
-  "verified": "search"
- },
- "t2c-avygeo-algiers": {
-  "title": "Things to do in Algiers",
-  "publisher": "Avygeo",
-  "url": "https://www.avygeo.com/en/guide/africa/algeria/83-algiers",
-  "kind": "travel",
   "verified": "search"
  },
  "t2c-arrivalguides-hamma": {
@@ -377,24 +363,10 @@
   "kind": "travel",
   "verified": "search"
  },
- "t2c-takeyourbackpack-akodessawa": {
-  "title": "Akodésséwa Fetish Market guide",
-  "publisher": "Take Your Backpack",
-  "url": "https://www.takeyourbackpack.com/backpacking-in-togo/visit-akodessewa-fetish-market/",
-  "kind": "travel",
-  "verified": "search"
- },
- "t2c-audiala-lome": {
-  "title": "Lomé, Togo: travel guide",
-  "publisher": "Audiala",
-  "url": "https://audiala.com/en/togo/lome",
-  "kind": "travel",
-  "verified": "search"
- },
  "t2c-oncuba-malecon": {
-  "title": "Havana Malecón: essential threshold of the sea",
+  "title": "The Malecón seawall",
   "publisher": "OnCuba News",
-  "url": "https://oncubanews.com/en/chronicles/havana-malecon-essential-threshold-sea/",
+  "url": "https://oncubanews.com/en/magazine-articles/malecon-seawall/",
   "kind": "journalism",
   "verified": "search"
  },
@@ -559,13 +531,6 @@
   "kind": "official",
   "verified": "search"
  },
- "t2c-primicias-panama": {
-  "title": "La calle Panamá, nuevo Rincón Mágico",
-  "publisher": "Primicias",
-  "url": "https://primicias.ec/guayaquil/calle-panama-rincon-magico-puente-historia-potencial-centro-82894",
-  "kind": "journalism",
-  "verified": "search"
- },
  "t2c-elcomercio-mercados": {
   "title": "Recorriendo los mercados de Quito",
   "publisher": "El Comercio",
@@ -593,5 +558,26 @@
   "url": "https://www.lonelyplanet.com/dominican-republic/santo-domingo/attractions/jardin-botanico-nacional/a/poi-sig/1182235/358037",
   "kind": "travel",
   "verified": "search"
+ },
+ "t2c-wikipedia-akodessawa": {
+  "title": "Akodessawa Fetish Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Akodessawa_Fetish_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2c-wikipedia-lome-market": {
+  "title": "Lomé Grand Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lom%C3%A9_Grand_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2c-wikipedia-casbah": {
+  "title": "Casbah of Algiers",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Casbah_of_Algiers",
+  "kind": "reference",
+  "verified": "page"
  }
 }

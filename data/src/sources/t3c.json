@@ -1,0 +1,674 @@
+{
+ "t3c-wikipedia-dantokpa": {
+  "title": "Dantokpa Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Dantokpa_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-wikipedia-okavango": {
+  "title": "Okavango Delta",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Okavango_Delta",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-cepf-kibira": {
+  "title": "Final report: conservation around Kibira National Park",
+  "publisher": "Critical Ecosystem Partnership Fund",
+  "url": "https://www.cepf.net/sites/default/files/final-report-63362.pdf",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3c-wikipedia-muramvya": {
+  "title": "Muramvya",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Muramvya",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-wikipedia-cha-das-caldeiras": {
+  "title": "Chã das Caldeiras",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ch%C3%A3_das_Caldeiras",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-barista-fogo": {
+  "title": "Ilha do Fogo is a volcanic paradise of coffee and wine",
+  "publisher": "Barista Magazine",
+  "url": "https://www.baristamagazine.com/ilha-do-fogo-is-a-volcanic-paradise-of-coffee-wine/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3c-qz-penja": {
+  "title": "The world’s best peppercorn comes from a volcanic valley in central Africa",
+  "publisher": "Quartz",
+  "url": "https://qz.com/africa/690362/the-worlds-best-peppercorn-comes-from-a-volcanic-valley-in-central-africa",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3c-wikipedia-penja-pepper": {
+  "title": "Penja pepper",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Penja_pepper",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-terreexotique-penja": {
+  "title": "Cameroon Penja pepper",
+  "publisher": "Terre Exotique",
+  "url": "https://www.terreexotique.com/blog/cameroon-penja-pepper",
+  "kind": "trade",
+  "verified": "search"
+ },
+ "t3c-afar-dzanga": {
+  "title": "Dzanga Bai is one of the most surreal wildlife experiences",
+  "publisher": "AFAR",
+  "url": "https://www.afar.com/magazine/dzanga-bai-is-one-of-the-most-surreal-wildlife-experiences",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-wikipedia-dzanga": {
+  "title": "Dzanga-Sangha Special Reserve",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Dzanga-Sangha_Special_Reserve",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-plos-dzanga": {
+  "title": "Forest elephant demography at Dzanga Bai",
+  "publisher": "PubMed Central",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3873458",
+  "kind": "scholarly",
+  "verified": "search"
+ },
+ "t3c-lp-ndjamena-grand-marche": {
+  "title": "Grand Marché",
+  "publisher": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/points-of-interest/grand-marche/438510",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-biolandes-comoros": {
+  "title": "Biolandes HEC in the Comoros",
+  "publisher": "Biolandes",
+  "url": "https://biolandes.com/en/biolandes-hec-in-the-comoros/",
+  "kind": "brand",
+  "verified": "search"
+ },
+ "t3c-wikipedia-domoni": {
+  "title": "Domoni",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Domoni",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-wikipedia-anjouan": {
+  "title": "Anjouan",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Anjouan",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-lp-poto-poto": {
+  "title": "Marché Poto-Poto",
+  "publisher": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/points-of-interest/marche-poto-poto/1326581",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-culturetrip-poto-poto": {
+  "title": "The best things to see and do at Poto Poto Market",
+  "publisher": "Culture Trip",
+  "url": "https://theculturetrip.com/africa/articles/the-best-things-to-see-and-do-at-poto-poto-market-congo",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-wikipedia-lake-assal": {
+  "title": "Lake Assal (Djibouti)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lake_Assal_%28Djibouti%29",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-wikipedia-bioko": {
+  "title": "Bioko",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bioko",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-fao-bioko-cocoa": {
+  "title": "An island of chocolate gold",
+  "publisher": "Food and Agriculture Organization",
+  "url": "https://www.fao.org/newsroom/story/an-island-of-chocolate-gold/en",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3c-atlasobscura-medeber": {
+  "title": "Medeber Market",
+  "publisher": "Atlas Obscura",
+  "url": "https://atlasobscura.com/places/medeber-market",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-inquirer-medeber": {
+  "title": "We don’t waste a thing",
+  "publisher": "The Philadelphia Inquirer",
+  "url": "https://www.inquirer.com/philly/world_us/20071221_We_dont_waste_a_thing.html",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3c-lp-manzini-market": {
+  "title": "Manzini Market",
+  "publisher": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/points-of-interest/manzini-market/1310551",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-wikipedia-manzini": {
+  "title": "Manzini, Eswatini",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Manzini,_Eswatini",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-wikipedia-mont-bouet": {
+  "title": "Mont-Bouët",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mont-Bou%C3%ABt",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-accessgambia-tanji": {
+  "title": "Tanji fishing village",
+  "publisher": "AccessGambia",
+  "url": "https://www.accessgambia.com/information/tanje-fishing-village.html",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-wikipedia-tanji": {
+  "title": "Tanji",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Tanji",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-streetnet-madina": {
+  "title": "Profile of women market traders in Guinea",
+  "publisher": "StreetNet International",
+  "url": "https://streetnet.org.za/?p=21587",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3c-wikipedia-madina": {
+  "title": "Marché Madina (Conakry)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/March%C3%A9_Madina_(Conakry)",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "t3c-tybp-bandim": {
+  "title": "Visit Mercado de Bandim",
+  "publisher": "Take Your Backpack",
+  "url": "https://www.takeyourbackpack.com/backpacking-in-guinea-bissau/visit-mercado-de-bandim/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-wikipedia-semonkong": {
+  "title": "Semonkong",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Semonkong",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-pmc-lesotho-fuel": {
+  "title": "Biomass fuel use in rural Lesotho",
+  "publisher": "PubMed Central",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11386013",
+  "kind": "scholarly",
+  "verified": "search"
+ },
+ "t3c-dailysabah-lesotho": {
+  "title": "Life moves slowly with horses, donkeys in highlands of Lesotho",
+  "publisher": "Daily Sabah",
+  "url": "https://www.dailysabah.com/life/travel/life-moves-slowly-with-horses-donkeys-in-highlands-of-lesotho",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3c-wikipedia-harbel": {
+  "title": "Harbel",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Harbel",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-wikipedia-ghadames": {
+  "title": "Ghadames",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ghadames",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-ethicaltraveler-antalaha": {
+  "title": "Antalaha, Madagascar",
+  "publisher": "Ethical Traveler",
+  "url": "https://ethicaltraveler.org/2014/07/antalaha-madagascar/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-wikipedia-antalaha": {
+  "title": "Antalaha",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Antalaha",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-wikipedia-mulanje": {
+  "title": "Mulanje",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mulanje",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-wikipedia-nouakchott-fish": {
+  "title": "Nouakchott fish market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nouakchott_fish_market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-lp-nouakchott-port": {
+  "title": "Port de Pêche",
+  "publisher": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/points-of-interest/port-de-peche/423015",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-lp-port-louis-market": {
+  "title": "Central Market",
+  "publisher": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/points-of-interest/central-market/1344608",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-mautourco-bazar": {
+  "title": "Bazar Port Louis",
+  "publisher": "Mautourco",
+  "url": "https://mautourco.com/bazar-port-louis/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-afar-maputo-market": {
+  "title": "Maputo Central Market",
+  "publisher": "AFAR",
+  "url": "https://www.afar.com/places/maputo-central-market-maputo",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-africafreak-cape-cross": {
+  "title": "Cape Cross Seal Reserve: a smelly encounter",
+  "publisher": "Africa Freak",
+  "url": "https://africafreak.com/cape-cross",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-wikipedia-cape-cross": {
+  "title": "Cape Cross",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cape_Cross",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-wikipedia-agadez": {
+  "title": "Agadez",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Agadez",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-bradshaw-salt": {
+  "title": "Tuareg salt caravans",
+  "publisher": "Bradshaw Foundation",
+  "url": "https://www.bradshawfoundation.com/africa/tuareg_salt_caravans",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "t3c-culturetrip-kimironko": {
+  "title": "An essential guide to Kimironko Market in Kigali",
+  "publisher": "Culture Trip",
+  "url": "https://theculturetrip.com/africa/rwanda/articles/an-essential-guide-to-kimironko-market-in-kigali",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-wikipedia-monte-cafe": {
+  "title": "Monte Café",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Monte_Caf%C3%A9",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-imvf-cacao-route": {
+  "title": "Rota do cacau do sul: information panels",
+  "publisher": "Instituto Marquês de Valle Flôr",
+  "url": "https://www.imvf.org/wp-content/uploads/2026/06/placas-informativas-rota-cacau-do-sul.pdf",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3c-unesco-rocas": {
+  "title": "World Heritage document on São Tomé roças",
+  "publisher": "UNESCO",
+  "url": "https://whc.unesco.org/document/224462",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3c-culturetrip-victoria-market": {
+  "title": "An essential guide to the Seychelles’ Victoria Market",
+  "publisher": "Culture Trip",
+  "url": "https://theculturetrip.com/africa/seychelles/articles/an-essential-guide-to-the-seychelles-victoria-market",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-wikipedia-selwyn-market": {
+  "title": "Sir Selwyn Selwyn-Clarke Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Sir_Selwyn_Selwyn-Clarke_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-tybp-big-market": {
+  "title": "Visit Big Market",
+  "publisher": "Take Your Backpack",
+  "url": "https://www.takeyourbackpack.com/backpacking-in-sierra-leone/visit-big-market/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-youngpioneer-juba": {
+  "title": "Konyo Konyo market, Juba",
+  "publisher": "Young Pioneer Tours",
+  "url": "https://www.youngpioneertours.com/?p=2928488",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-lp-attarine": {
+  "title": "Souq El Attarine",
+  "publisher": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/points-of-interest/souq-el-attarine/1578862",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-wikipedia-attarine": {
+  "title": "Souk El Attarine",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Souk_El_Attarine",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-wikipedia-nakasero": {
+  "title": "Nakasero Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nakasero_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-wikipedia-mbare-musika": {
+  "title": "Mbare Musika",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mbare_Musika",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-wikipedia-nosy-be": {
+  "title": "Nosy Be",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nosy_Be",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-lp-lemuria-land": {
+  "title": "Lemuria Land",
+  "publisher": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/points-of-interest/lemuria-land/1436735",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-reunion-geranium": {
+  "title": "Bourbon geranium",
+  "publisher": "Réunion Island Tourism",
+  "url": "https://en.reunion.fr/discover/gastronomy/fragrances-and-spices/bourbon-geranium/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3c-reunion-maison-geranium": {
+  "title": "La Maison du Géranium",
+  "publisher": "Réunion Island Tourism",
+  "url": "https://en.reunion.fr/offers/maison-du-geranium-la-saint-paul-en-559909/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3c-aramco-zanzibar-cloves": {
+  "title": "Zanzibar: cloves and stone",
+  "publisher": "Aramco World",
+  "url": "https://archive.aramcoworld.com/issue/201102/zanzibar.cloves.and.stone.htm",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3c-wikipedia-chake-chake": {
+  "title": "Chake-Chake",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Chake-Chake",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-wikipedia-chouara": {
+  "title": "Chouara Tannery",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Chouara_Tannery",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-afar-spice-market": {
+  "title": "Spice Market",
+  "publisher": "AFAR",
+  "url": "https://www.afar.com/places/spice-market-marrakesh",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-mwn-rahba-kedima": {
+  "title": "Marrakech’s Rahba Kedima among top global spice markets",
+  "publisher": "Morocco World News",
+  "url": "https://www.moroccoworldnews.com/2022/04/348628/national-geographic-marrakechs-rahba-kedima-top-global-spice-market",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3c-wikipedia-jemaa": {
+  "title": "Jemaa el-Fnaa",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jemaa_el-Fnaa",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-gulftoday-roses": {
+  "title": "Hard but sweet smelling slog in Morocco’s Valley of the Roses",
+  "publisher": "Gulf Today",
+  "url": "https://gulftoday.ae/Lifestyle/2021/05/04/Hard-but-sweet-smelling-slog-in-Moroccos-Valley-of-the-Roses",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3c-wikipedia-kalaat": {
+  "title": "Kalaat M’Gouna",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kalaat_M%27Gouna",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-almonitor-jasmine": {
+  "title": "How Egypt’s jasmine village became a global flower producer",
+  "publisher": "Al-Monitor",
+  "url": "https://app.al-monitor.com/originals/2022/01/how-egypts-jasmine-village-became-global-flower-producer",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3c-egyptianstreets-beloula": {
+  "title": "Shubra Beloula, the tiny Egyptian village behind the world’s perfumes",
+  "publisher": "Egyptian Streets",
+  "url": "https://egyptianstreets.com/2025/09/29/shubra-beloula-the-tiny-egyptian-village-behind-the-worlds-perfumes/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3c-bamwor-qutur": {
+  "title": "Qutur, Egypt",
+  "publisher": "Bamwor",
+  "url": "https://bamwor.com/en/countries/egypt/cities/qutur",
+  "kind": "dataset",
+  "verified": "search"
+ },
+ "t3c-wander-harar-khat": {
+  "title": "High in Harar: chewing khat in Ethiopia’s ancient walled city",
+  "publisher": "Museum of Wander",
+  "url": "https://museumofwander.com/khat-in-harar-ethiopia-photo-essay/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-wikipedia-harar": {
+  "title": "Harar",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Harar",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-coffeecollective-ethiopia": {
+  "title": "Going to origin: Ethiopia",
+  "publisher": "The Coffee Collective",
+  "url": "https://coffeecollective.dk/blogs/stories/going-to-origin-ethiopia",
+  "kind": "trade",
+  "verified": "search"
+ },
+ "t3c-wikipedia-yirgacheffe": {
+  "title": "Yirgacheffe",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Yirgacheffe",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-openagrar-rooibos": {
+  "title": "Production and quality aspects of rooibos tea and related products: a review",
+  "publisher": "Journal of Applied Botany and Food Quality",
+  "url": "https://ojs.openagrar.de/index.php/JABFQ/article/view/2173",
+  "kind": "scholarly",
+  "verified": "search"
+ },
+ "t3c-wikipedia-clanwilliam": {
+  "title": "Clanwilliam, Western Cape",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Clanwilliam,_Western_Cape",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-sanbi-pelargonium-koppie": {
+  "title": "Pelargonium betulinum on the Koppie",
+  "publisher": "South African National Biodiversity Institute",
+  "url": "https://www.sanbi.org/gardens/kirstenboch/history/kirstenbosch-nbg-pelargonium-koppie/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3c-sanbi-fragrant-plants": {
+  "title": "Fragrant plants in the garden",
+  "publisher": "South African National Biodiversity Institute",
+  "url": "https://pza.sanbi.org/sites/default/files/info_library/Fragrant%20plants%20in%20the%20garden%20PZA%20web%20article.pdf",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3c-wikipedia-kirstenbosch": {
+  "title": "Kirstenbosch National Botanical Garden",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kirstenbosch_National_Botanical_Garden",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-standard-kericho-tea": {
+  "title": "Tasting is my cup of tea",
+  "publisher": "The Standard",
+  "url": "https://www.standardmedia.co.ke/the-standard/article/2000032391/tasting-is-my-cup-of-tea",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3c-standard-kericho-town": {
+  "title": "Exploring Kericho, the countryside of majestic wonders",
+  "publisher": "The Standard",
+  "url": "https://www.standardmedia.co.ke/evewoman/living/article/2001456036/exploring-kericho-the-countryside-of-majestic-wonders",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3c-africanews-nabeul": {
+  "title": "Nabeul, the Tunisian capital of orange blossom water",
+  "publisher": "Africanews",
+  "url": "https://www.africanews.com/2022/05/22/nabeul-the-tunisian-capital-of-orange-blossom-water",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3c-allafrica-nabeul": {
+  "title": "Tunisie: Nabeul se parfume au printemps",
+  "publisher": "AllAfrica",
+  "url": "https://fr.allafrica.com/stories/202603220124.html",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3c-wikipedia-nabeul": {
+  "title": "Nabeul",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nabeul",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-lp-essaouira-shopping": {
+  "title": "Shopping in Essaouira: where to buy what",
+  "publisher": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/morocco/the-atlantic-coast/essaouira/travel-tips-and-articles/shopping-in-essaouira-where-to-buy-what/40625c8c-8a11-5710-a052-1479d276b008",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-trufflepig-essaouira": {
+  "title": "Essaouira: the old souks and the sea",
+  "publisher": "Trufflepig",
+  "url": "https://trufflepig.com/the-old-souks-and-the-sea/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-conversation-grogue": {
+  "title": "Inside the grogue wars of Cabo Verde",
+  "publisher": "The Conversation",
+  "url": "https://theconversation.com/inside-the-grogue-wars-of-cabo-verde-206978",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3c-wikipedia-paul": {
+  "title": "Paul, Cape Verde",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Paul%2C_Cape_Verde",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3c-lp-jardin-du-roi": {
+  "title": "Le Jardin du Roi",
+  "publisher": "Lonely Planet",
+  "url": "https://www.nonprod.lonelyplanet.com/points-of-interest/le-jardin-du-roi/1344688",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-aaa-jardin-du-roi": {
+  "title": "Le Jardin du Roi Spice Garden",
+  "publisher": "AAA",
+  "url": "https://www.aaa.com/tripcanvas/attraction/le-jardin-du-roi-spice-garden-VA28775",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3c-wikipedia-anse-royale": {
+  "title": "Anse Royale",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Anse_Royale",
+  "kind": "reference",
+  "verified": "page"
+ }
+}

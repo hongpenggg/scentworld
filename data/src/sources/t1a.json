@@ -1,0 +1,104 @@
+{
+ "t1a-wiki-glodok": {
+  "title": "Glodok",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Glodok",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-jakpost-chinese-medicine": {
+  "title": "a peek chinese medicine and cures",
+  "publisher": "The Jakarta Post",
+  "url": "https://www.thejakartapost.com/news/2012/12/02/a-peek-chinese-medicine-and-cures.html",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2012
+ },
+ "t1a-wiki-sunda-kelapa": {
+  "title": "Sunda Kelapa",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Sunda_Kelapa",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-muara-angke": {
+  "title": "Muara Angke",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Muara_Angke",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-ragunan": {
+  "title": "Ragunan Zoo",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ragunan_Zoo",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-jakpost-rawa-belong": {
+  "title": "jakpost guide to rawa belong",
+  "publisher": "The Jakarta Post",
+  "url": "https://www.thejakartapost.com/travel/2017/06/02/jakpost-guide-to-rawa-belong.html",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2017
+ },
+ "t1a-jakpost-tuberose": {
+  "title": "West Jakarta flower sellers Garuda statue breaks record",
+  "publisher": "The Jakarta Post",
+  "url": "https://www.thejakartapost.com/news/2018/08/30/west-jakarta-flower-sellers-garuda-statue-breaks-record.html",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2018
+ },
+ "t1a-wiki-setu-babakan": {
+  "title": "Setu Babakan",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Setu_Babakan",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-karwan": {
+  "title": "Karwan Bazar",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Karwan_Bazar",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-baldha": {
+  "title": "Baldha Garden",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Baldha_Garden",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-dhakeshwari": {
+  "title": "Dhakeshwari Temple",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Dhakeshwari_Temple",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-wiki-sadarghat": {
+  "title": "Sadarghat",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Sadarghat",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1a-dailystar-chawkbazar": {
+  "title": "Chawkbazar air full of iftar aroma",
+  "publisher": "The Daily Star",
+  "url": "https://www.thedailystar.net/news-detail-53745?amp",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1a-ann-dhaka-flowers": {
+  "title": "Valentine's and Falgun shifts Dhaka's flower markets into overdrive before the city wakes",
+  "publisher": "Asia News Network",
+  "url": "https://asianews.network/valentines-and-falgun-shifts-dhakas-flower-markets-into-overdrive-before-the-city-wakes/",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2025
+ }
+}

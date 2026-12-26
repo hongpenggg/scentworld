@@ -55,6 +55,7 @@ If you cannot source it and it is not reasonable to estimate it, leave the field
 ## Safety fields
 
 - `ifra.status` `not-checked` is the honest default. `none-found` means you searched a named source and found nothing, and that source goes in `src`. It does not mean safe.
+- `prohibited`, `restricted` and `specification` are for a Standard that names the material itself. Use `constituent` when the Standard covers a substance inside it (geraniol in geranium oil), and `listed` when a Standard exists but the IFRA index leaves its type blank (oakmoss).
 - `allergens.status` `checked` needs a source. A `not-checked` entry lists no names.
 
 ## Places

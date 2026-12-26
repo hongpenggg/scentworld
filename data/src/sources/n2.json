@@ -1,0 +1,422 @@
+{
+ "n2-ifra": {
+  "title": "IFRA Standards Library",
+  "publisher": "IFRA",
+  "url": "https://ifrafragrance.org/standards-library",
+  "kind": "official",
+  "verified": "page"
+ },
+ "n2-eu1545": {
+  "title": "Commission Regulation (EU) 2023/1545",
+  "publisher": "EUR-Lex",
+  "url": "https://eur-lex.europa.eu/eli/reg/2023/1545/oj",
+  "kind": "official",
+  "verified": "page"
+ },
+ "n2-wikipedia-sandalwood": {
+  "title": "Sandalwood",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Sandalwood",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-sandalwood-oil": {
+  "title": "Sandalwood oil",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Sandalwood_oil",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-cedar-oil": {
+  "title": "Cedar oil",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cedar_oil",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-vetiver": {
+  "title": "Vetiver",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Vetiver",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-patchouli": {
+  "title": "Patchouli",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Patchouli",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-agarwood": {
+  "title": "Agarwood",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Agarwood",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-cypress": {
+  "title": "Cupressus sempervirens",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cupressus_sempervirens",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-pine-oil": {
+  "title": "Pine oil",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pine_oil",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-abies-alba": {
+  "title": "Abies alba",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Abies_alba",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-picea-abies": {
+  "title": "Picea abies",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Picea_abies",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-juniper-berry": {
+  "title": "Juniper berry",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Juniper_berry",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-rosewood": {
+  "title": "Aniba rosodora",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Aniba_rosaeodora",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-bulnesia": {
+  "title": "Bulnesia sarmientoi",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bulnesia_sarmientoi",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-oak": {
+  "title": "Oak",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Oak",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-birch-tar": {
+  "title": "Birch tar",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Birch_tar",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-cashmeran": {
+  "title": "Cashmeran",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cashmeran",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-hinoki": {
+  "title": "Chamaecyparis obtusa",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Chamaecyparis_obtusa",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-teak": {
+  "title": "Teak",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Teak",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-ebony": {
+  "title": "Ebony",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ebony",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-mahogany": {
+  "title": "Mahogany",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mahogany",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-bamboo": {
+  "title": "Bamboo",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bamboo",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-treemoss": {
+  "title": "Pseudevernia furfuracea",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pseudevernia_furfuracea",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-oakmoss": {
+  "title": "Evernia prunastri",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Evernia_prunastri",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-frankincense": {
+  "title": "Frankincense",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Frankincense",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-myrrh": {
+  "title": "Myrrh",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Myrrh",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-benzoin": {
+  "title": "Benzoin (resin)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Benzoin_(resin)",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-labdanum": {
+  "title": "Labdanum",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Labdanum",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-petrichor": {
+  "title": "Petrichor",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Petrichor",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-geosmin": {
+  "title": "Geosmin",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Geosmin",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-juniperus-virginiana": {
+  "title": "Juniperus virginiana",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Juniperus_virginiana",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-atlas-cedar": {
+  "title": "Cedrus atlantica",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cedrus_atlantica",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-papyrus": {
+  "title": "Cyperus papyrus",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cyperus_papyrus",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-iso-e": {
+  "title": "Tetramethyl acetyloctahydronaphthalenes",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Iso_E_Super",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-tobacco": {
+  "title": "Nicotiana tabacum",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nicotiana_tabacum",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-elemi": {
+  "title": "Canarium luzonicum",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Canarium_luzonicum",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-copal": {
+  "title": "Copal",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Copal",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-storax": {
+  "title": "Storax",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Storax",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-balsam-fir": {
+  "title": "Abies balsamea",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Abies_balsamea",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-peru": {
+  "title": "Balsam of Peru",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Balsam_of_Peru",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-tolu": {
+  "title": "Tolu balsam",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Tolu_balsam",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-gum-arabic": {
+  "title": "Gum arabic",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Gum_arabic",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-rosin": {
+  "title": "Rosin",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Rosin",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-incense": {
+  "title": "Incense",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Incense",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-opopanax": {
+  "title": "Opopanax",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Opopanax",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-peat": {
+  "title": "Peat",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Peat",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-octenol": {
+  "title": "1-Octen-3-ol",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/1-Octen-3-ol",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-truffle": {
+  "title": "Truffle",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Truffle",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-black-truffle": {
+  "title": "Tuber melanosporum",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Tuber_melanosporum",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-lichen": {
+  "title": "Lichen",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lichen",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-ashe-juniper": {
+  "title": "Juniperus ashei",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Juniperus_ashei",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-wikipedia-bark": {
+  "title": "Bark (botany)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bark_(botany)",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n2-europabio-clearwood": {
+  "title": "Clearwood, a sustainable alternative to patchouli essential oil for the fragrance industry",
+  "publisher": "EuropaBio",
+  "url": "https://www.europabio.org/clearwood-a-sustainable-alternative-to-patchouli-essential-oil-for-the-fragrance-industry/",
+  "kind": "trade",
+  "verified": "search"
+ },
+ "n2-dsmfirmenich-clearwood": {
+  "title": "Clearwood PE 970953",
+  "publisher": "dsm-firmenich",
+  "url": "https://studio.dsm-firmenich.com/product/clearwoodr-pe-970953",
+  "kind": "brand",
+  "verified": "search"
+ },
+ "n2-osu-cedarwood": {
+  "title": "Investigation of Juniperus Species of the United States for New Sources of Cedarwood Oil",
+  "publisher": "Oregon State University",
+  "url": "https://juniper.oregonstate.edu/node/48",
+  "kind": "scholarly",
+  "verified": "search"
+ },
+ "n2-iff-amber-xtreme": {
+  "title": "Amber Xtreme",
+  "publisher": "IFF",
+  "url": "https://iff-v2.prod-use1.investis.com/en/site-services/online-compendium-new/amber-xtreme",
+  "kind": "brand",
+  "verified": "search"
+ },
+ "n2-symrise-ambrocenide": {
+  "title": "Ambrocenide Cryst",
+  "publisher": "Symrise",
+  "url": "https://www.symrise.com/fileadmin/symrise/Marketing/Scent_and_care/Aroma_molecules/Ingredient_finder/SYM_PC_Datenblaetter/SYM_PC-Ambrocenide_Cryst.pdf",
+  "kind": "brand",
+  "verified": "search"
+ },
+ "n2-premierepeau-cypriol": {
+  "title": "Cyperus Scariosus",
+  "publisher": "Premiere Peau",
+  "url": "https://premierepeau.com/pages/glossary-terms/cyperus-scariosus",
+  "kind": "brand",
+  "verified": "search"
+ },
+ "n2-premierepeau-lava": {
+  "title": "Lava",
+  "publisher": "Premiere Peau",
+  "url": "https://premierepeau.com/pages/glossary-terms/lava",
+  "kind": "brand",
+  "verified": "search"
+ }
+}

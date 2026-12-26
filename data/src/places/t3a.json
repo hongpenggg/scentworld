@@ -5,8 +5,8 @@
   "city": "Tirana",
   "country": "Albania",
   "iso2": "AL",
-  "lat": 41.3305,
-  "lng": 19.826,
+  "lat": 41.3301,
+  "lng": 19.8247,
   "tz": "Europe/Tirane",
   "tier": 3,
   "layers": [
@@ -43,7 +43,7 @@
     ]
    },
    {
-    "label": "Byrek from round trays",
+    "label": "Baked dough",
     "note": null,
     "basis": "documented",
     "sources": [
@@ -85,11 +85,12 @@
     ]
    }
   ],
-  "story": "Tirana's New Bazaar puts olive sellers under cover alongside figs, wine, raki and loose tobacco, with café tables a few steps from the stalls.",
+  "story": "Built in 1931 on the site of the old bazaar, this Tirana market sells olives under cover, along with figs, wine, raki and loose tobacco.",
   "storyBasis": "inferred",
   "sources": [
-   "t3a-lufthansa-tirana",
-   "t3a-iyp-pazari"
+   "t3a-wp-pazari",
+   "t3a-iyp-pazari",
+   "t3a-lufthansa-tirana"
   ]
  },
  {
@@ -160,8 +161,8 @@
     ]
    }
   ],
-  "story": "The town takes its name from its scalding springs. Hot, sulphur-bearing water rises in the mountain valley, and the spa cools it before anyone steps in.",
-  "storyBasis": "inferred",
+  "story": "The town next to Andorra's capital takes its name from its many hot springs, whose highly sulphurous water the Romans already used for healing.",
+  "storyBasis": "documented",
   "sources": [
    "t3a-wp-escaldes",
    "t3a-caldea-water"
@@ -237,8 +238,8 @@
     ]
    }
   ],
-  "story": "Candied fruit, nuts and spices are stacked at the front of this covered hall, with fresh produce and pickles toward the back. Sellers hand out tastes as shoppers pass.",
-  "storyBasis": "documented",
+  "story": "Candied fruit, nuts and spices are sold at the front of this Yerevan market, with fresh produce and pickles toward the back.",
+  "storyBasis": "inferred",
   "sources": [
    "t3a-wl-gum"
   ]
@@ -262,8 +263,7 @@
     "note": null,
     "basis": "inferred",
     "sources": [
-     "t3a-iyp-komarovsky",
-     "t3a-gmc-komarovsky"
+     "t3a-iyp-komarovsky"
     ],
     "day": [
      1,
@@ -275,10 +275,8 @@
    {
     "label": "Rye bread",
     "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t3a-gmc-komarovsky"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      3,
      2,
@@ -315,11 +313,10 @@
     ]
    }
   ],
-  "story": "Minsk shoppers come to this large market hall to hunt down good pickles, ripe berries, rye bread and honey, with smoked meats on neighbouring counters.",
+  "story": "Pickles, honey and smoked meats are among the things shoppers go looking for at this large market in Minsk.",
   "storyBasis": "inferred",
   "sources": [
-   "t3a-iyp-komarovsky",
-   "t3a-gmc-komarovsky"
+   "t3a-iyp-komarovsky"
   ]
  },
  {
@@ -338,11 +335,12 @@
   ],
   "smells": [
    {
-    "label": "Yeast and fruit between the barrels",
+    "label": "Lambic maturing in wine casks",
     "note": null,
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
-     "t3a-expedia-cantillon"
+     "t3a-lonelyplanet-cantillon",
+     "t3a-wp-cantillon"
     ],
     "day": [
      1,
@@ -356,7 +354,8 @@
     "note": "Beer",
     "basis": "inferred",
     "sources": [
-     "t3a-expedia-cantillon"
+     "t3a-lonelyplanet-cantillon",
+     "t3a-wp-cantillon"
     ],
     "day": [
      0,
@@ -366,11 +365,11 @@
     ]
    },
    {
-    "label": "Old barrel wood",
-    "note": "Oak",
+    "label": "Old chestnut casks",
+    "note": null,
     "basis": "inferred",
     "sources": [
-     "t3a-expedia-cantillon"
+     "t3a-lonelyplanet-cantillon"
     ],
     "day": [
      2,
@@ -392,10 +391,11 @@
     ]
    }
   ],
-  "story": "Lambic here ferments with whatever wild yeast drifts over an open copper vessel in the attic, then waits in old wooden barrels. The family brewery dates from 1900.",
-  "storyBasis": "documented",
+  "story": "A small family brewery in Anderlecht, founded in 1900, makes only lambic. Fermentation starts spontaneously in a shallow copper vessel in the attic.",
+  "storyBasis": "inferred",
   "sources": [
-   "t3a-expedia-cantillon"
+   "t3a-wp-cantillon",
+   "t3a-lonelyplanet-cantillon"
   ],
   "season": "Brewing happens in the cooler months"
  },
@@ -468,9 +468,10 @@
     ]
    }
   ],
-  "story": "Around the wooden Sebilj fountain, small grills turn out ćevapi with flatbread and raw onion, and coffee arrives in long-handled pots to be poured slowly at the table.",
+  "story": "Sarajevo's old bazaar lies on the north bank of the Miljacka, around landmarks such as the Gazi Husrev-beg Mosque, with grilled ćevapi and Bosnian coffee close at hand.",
   "storyBasis": "inferred",
   "sources": [
+   "t3a-wp-bascarsija",
    "t3a-rg-sarajevo"
   ]
  },
@@ -490,12 +491,11 @@
   ],
   "smells": [
    {
-    "label": "Damask roses in bloom",
+    "label": "Oil roses at picking time",
     "note": "Rose",
-    "basis": "inferred",
+    "basis": "documented",
     "sources": [
-     "t3a-bnr-rosevalley",
-     "t3a-natgeo-rosefestival"
+     "t3a-wp-rose-valley"
     ],
     "day": [
      3,
@@ -545,10 +545,10 @@
     ]
    }
   ],
-  "story": "Pickers go into the oil-rose fields around Kazanlak early, because the petals hold the most oil before the sun is high. Stills take them the same day.",
-  "storyBasis": "inferred",
+  "story": "Rose picking in this Bulgarian valley runs from May to June. The work is traditionally done by women and calls for dexterity and patience.",
+  "storyBasis": "documented",
   "sources": [
-   "t3a-bnr-rosevalley",
+   "t3a-wp-rose-valley",
    "t3a-natgeo-rosefestival"
   ],
   "season": "Mid-May to early June"
@@ -622,8 +622,8 @@
     ]
    }
   ],
-  "story": "A handful of residents and returning families keep lavender going on the dry hills above Hvar town, and the village marks the start of each harvest with a festival.",
-  "storyBasis": "documented",
+  "story": "Velo Grablje, a village once known for its lavender oil, holds a festival in early summer as the harvest begins on the dry hills of Hvar.",
+  "storyBasis": "inferred",
   "sources": [
    "t3a-tcn-hvar"
   ],
@@ -697,8 +697,8 @@
     ]
    }
   ],
-  "story": "Damask roses grow on the Troodos slopes around this mountain village. In May they are picked at first light and heated with water in pots whose vapour condenses into rosewater.",
-  "storyBasis": "documented",
+  "story": "High in the Troodos Mountains, this village harvests Damask roses in the early morning and distils them into rosewater.",
+  "storyBasis": "inferred",
   "sources": [
    "t3a-islands-agros"
   ],
@@ -773,8 +773,8 @@
     ]
    }
   ],
-  "story": "A small Moravian town makes a ripened curd cheese famous enough to have its own museum. Under EU rules only cheese made here by the original recipe may carry the name.",
-  "storyBasis": "inferred",
+  "story": "A town on the Třebůvka River in Moravia is known for making Olomoucké tvarůžky, an aromatic ripened cheese.",
+  "storyBasis": "documented",
   "sources": [
    "t3a-wp-lostice",
    "t3a-radioprague-tvaruzky"
@@ -848,9 +848,10 @@
     ]
    }
   ],
-  "story": "So many chimneys once smoked herring here that Gudhjem was nicknamed for them. The island still cures fish over alder and serves it on rye with an egg yolk.",
+  "story": "A small fishing port on the north coast of Bornholm, once so full of smokehouse chimneys that it was nicknamed for them.",
   "storyBasis": "inferred",
   "sources": [
+   "t3a-wp-gudhjem",
    "t3a-bornholminfo-smoke",
    "t3a-falstaff-bornholm"
   ]
@@ -861,8 +862,8 @@
   "city": "Tallinn",
   "country": "Estonia",
   "iso2": "EE",
-  "lat": 59.4372,
-  "lng": 24.7453,
+  "lat": 59.4373,
+  "lng": 24.7457,
   "tz": "Europe/Tallinn",
   "tier": 3,
   "layers": [
@@ -874,10 +875,8 @@
    {
     "label": "Roasting almonds",
     "note": "Almond",
-    "basis": "inferred",
-    "sources": [
-     "t3a-ucm-tallinn"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      0,
      2,
@@ -886,11 +885,11 @@
     ]
    },
    {
-    "label": "Spiced glögi",
-    "note": "Cinnamon",
+    "label": "Hot wine",
+    "note": null,
     "basis": "inferred",
     "sources": [
-     "t3a-ucm-tallinn"
+     "t3a-wp-tallinn-market"
     ],
     "day": [
      0,
@@ -902,10 +901,8 @@
    {
     "label": "Gingerbread",
     "note": "Ginger",
-    "basis": "inferred",
-    "sources": [
-     "t3a-ucm-tallinn"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      0,
      2,
@@ -926,10 +923,10 @@
     ]
    }
   ],
-  "story": "Wooden stalls fill the medieval square from late November into January, under Gothic spires, and mulled glögi is the drink to hold while walking round them.",
-  "storyBasis": "inferred",
+  "story": "Christmas cabins stand on the old Town Hall Square, selling handicrafts, hot wine and souvenirs to about 200,000 visitors a year.",
+  "storyBasis": "documented",
   "sources": [
-   "t3a-ucm-tallinn"
+   "t3a-wp-tallinn-market"
   ],
   "season": "Late November to early January"
  },
@@ -951,9 +948,9 @@
    {
     "label": "Burned wood and steam",
     "note": null,
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
-     "t3a-ourtour-kuopio"
+     "t3a-rauhalahti-sauna"
     ],
     "day": [
      0,
@@ -1001,10 +998,9 @@
     ]
    }
   ],
-  "story": "A chimneyless sauna big enough for dozens sits by Lake Kallavesi, its walls blackened by years of heating. Bathers warm up, walk down to the water and come back.",
+  "story": "A very large smoke sauna by a lumberjack lodge in Kuopio is heated with wood for hours without a chimney, then aired before bathers go in.",
   "storyBasis": "inferred",
   "sources": [
-   "t3a-ourtour-kuopio",
    "t3a-rauhalahti-sauna"
   ]
  },
@@ -1027,10 +1023,10 @@
    {
     "label": "Sulphur from the hot water",
     "note": null,
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
-     "t3a-tripmydream-tbilisi",
-     "t3a-bwsp-tbilisi"
+     "t3a-wp-abanotubani",
+     "t3a-georgia-baths"
     ],
     "day": [
      2,
@@ -1042,10 +1038,8 @@
    {
     "label": "Soap lather from the scrub",
     "note": "Soapy Notes",
-    "basis": "inferred",
-    "sources": [
-     "t3a-bwsp-tbilisi"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      1,
      2,
@@ -1078,11 +1072,11 @@
     ]
    }
   ],
-  "story": "Brick domes rise barely above street level in the old bath quarter. Underneath, naturally hot water fills tiled rooms where people soak and are scrubbed.",
+  "story": "Tbilisi's old bath district is known for its sulphur baths, fed by hot springs that legend links to the founding of the city.",
   "storyBasis": "inferred",
   "sources": [
-   "t3a-tripmydream-tbilisi",
-   "t3a-bwsp-tbilisi"
+   "t3a-wp-abanotubani",
+   "t3a-georgia-baths"
   ]
  },
  {
@@ -1102,9 +1096,9 @@
    {
     "label": "Strong sulphur from the vents",
     "note": null,
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
-     "t3a-guiaiceland-namaskard"
+     "t3a-gtsm-hverir"
     ],
     "day": [
      2,
@@ -1118,7 +1112,7 @@
     "note": "Clay",
     "basis": "inferred",
     "sources": [
-     "t3a-guiaiceland-namaskard"
+     "t3a-gtsm-hverir"
     ],
     "day": [
      2,
@@ -1152,10 +1146,10 @@
     ]
    }
   ],
-  "story": "Mud pots bubble and steam vents hiss across bare orange ground east of Lake Mývatn, with sulphur crystals crusting the openings. Marked paths lead between them.",
+  "story": "A geothermal field of bubbling mud pots and steam vents lies at the foot of Námafjall, near Lake Mývatn.",
   "storyBasis": "inferred",
   "sources": [
-   "t3a-guiaiceland-namaskard"
+   "t3a-gtsm-hverir"
   ]
  },
  {
@@ -1230,9 +1224,10 @@
     ]
    }
   ],
-  "story": "Visitors are told they can find the Storehouse by following their noses from the working brewery next door. Barley for the stout is roasted on the same site.",
-  "storyBasis": "documented",
+  "story": "Arthur Guinness founded the brewery at St James's Gate in 1759. Its own visitor directions say to follow the smell of hops.",
+  "storyBasis": "inferred",
   "sources": [
+   "t3a-wp-guinness",
    "t3a-guinness-getting-here",
    "t3a-visitdublin-brewing"
   ]
@@ -1243,8 +1238,8 @@
   "city": "Riga",
   "country": "Latvia",
   "iso2": "LV",
-  "lat": 56.944,
-  "lng": 24.115,
+  "lat": 56.9437,
+  "lng": 24.1149,
   "tz": "Europe/Riga",
   "tier": 3,
   "layers": [
@@ -1305,11 +1300,12 @@
     ]
    }
   ],
-  "story": "Former airship hangars beside the Daugava became market halls, each with its own trade. The fish hall deals in many kinds of smoked catch.",
+  "story": "One of Europe's largest markets fills former aircraft hangars in Riga, with a hall given over to fish.",
   "storyBasis": "inferred",
   "sources": [
-   "t3a-lv-riga-market",
-   "t3a-michelin-riga"
+   "t3a-wp-riga-market",
+   "t3a-michelin-riga",
+   "t3a-lv-riga-market"
   ]
  },
  {
@@ -1318,8 +1314,8 @@
   "city": "Vaduz",
   "country": "Liechtenstein",
   "iso2": "LI",
-  "lat": 47.147,
-  "lng": 9.524,
+  "lat": 47.1406,
+  "lng": 9.5222,
   "tz": "Europe/Vaduz",
   "tier": 3,
   "layers": [
@@ -1380,9 +1376,10 @@
     ]
    }
   ],
-  "story": "Pinot Noir and Chardonnay grow in the Herawingert vineyard just below the castle hill, and the princely winery pours them beside the vines.",
+  "story": "In Liechtenstein's capital beside the Rhine, the princely winery grows Pinot Noir and Chardonnay in the Herawingert vineyard.",
   "storyBasis": "inferred",
   "sources": [
+   "t3a-wp-vaduz",
    "t3a-tourismusli-winery"
   ],
   "season": "Grapes ripen in early autumn"
@@ -1455,7 +1452,7 @@
     ]
    }
   ],
-  "story": "Between dunes and lagoon, fishing families on the Curonian Spit turned smoking their catch from a way of keeping it into a seaside habit that visitors now queue for.",
+  "story": "Fishing villages on the Curonian Spit turned smoking their catch from a way of preserving it into a seaside tradition.",
   "storyBasis": "inferred",
   "sources": [
    "t3a-falstaff-lt-fish"
@@ -1530,7 +1527,7 @@
     ]
    }
   ],
-  "story": "On the second Sunday of October the castle town sells walnuts by the sackful, along with nut liqueurs and other things made from them.",
+  "story": "On the second Sunday of October, Vianden holds its nut market, with walnuts sold in bulk and products made from them.",
   "storyBasis": "inferred",
   "sources": [
    "t3a-vl-nessmoort",
@@ -1544,8 +1541,8 @@
   "city": "Qormi",
   "country": "Malta",
   "iso2": "MT",
-  "lat": 35.876,
-  "lng": 14.472,
+  "lat": 35.8794,
+  "lng": 14.4722,
   "tz": "Europe/Malta",
   "tier": 3,
   "layers": [
@@ -1607,8 +1604,8 @@
     ]
    }
   ],
-  "story": "Under the Knights this was Casal Fornaro, the village of bakers. Several shops still bake the crusty Maltese loaf fast, in fiercely hot wood-fired ovens.",
-  "storyBasis": "documented",
+  "story": "Under the Knights of Malta this town was called Casal Fornaro, a village of bakers, and it is still known for bread from wood-fired ovens.",
+  "storyBasis": "inferred",
   "sources": [
    "t3a-michelin-qormi",
    "t3a-wp-qormi"
@@ -1684,7 +1681,7 @@
     ]
    }
   ],
-  "story": "Long tunnels near Chișinău hold one of Moldova's great wine collections, deep enough and cool enough that visitors are told to bring an extra layer.",
+  "story": "A long network of underground galleries at Cricova holds one of Moldova's great wine collections, and visitors are told to bring warm layers.",
   "storyBasis": "inferred",
   "sources": [
    "t3a-showcaves-cricova"
@@ -1708,9 +1705,10 @@
    {
     "label": "Cut flowers",
     "note": null,
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
-     "t3a-visitmonaco-72h"
+     "t3a-visitmonaco-72h",
+     "t3a-visitmonaco-condamine"
     ],
     "day": [
      2,
@@ -1722,9 +1720,10 @@
    {
     "label": "Fruit and vegetables",
     "note": "Peach",
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
-     "t3a-visitmonaco-72h"
+     "t3a-visitmonaco-72h",
+     "t3a-visitmonaco-condamine"
     ],
     "day": [
      2,
@@ -1760,11 +1759,11 @@
     ]
    }
   ],
-  "story": "Traders have set up on the Place d'Armes since 1880. Flowers, fruit and vegetables fill the outdoor stalls, and chickpea socca is eaten on the spot.",
+  "story": "Stalls have traded on the Place d'Armes since 1880, selling produce and flowers, and the chickpea pancake called socca.",
   "storyBasis": "inferred",
   "sources": [
-   "t3a-visitmonaco-72h",
-   "t3a-visitmonaco-condamine"
+   "t3a-visitmonaco-condamine",
+   "t3a-visitmonaco-72h"
   ]
  },
  {
@@ -1799,7 +1798,7 @@
    {
     "label": "Curing ham",
     "note": null,
-    "basis": "inferred",
+    "basis": "documented",
     "sources": [
      "t3a-wp-njegus-prsut"
     ],
@@ -1835,20 +1834,20 @@
     ]
    }
   ],
-  "story": "In this Montenegrin village, salted hams dry where mountain and sea air meet, over slow beech fires, for many months before anyone slices them.",
-  "storyBasis": "inferred",
+  "story": "Ham from Njeguši is dry-cured and eaten uncooked. Its producers put the flavour down to the local mix of sea and mountain air and to beech smoke.",
+  "storyBasis": "documented",
   "sources": [
    "t3a-wp-njegus-prsut"
   ]
  },
  {
-  "id": "zaandam-cocoa-district",
-  "name": "Zaan cocoa district",
-  "city": "Zaandam",
+  "id": "zaandijk-cocoa-riverside",
+  "name": "Zaan cocoa riverside",
+  "city": "Zaandijk",
   "country": "Netherlands",
   "iso2": "NL",
-  "lat": 52.4385,
-  "lng": 4.8264,
+  "lat": 52.467,
+  "lng": 4.8,
   "tz": "Europe/Amsterdam",
   "tier": 3,
   "layers": [
@@ -1861,7 +1860,7 @@
     "note": "Cocoa",
     "basis": "documented",
     "sources": [
-     "t3a-zaans-eating"
+     "t3a-zaans-chocolate"
     ],
     "day": [
      3,
@@ -1909,9 +1908,10 @@
     ]
    }
   ],
-  "story": "Cocoa has been processed along the river Zaan since the nineteenth century, making this district north of Amsterdam one of the older industrial areas around.",
+  "story": "In a town beside the river Zaan, a visitor spot is named for the smell of chocolate, in a region that processes much of the cocoa the Netherlands imports.",
   "storyBasis": "inferred",
   "sources": [
+   "t3a-zaans-chocolate",
    "t3a-zaans-eating"
   ]
  },
@@ -1987,11 +1987,11 @@
     ]
    }
   ],
-  "story": "Across the Stone Bridge, lanes of workshops and eating houses climb past mosques and caravanserais. Lunch is often small grilled kebapi with bread and onion.",
+  "story": "Coffee is central to social life around Skopje's old bazaar, where grilled kebapi are part of a visit.",
   "storyBasis": "inferred",
   "sources": [
-   "t3a-wikivoyage-carsija",
-   "t3a-balcanicaucaso-bazaar"
+   "t3a-balcanicaucaso-bazaar",
+   "t3a-wikivoyage-carsija"
   ]
  },
  {
@@ -2014,7 +2014,7 @@
     "note": null,
     "basis": "documented",
     "sources": [
-     "t3a-rg-lofoten"
+     "t3a-saveur-lofoten"
     ],
     "day": [
      2,
@@ -2062,10 +2062,12 @@
     ]
    }
   ],
-  "story": "Through the cold months, cod hang in pairs on tall wooden frames around the harbour and dry in the open sea air. By summer the racks stand empty.",
+  "story": "Stockfish is unsalted fish, usually cod, dried by cold air and wind on wooden racks. In Lofoten the racks fill in winter and stand empty in summer.",
   "storyBasis": "inferred",
   "sources": [
+   "t3a-wp-stockfish",
    "t3a-rg-lofoten",
+   "t3a-saveur-lofoten",
    "t3a-visitnorway-stockfish"
   ],
   "season": "Late winter to early summer"
@@ -2141,8 +2143,8 @@
     ]
    }
   ],
-  "story": "Bakers in this brick city on the Vistula have pressed spiced honey dough into carved moulds since the Middle Ages, and a museum lets visitors try it.",
-  "storyBasis": "documented",
+  "story": "Toruń has baked gingerbread since the Middle Ages, and a living museum in the city lets visitors mix the dough and press it into wooden moulds.",
+  "storyBasis": "inferred",
   "sources": [
    "t3a-visittorun-gingerbread",
    "t3a-smithsonian-torun"
@@ -2154,8 +2156,8 @@
   "city": "Bucharest",
   "country": "Romania",
   "iso2": "RO",
-  "lat": 44.45,
-  "lng": 26.127,
+  "lat": 44.4504,
+  "lng": 26.1297,
   "tz": "Europe/Bucharest",
   "tier": 3,
   "layers": [
@@ -2168,7 +2170,7 @@
     "note": null,
     "basis": "documented",
     "sources": [
-     "t3a-urbanadventures-obor"
+     "t3a-wdez-obor"
     ],
     "day": [
      1,
@@ -2180,10 +2182,8 @@
    {
     "label": "Sharp mustard",
     "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t3a-urbanadventures-obor"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      0,
      3,
@@ -2216,10 +2216,10 @@
     ]
    }
   ],
-  "story": "Follow the smoke and you reach the grill where the queue for mici, short skinless sausages eaten with mustard, stretches among the produce stalls.",
-  "storyBasis": "documented",
+  "story": "At Obor, one of Bucharest's markets, the queue forms for mici, small grilled rolls of minced meat.",
+  "storyBasis": "inferred",
   "sources": [
-   "t3a-urbanadventures-obor"
+   "t3a-wdez-obor"
   ]
  },
  {
@@ -2228,8 +2228,8 @@
   "city": "City of San Marino",
   "country": "San Marino",
   "iso2": "SM",
-  "lat": 43.936,
-  "lng": 12.447,
+  "lat": 43.9346,
+  "lng": 12.4473,
   "tz": "Europe/San_Marino",
   "tier": 3,
   "layers": [
@@ -2240,10 +2240,8 @@
    {
     "label": "Sammarinese wine at tasting",
     "note": "Wine",
-    "basis": "inferred",
-    "sources": [
-     "t3a-winetraveler-sm"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      0,
      2,
@@ -2288,11 +2286,9 @@
     ]
    }
   ],
-  "story": "Three towers sit along the crest of Monte Titano, and stone lanes drop between them to cafés. The country's growers bottle their wine through a single cooperative cellar.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t3a-winetraveler-sm"
-  ]
+  "story": "San Marino's small capital sits high on Monte Titano, with towers along the ridge and steep stone lanes below.",
+  "storyBasis": "editorial",
+  "sources": []
  },
  {
   "id": "leskovac-grill-festival",
@@ -2361,11 +2357,11 @@
     ]
    }
   ],
-  "story": "For several days at the end of summer the main street closes to traffic and fills with grill stands, and cooks compete to make the largest pljeskavica.",
-  "storyBasis": "documented",
+  "story": "Each year around the start of September, Leskovac holds a grilled meat festival that ranks among the most visited events in Serbia.",
+  "storyBasis": "inferred",
   "sources": [
-   "t3a-serbia-grillfest",
-   "t3a-wp-rostiljijada"
+   "t3a-wp-rostiljijada",
+   "t3a-serbia-grillfest"
   ],
   "season": "Late August to early September"
  },
@@ -2390,7 +2386,7 @@
     "note": null,
     "basis": "inferred",
     "sources": [
-     "t3a-cookslovak-ostiepok"
+     "t3a-wp-ostiepok"
     ],
     "day": [
      2,
@@ -2438,10 +2434,10 @@
     ]
    }
   ],
-  "story": "Hill farms in this Orava village press warm cheese into carved wooden forms and hang the shapes above hardwood smoke until the rind turns gold.",
+  "story": "Oštiepok, a smoked cheese made in Slovakia and protected by name in the EU, has farms around Zázrivá among the places to see it made.",
   "storyBasis": "inferred",
   "sources": [
-   "t3a-cookslovak-ostiepok",
+   "t3a-wp-ostiepok",
    "t3a-slovakiatravel-cheese"
   ],
   "season": "Spring to autumn milking"
@@ -2466,8 +2462,7 @@
     "note": "Sea Salt",
     "basis": "documented",
     "sources": [
-     "t3a-portoroz-salt",
-     "t3a-slovenia-wellness-salt"
+     "t3a-slovenia-parks-brochure"
     ],
     "day": [
      1,
@@ -2515,10 +2510,10 @@
     ]
    }
   ],
-  "story": "Salt workers still rake crystals by hand off shallow clay beds near Piran, between old stone houses and the channels that let the Adriatic in.",
+  "story": "Salt is still made by traditional methods, some 700 years old, on these pans near Piran.",
   "storyBasis": "inferred",
   "sources": [
-   "t3a-portoroz-salt",
+   "t3a-slovenia-parks-brochure",
    "t3a-slovenia-wellness-salt"
   ],
   "season": "Salt harvest peaks in July"
@@ -2590,11 +2585,11 @@
     ]
    }
   ],
-  "story": "A small island on Sweden's High Coast is closely tied to fermented herring. Tins are traditionally opened from late August, usually outdoors and well away from the table.",
+  "story": "A small island on Sweden's High Coast is closely tied to surströmming, herring fermented for at least six months and usually opened outdoors.",
   "storyBasis": "inferred",
   "sources": [
-   "t3a-wp-surstromming",
-   "t3a-swedishpress-ulvon"
+   "t3a-swedishpress-ulvon",
+   "t3a-wp-surstromming"
   ],
   "season": "From late August"
  },
@@ -2668,8 +2663,8 @@
     ]
    }
   ],
-  "story": "A chocolate works opened in Broc in 1898 and still receives visitors. Whether the village catches its sweetness depends on the production day and the weather.",
-  "storyBasis": "documented",
+  "story": "Broc has a working chocolate factory that receives visitors. Whether the village catches its sweetness depends on the production day and the weather.",
+  "storyBasis": "inferred",
   "sources": [
    "t3a-fribourg-chocolat",
    "t3a-myswitzerland-cailler"
@@ -2692,10 +2687,8 @@
    {
     "label": "Incense at solemn Mass",
     "note": "Incense",
-    "basis": "inferred",
-    "sources": [
-     "t3a-ewtn-incense"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      1,
      3,
@@ -2740,11 +2733,9 @@
     ]
    }
   ],
-  "story": "Under Michelangelo's dome, sung Masses may use a swinging censer at the altar, while for most of the day the vast stone interior belongs to quiet queues and footsteps.",
-  "storyBasis": "inferred",
-  "sources": [
-   "t3a-ewtn-incense"
-  ]
+  "story": "The largest church of the Vatican draws visitors by day and holds Masses in which incense may be used.",
+  "storyBasis": "editorial",
+  "sources": []
  },
  {
   "id": "prizren-shadervan",
@@ -2752,8 +2743,8 @@
   "city": "Prizren",
   "country": "Kosovo",
   "iso2": "XK",
-  "lat": 42.2094,
-  "lng": 20.7414,
+  "lat": 42.2128,
+  "lng": 20.7392,
   "tz": "Europe/Belgrade",
   "tier": 3,
   "layers": [
@@ -2818,9 +2809,10 @@
     ]
    }
   ],
-  "story": "Cafés ring the main square of Prizren's old town, and sitting over a small macchiato there is an ordinary way to spend part of the day.",
+  "story": "Cafés ring Shadervan, the main square of Prizren, a city whose fortress hill has been occupied since the Bronze Age.",
   "storyBasis": "inferred",
   "sources": [
+   "t3a-wp-prizren",
    "t3a-wanderlush-prizren",
    "t3a-wikivoyage-prizren"
   ]
@@ -2842,11 +2834,12 @@
   ],
   "smells": [
    {
-    "label": "Drying halibut",
+    "label": "Halibut landings",
     "note": null,
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
-     "t3a-tyb-ilulissat"
+     "t3a-tyb-ilulissat",
+     "t3a-wp-ilulissat"
     ],
     "day": [
      2,
@@ -2858,7 +2851,7 @@
    {
     "label": "Diesel from the boats",
     "note": null,
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
      "t3a-tyb-ilulissat"
     ],
@@ -2872,7 +2865,7 @@
    {
     "label": "Salt water",
     "note": "Sea Salt",
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
      "t3a-tyb-ilulissat"
     ],
@@ -2898,9 +2891,10 @@
     ]
    }
   ],
-  "story": "Fishing boats knock together below painted wooden houses while gulls work the fish landing, and icebergs from the fjord drift past outside.",
+  "story": "A town beside an icefjord full of enormous icebergs, where halibut fishing is part of working life.",
   "storyBasis": "inferred",
   "sources": [
+   "t3a-wp-ilulissat",
    "t3a-tyb-ilulissat"
   ]
  },
@@ -2977,11 +2971,11 @@
     ]
    }
   ],
-  "story": "The hill town that calls itself the world's perfume capital once tanned leather for gloves, then learned to scent them. May roses still go straight from field to factory.",
-  "storyBasis": "inferred",
+  "story": "Tanners worked in Grasse from the twelfth century, and glove makers later took up perfume. The town now calls itself the world's perfume capital.",
+  "storyBasis": "documented",
   "sources": [
-   "t3a-npr-grasse",
-   "t3a-wp-grasse"
+   "t3a-wp-grasse",
+   "t3a-npr-grasse"
   ],
   "season": "Rose in May; jasmine July to October"
  },
@@ -3003,9 +2997,9 @@
    {
     "label": "Lavender and lavandin in bloom",
     "note": "Lavender",
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
-     "t3a-onefinestay-lavender"
+     "t3a-paca-valensole"
     ],
     "day": [
      2,
@@ -3055,10 +3049,9 @@
     ]
    }
   ],
-  "story": "Long purple rows run to the horizon on this high Provençal plateau, much of it lavandin, a hybrid that yields far more oil than true lavender.",
-  "storyBasis": "documented",
+  "story": "The Valensole plateau is one of the main places for growing lavender and lavandin, a hybrid that yields far more essential oil.",
+  "storyBasis": "inferred",
   "sources": [
-   "t3a-onefinestay-lavender",
    "t3a-paca-valensole"
   ],
   "season": "Mid-June to mid-July"
@@ -3083,7 +3076,8 @@
     "note": null,
     "basis": "documented",
     "sources": [
-     "t3a-pressreader-roquefort"
+     "t3a-pressreader-roquefort",
+     "t3a-wp-roquefort"
     ],
     "day": [
      2,
@@ -3133,9 +3127,10 @@
     ]
    }
   ],
-  "story": "A collapsed limestone plateau left caves split by natural air shafts. Rounds of ewe's milk cheese ripen there on racks, breathing the draught that moves through the rock.",
-  "storyBasis": "inferred",
+  "story": "Only sheep's milk cheese aged in the natural Combalou caves may be sold as Roquefort.",
+  "storyBasis": "documented",
   "sources": [
+   "t3a-wp-roquefort",
    "t3a-pressreader-roquefort",
    "t3a-showcaves-roquefort"
   ]
@@ -3210,7 +3205,7 @@
     ]
    }
   ],
-  "story": "Dense aromatic scrub covers the slopes of Corsica down to the water. Island lore has Napoleon saying he would know his homeland by its scent alone.",
+  "story": "Dense aromatic scrub covers much of Corsica, and island lore has Napoleon saying he would know his homeland by its scent.",
   "storyBasis": "inferred",
   "sources": [
    "t3a-francefr-smell-corsica",
@@ -3287,11 +3282,11 @@
     ]
    }
   ],
-  "story": "Nearly all the world's bergamot comes from a narrow coastal strip at the toe of Italy. Pickers handle each fruit by hand to keep the thin peel, where the oil sits, unbroken.",
+  "story": "Most of the world's bergamot grows along a narrow coast at the toe of Italy, where the fruit is picked by hand to protect its peel.",
   "storyBasis": "inferred",
   "sources": [
-   "t3a-italia-bergamot",
-   "t3a-scmp-bergamot"
+   "t3a-scmp-bergamot",
+   "t3a-italia-bergamot"
   ],
   "season": "Harvest in late autumn and winter"
  },
@@ -3311,11 +3306,11 @@
   ],
   "smells": [
    {
-    "label": "White truffle before you reach the hall",
+    "label": "White truffles on the stalls",
     "note": "Truffle",
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
-     "t3a-fodors-alba"
+     "t3a-italia-alba-fair"
     ],
     "day": [
      1,
@@ -3363,22 +3358,21 @@
     ]
    }
   ],
-  "story": "Each autumn weekend the Piedmontese town holds a market where buyers lift white truffles to their noses before talking price. The fair grew from a harvest show of 1928.",
+  "story": "Each autumn Alba holds a white truffle fair where hunters and local firms sell to the public. It grew from a harvest show of 1928.",
   "storyBasis": "inferred",
   "sources": [
-   "t3a-fodors-alba",
    "t3a-italia-alba-fair"
   ],
   "season": "October to early December"
  },
  {
-  "id": "modena-balsamic-attics",
-  "name": "Balsamic vinegar attics",
-  "city": "Modena",
+  "id": "castelvetro-balsamic-loft",
+  "name": "Municipal balsamic vinegar loft",
+  "city": "Castelvetro di Modena",
   "country": "Italy",
   "iso2": "IT",
-  "lat": 44.6464,
-  "lng": 10.9257,
+  "lat": 44.5,
+  "lng": 10.95,
   "tz": "Europe/Rome",
   "tier": 3,
   "layers": [
@@ -3387,11 +3381,11 @@
   ],
   "smells": [
    {
-    "label": "Balsamic vinegar through the house",
+    "label": "Vinegar fermenting in the casks",
     "note": null,
     "basis": "documented",
     "sources": [
-     "t3a-wanderlog-acetaia"
+     "t3a-visitmodena-castelvetro"
     ],
     "day": [
      2,
@@ -3401,11 +3395,11 @@
     ]
    },
    {
-    "label": "Cherry and juniper barrels",
-    "note": "Juniper",
+    "label": "Old wooden barrels",
+    "note": null,
     "basis": "inferred",
     "sources": [
-     "t3a-wanderlog-acetaia"
+     "t3a-visitmodena-castelvetro"
     ],
     "day": [
      2,
@@ -3429,10 +3423,8 @@
    {
     "label": "Old attic timber",
     "note": "Dry Wood",
-    "basis": "inferred",
-    "sources": [
-     "t3a-visitmodena-acetaia"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      1,
      2,
@@ -3441,11 +3433,10 @@
     ]
    }
   ],
-  "story": "Traditional balsamic ages upstairs, where summer heat and winter cold can reach it, in rows of shrinking barrels. Even the town hall keeps a set in its attic.",
+  "story": "The town of Castelvetro keeps its own vinegar loft, where visitors find balsamic fermenting and ageing in barrels.",
   "storyBasis": "inferred",
   "sources": [
-   "t3a-wanderlog-acetaia",
-   "t3a-visitmodena-acetaia"
+   "t3a-visitmodena-castelvetro"
   ]
  },
  {
@@ -3477,7 +3468,7 @@
     ]
    },
    {
-    "label": "Herbs and woodland on the breeze",
+    "label": "Fresh note of herbs and forest",
     "note": null,
     "basis": "documented",
     "sources": [
@@ -3517,7 +3508,7 @@
     ]
    }
   ],
-  "story": "Tall narrow windows line the curing houses in these hills south of Parma, opened to let the breeze through. Inspectors judge each ham by sniffing a needle of horse bone.",
+  "story": "Curing houses with tall narrow windows stand in the hills south of Parma. A horse-bone needle is used to sample each ham's aroma.",
   "storyBasis": "inferred",
   "sources": [
    "t3a-tomato-langhirano",
@@ -3540,12 +3531,11 @@
   ],
   "smells": [
    {
-    "label": "Peat smoke from the maltings",
+    "label": "Peat on the air",
     "note": "Peat",
     "basis": "documented",
     "sources": [
-     "t3a-falstaff-laphroaig",
-     "t3a-whiskymag-smoke"
+     "t3a-falstaff-laphroaig"
     ],
     "day": [
      2,
@@ -3595,11 +3585,12 @@
     ]
    }
   ],
-  "story": "Barley for several Islay distilleries is dried over burning peat at the maltings here, and the smoke that clings to the grain is what ends up in the glass.",
+  "story": "Barley for several Islay distilleries is dried over burning peat at the maltings in Port Ellen, a small town on the island.",
   "storyBasis": "inferred",
   "sources": [
-   "t3a-falstaff-laphroaig",
-   "t3a-whiskymag-smoke"
+   "t3a-wp-port-ellen",
+   "t3a-whiskymag-smoke",
+   "t3a-falstaff-laphroaig"
   ],
   "region": "Islay, Scotland"
  },
@@ -3609,8 +3600,8 @@
   "city": "Burton upon Trent",
   "country": "United Kingdom",
   "iso2": "GB",
-  "lat": 52.8073,
-  "lng": -1.6426,
+  "lat": 52.8019,
+  "lng": -1.6367,
   "tz": "Europe/London",
   "tier": 3,
   "layers": [
@@ -3636,7 +3627,7 @@
    {
     "label": "Sweet boiling wort",
     "note": null,
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
      "t3a-gbh-burton"
     ],
@@ -3674,9 +3665,10 @@
     ]
    }
   ],
-  "story": "Hard local water made this a capital of pale ale, and spare brewers' yeast has fed a Marmite works since 1902. Which one reaches you depends on the wind.",
+  "story": "A Staffordshire brewing town where Marmite has been made since 1902, using yeast left over from beer.",
   "storyBasis": "inferred",
   "sources": [
+   "t3a-wp-burton",
    "t3a-yahoo-marmite-burton",
    "t3a-gbh-burton"
   ],
@@ -3749,11 +3741,11 @@
     ]
    }
   ],
-  "story": "Haddock are tied in pairs and hung over hardwood fires in the lanes by the harbour, a method that came with fishing families from nearby Auchmithie.",
+  "story": "The smokie is said to come from the fishing village of Auchmithie. Haddock are smoked in barrels under wet jute sacks, which keeps the heat and smoke in.",
   "storyBasis": "inferred",
   "sources": [
-   "t3a-courier-smokies",
-   "t3a-wp-arbroath-smokie"
+   "t3a-wp-arbroath-smokie",
+   "t3a-courier-smokies"
   ],
   "region": "Scotland"
  },
@@ -3826,8 +3818,8 @@
     ]
    }
   ],
-  "story": "Old sherry cellars stand right in the middle of the town, some working for two or three centuries. In summer their walls give off what they keep.",
-  "storyBasis": "documented",
+  "story": "Old sherry cellars stand in the town of Jerez, some working for two or three centuries. In summer their walls give off the wine they hold.",
+  "storyBasis": "inferred",
   "sources": [
    "t3a-iberia-jerez",
    "t3a-decanter-jerez"
@@ -3852,9 +3844,10 @@
    {
     "label": "Oak smoke from the shed roofs",
     "note": "Oak",
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
-     "t3a-repsol-pimenton"
+     "t3a-repsol-pimenton",
+     "t3a-wp-pimenton"
     ],
     "day": [
      2,
@@ -3878,11 +3871,11 @@
     ]
    },
    {
-    "label": "Milled pimentón",
+    "label": "Smoked paprika",
     "note": "Paprika",
-    "basis": "inferred",
+    "basis": "documented",
     "sources": [
-     "t3a-repsol-pimenton"
+     "t3a-wp-pimenton"
     ],
     "day": [
      1,
@@ -3904,9 +3897,10 @@
     ]
    }
   ],
-  "story": "Autumn here is too wet to sun-dry peppers, so they go onto slatted floors above slow wood fires for ten days or more and are turned by hand until crisp.",
+  "story": "Peppers for La Vera paprika are dried with wood smoke, usually oak, in sheds with slatted floors, because autumn here is too rainy for sun drying.",
   "storyBasis": "inferred",
   "sources": [
+   "t3a-wp-pimenton",
    "t3a-repsol-pimenton"
   ],
   "season": "October and November",
@@ -3980,9 +3974,10 @@
     ]
    }
   ],
-  "story": "Citrus groves fill the valley between Sóller and Fornalutx at the foot of the Puig Major, and in spring the blossom is what people remark on.",
-  "storyBasis": "inferred",
+  "story": "Sóller sits in a bowl-shaped valley inland from its port. Profits from the orange and lemon trade paid for its historic railway to Palma.",
+  "storyBasis": "documented",
   "sources": [
+   "t3a-wp-soller",
    "t3a-mallorcamag-soller"
   ],
   "season": "Blossom in April and May",
@@ -4058,8 +4053,8 @@
     ]
    }
   ],
-  "story": "The city lent its name to a whole kind of light citrus water. At Glockengasse a fountain runs with it, and visitors may help themselves.",
-  "storyBasis": "documented",
+  "story": "At the 4711 shop on Glockengasse, a fountain runs with eau de cologne and visitors can help themselves.",
+  "storyBasis": "inferred",
   "sources": [
    "t3a-cologne-4711",
    "t3a-koeln-farina"
@@ -4085,7 +4080,6 @@
     "note": "Beer",
     "basis": "documented",
     "sources": [
-     "t3a-beeradvocate-rauchbier",
      "t3a-schlenkerla-overview"
     ],
     "day": [
@@ -4134,7 +4128,7 @@
     ]
    }
   ],
-  "story": "Two old breweries in the medieval centre have kept up smoked beer for more than a century, drying their malt over open beechwood fires.",
+  "story": "Breweries in Bamberg's old town have made smoked beer for more than a century, drying their malt over open beechwood fires.",
   "storyBasis": "inferred",
   "sources": [
    "t3a-beeradvocate-rauchbier",
@@ -4240,7 +4234,7 @@
     "note": "Rose",
     "basis": "documented",
     "sources": [
-     "t3a-goturkiye-isparta"
+     "t3a-dailysabah-isparta-sweet"
     ],
     "day": [
      3,
@@ -4288,11 +4282,12 @@
     ]
    }
   ],
-  "story": "Families set out for the rose gardens before sunrise and pick by hand with the first light, then send the sacks to stills that make rose oil and rose water.",
-  "storyBasis": "documented",
+  "story": "Families around Güneykent set out before sunrise to pick roses by hand, for stills that make rose oil and rose water in a province known for both.",
+  "storyBasis": "inferred",
   "sources": [
    "t3a-goturkiye-isparta",
-   "t3a-dailysabah-isparta"
+   "t3a-dailysabah-isparta",
+   "t3a-dailysabah-isparta-sweet"
   ],
   "season": "Late May and June"
  }

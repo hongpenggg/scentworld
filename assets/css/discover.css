@@ -106,7 +106,7 @@
 .cite { min-width: 1.75rem; min-height: 1.75rem; margin-left: 0.25rem; border: 1px solid var(--line-strong); border-radius: 3px; background: var(--card); color: var(--ink); font: 600 0.8125rem var(--font-body); cursor: pointer; }
 .missing { color: var(--ink-soft); }
 .notice { margin-bottom: 0.4rem; }
-.notice-prohibited, .notice-restricted, .notice-specification { border-left: 6px solid #9E2B1B; padding-left: 0.65rem; }
+.notice-prohibited, .notice-restricted, .notice-constituent, .notice-listed, .notice-specification { border-left: 6px solid #9E2B1B; padding-left: 0.65rem; }
 .notice-not-checked, .notice-none-found { border-left: 3px dotted var(--line-strong); padding-left: 0.65rem; }
 
 .block { margin-bottom: 2rem; }

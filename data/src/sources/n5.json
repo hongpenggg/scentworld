@@ -1,0 +1,331 @@
+{
+ "n5-smusk": {
+  "title": "Synthetic musk",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Synthetic_musk",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-musk": {
+  "title": "Musk",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Musk",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-ambergris": {
+  "title": "Ambergris",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ambergris",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-galax": {
+  "title": "Galaxolide",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Galaxolide",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-muscone": {
+  "title": "Muscone",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Muscone",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-civetone": {
+  "title": "Civetone",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Civetone",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-mdeer": {
+  "title": "Musk deer",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Musk_deer",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-beeswax": {
+  "title": "Beeswax",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Beeswax",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-ambrette": {
+  "title": "Abelmoschus moschatus",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Abelmoschus_moschatus",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-civet": {
+  "title": "Civet",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Civet",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-ambrox": {
+  "title": "Ambroxide",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ambroxide",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-cashm": {
+  "title": "Cashmeran",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cashmeran",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-hedione": {
+  "title": "Methyl dihydrojasmonate",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Methyl_dihydrojasmonate",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-calone": {
+  "title": "Calone",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Calone",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-vanilla": {
+  "title": "Vanilla",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Vanilla",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-vanillin": {
+  "title": "Vanillin",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Vanillin",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-dipteryx": {
+  "title": "Dipteryx odorata",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Dipteryx_odorata",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-coumarin": {
+  "title": "Coumarin",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Coumarin",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-choc": {
+  "title": "Chocolate",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Chocolate",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-coffee": {
+  "title": "Coffee",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Coffee",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-cocoa": {
+  "title": "Cocoa bean",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cocoa_bean",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-honey": {
+  "title": "Honey",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Honey",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-almond": {
+  "title": "Almond",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Almond",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-benz": {
+  "title": "Benzaldehyde",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Benzaldehyde",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-hazel": {
+  "title": "Hazelnut",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Hazelnut",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-filb": {
+  "title": "Filbertone",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Filbertone",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-pist": {
+  "title": "Pistachio",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pistachio",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-chestnut": {
+  "title": "Chestnut",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Chestnut",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-maple": {
+  "title": "Maple syrup",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Maple_syrup",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-liq": {
+  "title": "Liquorice",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Liquorice",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-castor": {
+  "title": "Castoreum",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Castoreum",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-hyrax": {
+  "title": "Hyraceum",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Hyraceum",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-emaltol": {
+  "title": "Ethyl maltol",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ethyl_maltol",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-aldehyde": {
+  "title": "Aldehyde",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Aldehyde",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "n5-ifra": {
+  "title": "IFRA Standards Library",
+  "publisher": "International Fragrance Association",
+  "url": "https://ifrafragrance.org/standards-library",
+  "kind": "official",
+  "verified": "page"
+ },
+ "n5-eu": {
+  "title": "Commission Regulation (EU) 2023/1545",
+  "publisher": "EUR-Lex",
+  "url": "https://eur-lex.europa.eu/eli/reg/2023/1545/oj",
+  "kind": "official",
+  "verified": "page"
+ },
+ "n5-helvetolide": {
+  "title": "Olfactive family",
+  "publisher": "Firmenich",
+  "url": "https://www.firmenich.com/product/helvetolider-pe-947650-0",
+  "kind": "brand",
+  "verified": "search"
+ },
+ "n5-habanolide": {
+  "title": "habanolider pe 947303",
+  "publisher": "Firmenich",
+  "url": "https://firmenich.com/product/habanolider-pe-947303-0",
+  "kind": "brand",
+  "verified": "search"
+ },
+ "n5-cetalox": {
+  "title": "cetaloxr pe 922560",
+  "publisher": "dsm-firmenich",
+  "url": "https://studio.dsm-firmenich.com/product/cetaloxr-pe-922560",
+  "kind": "brand",
+  "verified": "search"
+ },
+ "n5-celestolide": {
+  "title": "- Celestolide",
+  "publisher": "ChemicalBook",
+  "url": "https://www.chemicalbook.com/ProductChemicalPropertiesCB5406038_EN.htm",
+  "kind": "trade",
+  "verified": "search"
+ },
+ "n5-amber": {
+  "title": "What Is Amber in Perfume?",
+  "publisher": "Experimental Perfume Club",
+  "url": "https://experimentalperfumeclub.com/amber-in-perfume/",
+  "kind": "trade",
+  "verified": "search"
+ },
+ "n5-aquatic": {
+  "title": "Aquatic notes",
+  "publisher": "Parfumo",
+  "url": "https://www.parfumo.com/Fragrance_Notes/Aquatic_notes",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "n5-seawater": {
+  "title": "sea water",
+  "publisher": "Première Peau",
+  "url": "https://premierepeau.com/pages/glossary-terms/sea-water",
+  "kind": "brand",
+  "verified": "search"
+ },
+ "n5-mineral": {
+  "title": "mineral notes",
+  "publisher": "Première Peau",
+  "url": "https://premierepeau.com/pages/glossary-terms/mineral-notes",
+  "kind": "brand",
+  "verified": "search"
+ },
+ "n5-metallic": {
+  "title": "Metallic Notes in Perfumery: The Cool, Mineral Register from Aldehydes to Contemporary Synthetic Modernity",
+  "publisher": "Fragrenza",
+  "url": "https://www.fragrenza.com/blogs/notes-in-perfumery/metallic-notes-in-perfumery",
+  "kind": "brand",
+  "verified": "search"
+ },
+ "n5-suedeg": {
+  "title": "Ingredient Guide · Woody Spicy",
+  "publisher": "Caperfume",
+  "url": "https://caperfume.com/pages/discover-ingredient/suede",
+  "kind": "brand",
+  "verified": "search"
+ },
+ "n5-milkg": {
+  "title": "Ingredient Guide · Musk, Amber, Animalic Smells",
+  "publisher": "Caperfume",
+  "url": "https://caperfume.com/pages/discover-ingredient/milk",
+  "kind": "brand",
+  "verified": "search"
+ }
+}

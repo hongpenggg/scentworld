@@ -12,6 +12,8 @@ import {
 const IFRA = {
   prohibited: ['Prohibited', 'An IFRA Standard says this material should not be used as a fragrance ingredient.'],
   restricted: ['Restricted', 'An IFRA Standard limits how much may be used. The limit depends on the type of product.'],
+  constituent: ['Contains a regulated substance', 'No IFRA Standard names this material itself, but one covers a substance found in it. That Standard still applies.'],
+  listed: ['Has a Standard', 'IFRA publishes a Standard for this material. The index we read does not say whether it prohibits or limits it, so read the Standard.'],
   specification: ['Specification', 'An IFRA Standard sets conditions the material has to meet, such as purity, before it is used.'],
   'none-found': ['No Standard found', 'We found no IFRA Standard in the source searched. That is not a statement that the material is safe.'],
   'not-checked': ['Not checked', 'We have not checked IFRA Standards for this note, so nothing can be concluded either way.']

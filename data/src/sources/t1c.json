@@ -313,11 +313,11 @@
   "kind": "reference",
   "verified": "page"
  },
- "t1c-japantravel-kuromon": {
+ "t1c-nomado-kuromon": {
   "title": "Kuromon Ichiba Market",
-  "publisher": "Japan National Tourism Organization",
-  "url": "https://www.japan.travel/en/spot/1103/",
-  "kind": "official",
+  "publisher": "Nomado",
+  "url": "https://www.nomadotravel.app/en/attractions/kuromon-ichiba-market",
+  "kind": "travel",
   "verified": "search"
  },
  "t1c-timeout-dotonbori": {
@@ -334,10 +334,17 @@
   "kind": "travel",
   "verified": "search"
  },
- "t1c-mlit-shitennoji": {
-  "title": "Shitennoji Temple",
-  "publisher": "Japan Tourism Agency",
-  "url": "https://www.mlit.go.jp/tagengo-db/en/R4-00628.html",
+ "t1c-wikipedia-shitennoji": {
+  "title": "Shitennō-ji",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Shitenn%C5%8D-ji",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-osakainfo-course": {
+  "title": "Osaka Kita and Minami model course",
+  "publisher": "Osaka Convention & Tourism Bureau",
+  "url": "https://osaka-info.jp/en/special/kita-minami/course01/",
   "kind": "official",
   "verified": "search"
  },
@@ -355,6 +362,20 @@
   "kind": "journalism",
   "verified": "search",
   "year": 2001
+ },
+ "t1c-wikipedia-nakanoshima": {
+  "title": "Nakanoshima Park",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nakanoshima_Park",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-wikipedia-mataderos": {
+  "title": "Mataderos",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mataderos",
+  "kind": "reference",
+  "verified": "page"
  },
  "t1c-wikipedia-balogun": {
   "title": "Balogun Market",

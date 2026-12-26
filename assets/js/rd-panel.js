@@ -36,7 +36,7 @@ const PAIR_VIEWS = [['Calone', 'Labdanum', 'clash'], ['Hedione', 'Jasmine', 'goo
 const pairKey = (a, b) => [a, b].sort().join('|');
 const pairViews = new Map(PAIR_VIEWS.map(([a, b, v]) => [pairKey(a, b), v]));
 const PAIR_WORDS = { good: 'works', care: 'take care', clash: 'clashes' };
-const IFRA_WORDS = { prohibited: 'Prohibited', restricted: 'Restricted', specification: 'Purity specification', 'none-found': 'No entry found in the named source' };
+const IFRA_WORDS = { prohibited: 'Prohibited', restricted: 'Restricted', constituent: 'Contains a regulated substance', listed: 'Has a Standard, type not stated', specification: 'Purity specification', 'none-found': 'No entry found in the named source' };
 const PRICE = { Oud: 18, Ambergris: 18, Iris: 18, Saffron: 18, Sandalwood: 5.5, Patchouli: 5.5, Neroli: 5.5, Vanilla: 5.5 };
 
 const FAMILIES = Object.keys(families);

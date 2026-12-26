@@ -64,7 +64,7 @@
   },
   "safety": {
    "ifra": {
-    "status": "restricted",
+    "status": "constituent",
     "detail": "No standard for rose oil itself was found, but the library restricts constituents such as rose ketones, methyl eugenol and citronellol.",
     "src": [
      "n1-ifra",
@@ -225,7 +225,7 @@
   },
   "safety": {
    "ifra": {
-    "status": "specification",
+    "status": "constituent",
     "detail": "No standard for lavender oil was found. The library lists a specification for linalool, one of its main constituents.",
     "src": [
      "n1-ifra",
@@ -1131,7 +1131,7 @@
   },
   "safety": {
    "ifra": {
-    "status": "restricted",
+    "status": "constituent",
     "detail": "No standard for the flower extract itself was found. The library restricts citral, a constituent of the blossom oil.",
     "src": [
      "n1-ifra",
@@ -1216,7 +1216,7 @@
   },
   "safety": {
    "ifra": {
-    "status": "restricted",
+    "status": "constituent",
     "detail": "No standard for neroli oil itself was found. The library restricts citral, one of its constituents.",
     "src": [
      "n1-ifra",
@@ -1378,7 +1378,7 @@
   },
   "safety": {
    "ifra": {
-    "status": "restricted",
+    "status": "constituent",
     "detail": "No standard for geranium oil itself was found. The library restricts geraniol and citronellol, its main constituents.",
     "src": [
      "n1-ifra",

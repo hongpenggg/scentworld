@@ -69,7 +69,7 @@
     ]
    }
   ],
-  "story": "San Telmo, the oldest neighbourhood in Buenos Aires, has food halls, antique shops and a long-running antiques fair on Plaza Dorrego. At the market you can move from a coffee counter to a lunch stall in a few steps.",
+  "story": "San Telmo, the oldest neighbourhood in Buenos Aires, has food halls, antique shops and a long-running antiques fair on Plaza Dorrego. Coffee is sold in the market itself.",
   "storyBasis": "inferred",
   "sources": [
    "t1c-wikipedia-san-telmo",
@@ -146,7 +146,7 @@
     ]
    }
   ],
-  "story": "On Avenida de Mayo, Café Tortoni still serves chocolate with churros, an order that draws visitors as much as the old room itself does.",
+  "story": "At Café Tortoni on Avenida de Mayo, chocolate with churros is still served, a ritual that visitors come for.",
   "storyBasis": "inferred",
   "sources": [
    "t1c-baturismo-tortoni",
@@ -225,7 +225,8 @@
   "storyBasis": "inferred",
   "sources": [
    "t1c-vice-mataderos",
-   "t1c-baturismo-mataderos"
+   "t1c-baturismo-mataderos",
+   "t1c-wikipedia-mataderos"
   ]
  },
  {
@@ -411,7 +412,7 @@
     ]
    }
   ],
-  "story": "A red bridge crosses a lake stocked with carp, ringed by sakura, maples and azaleas from Japan alongside South American tipa and floss silk trees.",
+  "story": "A bridge crosses a lake stocked with carp, ringed by sakura, maples and azaleas from Japan alongside South American tipa and floss silk trees.",
   "storyBasis": "inferred",
   "sources": [
    "t1c-wikipedia-japanese-gardens"
@@ -896,7 +897,7 @@
     ]
    }
   ],
-  "story": "A painter began copying pictures here in 1989 and an industry of hand-painted replicas grew around that start. Dafen is still known as a village of easels.",
+  "story": "A painter began copying pictures here in 1989 and an industry of hand-painted replicas grew around that start. Dafen is still known for oil painting.",
   "storyBasis": "inferred",
   "sources": [
    "t1c-wikipedia-dafen"
@@ -956,7 +957,7 @@
     ]
    }
   ],
-  "story": "In summer the phoenix trees turn this hill park in Futian red. It is one of the large green spaces in the middle of the city.",
+  "story": "In summer the phoenix trees turn this hill park, at the northern end of the Futian business district, red with flowers.",
   "storyBasis": "inferred",
   "sources": [
    "t1c-chinadaily-lianhuashan",
@@ -1084,7 +1085,7 @@
     ]
    }
   ],
-  "story": "Inside Fairylake Botanical Garden, at the foot of Wutong Mountain, visitors to Hongfa Temple are given incense sticks on arrival.",
+  "story": "Hongfa, a Buddhist temple, stands inside Fairylake Botanical Garden, which spreads across the foot of Wutong Mountain.",
   "storyBasis": "inferred",
   "sources": [
    "t1c-trip-hongfa",
@@ -1107,7 +1108,7 @@
   ],
   "smells": [
    {
-    "label": "Stinky tofu",
+    "label": "Fermented tofu frying",
     "note": null,
     "basis": "inferred",
     "sources": [
@@ -1497,7 +1498,7 @@
     ]
    }
   ],
-  "story": "Evenings are the time at this short stretch of vegetarian food counters, where dosas are cooked in front of the people waiting for them.",
+  "story": "Evening is the time to come to VV Puram, a food street where one city guide lists ghee dosa among the things to order.",
   "storyBasis": "inferred",
   "sources": [
    "t1c-lbb-vvpuram"
@@ -1714,7 +1715,7 @@
     "note": null,
     "basis": "inferred",
     "sources": [
-     "t1c-japantravel-kuromon"
+     "t1c-nomado-kuromon"
     ],
     "day": [
      1,
@@ -1728,7 +1729,7 @@
     "note": "Sea Water",
     "basis": "inferred",
     "sources": [
-     "t1c-japantravel-kuromon"
+     "t1c-nomado-kuromon"
     ],
     "day": [
      3,
@@ -1740,10 +1741,8 @@
    {
     "label": "Seasonal fruit",
     "note": "Strawberry",
-    "basis": "inferred",
-    "sources": [
-     "t1c-japantravel-kuromon"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      2,
@@ -1752,10 +1751,10 @@
     ]
    }
   ],
-  "story": "A covered market near Namba where fishmongers and grocers supply kitchens and also sell food to eat on the spot.",
+  "story": "For more than 150 years, by one guide’s account, this covered market has supplied the kitchens of Osaka. Its stalls also sell seafood to eat on the spot.",
   "storyBasis": "inferred",
   "sources": [
-   "t1c-japantravel-kuromon"
+   "t1c-nomado-kuromon"
   ]
  },
  {
@@ -1814,7 +1813,7 @@
     ]
    }
   ],
-  "story": "Along the canal the signs light up and food counters stay busy into the night, takoyaki among them.",
+  "story": "After dark in the neon-lit district the smell of food sizzling fills the street, and takoyaki counters are among the places serving.",
   "storyBasis": "inferred",
   "sources": [
    "t1c-timeout-dotonbori",
@@ -1840,7 +1839,7 @@
     "note": "Incense",
     "basis": "inferred",
     "sources": [
-     "t1c-mlit-shitennoji"
+     "t1c-osakainfo-course"
     ],
     "day": [
      2,
@@ -1862,8 +1861,8 @@
     ]
    },
    {
-    "label": "Old timber halls",
-    "note": "Hinoki",
+    "label": "Stone paving after rain",
+    "note": "Rain",
     "basis": "editorial",
     "sources": [],
     "day": [
@@ -1874,10 +1873,10 @@
     ]
    }
   ],
-  "story": "Among the oldest Buddhist temples in Japan, Shitennoji keeps its early plan of gate, pagoda and halls in a line, in the middle of a busy city district.",
+  "story": "Founded in the 6th century and sometimes counted as the first Buddhist temple of Japan, Shitennoji has been rebuilt several times. Most of what stands today dates from 1963.",
   "storyBasis": "inferred",
   "sources": [
-   "t1c-mlit-shitennoji"
+   "t1c-wikipedia-shitennoji"
   ]
  },
  {
@@ -1995,10 +1994,11 @@
     ]
    }
   ],
-  "story": "When the roses on this river island peak, the Japan Times wrote in 2001, thousands come out to enjoy their colour and fragrance.",
+  "story": "This park lies on a sandbank between two rivers. When its roses peak, the Japan Times wrote in 2001, thousands come out to enjoy their colour and fragrance.",
   "storyBasis": "documented",
   "sources": [
-   "t1c-japantimes-nakanoshima"
+   "t1c-japantimes-nakanoshima",
+   "t1c-wikipedia-nakanoshima"
   ],
   "season": "May and October"
  },
@@ -2202,7 +2202,7 @@
     ]
    }
   ],
-  "story": "Wholesalers and retailers come to Mile 12 for produce, much of it trucked in from the north of Nigeria.",
+  "story": "Wholesalers and retailers come to Mile 12 for produce.",
   "storyBasis": "inferred",
   "sources": [
    "t1c-businessday-mile12"
@@ -2239,10 +2239,8 @@
    {
     "label": "Indigo-dyed adire cloth",
     "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t1c-atlasobscura-nike"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      1,
      2,
@@ -2341,7 +2339,7 @@
     ]
    }
   ],
-  "story": "Reached only by boat, this sheltered beach draws swimmers, and vendors sell grilled fish and coconuts on the sand.",
+  "story": "Reached only by boat, this beach draws swimmers, and vendors sell grilled fish and coconuts on the sand.",
   "storyBasis": "inferred",
   "sources": [
    "t1c-wikipedia-tarkwa",
@@ -2470,7 +2468,7 @@
     ]
    }
   ],
-  "story": "When a roaster opened at the Third Street market, the Beverly Press reported in 2023, the aroma of freshly roasted coffee began drifting through the stalls.",
+  "story": "When a roaster opened at this market, the Beverly Press reported in 2023, the aroma of freshly roasted coffee began drifting through the stalls.",
   "storyBasis": "documented",
   "sources": [
    "t1c-beverlypress-farmers"
@@ -2532,7 +2530,7 @@
     ]
    }
   ],
-  "story": "Tar still oozes up in places around Hancock Park, between museums and traffic, and a San Diego Reader writer found the smell of asphalt heavy in the air.",
+  "story": "Tar still oozes up in places around Hancock Park, where a San Diego Reader writer found the smell of asphalt hanging heavily.",
   "storyBasis": "documented",
   "sources": [
    "t1c-sdreader-labrea"
@@ -2594,7 +2592,7 @@
     ]
    }
   ],
-  "story": "Six blocks of downtown hold nearly 200 wholesale flower dealers. Trade starts early, with buckets of blooms and foliage out for florists.",
+  "story": "Six blocks of downtown hold nearly 200 wholesale flower dealers. It grew out of a small flower mart and now ranks as the largest wholesale flower district in the United States.",
   "storyBasis": "inferred",
   "sources": [
    "t1c-wikipedia-la-flower",
@@ -2732,7 +2730,7 @@
     ]
    }
   ],
-  "story": "A beachfront hotel guide to Ocean Front Walk picks out the smell of hand-rolled incense among the sellers who set up beside the sand.",
+  "story": "A hotel guide to Ocean Front Walk picks out the smell of hand-rolled incense among the sellers who set up their stalls there.",
   "storyBasis": "documented",
   "sources": [
    "t1c-hotelerwin-venice"
@@ -2792,7 +2790,7 @@
     ]
    }
   ],
-  "story": "Beside the museums of Exposition Park, a sunken garden holds thousands of rose bushes, hybrid teas, floribundas and old garden roses among them.",
+  "story": "The city parks department counts more than 15,000 roses here, hybrid teas, floribundas and old garden roses among them.",
   "storyBasis": "inferred",
   "sources": [
    "t1c-laparks-rose"
@@ -3191,7 +3189,7 @@
     ]
    }
   ],
-  "story": "A government botanical garden on the former site of a drive-in restaurant, laid out as smaller gardens that include herbal and exotic sections and a duck pond.",
+  "story": "A government botanical garden on the former site of a drive-in restaurant, laid out as smaller gardens that include a herb section and a duck pond.",
   "storyBasis": "inferred",
   "sources": [
    "t1c-wikipedia-semmozhi"
@@ -3314,7 +3312,7 @@
     ]
    }
   ],
-  "story": "One of the large markets of Kinshasa stands in Masina, a populous commune in the east of the city.",
+  "story": "One of the large markets of Kinshasa stands in the commune of Masina.",
   "storyBasis": "inferred",
   "sources": [
    "t1c-wikipedia-masina"
@@ -3513,8 +3511,8 @@
   "city": "Kinshasa",
   "country": "Democratic Republic of the Congo",
   "iso2": "CD",
-  "lat": -4.309,
-  "lng": 15.322,
+  "lat": -4.31694,
+  "lng": 15.32778,
   "tz": "Africa/Kinshasa",
   "tier": 1,
   "layers": [

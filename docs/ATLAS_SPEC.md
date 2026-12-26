@@ -74,7 +74,7 @@ interface Note {
     molecules?: Field; origins?: Field; sustainability?: Field;
   };
   safety: {
-    ifra: { status: 'prohibited'|'restricted'|'specification'|'none-found'|'not-checked'; detail: string; src: string[] };
+    ifra: { status: 'prohibited'|'restricted'|'constituent'|'listed'|'specification'|'none-found'|'not-checked'; detail: string; src: string[] };
     allergens: { status: 'checked'|'not-checked'; names: string[]; src: string[] }; // EU-declarable allergens the material can contain
   };
 }

@@ -1,0 +1,3333 @@
+[
+ {
+  "id": "cotonou-dantokpa-market",
+  "name": "Dantokpa Market",
+  "city": "Cotonou",
+  "country": "Benin",
+  "iso2": "BJ",
+  "lat": 6.36536,
+  "lng": 2.41833,
+  "tz": "Africa/Porto-Novo",
+  "tier": 3,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Sacks of gari, maize and rice",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-dantokpa"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fresh vegetables",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-dantokpa"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Cosmetics and soaps",
+    "note": "Soapy Notes",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-dantokpa"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Cotonou's great open-air market sits close to the lagoon and the main roads, one of Benin's principal places for wholesale and retail trade.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-wikipedia-dantokpa"
+  ]
+ },
+ {
+  "id": "maun-okavango-floodplains",
+  "name": "Okavango floodplains near Maun",
+  "city": "Maun",
+  "country": "Botswana",
+  "iso2": "BW",
+  "lat": -19.98333,
+  "lng": 23.41667,
+  "tz": "Africa/Gaborone",
+  "tier": 3,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Floodwater over sand",
+    "note": "River Water",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-okavango"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Island grasses",
+    "note": "Grass",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-okavango"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Salt crust on the islands",
+    "note": "Sea Salt",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-okavango"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Floodwater from the Angolan highlands spreads over the delta between March and June and peaks during Botswana's dry winter, drawing animals from far around.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-wikipedia-okavango"
+  ]
+ },
+ {
+  "id": "muramvya-teza-tea-estate",
+  "name": "Teza tea estate",
+  "city": "Muramvya",
+  "country": "Burundi",
+  "iso2": "BI",
+  "lat": -3.25,
+  "lng": 29.6,
+  "tz": "Africa/Bujumbura",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Tea leaf at the factory",
+    "note": "Black Tea",
+    "basis": "inferred",
+    "sources": [
+     "t3c-cepf-kibira"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Forest edge after mist",
+    "note": "Moss",
+    "basis": "inferred",
+    "sources": [
+     "t3c-cepf-kibira"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Wet hillside soil",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Tea from the Teza estate and its smallholders grows along the edge of the Kibira forest, in a priority corridor for conservation.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-cepf-kibira",
+   "t3c-wikipedia-muramvya"
+  ]
+ },
+ {
+  "id": "fogo-cha-das-caldeiras",
+  "name": "Chã das Caldeiras",
+  "city": "São Filipe",
+  "country": "Cape Verde",
+  "iso2": "CV",
+  "lat": 14.971,
+  "lng": -24.367,
+  "tz": "Atlantic/Cape_Verde",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Young wine",
+    "note": "Wine",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-cha-das-caldeiras"
+    ],
+    "day": [
+     1,
+     1,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Volcanic ground",
+    "note": "Volcanic Rock",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-cha-das-caldeiras"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Coffee from the slopes",
+    "note": "Coffee",
+    "basis": "inferred",
+    "sources": [
+     "t3c-barista-fogo"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Herb spirit",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-cha-das-caldeiras"
+    ],
+    "day": [
+     1,
+     1,
+     3,
+     2
+    ]
+   }
+  ],
+  "story": "Vines grow in black volcanic soil inside the caldera of Fogo, and farmers on the volcano's slopes also raise coffee and fruit trees.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-wikipedia-cha-das-caldeiras",
+   "t3c-barista-fogo"
+  ]
+ },
+ {
+  "id": "penja-pepper-valley",
+  "name": "Penja pepper gardens",
+  "city": "Penja",
+  "country": "Cameroon",
+  "iso2": "CM",
+  "lat": 4.63911,
+  "lng": 9.67987,
+  "tz": "Africa/Douala",
+  "tier": 3,
+  "layers": [
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "White pepper drying in the sun",
+    "note": "Black Pepper",
+    "basis": "inferred",
+    "sources": [
+     "t3c-terreexotique-penja",
+     "t3c-qz-penja"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Green peppercorns on the vine",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-penja-pepper"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Damp volcanic soil",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Pepper from the volcanic soil of the Penja Valley first went abroad in 1958. Producers harvest, soak, wash and dry it by hand.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-terreexotique-penja",
+   "t3c-qz-penja",
+   "t3c-wikipedia-penja-pepper"
+  ]
+ },
+ {
+  "id": "dzanga-bai-clearing",
+  "name": "Dzanga Bai clearing",
+  "city": "Bayanga",
+  "country": "Central African Republic",
+  "iso2": "CF",
+  "lat": 3.1,
+  "lng": 16.333,
+  "tz": "Africa/Bangui",
+  "tier": 3,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Musty scent of forest elephants",
+    "note": "Hide",
+    "basis": "documented",
+    "sources": [
+     "t3c-afar-dzanga"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Stream and dug mineral sand",
+    "note": "Clay",
+    "basis": "inferred",
+    "sources": [
+     "t3c-plos-dzanga"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Rainforest leaves",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-dzanga"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Forest elephants come to this sandy clearing, split by a stream, to dig for minerals. A visiting writer described the air as heavy with their musty scent.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3c-afar-dzanga",
+   "t3c-plos-dzanga",
+   "t3c-wikipedia-dzanga"
+  ]
+ },
+ {
+  "id": "ndjamena-grand-marche",
+  "name": "N'Djamena Grand Marché",
+  "city": "N'Djamena",
+  "country": "Chad",
+  "iso2": "TD",
+  "lat": 12.10672,
+  "lng": 15.0444,
+  "tz": "Africa/Ndjamena",
+  "tier": 3,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Heaps of spices",
+    "note": "Spices",
+    "basis": "inferred",
+    "sources": [
+     "t3c-lp-ndjamena-grand-marche"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Fresh produce",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-lp-ndjamena-grand-marche"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Dry season dust",
+    "note": "Sand",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Spices are among the main things sold at N'Djamena's central market, alongside cloth and fresh produce.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-lp-ndjamena-grand-marche"
+  ]
+ },
+ {
+  "id": "anjouan-domoni-ylang-distillery",
+  "name": "Domoni ylang-ylang stills",
+  "city": "Domoni",
+  "country": "Comoros",
+  "iso2": "KM",
+  "lat": -12.25861,
+  "lng": 44.53028,
+  "tz": "Indian/Comoro",
+  "tier": 3,
+  "layers": [
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Ylang-ylang in the still",
+    "note": "Ylang Ylang",
+    "basis": "inferred",
+    "sources": [
+     "t3c-biolandes-comoros"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Cloves from island farms",
+    "note": "Clove",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-anjouan"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Vanilla curing",
+    "note": "Vanilla",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-anjouan"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "On Anjouan's east coast, ylang-ylang flowers go into the stills at Domoni. Many people on the island also farm vanilla and cloves.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-biolandes-comoros",
+   "t3c-wikipedia-anjouan",
+   "t3c-wikipedia-domoni"
+  ]
+ },
+ {
+  "id": "brazzaville-poto-poto-market",
+  "name": "Poto-Poto market",
+  "city": "Brazzaville",
+  "country": "Republic of the Congo",
+  "iso2": "CG",
+  "lat": -4.26613,
+  "lng": 15.28318,
+  "tz": "Africa/Brazzaville",
+  "tier": 3,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Smoked fish",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-culturetrip-poto-poto"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Freshly cut meat",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-culturetrip-poto-poto"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Food stalls and produce",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-lp-poto-poto"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Deep in one of Brazzaville's busiest residential quarters, this market is where local households shop for food, smoked fish included.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-culturetrip-poto-poto",
+   "t3c-lp-poto-poto"
+  ]
+ },
+ {
+  "id": "djibouti-lake-assal",
+  "name": "Lake Assal salt flats",
+  "city": "Djibouti",
+  "country": "Djibouti",
+  "iso2": "DJ",
+  "lat": 11.65,
+  "lng": 42.417,
+  "tz": "Africa/Djibouti",
+  "tier": 3,
+  "layers": [
+   "nature",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Crusted salt",
+    "note": "Sea Salt",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-lake-assal"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Brine at the shore",
+    "note": "Salty Notes",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-lake-assal"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Sun-heated dark rock",
+    "note": "Volcanic Rock",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "A crater lake below sea level in central-western Djibouti, ringed by a broad salt pan that is worked for its salt.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-wikipedia-lake-assal"
+  ]
+ },
+ {
+  "id": "bioko-cocoa-drying",
+  "name": "Bioko cocoa cooperative",
+  "city": "Malabo",
+  "country": "Equatorial Guinea",
+  "iso2": "GQ",
+  "lat": 3.75578,
+  "lng": 8.78166,
+  "tz": "Africa/Malabo",
+  "tier": 3,
+  "layers": [
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Cocoa beans drying",
+    "note": "Cocoa",
+    "basis": "inferred",
+    "sources": [
+     "t3c-fao-bioko-cocoa"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Volcanic soil after rain",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Cacao shade leaves",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t3c-fao-bioko-cocoa"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Cocoa has a long history on Bioko. An FAO story follows the island's largest cooperative, where an inspector weighs, selects and turns beans as they dry.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-fao-bioko-cocoa",
+   "t3c-wikipedia-bioko"
+  ]
+ },
+ {
+  "id": "asmara-medeber-market",
+  "name": "Medeber market",
+  "city": "Asmara",
+  "country": "Eritrea",
+  "iso2": "ER",
+  "lat": 15.33805,
+  "lng": 38.93184,
+  "tz": "Africa/Asmara",
+  "tier": 3,
+  "layers": [
+   "urban",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Chilli going through the mills",
+    "note": "Chili",
+    "basis": "inferred",
+    "sources": [
+     "t3c-atlasobscura-medeber"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Berbere spice blend",
+    "note": "Spices",
+    "basis": "inferred",
+    "sources": [
+     "t3c-atlasobscura-medeber"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Worked metal",
+    "note": "Metallic Notes",
+    "basis": "inferred",
+    "sources": [
+     "t3c-inquirer-medeber"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Hammers and grinders ring through Medeber, Asmara's yard of metal workshops, where a smaller corner runs electric mills for spice, berbere best known among them.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-atlasobscura-medeber",
+   "t3c-inquirer-medeber"
+  ]
+ },
+ {
+  "id": "manzini-market",
+  "name": "Manzini Market",
+  "city": "Manzini",
+  "country": "Eswatini",
+  "iso2": "SZ",
+  "lat": -26.49884,
+  "lng": 31.38004,
+  "tz": "Africa/Mbabane",
+  "tier": 3,
+  "layers": [
+   "culture",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Dried healing herbs",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-lp-manzini-market"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Tree barks",
+    "note": "Tree Bark",
+    "basis": "inferred",
+    "sources": [
+     "t3c-lp-manzini-market"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Fresh produce",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-lp-manzini-market"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "One part of Manzini's market belongs to herbalists, whose dried plants and barks are used by traditional healers.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-lp-manzini-market",
+   "t3c-wikipedia-manzini"
+  ]
+ },
+ {
+  "id": "libreville-mont-bouet-market",
+  "name": "Mont-Bouët market",
+  "city": "Libreville",
+  "country": "Gabon",
+  "iso2": "GA",
+  "lat": 0.3989,
+  "lng": 9.4528,
+  "tz": "Africa/Libreville",
+  "tier": 3,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Fish in the covered hall",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-mont-bouet"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Fruit and vegetables",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-mont-bouet"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Butchers’ counters",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-mont-bouet"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Gabon's largest market spreads from a covered hall of fresh food and fish into the surrounding streets of stalls.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-wikipedia-mont-bouet"
+  ]
+ },
+ {
+  "id": "tanji-fish-smokehouses",
+  "name": "Tanji smokehouses",
+  "city": "Tanji",
+  "country": "The Gambia",
+  "iso2": "GM",
+  "lat": 13.35,
+  "lng": -16.783,
+  "tz": "Africa/Banjul",
+  "tier": 3,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Fish curing over smoke",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3c-accessgambia-tanji"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Wood smoke from the curing sheds",
+    "note": "Dry Wood",
+    "basis": "documented",
+    "sources": [
+     "t3c-accessgambia-tanji"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Atlantic shore",
+    "note": "Ocean Breeze",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-tanji"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Much of the catch landed on this Atlantic beach is bonga, and a large share of it is cured in the village smokehouses before travelling on.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-accessgambia-tanji",
+   "t3c-wikipedia-tanji"
+  ]
+ },
+ {
+  "id": "conakry-madina-market",
+  "name": "Madina market",
+  "city": "Conakry",
+  "country": "Guinea",
+  "iso2": "GN",
+  "lat": 9.53795,
+  "lng": -13.67729,
+  "tz": "Africa/Conakry",
+  "tier": 3,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Smoked fish",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-streetnet-madina"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Condiments and seasonings",
+    "note": "Spices",
+    "basis": "inferred",
+    "sources": [
+     "t3c-streetnet-madina"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Sacks of rice",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-streetnet-madina"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "One of the largest markets in West Africa. Women traders here deal in smoked fish, condiments and rice, one of them for more than twenty years.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-streetnet-madina",
+   "t3c-wikipedia-madina"
+  ]
+ },
+ {
+  "id": "bissau-bandim-market",
+  "name": "Bandim market",
+  "city": "Bissau",
+  "country": "Guinea-Bissau",
+  "iso2": "GW",
+  "lat": 11.86357,
+  "lng": -15.59767,
+  "tz": "Africa/Bissau",
+  "tier": 3,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Smoked and dried fish",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-tybp-bandim"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Salted fish",
+    "note": "Salty Notes",
+    "basis": "inferred",
+    "sources": [
+     "t3c-tybp-bandim"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Rain on unpaved lanes",
+    "note": "Rain",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     1,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Baskets and tables of smoked, salted and dried fish are part of Bissau's Bandim market, where a travel guide advises visiting in the drier months.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-tybp-bandim"
+  ]
+ },
+ {
+  "id": "semonkong-highland-village",
+  "name": "Semonkong",
+  "city": "Semonkong",
+  "country": "Lesotho",
+  "iso2": "LS",
+  "lat": -29.84861,
+  "lng": 27.99389,
+  "tz": "Africa/Maseru",
+  "tier": 3,
+  "layers": [
+   "nature",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Waterfall mist",
+    "note": "Waterfall",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-semonkong"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Cooking and heating fires",
+    "note": "Dry Wood",
+    "basis": "inferred",
+    "sources": [
+     "t3c-pmc-lesotho-fuel"
+    ],
+    "day": [
+     3,
+     1,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Horses and tack",
+    "note": "Horse Saddle",
+    "basis": "inferred",
+    "sources": [
+     "t3c-dailysabah-lesotho"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "The name means Place of Smoke, after the haze thrown up by the nearby waterfall. Horses and donkeys still set the pace in these highlands.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-wikipedia-semonkong",
+   "t3c-pmc-lesotho-fuel",
+   "t3c-dailysabah-lesotho"
+  ]
+ },
+ {
+  "id": "harbel-rubber-plantation",
+  "name": "Harbel rubber plantation",
+  "city": "Harbel",
+  "country": "Liberia",
+  "iso2": "LR",
+  "lat": 6.283,
+  "lng": -10.35,
+  "tz": "Africa/Monrovia",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Fresh latex in the cups",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-harbel"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "River water",
+    "note": "River Water",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-harbel"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Leaf litter under the rubber trees",
+    "note": "Soil",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Since 1926 this town on the Farmington River has been home to a vast rubber plantation, still run by a Bridgestone subsidiary.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-wikipedia-harbel"
+  ]
+ },
+ {
+  "id": "ghadames-old-town",
+  "name": "Ghadames old town",
+  "city": "Ghadames",
+  "country": "Libya",
+  "iso2": "LY",
+  "lat": 30.133,
+  "lng": 9.5,
+  "tz": "Africa/Tripoli",
+  "tier": 3,
+  "layers": [
+   "culture",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Cool earthen walls",
+    "note": "Clay",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-ghadames"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Palm and fruit gardens",
+    "note": "Date",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-ghadames"
+    ],
+    "day": [
+     1,
+     1,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Sand on the desert wind",
+    "note": "Sand",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Covered alleyways run between houses built of mud, lime and palm trunks, giving shade against the summer heat of this oasis town.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-wikipedia-ghadames"
+  ]
+ },
+ {
+  "id": "antalaha-vanilla-quarter",
+  "name": "Antalaha vanilla yards",
+  "city": "Antalaha",
+  "country": "Madagascar",
+  "iso2": "MG",
+  "lat": -14.883,
+  "lng": 50.25,
+  "tz": "Indian/Antananarivo",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Vanilla curing in the sun",
+    "note": "Vanilla",
+    "basis": "documented",
+    "sources": [
+     "t3c-ethicaltraveler-antalaha"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Sea air off the coast",
+    "note": "Ocean Breeze",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-antalaha"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Sun-warmed drying racks",
+    "note": "Dry Wood",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "In this vanilla town on the north-east coast, a visitor wrote of the scent of sun-cured pods drifting in through open windows late in the morning.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3c-ethicaltraveler-antalaha",
+   "t3c-wikipedia-antalaha"
+  ]
+ },
+ {
+  "id": "mulanje-tea-estates",
+  "name": "Mulanje tea estates",
+  "city": "Mulanje",
+  "country": "Malawi",
+  "iso2": "MW",
+  "lat": -16.02583,
+  "lng": 35.50806,
+  "tz": "Africa/Blantyre",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Freshly plucked leaf",
+    "note": "Green Tea",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-mulanje"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Black tea from the factory",
+    "note": "Black Tea",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-mulanje"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Mountain rain",
+    "note": "Rain",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     1,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "The small town of Mulanje is the centre of Malawi's tea growing industry, with estates running towards the Mozambique border.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-wikipedia-mulanje"
+  ]
+ },
+ {
+  "id": "nouakchott-port-de-peche",
+  "name": "Port de Pêche",
+  "city": "Nouakchott",
+  "country": "Mauritania",
+  "iso2": "MR",
+  "lat": 18.10333,
+  "lng": -16.02611,
+  "tz": "Africa/Nouakchott",
+  "tier": 3,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Fish coming off the boats",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-nouakchott-fish",
+     "t3c-lp-nouakchott-port"
+    ],
+    "day": [
+     1,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Atlantic surf",
+    "note": "Ocean Breeze",
+    "basis": "inferred",
+    "sources": [
+     "t3c-lp-nouakchott-port"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Wet beach sand",
+    "note": "Sand",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-nouakchott-fish"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Artisanal fishing boats land on this beach west of the city centre, and late afternoon, when they return, is the time to watch.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-wikipedia-nouakchott-fish",
+   "t3c-lp-nouakchott-port"
+  ]
+ },
+ {
+  "id": "port-louis-central-market",
+  "name": "Port Louis Central Market",
+  "city": "Port Louis",
+  "country": "Mauritius",
+  "iso2": "MU",
+  "lat": -20.16194,
+  "lng": 57.49889,
+  "tz": "Indian/Mauritius",
+  "tier": 3,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Turmeric powder",
+    "note": "Turmeric",
+    "basis": "inferred",
+    "sources": [
+     "t3c-mautourco-bazar"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Dried chillies",
+    "note": "Chili",
+    "basis": "inferred",
+    "sources": [
+     "t3c-mautourco-bazar"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Curry leaves",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-mautourco-bazar"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Medicinal herbs",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-lp-port-louis-market"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Yellow turmeric, red dried chillies and green curry leaves stand out in the spice section, while other stalls carry fruit, vegetables and Chinese herbal medicines.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-mautourco-bazar",
+   "t3c-lp-port-louis-market"
+  ]
+ },
+ {
+  "id": "maputo-central-market",
+  "name": "Maputo Central Market",
+  "city": "Maputo",
+  "country": "Mozambique",
+  "iso2": "MZ",
+  "lat": -25.96553,
+  "lng": 32.58322,
+  "tz": "Africa/Maputo",
+  "tier": 3,
+  "layers": [
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Piri-piri",
+    "note": "Chili",
+    "basis": "inferred",
+    "sources": [
+     "t3c-afar-maputo-market"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Cashews",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-afar-maputo-market"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Spice stalls",
+    "note": "Spices",
+    "basis": "inferred",
+    "sources": [
+     "t3c-afar-maputo-market"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Piri-piri sauce made by hand, cashews and spices are what travellers look for in Maputo's central market.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-afar-maputo-market"
+  ]
+ },
+ {
+  "id": "cape-cross-seal-reserve",
+  "name": "Cape Cross Seal Reserve",
+  "city": "Henties Bay",
+  "country": "Namibia",
+  "iso2": "NA",
+  "lat": -21.77278,
+  "lng": 13.95083,
+  "tz": "Africa/Windhoek",
+  "tier": 3,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Fur seal colony",
+    "note": "Fur",
+    "basis": "documented",
+    "sources": [
+     "t3c-africafreak-cape-cross"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Cold Atlantic air",
+    "note": "Ocean Breeze",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-cape-cross"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Salt on the rocks",
+    "note": "Sea Salt",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "A huge colony of Cape fur seals crowds this point on the Atlantic coast, and visitors are warned that they will smell it.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3c-africafreak-cape-cross",
+   "t3c-wikipedia-cape-cross"
+  ]
+ },
+ {
+  "id": "agadez-caravan-market",
+  "name": "Agadez market",
+  "city": "Agadez",
+  "country": "Niger",
+  "iso2": "NE",
+  "lat": 16.97222,
+  "lng": 7.99083,
+  "tz": "Africa/Niamey",
+  "tier": 3,
+  "layers": [
+   "culture",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Blocks of Bilma salt",
+    "note": "Mineral Notes",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-agadez",
+     "t3c-bradshaw-salt"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Camels and their gear",
+    "note": "Hide",
+    "basis": "inferred",
+    "sources": [
+     "t3c-bradshaw-salt"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Leatherwork",
+    "note": "Leather",
+    "basis": "inferred",
+    "sources": [
+     "t3c-bradshaw-salt"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Founded before the 14th century and grown on trans-Saharan trade, Agadez still sees caravans arrive with salt from Bilma.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-wikipedia-agadez",
+   "t3c-bradshaw-salt"
+  ]
+ },
+ {
+  "id": "kigali-kimironko-market",
+  "name": "Kimironko market",
+  "city": "Kigali",
+  "country": "Rwanda",
+  "iso2": "RW",
+  "lat": -1.94995,
+  "lng": 30.05885,
+  "tz": "Africa/Kigali",
+  "tier": 3,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Ginger and garlic",
+    "note": "Ginger",
+    "basis": "inferred",
+    "sources": [
+     "t3c-culturetrip-kimironko"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Passion fruit",
+    "note": "Passionfruit",
+    "basis": "inferred",
+    "sources": [
+     "t3c-culturetrip-kimironko"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Mangoes and pineapples",
+    "note": "Pineapple",
+    "basis": "inferred",
+    "sources": [
+     "t3c-culturetrip-kimironko"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Dried fish",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-culturetrip-kimironko"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Shoppers at Kimironko in Kigali move between stalls of fruit, dried fish and seasonings such as ginger and garlic.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-culturetrip-kimironko"
+  ]
+ },
+ {
+  "id": "sao-tome-monte-cafe",
+  "name": "Monte Café",
+  "city": "Trindade",
+  "country": "São Tomé and Príncipe",
+  "iso2": "ST",
+  "lat": 0.3,
+  "lng": 6.64,
+  "tz": "Africa/Sao_Tome",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Coffee",
+    "note": "Coffee",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-monte-cafe",
+     "t3c-unesco-rocas"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Cocoa drying after fermentation",
+    "note": "Cocoa",
+    "basis": "inferred",
+    "sources": [
+     "t3c-imvf-cacao-route"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Misty hill forest",
+    "note": "Moss",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "A hill village whose name means coffee mountain, grown around a roça that once produced most of the island's coffee.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-wikipedia-monte-cafe",
+   "t3c-unesco-rocas",
+   "t3c-imvf-cacao-route"
+  ]
+ },
+ {
+  "id": "victoria-selwyn-clarke-market",
+  "name": "Sir Selwyn Selwyn-Clarke Market",
+  "city": "Victoria",
+  "country": "Seychelles",
+  "iso2": "SC",
+  "lat": -4.62135,
+  "lng": 55.45135,
+  "tz": "Indian/Mahe",
+  "tier": 3,
+  "layers": [
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Fresh fish",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3c-culturetrip-victoria-market"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Cinnamon quills",
+    "note": "Cinnamon",
+    "basis": "inferred",
+    "sources": [
+     "t3c-culturetrip-victoria-market"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Vanilla pods",
+    "note": "Vanilla",
+    "basis": "inferred",
+    "sources": [
+     "t3c-culturetrip-victoria-market"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Fish is sold at Victoria's market alongside fresh ginger, hot chillies, cinnamon quills and vanilla pods. Saturday morning is a busy time to go.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-culturetrip-victoria-market",
+   "t3c-wikipedia-selwyn-market"
+  ]
+ },
+ {
+  "id": "freetown-big-market",
+  "name": "Big Market",
+  "city": "Freetown",
+  "country": "Sierra Leone",
+  "iso2": "SL",
+  "lat": 8.48714,
+  "lng": -13.2356,
+  "tz": "Africa/Freetown",
+  "tier": 3,
+  "layers": [
+   "food",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Smoked and sun-dried fish",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-tybp-big-market"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Ripe mangoes",
+    "note": "Mango",
+    "basis": "inferred",
+    "sources": [
+     "t3c-tybp-big-market"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Passing traffic fumes",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-tybp-big-market"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Baskets of smoked and sun-dried fish show how much the city's cooking draws on the sea.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-tybp-big-market"
+  ]
+ },
+ {
+  "id": "juba-konyo-konyo-market",
+  "name": "Konyo Konyo market",
+  "city": "Juba",
+  "country": "South Sudan",
+  "iso2": "SS",
+  "lat": 4.85165,
+  "lng": 31.58247,
+  "tz": "Africa/Juba",
+  "tier": 3,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Cumin",
+    "note": "Cumin",
+    "basis": "inferred",
+    "sources": [
+     "t3c-youngpioneer-juba"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Dried chilli",
+    "note": "Chili",
+    "basis": "inferred",
+    "sources": [
+     "t3c-youngpioneer-juba"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Vegetable stalls",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-youngpioneer-juba"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "A broad market in central Juba where spices, vegetables and colourful clothing are all on sale.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-youngpioneer-juba"
+  ]
+ },
+ {
+  "id": "tunis-souk-el-attarine",
+  "name": "Souk El Attarine",
+  "city": "Tunis",
+  "country": "Tunisia",
+  "iso2": "TN",
+  "lat": 36.7976,
+  "lng": 10.1711,
+  "tz": "Africa/Tunis",
+  "tier": 3,
+  "layers": [
+   "culture",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Scented oils",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3c-lp-attarine"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Flower waters",
+    "note": "Orange Blossom",
+    "basis": "inferred",
+    "sources": [
+     "t3c-lp-attarine"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Jasmine perfume",
+    "note": "Jasmine",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-attarine",
+     "t3c-lp-attarine"
+    ],
+    "day": [
+     1,
+     2,
+     3,
+     1
+    ]
+   }
+  ],
+  "story": "Perfume makers have traded in this medina lane near the Zitouna Mosque since the 13th century, and its shops still sell fragrant oils and waters.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3c-lp-attarine",
+   "t3c-wikipedia-attarine"
+  ]
+ },
+ {
+  "id": "kampala-nakasero-market",
+  "name": "Nakasero Market",
+  "city": "Kampala",
+  "country": "Uganda",
+  "iso2": "UG",
+  "lat": 0.31176,
+  "lng": 32.57954,
+  "tz": "Africa/Kampala",
+  "tier": 3,
+  "layers": [
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Ripe fruit",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-nakasero"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Spice stalls",
+    "note": "Spices",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-nakasero"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Fresh vegetables",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-nakasero"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Fruit, vegetables and spices are the trade of Nakasero, a market in Kampala.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-wikipedia-nakasero"
+  ]
+ },
+ {
+  "id": "harare-mbare-musika",
+  "name": "Mbare Musika",
+  "city": "Harare",
+  "country": "Zimbabwe",
+  "iso2": "ZW",
+  "lat": -17.85778,
+  "lng": 31.03861,
+  "tz": "Africa/Harare",
+  "tier": 3,
+  "layers": [
+   "food",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Vegetables by the crate",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-mbare-musika"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Fruit",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-mbare-musika"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Bus engines",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-mbare-musika"
+    ],
+    "day": [
+     3,
+     2,
+     3,
+     1
+    ]
+   }
+  ],
+  "story": "Produce from across Zimbabwe passes through this market, which shares its ground with the main bus station for rural routes.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-wikipedia-mbare-musika"
+  ]
+ },
+ {
+  "id": "nosy-be-lemuria-ylang",
+  "name": "Lemuria Land ylang-ylang grove",
+  "city": "Nosy Be",
+  "country": "Madagascar",
+  "iso2": "MG",
+  "lat": -13.315,
+  "lng": 48.2675,
+  "tz": "Indian/Antananarivo",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Ylang-ylang blossom",
+    "note": "Ylang Ylang",
+    "basis": "inferred",
+    "sources": [
+     "t3c-lp-lemuria-land"
+    ],
+    "day": [
+     2,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Essential oil coming off the still",
+    "note": "Ylang Ylang",
+    "basis": "inferred",
+    "sources": [
+     "t3c-lp-lemuria-land"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Mangrove river",
+    "note": "River Water",
+    "basis": "inferred",
+    "sources": [
+     "t3c-lp-lemuria-land"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "One of the island's old nicknames is Nosy Manitra, the scented island. Here ylang-ylang trees climb the hillsides above a working distillery.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-lp-lemuria-land",
+   "t3c-wikipedia-nosy-be"
+  ]
+ },
+ {
+  "id": "reunion-petite-france-geranium",
+  "name": "Geranium stills of Petite France",
+  "city": "Saint-Paul",
+  "country": "Réunion",
+  "iso2": "RE",
+  "lat": -21.00961,
+  "lng": 55.27134,
+  "tz": "Indian/Reunion",
+  "tier": 3,
+  "layers": [
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Rose geranium leaves",
+    "note": "Geranium Leaf",
+    "basis": "inferred",
+    "sources": [
+     "t3c-reunion-geranium"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Geranium steam from the still",
+    "note": "Geranium",
+    "basis": "inferred",
+    "sources": [
+     "t3c-reunion-maison-geranium"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Aromatic garden",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-reunion-maison-geranium"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "High above Saint-Paul, small craft distilleries still turn Bourbon geranium into essential oil, and some open their stills and gardens to visitors.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-reunion-geranium",
+   "t3c-reunion-maison-geranium"
+  ]
+ },
+ {
+  "id": "pemba-chake-chake-cloves",
+  "name": "Pemba clove drying mats",
+  "city": "Chake Chake",
+  "country": "Tanzania",
+  "iso2": "TZ",
+  "lat": -5.24583,
+  "lng": 39.76667,
+  "tz": "Africa/Dar_es_Salaam",
+  "tier": 3,
+  "layers": [
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Cloves drying on mats",
+    "note": "Clove",
+    "basis": "inferred",
+    "sources": [
+     "t3c-aramco-zanzibar-cloves"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Clove trees in bud",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-aramco-zanzibar-cloves"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Sea breeze",
+    "note": "Ocean Breeze",
+    "basis": "inferred",
+    "sources": [
+     "t3c-aramco-zanzibar-cloves",
+     "t3c-wikipedia-chake-chake"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Pemba is one of the two main clove islands of the Zanzibar archipelago. From September to November the buds are picked by hand and laid out on mats in the sun.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-aramco-zanzibar-cloves",
+   "t3c-wikipedia-chake-chake"
+  ]
+ },
+ {
+  "id": "fes-chouara-tannery",
+  "name": "Chouara Tannery",
+  "city": "Fès",
+  "country": "Morocco",
+  "iso2": "MA",
+  "lat": 34.06609,
+  "lng": -4.97098,
+  "tz": "Africa/Casablanca",
+  "tier": 3,
+  "layers": [
+   "culture",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Tanning vats",
+    "note": "Hide",
+    "basis": "documented",
+    "sources": [
+     "t3c-wikipedia-chouara"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Finished leather",
+    "note": "Leather",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-chouara"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Dye baths",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-chouara"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Hides are worked and dyed in the open vats of this old Fès tannery, a trade long known for the strong smells it gives off.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3c-wikipedia-chouara"
+  ]
+ },
+ {
+  "id": "marrakesh-rahba-kedima",
+  "name": "Rahba Kedima spice square",
+  "city": "Marrakesh",
+  "country": "Morocco",
+  "iso2": "MA",
+  "lat": 31.62583,
+  "lng": -7.98944,
+  "tz": "Africa/Casablanca",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Mixed spices",
+    "note": "Spices",
+    "basis": "documented",
+    "sources": [
+     "t3c-afar-spice-market"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Dried herbs",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-mwn-rahba-kedima"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Ghassoul clay and black soap",
+    "note": "Soapy Notes",
+    "basis": "inferred",
+    "sources": [
+     "t3c-mwn-rahba-kedima"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "A medina square of stalls heaped with dried herbs, indigo, henna and traditional cosmetics such as ghassoul clay and black soap.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-afar-spice-market",
+   "t3c-mwn-rahba-kedima",
+   "t3c-wikipedia-jemaa"
+  ]
+ },
+ {
+  "id": "kelaat-mgouna-rose-valley",
+  "name": "Kelaat M'Gouna rose fields",
+  "city": "Kelaat Mgouna",
+  "country": "Morocco",
+  "iso2": "MA",
+  "lat": 31.24573,
+  "lng": -6.1326,
+  "tz": "Africa/Casablanca",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Damask roses at picking time",
+    "note": "Rose",
+    "basis": "documented",
+    "sources": [
+     "t3c-gulftoday-roses"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Rose water from the distillery",
+    "note": "Rose",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-kalaat"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Field greenery",
+    "note": "Green Leaves",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Each May this town holds a seven-day rose festival, when the valley's damask roses are picked and local distilleries make rose water and oil.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-gulftoday-roses",
+   "t3c-wikipedia-kalaat"
+  ],
+  "season": "May"
+ },
+ {
+  "id": "shubra-beloula-jasmine-fields",
+  "name": "Shubra Beloula jasmine fields",
+  "city": "Qutur",
+  "country": "Egypt",
+  "iso2": "EG",
+  "lat": 30.97345,
+  "lng": 30.95628,
+  "tz": "Africa/Cairo",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Jasmine picked at night",
+    "note": "Jasmine",
+    "basis": "documented",
+    "sources": [
+     "t3c-almonitor-jasmine"
+    ],
+    "day": [
+     2,
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "label": "Delta soil after watering",
+    "note": "Wet Earth",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     1,
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "label": "Extract from the factory",
+    "note": "Jasmine",
+    "basis": "inferred",
+    "sources": [
+     "t3c-egyptianstreets-beloula"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Picking in this Nile Delta village starts after dark, when the flowers are fully open. During the harvest, the scent of jasmine buds fills the village.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3c-almonitor-jasmine",
+   "t3c-egyptianstreets-beloula",
+   "t3c-bamwor-qutur"
+  ]
+ },
+ {
+  "id": "harar-jugol-lanes",
+  "name": "Harar Jugol lanes",
+  "city": "Harar",
+  "country": "Ethiopia",
+  "iso2": "ET",
+  "lat": 9.31111,
+  "lng": 42.12778,
+  "tz": "Africa/Addis_Ababa",
+  "tier": 3,
+  "layers": [
+   "culture",
+   "urban"
+  ],
+  "smells": [
+   {
+    "label": "Coffee",
+    "note": "Coffee",
+    "basis": "documented",
+    "sources": [
+     "t3c-wander-harar-khat"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Incense",
+    "note": "Incense",
+    "basis": "documented",
+    "sources": [
+     "t3c-wander-harar-khat"
+    ],
+    "day": [
+     1,
+     1,
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Spices",
+    "note": "Spices",
+    "basis": "documented",
+    "sources": [
+     "t3c-wander-harar-khat"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "story": "Inside the old walls of Harar, a travel writer found the air of the alleys carrying coffee, incense, spice and dust.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3c-wander-harar-khat",
+   "t3c-wikipedia-harar"
+  ]
+ },
+ {
+  "id": "yirgacheffe-coffee-drying-beds",
+  "name": "Yirgacheffe drying beds",
+  "city": "Yirgacheffe",
+  "country": "Ethiopia",
+  "iso2": "ET",
+  "lat": 6.167,
+  "lng": 38.2,
+  "tz": "Africa/Addis_Ababa",
+  "tier": 3,
+  "layers": [
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Coffee drying on raised beds",
+    "note": "Coffee",
+    "basis": "inferred",
+    "sources": [
+     "t3c-coffeecollective-ethiopia"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Fermenting coffee fruit",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-coffeecollective-ethiopia"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Green highland air",
+    "note": "Green Leaves",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Coffee from the hills around Yirgacheffe is fermented and then dried on tables at the stations before it travels on.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-coffeecollective-ethiopia",
+   "t3c-wikipedia-yirgacheffe"
+  ]
+ },
+ {
+  "id": "clanwilliam-rooibos-yards",
+  "name": "Rooibos tea yards",
+  "city": "Clanwilliam",
+  "country": "South Africa",
+  "iso2": "ZA",
+  "lat": -32.17861,
+  "lng": 18.89111,
+  "tz": "Africa/Johannesburg",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "food"
+  ],
+  "smells": [
+   {
+    "label": "Rooibos oxidising in heaps",
+    "note": "Black Tea",
+    "basis": "inferred",
+    "sources": [
+     "t3c-openagrar-rooibos"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     3
+    ]
+   },
+   {
+    "label": "Sweet, honeyed tea",
+    "note": "Honey",
+    "basis": "inferred",
+    "sources": [
+     "t3c-openagrar-rooibos"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Cut stems",
+    "note": "Cut Grass",
+    "basis": "inferred",
+    "sources": [
+     "t3c-openagrar-rooibos"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "story": "Cut rooibos is bruised and left to oxidise before drying, the step that gives the tea its sweetish flavour and red-brown colour.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-openagrar-rooibos",
+   "t3c-wikipedia-clanwilliam"
+  ]
+ },
+ {
+  "id": "kirstenbosch-pelargonium-koppie",
+  "name": "Kirstenbosch pelargonium koppie",
+  "city": "Cape Town",
+  "country": "South Africa",
+  "iso2": "ZA",
+  "lat": -33.9875,
+  "lng": 18.4325,
+  "tz": "Africa/Johannesburg",
+  "tier": 3,
+  "layers": [
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Brushed pelargonium leaves",
+    "note": "Geranium Leaf",
+    "basis": "inferred",
+    "sources": [
+     "t3c-sanbi-pelargonium-koppie",
+     "t3c-sanbi-fragrant-plants"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Lemon-scented foliage",
+    "note": "Lemon Verbena",
+    "basis": "inferred",
+    "sources": [
+     "t3c-sanbi-fragrant-plants"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Fynbos scrub",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-sanbi-pelargonium-koppie"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "A rocky knoll in Kirstenbosch holds scented pelargoniums among fynbos and bulbs. Most aromatic plants let go of their scent when touched.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-sanbi-pelargonium-koppie",
+   "t3c-sanbi-fragrant-plants",
+   "t3c-wikipedia-kirstenbosch"
+  ]
+ },
+ {
+  "id": "kericho-tea-highlands",
+  "name": "Kericho tea fields",
+  "city": "Kericho",
+  "country": "Kenya",
+  "iso2": "KE",
+  "lat": -0.36774,
+  "lng": 35.28314,
+  "tz": "Africa/Nairobi",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "nature"
+  ],
+  "smells": [
+   {
+    "label": "Tea on the bushes",
+    "note": "Green Tea",
+    "basis": "inferred",
+    "sources": [
+     "t3c-standard-kericho-town"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Factory-fresh black tea",
+    "note": "Black Tea",
+    "basis": "inferred",
+    "sources": [
+     "t3c-standard-kericho-tea"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Afternoon rain",
+    "note": "Rain",
+    "basis": "editorial",
+    "sources": [],
+    "day": [
+     0,
+     1,
+     3,
+     1
+    ]
+   }
+  ],
+  "story": "Kericho is often called Kenya's tea capital. In its factories, tasters judge each tea partly by drawing its aroma up through the nose.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-standard-kericho-town",
+   "t3c-standard-kericho-tea"
+  ]
+ },
+ {
+  "id": "nabeul-orange-blossom",
+  "name": "Nabeul orange blossom harvest",
+  "city": "Nabeul",
+  "country": "Tunisia",
+  "iso2": "TN",
+  "lat": 36.45417,
+  "lng": 10.73472,
+  "tz": "Africa/Tunis",
+  "tier": 3,
+  "layers": [
+   "ingredients",
+   "culture"
+  ],
+  "smells": [
+   {
+    "label": "Orange blossom in bloom",
+    "note": "Orange Blossom",
+    "basis": "documented",
+    "sources": [
+     "t3c-allafrica-nabeul"
+    ],
+    "day": [
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Flower water distilling",
+    "note": "Neroli",
+    "basis": "inferred",
+    "sources": [
+     "t3c-africanews-nabeul"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Coastal air",
+    "note": "Ocean Breeze",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-nabeul"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "In spring the bitter orange trees of Nabeul bloom. The flowers are picked by hand and distilled into blossom water for the kitchen and neroli for perfumers.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-allafrica-nabeul",
+   "t3c-africanews-nabeul",
+   "t3c-wikipedia-nabeul"
+  ],
+  "season": "Spring"
+ },
+ {
+  "id": "essaouira-thuya-workshops",
+  "name": "Thuya workshops under the ramparts",
+  "city": "Essaouira",
+  "country": "Morocco",
+  "iso2": "MA",
+  "lat": 31.5125,
+  "lng": -9.77,
+  "tz": "Africa/Casablanca",
+  "tier": 3,
+  "layers": [
+   "culture",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Fragrant thuya wood",
+    "note": "Cedar",
+    "basis": "documented",
+    "sources": [
+     "t3c-lp-essaouira-shopping",
+     "t3c-trufflepig-essaouira"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Fish from the harbour",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3c-trufflepig-essaouira"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Damp stone",
+    "note": null,
+    "basis": "documented",
+    "sources": [
+     "t3c-trufflepig-essaouira"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Passing coffee",
+    "note": "Coffee",
+    "basis": "documented",
+    "sources": [
+     "t3c-trufflepig-essaouira"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "story": "Craftsmen in small workshops below the sea walls turn fragrant thuya wood into boxes and furniture, often inlaid with other woods or mother-of-pearl.",
+  "storyBasis": "documented",
+  "sources": [
+   "t3c-lp-essaouira-shopping",
+   "t3c-trufflepig-essaouira"
+  ]
+ },
+ {
+  "id": "santo-antao-paul-grogue",
+  "name": "Paúl Valley cane stills",
+  "city": "Paul",
+  "country": "Cape Verde",
+  "iso2": "CV",
+  "lat": 17.12,
+  "lng": -25.01,
+  "tz": "Atlantic/Cape_Verde",
+  "tier": 3,
+  "layers": [
+   "food",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Grogue from the still",
+    "note": "Rum",
+    "basis": "inferred",
+    "sources": [
+     "t3c-conversation-grogue"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Pressed sugarcane",
+    "note": null,
+    "basis": "inferred",
+    "sources": [
+     "t3c-conversation-grogue"
+    ],
+    "day": [
+     3,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Valley greenery",
+    "note": "Green Leaves",
+    "basis": "inferred",
+    "sources": [
+     "t3c-wikipedia-paul"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "Sugarcane grown in the Paúl Valley of Santo Antão is pressed and distilled into grogue, Cape Verde's clear cane spirit.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-conversation-grogue",
+   "t3c-wikipedia-paul"
+  ]
+ },
+ {
+  "id": "mahe-jardin-du-roi-spices",
+  "name": "Le Jardin du Roi spice garden",
+  "city": "Anse Royale",
+  "country": "Seychelles",
+  "iso2": "SC",
+  "lat": -4.733,
+  "lng": 55.517,
+  "tz": "Indian/Mahe",
+  "tier": 3,
+  "layers": [
+   "nature",
+   "ingredients"
+  ],
+  "smells": [
+   {
+    "label": "Cinnamon trees",
+    "note": "Cinnamon",
+    "basis": "inferred",
+    "sources": [
+     "t3c-aaa-jardin-du-roi",
+     "t3c-lp-jardin-du-roi"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "label": "Vanilla vines",
+    "note": "Vanilla",
+    "basis": "inferred",
+    "sources": [
+     "t3c-lp-jardin-du-roi"
+    ],
+    "day": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "label": "Nutmeg",
+    "note": "Nutmeg",
+    "basis": "inferred",
+    "sources": [
+     "t3c-lp-jardin-du-roi"
+    ],
+    "day": [
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "story": "In the hills above Anse Royale, a private garden of spice and fruit plants traces its story back to the French spice trader Pierre Poivre.",
+  "storyBasis": "inferred",
+  "sources": [
+   "t3c-aaa-jardin-du-roi",
+   "t3c-lp-jardin-du-roi",
+   "t3c-wikipedia-anse-royale"
+  ]
+ }
+]

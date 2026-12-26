@@ -17,7 +17,7 @@
    {
     "label": "Spices from food stalls",
     "note": "Spices",
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
      "t2c-natgeo-jaipur"
     ],
@@ -65,8 +65,8 @@
     ]
    }
   ],
-  "story": "Jewellers give this street its name, yet food sellers line it too, and the scent of spices travels along the narrow lanes between shopfronts in the old walled city.",
-  "storyBasis": "documented",
+  "story": "Jewellers give this street its name, and food sellers work along its narrow approaches too, part of a walk through the old city where the smell of spices is on the breeze.",
+  "storyBasis": "inferred",
   "sources": [
    "t2c-natgeo-jaipur"
   ]
@@ -337,7 +337,7 @@
     ]
    }
   ],
-  "story": "In May the lilac slopes of the botanical garden draw large crowds, who lean into white, pink and deep violet clusters to smell them.",
+  "story": "In May the lilacs on the botanical garden's slopes bring visitors, who lean into white, pink and violet clusters to smell them.",
   "storyBasis": "documented",
   "sources": [
    "t2c-kyivpost-lilac"
@@ -350,8 +350,8 @@
   "city": "Kyiv",
   "country": "Ukraine",
   "iso2": "UA",
-  "lat": 50.4472,
-  "lng": 30.5219,
+  "lat": 50.44722,
+  "lng": 30.52194,
   "tz": "Europe/Kyiv",
   "tier": 2,
   "layers": [
@@ -499,7 +499,7 @@
   "country": "Taiwan",
   "iso2": "TW",
   "lat": 24.145,
-  "lng": 120.6833,
+  "lng": 120.68333,
   "tz": "Asia/Taipei",
   "tier": 2,
   "layers": [
@@ -711,7 +711,7 @@
     ]
    }
   ],
-  "story": "Evenings are cold in the old centre, and on this narrow lane clay pots of canelazo send out the smell of naranjilla, cinnamon and clove to stop people walking past.",
+  "story": "Evenings are cold in the old centre, and the smell of naranjilla rising from a clay pot of canelazo catches passers-by on this narrow lane.",
   "storyBasis": "documented",
   "sources": [
    "t2c-elcomercio-canelazo"
@@ -797,8 +797,8 @@
   "city": "Kaohsiung",
   "country": "Taiwan",
   "iso2": "TW",
-  "lat": 22.6376,
-  "lng": 120.2944,
+  "lat": 22.637639,
+  "lng": 120.294444,
   "tz": "Asia/Taipei",
   "tier": 2,
   "layers": [
@@ -935,11 +935,10 @@
     ]
    }
   ],
-  "story": "Cacao was once dried on these pavements before shipping from the riverside docks. A cacao museum opened here in 2021, and with it the smell was reported back on the street.",
+  "story": "When a cacao museum opened on this central street, a newspaper reported that the pleasant smell of cacao had returned to it.",
   "storyBasis": "documented",
   "sources": [
-   "t2c-expreso-museo-cacao",
-   "t2c-primicias-panama"
+   "t2c-expreso-museo-cacao"
   ]
  },
  {
@@ -1090,8 +1089,8 @@
     ]
    }
   ],
-  "story": "Visitors speak of a smell particular to this waterside fair, where herbs and leaves used in Afro-Brazilian worship are sold near spices, fruit and cooking ingredients.",
-  "storyBasis": "documented",
+  "story": "This waterside fair sells herbs and leaves used in Afro-Brazilian worship alongside spices, fruit and cooking ingredients.",
+  "storyBasis": "inferred",
   "sources": [
    "t2c-mercadoeeventos-salvador"
   ]
@@ -1103,7 +1102,7 @@
   "country": "Brazil",
   "iso2": "BR",
   "lat": -12.9725,
-  "lng": -38.5136,
+  "lng": -38.51361,
   "tz": "America/Bahia",
   "tier": 2,
   "layers": [
@@ -1323,8 +1322,8 @@
   "city": "Mogadishu",
   "country": "Somalia",
   "iso2": "SO",
-  "lat": 2.0403,
-  "lng": 45.3636,
+  "lat": 2.04028,
+  "lng": 45.36361,
   "tz": "Africa/Mogadishu",
   "tier": 2,
   "layers": [
@@ -1472,8 +1471,8 @@
   "city": "Kumasi",
   "country": "Ghana",
   "iso2": "GH",
-  "lat": 6.6986,
-  "lng": -1.6191,
+  "lat": 6.698635,
+  "lng": -1.61914,
   "tz": "Africa/Accra",
   "tier": 2,
   "layers": [
@@ -1539,11 +1538,10 @@
     ]
    }
   ],
-  "story": "In one of the largest markets in West Africa, the sharpness of chillies can reach a visitor at once, among stalls of yams, rice, oil and smoked fish.",
+  "story": "At one food stall inside this huge market, a travel writer found the smell of chillies was the first thing to hit as vendors prepared etor, made with boiled plantain.",
   "storyBasis": "documented",
   "sources": [
-   "t2c-davidsbeenhere-kejetia",
-   "t2c-wanderlog-kejetia"
+   "t2c-davidsbeenhere-kejetia"
   ]
  },
  {
@@ -1710,7 +1708,7 @@
    {
     "label": "Strong black coffee",
     "note": "Coffee",
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
      "t2c-gnfi-kopi-apek"
     ],
@@ -1764,8 +1762,8 @@
     ]
    }
   ],
-  "story": "A corner coffee shop in the Kesawan old quarter, running since about the 1920s, where black coffee is brewed the old way and its aroma is part of the draw.",
-  "storyBasis": "documented",
+  "story": "A coffee shop in the Kesawan old quarter, running since about the 1920s and known for black coffee and hot milk coffee, with bread or soft boiled eggs alongside.",
+  "storyBasis": "inferred",
   "sources": [
    "t2c-gnfi-kopi-apek"
   ]
@@ -1934,10 +1932,8 @@
    {
     "label": "Raw leather",
     "note": "Leather",
-    "basis": "documented",
-    "sources": [
-     "t2c-lorenzigo-mercado"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      3,
@@ -1984,10 +1980,10 @@
     ]
    }
   ],
-  "story": "One shopper's first impression on walking in was leather, raw and slightly smoky, stacked by the entrance. Other stalls add hammocks, sweets and cashews.",
-  "storyBasis": "documented",
+  "story": "Cashew nuts are the classic buy at this large central market, one of the places in the city known for them.",
+  "storyBasis": "inferred",
   "sources": [
-   "t2c-lorenzigo-mercado"
+   "t2c-opovo-castanha"
   ]
  },
  {
@@ -2220,8 +2216,8 @@
   "city": "Algiers",
   "country": "Algeria",
   "iso2": "DZ",
-  "lat": 36.7869,
-  "lng": 3.0606,
+  "lat": 36.78694,
+  "lng": 3.06056,
   "tz": "Africa/Algiers",
   "tier": 2,
   "layers": [
@@ -2232,10 +2228,8 @@
    {
     "label": "Black coffee",
     "note": "Coffee",
-    "basis": "documented",
-    "sources": [
-     "t2c-avygeo-algiers"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      3,
      2,
@@ -2246,10 +2240,8 @@
    {
     "label": "Jasmine",
     "note": "Jasmine",
-    "basis": "documented",
-    "sources": [
-     "t2c-avygeo-algiers"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      3,
      0,
@@ -2260,10 +2252,8 @@
    {
     "label": "Frying fritters",
     "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2c-avygeo-algiers"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      3,
      2,
@@ -2284,10 +2274,10 @@
     ]
    }
   ],
-  "story": "Morning in the steep alleys is described as smelling of black coffee and jasmine while a fritter seller sets up and the old quarter wakes.",
-  "storyBasis": "documented",
+  "story": "The old town of Algiers, founded in the tenth century and listed by UNESCO since 1992, keeps a long tradition of craft work in its historic quarters.",
+  "storyBasis": "inferred",
   "sources": [
-   "t2c-avygeo-algiers"
+   "t2c-wikipedia-casbah"
   ]
  },
  {
@@ -2296,7 +2286,7 @@
   "city": "Algiers",
   "country": "Algeria",
   "iso2": "DZ",
-  "lat": 36.747,
+  "lat": 36.748,
   "lng": 3.076,
   "tz": "Africa/Algiers",
   "tier": 2,
@@ -2457,7 +2447,7 @@
    {
     "label": "Herbs and spices",
     "note": "Spices",
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
      "t2c-azerbaijantravel-yashil"
     ],
@@ -2507,8 +2497,8 @@
     ]
    }
   ],
-  "story": "The name means green market, and the national tourism board calls it a world of aromas: herbs, spices and produce gathered from across Azerbaijan.",
-  "storyBasis": "documented",
+  "story": "The name means green market. The national tourism board presents it as a large food market with herbs, spices, nuts, dried fruit and saffron.",
+  "storyBasis": "inferred",
   "sources": [
    "t2c-azerbaijantravel-yashil"
   ]
@@ -2579,7 +2569,7 @@
     ]
    }
   ],
-  "story": "A café near the Pantheon that has roasted its own beans since 1938, where the smell of coffee reaches people before they get through the door.",
+  "story": "A café near the Pantheon that roasts its own beans, where a visiting writer noticed the smell of freshly roasted coffee on coming near.",
   "storyBasis": "documented",
   "sources": [
    "t2c-worldtravelconnector-eustachio"
@@ -2638,7 +2628,7 @@
     ]
    }
   ],
-  "story": "On the Aventine slope above the Circus Maximus, the municipal rose garden opens for the spring and autumn blooms, with over a thousand varieties, many of them scented.",
+  "story": "On the slopes of the Aventine, the municipal rose garden opens for the spring and autumn blooms, with over a thousand varieties of scented roses.",
   "storyBasis": "documented",
   "sources": [
    "t2c-greenme-roseto",
@@ -3153,7 +3143,7 @@
     ]
    }
   ],
-  "story": "On Avenida Mella, one writer finds garlic, onion, crushed coriander, fresh fish and incense together, with cigars, remedies and souvenirs close by.",
+  "story": "On Avenida Mella, one writer finds garlic, onion, crushed coriander, fresh fish and incense among the smells of this market.",
   "storyBasis": "documented",
   "sources": [
    "t2c-inmobiliario-mella",
@@ -3178,10 +3168,8 @@
    {
     "label": "Bark and roots",
     "note": "Tree Bark",
-    "basis": "documented",
-    "sources": [
-     "t2c-takeyourbackpack-akodessawa"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      3,
@@ -3192,10 +3180,8 @@
    {
     "label": "Dried leaves and seeds",
     "note": "Dry Wood",
-    "basis": "documented",
-    "sources": [
-     "t2c-takeyourbackpack-akodessawa"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      3,
@@ -3204,11 +3190,11 @@
     ]
    },
    {
-    "label": "Smoke and old hide",
+    "label": "Animal hides",
     "note": "Hide",
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
-     "t2c-takeyourbackpack-akodessawa"
+     "t2c-wikipedia-akodessawa"
     ],
     "day": [
      1,
@@ -3218,10 +3204,10 @@
     ]
    }
   ],
-  "story": "Healers and traders of the Vodun tradition supply remedies here. On the herbal side, sacks of bark, seeds and dried leaves give an earthy, bitter smell.",
-  "storyBasis": "documented",
+  "story": "Traders here supply materials used in Vodun religious practice, animal skins and skulls among them. It is often described as the largest market of its kind.",
+  "storyBasis": "inferred",
   "sources": [
-   "t2c-takeyourbackpack-akodessawa"
+   "t2c-wikipedia-akodessawa"
   ]
  },
  {
@@ -3230,8 +3216,8 @@
   "city": "Lomé",
   "country": "Togo",
   "iso2": "TG",
-  "lat": 6.1256,
-  "lng": 1.226,
+  "lat": 6.12563,
+  "lng": 1.22542,
   "tz": "Africa/Lome",
   "tier": 2,
   "layers": [
@@ -3240,11 +3226,11 @@
   ],
   "smells": [
    {
-    "label": "Pepper",
-    "note": "Black Pepper",
-    "basis": "documented",
+    "label": "Star anise",
+    "note": "Star Anise",
+    "basis": "inferred",
     "sources": [
-     "t2c-audiala-lome"
+     "t2c-wikipedia-lome-market"
     ],
     "day": [
      3,
@@ -3256,10 +3242,8 @@
    {
     "label": "Dried fish",
     "note": "Sea Salt",
-    "basis": "documented",
-    "sources": [
-     "t2c-audiala-lome"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      3,
      3,
@@ -3292,10 +3276,10 @@
     ]
    }
   ],
-  "story": "Walls of wax print cloth stand next to produce and spice sellers in the city centre, where the air is described as carrying pepper and dried fish from early morning.",
-  "storyBasis": "documented",
+  "story": "The main public market fills a whole city block near the Sacred Heart Cathedral, in three sections that include Asigamé.",
+  "storyBasis": "inferred",
   "sources": [
-   "t2c-audiala-lome"
+   "t2c-wikipedia-lome-market"
   ]
  },
  {
@@ -3304,8 +3288,8 @@
   "city": "Havana",
   "country": "Cuba",
   "iso2": "CU",
-  "lat": 23.1455,
-  "lng": -82.366,
+  "lat": 23.14167,
+  "lng": -82.36806,
   "tz": "America/Havana",
   "tier": 2,
   "layers": [
@@ -3330,10 +3314,8 @@
    {
     "label": "Salt spray on stone",
     "note": "Sea Salt",
-    "basis": "inferred",
-    "sources": [
-     "t2c-oncuba-malecon"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      2,
@@ -3366,7 +3348,7 @@
     ]
    }
   ],
-  "story": "The sea wall is where the city meets the smell and colour of the ocean. Waves throw spray over it often enough that a wet wall is a byword here.",
+  "story": "Hundreds of people come to this sea wall each day to take in the scent and colour of the ocean.",
   "storyBasis": "documented",
   "sources": [
    "t2c-oncuba-malecon"
@@ -3529,8 +3511,8 @@
   "city": "Córdoba",
   "country": "Argentina",
   "iso2": "AR",
-  "lat": -31.431,
-  "lng": -64.18,
+  "lat": -31.43028,
+  "lng": -64.17556,
   "tz": "America/Argentina/Cordoba",
   "tier": 2,
   "layers": [
@@ -3659,7 +3641,7 @@
     ]
    }
   ],
-  "story": "A restored vaulted street of the old souk, where reporting in 2025 found the scents of soaps and spices drifting through the enclosed space again.",
+  "story": "In a restored covered street of the old souk, the scents of soaps and spices drift through the enclosed space again.",
   "storyBasis": "documented",
   "sources": [
    "t2c-newlines-aleppo"
@@ -3723,7 +3705,7 @@
     ]
    }
   ],
-  "story": "In a workshop of the old city, olive oil and laurel oil are cooked into soap in the long tradition of the city. A 2024 visit found their aroma at the door.",
+  "story": "In the historic Zanbali building in old Aleppo, soap is made with olive and laurel oil, and a 2024 report described their aroma greeting visitors.",
   "storyBasis": "documented",
   "sources": [
    "t2c-national-aleppo-soap"
@@ -3748,7 +3730,7 @@
    {
     "label": "River air",
     "note": "River Water",
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
      "t2c-ajnet-mosul-forests"
     ],
@@ -3762,7 +3744,7 @@
    {
     "label": "Grilled meat and kebab",
     "note": null,
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
      "t2c-ajnet-mosul-forests"
     ],
@@ -3776,7 +3758,7 @@
    {
     "label": "Masgouf by the fire",
     "note": null,
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
      "t2c-ajnet-mosul-forests"
     ],
@@ -3800,8 +3782,8 @@
     ]
    }
   ],
-  "story": "Families take open kiosks above the Tigris in the city's wooded strip, where a 2018 report described the smell of the river mixing with grilled meat and masgouf fish.",
-  "storyBasis": "documented",
+  "story": "Families sit at cafés and restaurants along the city's wooded strip on the Tigris, where reporting from 2018 placed grilled fish, known here as masgouf, among the draws.",
+  "storyBasis": "inferred",
   "sources": [
    "t2c-ajnet-mosul-forests"
   ]
@@ -3888,8 +3870,8 @@
   "city": "Montréal",
   "country": "Canada",
   "iso2": "CA",
-  "lat": 45.5228,
-  "lng": -73.6019,
+  "lat": 45.52278,
+  "lng": -73.60194,
   "tz": "America/Toronto",
   "tier": 2,
   "layers": [
@@ -3900,7 +3882,7 @@
    {
     "label": "Wood-fired dough",
     "note": null,
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
      "t2c-afar-stviateur"
     ],
@@ -3914,10 +3896,8 @@
    {
     "label": "Toasted sesame",
     "note": null,
-    "basis": "documented",
-    "sources": [
-     "t2c-afar-stviateur"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      3,
      2,
@@ -3928,7 +3908,7 @@
    {
     "label": "Honey water",
     "note": "Honey",
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
      "t2c-afar-stviateur"
     ],
@@ -3952,8 +3932,8 @@
     ]
    }
   ],
-  "story": "Open around the clock in Mile End, the shop bakes its bagels in a wood-fired oven, and the smell carries down the block.",
-  "storyBasis": "documented",
+  "story": "In Mile End, this shop boils its bagels in honey water and bakes them in wood-burning ovens, a method it has kept since 1957.",
+  "storyBasis": "inferred",
   "sources": [
    "t2c-afar-stviateur"
   ]
@@ -3964,8 +3944,8 @@
   "city": "Montréal",
   "country": "Canada",
   "iso2": "CA",
-  "lat": 45.5359,
-  "lng": -73.6152,
+  "lat": 45.53589,
+  "lng": -73.61522,
   "tz": "America/Toronto",
   "tier": 2,
   "layers": [
@@ -3976,7 +3956,7 @@
    {
     "label": "Cut flowers",
     "note": "Peony",
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
      "t2c-airbnbdk-jeantalon"
     ],
@@ -3990,7 +3970,7 @@
    {
     "label": "Fresh herbs",
     "note": "Basil",
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
      "t2c-airbnbdk-jeantalon"
     ],
@@ -4026,8 +4006,8 @@
     ]
    }
   ],
-  "story": "In Little Italy, growers set out the produce of Quebec in open aisles where the scent of flowers and herbs follows shoppers from stall to stall.",
-  "storyBasis": "documented",
+  "story": "In Little Italy, sellers set out market produce, flowers and herbs in open aisles, with the outdoor stalls at their fullest in the warm months.",
+  "storyBasis": "inferred",
   "sources": [
    "t2c-airbnbdk-jeantalon"
   ],
@@ -4039,8 +4019,8 @@
   "city": "Vienna",
   "country": "Austria",
   "iso2": "AT",
-  "lat": 48.1989,
-  "lng": 16.3636,
+  "lat": 48.19889,
+  "lng": 16.36361,
   "tz": "Europe/Vienna",
   "tier": 2,
   "layers": [
@@ -4103,7 +4083,7 @@
     ]
    }
   ],
-  "story": "For more than a century this long market beside the Wienzeile has smelled of spices, with fresh bread and ripe fruit among the stalls.",
+  "story": "For more than a century this long market has smelled of spices, with fresh bread and ripe fruit among the stalls.",
   "storyBasis": "documented",
   "sources": [
    "t2c-austriainfo-naschmarkt"
@@ -4115,8 +4095,8 @@
   "city": "Vienna",
   "country": "Austria",
   "iso2": "AT",
-  "lat": 48.2161,
-  "lng": 16.3956,
+  "lat": 48.21611,
+  "lng": 16.39556,
   "tz": "Europe/Vienna",
   "tier": 2,
   "layers": [
@@ -4189,8 +4169,8 @@
   "city": "Kathmandu",
   "country": "Nepal",
   "iso2": "NP",
-  "lat": 27.7074,
-  "lng": 85.3122,
+  "lat": 27.70744,
+  "lng": 85.31219,
   "tz": "Asia/Kathmandu",
   "tier": 2,
   "layers": [
@@ -4266,8 +4246,8 @@
   "city": "Kathmandu",
   "country": "Nepal",
   "iso2": "NP",
-  "lat": 27.7214,
-  "lng": 85.3619,
+  "lat": 27.72139,
+  "lng": 85.36194,
   "tz": "Asia/Kathmandu",
   "tier": 2,
   "layers": [
@@ -4317,7 +4297,7 @@
     ]
    }
   ],
-  "story": "Pilgrims walk clockwise around the great dome from early morning, turning prayer wheels, while juniper incense smokes and butter lamps burn beside the path.",
+  "story": "Devotees circle the great dome on their kora while juniper incense smokes heavily at the main altar and butter candles flicker.",
   "storyBasis": "documented",
   "sources": [
    "t2c-adventurecollection-boudha",
@@ -4330,7 +4310,7 @@
   "city": "Tashkent",
   "country": "Uzbekistan",
   "iso2": "UZ",
-  "lat": 41.3267,
+  "lat": 41.32667,
   "lng": 69.235,
   "tz": "Asia/Tashkent",
   "tier": 2,
@@ -4492,8 +4472,8 @@
   ],
   "smells": [
    {
-    "label": "Cinnamon",
-    "note": "Cinnamon",
+    "label": "Spices from open shopfronts",
+    "note": "Spices",
     "basis": "documented",
     "sources": [
      "t2c-thisisathens-evripidou"
@@ -4508,10 +4488,8 @@
    {
     "label": "Black pepper",
     "note": "Black Pepper",
-    "basis": "inferred",
-    "sources": [
-     "t2c-thisisathens-evripidou"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      3,
@@ -4522,10 +4500,8 @@
    {
     "label": "Oregano",
     "note": "Thyme",
-    "basis": "inferred",
-    "sources": [
-     "t2c-thisisathens-evripidou"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      2,
      3,
@@ -4536,10 +4512,8 @@
    {
     "label": "Cured meats",
     "note": null,
-    "basis": "inferred",
-    "sources": [
-     "t2c-thisisathens-evripidou"
-    ],
+    "basis": "editorial",
+    "sources": [],
     "day": [
      1,
      3,
@@ -4548,7 +4522,7 @@
     ]
    }
   ],
-  "story": "Spice and herb shops have made this street near the central market known as the most fragrant in Athens.",
+  "story": "Spice and herb shops line this street beside the central market, and the scent of spices drifts out of their open fronts.",
   "storyBasis": "documented",
   "sources": [
    "t2c-thisisathens-evripidou"
@@ -4646,7 +4620,7 @@
    {
     "label": "Custard tarts baking",
     "note": "Custard",
-    "basis": "documented",
+    "basis": "inferred",
     "sources": [
      "t2c-afar-manteigaria"
     ],
@@ -4698,8 +4672,8 @@
     ]
    }
   ],
-  "story": "On Rua do Loreto, custard tarts keep coming out of an open kitchen's oven, and their smell meets people at the door.",
-  "storyBasis": "documented",
+  "story": "On Rua do Loreto, an open kitchen lets customers watch custard tarts go from dough to finished pastry.",
+  "storyBasis": "inferred",
   "sources": [
    "t2c-afar-manteigaria"
   ]
@@ -4877,7 +4851,7 @@
   "country": "Taiwan",
   "iso2": "TW",
   "lat": 22.633,
-  "lng": 120.3022,
+  "lng": 120.302194,
   "tz": "Asia/Taipei",
   "tier": 2,
   "layers": [
@@ -5025,8 +4999,8 @@
   "city": "Santo Domingo",
   "country": "Dominican Republic",
   "iso2": "DO",
-  "lat": 18.4906,
-  "lng": -69.9586,
+  "lat": 18.49056,
+  "lng": -69.95861,
   "tz": "America/Santo_Domingo",
   "tier": 2,
   "layers": [

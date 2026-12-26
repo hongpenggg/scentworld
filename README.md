@@ -63,7 +63,7 @@ There is no build step. The site is static files plus one serverless function, a
 
 Set `OPENROUTER_API_KEY` in the Vercel project's environment variables. The key stays on the server: `api/openrouter.ts` accepts only the two composer tasks and builds the prompt itself.
 
-There is no rate limit on that function, so set a spending limit on the OpenRouter key. On hosts without the function, such as GitHub Pages, the AI buttons say they are unavailable and everything else works.
+There is no rate limit on that function, so set a spending limit on the OpenRouter key. On hosts without the function, the AI buttons say they are unavailable and everything else works.
 
 Never put the key in a GitHub Actions secret that is written into a page. Earlier versions did this, which made the key public.
 

@@ -237,18 +237,39 @@ function createApp(root, model, sources) {
         if (p) place(`${i + 1}. ${s.place}`, p[0], p[1] - 10, i === stopIndex ? 'at-stop-label is-active' : 'at-stop-label');
       });
     } else {
-      const ordered = markers
-        .filter((m) => state.selected?.has(m.places[0].id) || dist < 2.7)
-        .sort((a, b) => Number(!!state.selected?.has(b.places[0].id)) - Number(!!state.selected?.has(a.places[0].id))
-          || a.places[0].tier - b.places[0].tier || b.places.length - a.places.length);
-      for (const m of ordered) {
-        if (nodes.length >= 28) break;
+      const picked = (m) => m.places.find((q) => state.selected?.has(q.id));
+      const label = (m) => {
         const p = globe.project(m.vec);
-        if (!p) continue;
-        const first = m.places[0];
-        const chosen = m.places.length === 1 && state.selected?.has(first.id);
-        const text = m.places.length > 1 || (!split && !chosen) ? first.city : first.name;
+        if (!p) return;
+        const chosen = picked(m);
+        const text = chosen ? chosen.name : m.places.length > 1 || !split ? m.places[0].city : m.places[0].name;
         place(text, p[0] + m.offset[0], p[1] - m.offset[1] + 8, chosen ? 'is-active' : '');
+      };
+      const ordered = markers
+        .filter((m) => picked(m) || dist < 2.7)
+        .sort((a, b) => Number(!!picked(b)) - Number(!!picked(a)) || a.places[0].tier - b.places[0].tier || b.places.length - a.places.length);
+      // Places fanned out around their city get a spoke back to where the city really is.
+      ordered.filter(picked).forEach(label);
+      const cities = new Set();
+      const spokes = [];
+      for (const m of ordered) {
+        if (!m.offset[0] && !m.offset[1]) continue;
+        const p = globe.project(m.vec);
+        if (!p || p[0] < 0 || p[0] > width || p[1] < 0 || p[1] > height) continue;
+        const spoke = el('i', { class: 'at-spoke' });
+        spoke.style.width = `${Math.round(Math.hypot(...m.offset))}px`;
+        spoke.style.transform = `translate(${Math.round(p[0])}px, ${Math.round(p[1])}px) rotate(${Math.atan2(-m.offset[1], m.offset[0]).toFixed(3)}rad)`;
+        spokes.push(spoke);
+        const { city, iso2 } = m.places[0];
+        if (cities.has(`${city}|${iso2}`)) continue;
+        cities.add(`${city}|${iso2}`);
+        place(city, p[0], p[1] - 10, 'at-city-label');
+      }
+      nodes.unshift(...spokes);
+      const limit = spokes.length + cities.size + 28;
+      for (const m of ordered) {
+        if (nodes.length >= limit) break;
+        if (!picked(m)) label(m);
       }
     }
     labels.replaceChildren(...nodes);
@@ -352,7 +373,7 @@ function createApp(root, model, sources) {
       const h = stage.clientHeight || window.innerHeight;
       return { top: open ? 56 : topbar.offsetHeight + 8, bottom: open ? Math.round(h * 0.52) + 70 : dock.offsetHeight + toolbar.offsetHeight + 8 };
     }
-    return { right: open ? panel.offsetWidth : 0, bottom: dock.offsetHeight * 0.6, top: 20 };
+    return { right: open ? panel.offsetWidth : 0, bottom: dock.offsetHeight + 4, top: 12 };
   }
 
   function showList() {

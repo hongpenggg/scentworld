@@ -22,6 +22,9 @@
   text-shadow: 0 0 3px var(--night), 0 0 3px var(--night), 0 0 8px var(--night);
 }
 .at-labels .is-active { color: #fff; font-family: var(--font-display); font-size: 0.95rem; }
+/* Several places in one city are fanned out; the spokes meet at the city itself. */
+.at-spoke { position: absolute; left: 0; top: 0; height: 1px; background: rgba(223, 233, 242, 0.45); transform-origin: 0 50%; }
+.at-labels .at-city-label { font-weight: 700; color: #fff; }
 .at-labels .at-stop-label.is-active { color: var(--amber-bright); }
 
 .at-tip {
@@ -81,6 +84,7 @@
 /* Time */
 .at-dock { position: absolute; z-index: 2; bottom: 1rem; left: 50%; width: min(30rem, calc(100% - 9rem)); transform: translateX(-50%); }
 .has-panel .at-dock { left: calc((100% - var(--panel-w)) / 2); width: min(30rem, calc(100% - var(--panel-w) - 8rem)); }
+.atlas:not(.is-list) .at-dock { padding: 0.25rem 0.9rem 0.4rem; background: var(--glass); border: 1px solid var(--rule); border-radius: 10px; }
 .at-dock-top { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; }
 .at-time-text { margin: 0; font-family: var(--font-display); font-size: 1.15rem; font-variant-numeric: tabular-nums; text-shadow: 0 0 6px var(--night); }
 .at-now { background: none; border: 0; color: var(--amber-bright); font-weight: 600; font-size: 0.875rem; text-decoration: underline; cursor: pointer; min-height: 2rem; }
@@ -235,6 +239,7 @@
   .at-panel-body { padding: 0 1.1rem 1.5rem; }
   .has-panel .at-tools { display: none; }
   .has-panel .at-dock { bottom: var(--sheet); padding: 0.1rem 0.9rem; left: 0; right: 0; background: var(--glass); }
+  .atlas.has-panel:not(.is-list) .at-dock { border-width: 1px 0 0; border-radius: 0; }
   .has-panel .at-ticks { display: none; }
   .is-tall .at-dock { bottom: var(--sheet); }
   .is-tall .at-top { visibility: hidden; }

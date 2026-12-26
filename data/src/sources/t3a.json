@@ -1,0 +1,660 @@
+{
+ "t3a-lufthansa-tirana": {
+  "title": "Eat, see, do: Tirana",
+  "publisher": "Lufthansa",
+  "url": "https://www.lufthansa.com/es/en/articles/explore-the-world/eat-see-do-tirana",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-iyp-pazari": {
+  "title": "Pazari i Ri",
+  "publisher": "In Your Pocket",
+  "url": "https://www.inyourpocket.com/albania/tirana/venues/pazari-i-ri",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-wp-escaldes": {
+  "title": "Les Escaldes",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Les_Escaldes",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "t3a-caldea-water": {
+  "title": "Thermal water",
+  "publisher": "Caldea",
+  "url": "https://www.caldea.com/en/thermal-water",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-wl-gum": {
+  "title": "GUM Market Yerevan: Quick Guide to the Best Yerevan Market",
+  "publisher": "Wander-Lush",
+  "url": "https://wander-lush.org/gum-market-yerevan-armenia/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-iyp-komarovsky": {
+  "title": "Komarovsky Market",
+  "publisher": "In Your Pocket",
+  "url": "https://www.inyourpocket.com/belarus/minsk/venues/komarovsky-market",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-gmc-komarovsky": {
+  "title": "Komarovskiy Market, Minsk",
+  "publisher": "GPSmyCity",
+  "url": "https://www.gpsmycity.com/attractions/komarovskiy-market-9438.html",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-expedia-cantillon": {
+  "title": "Cantillon Brewery Brussels",
+  "publisher": "Expedia",
+  "url": "https://www.expedia.co.uk/Cantillon-Brewery-Brussels.d6193203.Attraction",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-rg-sarajevo": {
+  "title": "6 reasons why Sarajevo is the coolest city in the Balkans",
+  "publisher": "Rough Guides",
+  "url": "https://www.roughguides.com/article/reasons-sarajevo-coolest-balkans/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-natgeo-rosefestival": {
+  "title": "Rose harvest festival in the Rose Valley",
+  "publisher": "National Geographic",
+  "url": "https://www.nationalgeographic.com/travel/article/things-to-do-rose-harvest-festival",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-bnr-rosevalley": {
+  "title": "A trip to the Rose Valley in the season of the queen of flowers",
+  "publisher": "Bulgarian National Radio",
+  "url": "https://bnr.bg/en/post/101472782/a-trip-to-the-rose-valley-in-the-season-of-the-queen-of-flowers",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-tcn-hvar": {
+  "title": "Aromatic June: Hvar Lavender Fields and a Velo Grablje Festival",
+  "publisher": "Total Croatia News",
+  "url": "https://total-croatia-news.com/news/travel/hvar-lavender/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-islands-agros": {
+  "title": "Cyprus: Come Up Roses",
+  "publisher": "Islands",
+  "url": "https://www.islands.com/cyprus-come-roses",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-wp-lostice": {
+  "title": "Loštice",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lo%C5%A1tice",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-radioprague-tvaruzky": {
+  "title": "Olomoucké Tvarůžky: The Smelly Moravian Cheese Delicacy",
+  "publisher": "Radio Prague International",
+  "url": "https://english.radio.cz/node/8156777",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-bornholminfo-smoke": {
+  "title": "Bornholm Smokehouses",
+  "publisher": "bornholm.info",
+  "url": "https://bornholm.info/en/bornholm-smokehouses/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-falstaff-bornholm": {
+  "title": "Sea, smoke and time",
+  "publisher": "Falstaff",
+  "url": "https://www.falstaff.com/nordics/news/sea-smoke-and-time",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-ucm-tallinn": {
+  "title": "Tallinn Christmas Market",
+  "publisher": "Ultimate Christmas Markets",
+  "url": "https://ultimatechristmasmarkets.com/estonia/tallinn-christmas-market/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-ourtour-kuopio": {
+  "title": "Jätkänkämppä Lumberjack Lodge and a smoke sauna, Kuopio",
+  "publisher": "OurTour",
+  "url": "https://ourtour.co.uk/home/jatkankamppa-lumberjack-lodge-and-a-smoke-sauna-kuopio/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-rauhalahti-sauna": {
+  "title": "Jätkänkämppä lodge and smoke sauna",
+  "publisher": "Rauhalahti",
+  "url": "https://rauhalahti.fi/en/restaurants/jatkankamppa/the-jatkankamppa-lodge-and-worlds-biggest-smoke-sauna",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-tripmydream-tbilisi": {
+  "title": "Sulfur baths in Tbilisi",
+  "publisher": "Tripmydream",
+  "url": "https://en.tripmydream.com/georgia/tbilisi/sernue-bani",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-bwsp-tbilisi": {
+  "title": "Sulphur Baths Tbilisi Guide: Abanotubani & Orbeliani",
+  "publisher": "Big World Small Pockets",
+  "url": "https://www.bigworldsmallpockets.com/sulphur-baths-tbilisi/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-guiaiceland-namaskard": {
+  "title": "Review of Námafjall",
+  "publisher": "AFAR",
+  "url": "https://www.afar.com/places/namafjall-northeast",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-guinness-getting-here": {
+  "title": "Getting to the Guinness Storehouse",
+  "publisher": "Guinness Storehouse",
+  "url": "https://www.guinness-storehouse.com/en/getting-here",
+  "kind": "brand",
+  "verified": "search"
+ },
+ "t3a-visitdublin-brewing": {
+  "title": "The art of brewing",
+  "publisher": "Visit Dublin",
+  "url": "https://www.visitdublin.com/guides/art-of-brewing",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-lv-riga-market": {
+  "title": "Riga Central Market",
+  "publisher": "Latvia Travel",
+  "url": "https://www.latvia.travel/en/sight/riga-central-market",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-michelin-riga": {
+  "title": "Aircraft hangars, history and harvests at Riga Central Market",
+  "publisher": "MICHELIN Guide",
+  "url": "https://guide.michelin.com/en/article/travel/aircraft-hangars-history-harvests-riga-chefs-restaurants-using-central-market-produce",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-tourismusli-winery": {
+  "title": "The Prince of Liechtenstein Winery",
+  "publisher": "Liechtenstein Marketing",
+  "url": "https://tourismus.li/en/lie/place/The%20Prince%20of%20Liechtenstein%20Winery/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-falstaff-lt-fish": {
+  "title": "Smoked Fish: Lithuania's Most Aromatic Seaside Tradition",
+  "publisher": "Falstaff",
+  "url": "https://www.falstaff.com/en/news/smoked-fish-lithuanias-most-aromatic-seaside-tradition",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-vl-nessmoort": {
+  "title": "Veiner Nëssmoort",
+  "publisher": "Visit Luxembourg",
+  "url": "https://www.visitluxembourg.com/event/veiner-nessmoort",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-chronicle-nutmarket": {
+  "title": "Thousands flock to Vianden nut market",
+  "publisher": "Chronicle.lu",
+  "url": "https://chronicle.lu/category/festivals/47084-thousands-flock-to-vianden-nut-market",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-michelin-qormi": {
+  "title": "Malta's Qormi bread: a unique, centuries-old delicacy",
+  "publisher": "MICHELIN Guide",
+  "url": "https://guide.michelin.com/mt/en/article/features/malta-s-qormi-bread---a-unique-centuries-old-delicacy",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-wp-qormi": {
+  "title": "Qormi",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Qormi",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "t3a-showcaves-cricova": {
+  "title": "Cricova Galeriile Subterane",
+  "publisher": "showcaves.com",
+  "url": "https://showcaves.com/english/other/subterranea/Cricova.html",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "t3a-visitmonaco-72h": {
+  "title": "72-hour itinerary",
+  "publisher": "Visit Monaco",
+  "url": "https://media-trade.visitmonaco.com/en/editorial-resources/new-experiences/summer-experiences/72-hour-itinerary",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-visitmonaco-condamine": {
+  "title": "La Condamine market",
+  "publisher": "Visit Monaco",
+  "url": "https://www.visitmonaco.com/en/explore/the-12-must-sees-in-monaco/la-condamine-market",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-wp-njegus-prsut": {
+  "title": "Njeguški pršut",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Njegu%C5%A1ki_pr%C5%A1ut",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "t3a-zaans-eating": {
+  "title": "Food and drink in Zaandam",
+  "publisher": "Zaans.nl",
+  "url": "https://www.zaans.nl/en/sights-zaandam/eating-out-in-zaandam",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-balcanicaucaso-bazaar": {
+  "title": "The Old Bazaar",
+  "publisher": "OBC Transeuropa",
+  "url": "https://www.balcanicaucaso.org/en/cp_article/the-old-bazaar/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-wikivoyage-carsija": {
+  "title": "Skopje/Stara Čaršija",
+  "publisher": "Wikivoyage",
+  "url": "https://en.wikivoyage.org/wiki/Skopje/Stara_%C4%8Car%C5%A1ija",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "t3a-rg-lofoten": {
+  "title": "The Lofoten islands",
+  "publisher": "Rough Guides",
+  "url": "https://www.roughguides.com/destinations/europe/norway/trondheim-lofoten-islands/lofoten-islands/a",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-visitnorway-stockfish": {
+  "title": "Stockfish",
+  "publisher": "Visit Norway",
+  "url": "https://www.visitnorway.com/things-to-do/food-and-drink/stockfish",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-visittorun-gingerbread": {
+  "title": "Gingerbread of Toruń",
+  "publisher": "Visit Toruń",
+  "url": "https://visittorun.pl/50/gingerbread-of-torun-2",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-smithsonian-torun": {
+  "title": "The Sights and Smells of Torun",
+  "publisher": "Smithsonian Magazine",
+  "url": "https://www.smithsonianmag.com/travel/the-sights-and-smells-of-torun-42955717/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-urbanadventures-obor": {
+  "title": "Obor Market: the best mici in Bucharest",
+  "publisher": "Urban Adventures",
+  "url": "https://blog.urbanadventures.com/obor-market-best-mici-bucharest/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-winetraveler-sm": {
+  "title": "San Marino 2 day itinerary",
+  "publisher": "Winetraveler",
+  "url": "https://www.winetraveler.com/europe/san-marino-2-day-itinerary-travel-guide/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-serbia-grillfest": {
+  "title": "Famous Leskovac Grill Festival opens today",
+  "publisher": "Serbia Travel",
+  "url": "https://serbia.travel/en/news/10267-leskovac-grill-festival-opens-today",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-wp-rostiljijada": {
+  "title": "Roštiljijada",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ro%C5%A1tiljijada",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "t3a-slovakiatravel-cheese": {
+  "title": "Traditional cheese is where to start your gastro journey in the north",
+  "publisher": "Slovakia Travel",
+  "url": "https://slovakia.travel/en/traditional-cheese-is-where-to-start-your-gastro-journey-in-the-north",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-cookslovak-ostiepok": {
+  "title": "How traditional oštiepok cheese is made",
+  "publisher": "Cook Slovak",
+  "url": "https://cookslovak.com/2017/11/01/how-traditional-ostiepok-cheese-is-made/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-portoroz-salt": {
+  "title": "Ko zadiši po soli (When it smells of salt)",
+  "publisher": "Portorož and Piran Tourist Board",
+  "url": "https://www.portoroz.si/en/2798/9227-ko-zadisi-po-soli",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-slovenia-wellness-salt": {
+  "title": "Wellness at the heart of nature",
+  "publisher": "Slovenian Tourist Board",
+  "url": "https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/6043-wellness-at-the-heart-of-nature",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-wp-surstromming": {
+  "title": "Surströmming",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Surstr%C3%B6mming",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-swedishpress-ulvon": {
+  "title": "Ulvön: the mecca of fermented herring",
+  "publisher": "Swedish Press",
+  "url": "https://swedishpress.com/ulvon-the-mecca-of-fermented-herring-and-reluctant-tourist-paradise/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-fribourg-chocolat": {
+  "title": "Le parfum de la gourmandise",
+  "publisher": "Fribourg Region",
+  "url": "https://fribourg.ch/fr/blog/le-chocolat/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-myswitzerland-cailler": {
+  "title": "Maison Cailler, the Swiss chocolate factory",
+  "publisher": "Switzerland Tourism",
+  "url": "https://www.myswitzerland.com/en-us/experiences/maison-cailler-the-swiss-chocolate-factory",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-ewtn-incense": {
+  "title": "Why Is Incense Used During Mass?",
+  "publisher": "EWTN",
+  "url": "https://www.ewtn.com/catholicism/library/why-is-incense-used-during-mass-1041",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "t3a-wikivoyage-prizren": {
+  "title": "Prizren",
+  "publisher": "Wikivoyage",
+  "url": "https://en.wikivoyage.org/wiki/Prizren",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "t3a-wanderlush-prizren": {
+  "title": "Things to do in Prizren, Kosovo",
+  "publisher": "Wander-Lush",
+  "url": "https://wander-lush.org/things-to-do-in-prizren-kosovo/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-tyb-ilulissat": {
+  "title": "Ilulissat City Guide",
+  "publisher": "Take Your Backpack",
+  "url": "https://www.takeyourbackpack.com/backpacking-in-greenland/visit-ilulissat/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-wp-grasse": {
+  "title": "Grasse",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Grasse",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t3a-npr-grasse": {
+  "title": "In France's perfume capital of the world, there's a world of beautiful fragrance",
+  "publisher": "NPR",
+  "url": "https://www.npr.org/2021/09/25/1039336681/grasse-perfume-france",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-onefinestay-lavender": {
+  "title": "Alluring aromas: experiencing the fragrant lavender fields of Provence",
+  "publisher": "onefinestay",
+  "url": "https://apps.onefinestay.com/journal/guides/alluring-aromas-experiencing-the-fragrant-lavender-fields-of-provence",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-paca-valensole": {
+  "title": "Lavande et lavandin (Valensole)",
+  "publisher": "Provence-Alpes-Côte d’Azur Tourism",
+  "url": "https://provence-alpes-cotedazur.com/en/get-inspired/natural-areas/natural-wealth/lavande-et-lavandin-valensole-en-3261657/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-pressreader-roquefort": {
+  "title": "The Mail on Sunday feature on Roquefort",
+  "publisher": "The Mail on Sunday",
+  "url": "https://www.pressreader.com/uk/the-mail-on-sunday/20201206/283845805968739",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-showcaves-roquefort": {
+  "title": "Caves de Roquefort",
+  "publisher": "showcaves.com",
+  "url": "https://showcaves.com/english/fr/region/Roquefort.html",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "t3a-francefr-smell-corsica": {
+  "title": "Smell Corsica",
+  "publisher": "France.fr",
+  "url": "https://www.france.fr/en/article/smell-10/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-natgeo-corsica": {
+  "title": "Corsica: sea urchins and maquis herbs",
+  "publisher": "National Geographic",
+  "url": "https://www.nationalgeographic.com/travel/article/what-to-eat-corsica-sea-urchins-maquis-herbs",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-italia-bergamot": {
+  "title": "Calabrian bergamot from table to perfume",
+  "publisher": "Italia.it",
+  "url": "https://www.italia.it/en/calabria/things-to-do/calabrian-bergamot-from-table-to-perfume",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-scmp-bergamot": {
+  "title": "Bergamot: perfume oil, tea, food and juices",
+  "publisher": "South China Morning Post",
+  "url": "https://www.scmp.com/lifestyle/food-drink/article/3064697/bergamot-perfume-oil-and-tea-food-and-juices-how-fruits",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-fodors-alba": {
+  "title": "Alba truffle fest (travel forum thread)",
+  "publisher": "Fodor's Travel Talk",
+  "url": "https://www.fodors.com/community/europe/alba-truffle-fest-660318-printthread/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-italia-alba-fair": {
+  "title": "Alba White Truffle Fair",
+  "publisher": "Italia.it",
+  "url": "https://www.italia.it/en/piedmont/cuneo/alba/things-to-do/event-alba-white-truffle-fair",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-wanderlog-acetaia": {
+  "title": "Acetaia di Giorgio (visitor reviews)",
+  "publisher": "Wanderlog",
+  "url": "https://wanderlog.com/place/details/46888/acetaia-di-giorgio",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t3a-visitmodena-acetaia": {
+  "title": "Guided tour to the Acetaia Comunale of Modena",
+  "publisher": "Visit Modena",
+  "url": "https://www.visitmodena.it/en/activities/guided-tour-to-the-acetaia-comunale-of-modena",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-tomato-langhirano": {
+  "title": "How Italy's Po Valley gives new meaning to ham and cheese",
+  "publisher": "The Tomato",
+  "url": "https://thetomato.ca/travel/ham-and-cheese",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-er-prosciutto": {
+  "title": "PDO Prosciutto di Parma",
+  "publisher": "Emilia-Romagna Turismo",
+  "url": "https://emiliaromagnaturismo.it/en/food-valley/pdo-prosciutto-di-parma",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-falstaff-laphroaig": {
+  "title": "Peat and sea salt in the air: a visit to Laphroaig",
+  "publisher": "Falstaff",
+  "url": "https://www.falstaff.com/en/news/peat-and-sea-salt-in-the-air-a-visit-to-laphroaig",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-whiskymag-smoke": {
+  "title": "Holy smoke",
+  "publisher": "Whisky Magazine",
+  "url": "https://www.whiskymag.com/articles/1-holy-smoke/",
+  "kind": "trade",
+  "verified": "search"
+ },
+ "t3a-yahoo-marmite-burton": {
+  "title": "I live near the Marmite factory",
+  "publisher": "Yahoo News",
+  "url": "https://tw.news.yahoo.com/live-near-marmite-factory-us-082344511.html",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-gbh-burton": {
+  "title": "What happened to the brewing capital of the world?",
+  "publisher": "Good Beer Hunting",
+  "url": "https://www.goodbeerhunting.com/blog/2021/8/3/what-happened-to-the-brewing-capital-of-the-world-the-voices-and-vestiges-of-burton-on-trent",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-courier-smokies": {
+  "title": "Foraging for smokies helps to warm the cockles",
+  "publisher": "The Courier",
+  "url": "https://thecourier.co.uk/fp/lifestyle/food-drink/1722856/foraging-for-smokies-helps-to-warm-the-cockles",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-wp-arbroath-smokie": {
+  "title": "Arbroath smokie",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Arbroath_smokie",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "t3a-iberia-jerez": {
+  "title": "Best wineries in Jerez",
+  "publisher": "Iberia Club Magazine",
+  "url": "https://iberiaclubmagazine.iberia.com/en/articles/2020/9/best-wineries-in-jerez/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-decanter-jerez": {
+  "title": "Jerez travel guide",
+  "publisher": "Decanter",
+  "url": "https://www.decanter.com/wine/wine-regions/spain/jerez-travel-guide-1502/",
+  "kind": "trade",
+  "verified": "search"
+ },
+ "t3a-repsol-pimenton": {
+  "title": "Pimentón de la Vera, el producto con denominación de origen",
+  "publisher": "Guía Repsol",
+  "url": "https://www.guiarepsol.com/es/gastronomia/en-el-mercado/pimenton-de-la-vera-el-producto-con-denominacion-de-origen/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-mallorcamag-soller": {
+  "title": "Orangenblüten im Sóller-Tal: Ein süßlicher Duft wie Samt und Seide",
+  "publisher": "Mallorca Magazin",
+  "url": "https://www.mallorcamagazin.com/nachrichten/lokales/2022/04/26/101465/ein-susslicher-duft-wie-samt-und-seide.html",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-cologne-4711": {
+  "title": "House of Fragrances 4711",
+  "publisher": "Cologne Tourism",
+  "url": "https://www.cologne-tourism.com/see-experience/poi/house-of-fragrances-4711",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-koeln-farina": {
+  "title": "Fragrance Museum Farina House",
+  "publisher": "Cologne Tourism",
+  "url": "https://willkommen.koelntourismus.de/en/poi/fragrance-museum-farina-house",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-beeradvocate-rauchbier": {
+  "title": "Rauchbier: smoke gets in your beer",
+  "publisher": "BeerAdvocate",
+  "url": "https://www.beeradvocate.com/articles/2125/rauchbier-smoke-gets-in-your-beer/",
+  "kind": "trade",
+  "verified": "search"
+ },
+ "t3a-schlenkerla-overview": {
+  "title": "Aecht Schlenkerla Rauchbier: an overview",
+  "publisher": "Schlenkerla",
+  "url": "https://www.schlenkerla.de/sonstiges/druckvorlagen/Aecht_Schlenkerla_Rauchbier_(Schlenkerla_Smokebeer)_an_overview.pdf",
+  "kind": "brand",
+  "verified": "search"
+ },
+ "t3a-theworld-chios": {
+  "title": "The enduring harvest of the tears of Chios",
+  "publisher": "The World",
+  "url": "https://theworld.org/stories/2024/07/25/the-enduring-harvest-of-the-tears-of-chios",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t3a-dg-chios": {
+  "title": "Exploring the mastic traditions of Chios",
+  "publisher": "Discover Greece",
+  "url": "https://www.discovergreece.com/experiences/exploring-mastic-traditions-chios",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-goturkiye-isparta": {
+  "title": "The Rose of Isparta",
+  "publisher": "GoTürkiye",
+  "url": "https://goturkiye.com/isparta/smell",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t3a-dailysabah-isparta": {
+  "title": "Isparta, land of roses, welcomes thousands for annual harvest",
+  "publisher": "Daily Sabah",
+  "url": "https://www.dailysabah.com/feature/2018/05/17/isparta-land-of-roses-welcomes-thousands-for-annual-harvest",
+  "kind": "journalism",
+  "verified": "search"
+ }
+}

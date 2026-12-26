@@ -1,0 +1,597 @@
+{
+ "t2c-natgeo-jaipur": {
+  "title": "A guide to Jaipur's craft scene, from Rajasthani block printing to marble carving",
+  "publisher": "National Geographic",
+  "url": "https://www.nationalgeographic.com/travel/article/jaipur-craft-scene-rajasthani-block-printing-marble-carving",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-floweraura-jaipur": {
+  "title": "Flower Market in Jaipur",
+  "publisher": "FlowerAura",
+  "url": "https://floweraura.com/blog/flower-market-in-jaipur",
+  "kind": "trade",
+  "verified": "search"
+ },
+ "t2c-travelfeed-galipan": {
+  "title": "Let's go to Galipan",
+  "publisher": "TravelFeed",
+  "url": "https://travelfeed.com/@cocuyeras/vamos-a-galipan-te-prometo-buenos-recuerdos-let-s-go-to-galipan-i-promise-you-good-memories",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-devilexcrement-chacao": {
+  "title": "Postcards from the Mercado Libre de Chacao",
+  "publisher": "The Devil's Excrement",
+  "url": "https://devilexcrement.com/2016/01/24/postcards-from-the-mercado-libre-de-chacao/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-tripranger-chacao": {
+  "title": "Cultural Kaleidoscope at Mercado de Chacao",
+  "publisher": "TripRanger",
+  "url": "https://tripranger.com/c/cultural-kaleidoscope-at-mercado-de-chacao-kphTp2Hd",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-kyivpost-lilac": {
+  "title": "Lilac blooms at Kyiv botanical garden",
+  "publisher": "Kyiv Post",
+  "url": "https://archive.kyivpost.com/multimedia/photo/lilac-blooms-kyiv-botanical-garden",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-unn-chestnut": {
+  "title": "Chestnuts blossomed in Kyiv: photos of the city in bloom",
+  "publisher": "UNN",
+  "url": "https://unn.ua/en/news/chestnuts-blossomed-in-kyiv-photos-of-the-city-in-bloom",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-taichung-second-market": {
+  "title": "Taichung City Second Market",
+  "publisher": "Taichung City Government",
+  "url": "https://travel.taichung.gov.tw/en/attractions/intro/1366",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t2c-wikipedia-second-market": {
+  "title": "Taichung City Second Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Taichung_City_Second_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2c-wikipedia-taichung-park": {
+  "title": "Taichung Park",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Taichung_Park",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2c-navaway-san-francisco": {
+  "title": "Visiting the Mercado San Francisco in Quito",
+  "publisher": "Navaway",
+  "url": "https://navaway.com/visit-quito/lost-in-the-andes/mercado-san-francisco/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-elcomercio-canelazo": {
+  "title": "El canelazo es una bebida para espantar el frío quiteño",
+  "publisher": "El Comercio",
+  "url": "https://www.elcomercio.com/actualidad/canelazo-bebida-espantar-frio-quiteno.html",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-khh-shopping": {
+  "title": "Shopping Areas",
+  "publisher": "Kaohsiung Travel",
+  "url": "https://khh.travel/en/board-and-lodging/business-district/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t2c-taiwanobsessed-sanfong": {
+  "title": "Sanfong Central Street: Kaohsiung's Traditional Goods Market",
+  "publisher": "Taiwan Obsessed",
+  "url": "https://www.taiwanobsessed.com/sanfong-central-street-kaohsiung/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-expreso-museo-cacao": {
+  "title": "El Museo del Cacao abrió sus puertas en la calle Panamá",
+  "publisher": "Expreso",
+  "url": "https://www.expreso.ec/guayaquil/museo-cacao-abrio-puertas-calle-panama-109085.html",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-frommers-historico": {
+  "title": "Parque Histórico Guayaquil",
+  "publisher": "Frommer's",
+  "url": "https://www.frommers.com/destinations/guayaquil/attractions/parque-histrico-guayaquil",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-mercadoeeventos-salvador": {
+  "title": "Salvador além do Pelourinho: veja 10 lugares",
+  "publisher": "Mercado & Eventos",
+  "url": "https://www.mercadoeeventos.com.br/?p=728545",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-klook-salvador": {
+  "title": "Afro-Brazilian cooking class in Salvador",
+  "publisher": "Klook",
+  "url": "https://www.klook.com/activity/175419-afro-brazilian-cooking-class-an-immersive-experience-in-salvador",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-wikipedia-mercado-modelo": {
+  "title": "Mercado Modelo (Salvador)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mercado_Modelo_(Salvador)",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2c-arrivalguides-kermel": {
+  "title": "Marche Kermel",
+  "publisher": "Arrivalguides",
+  "url": "https://www.arrivalguides.com/en/Travelguide/DAKAR/shopping/marche-kermel-99139",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-airial-kermel": {
+  "title": "Marché Kermel",
+  "publisher": "Airial Travel",
+  "url": "https://airial.travel/attractions/senegal/dakar/march%C3%A9-kermel-dakar-6KQ0FiDF",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-lensculture-soumbedioune": {
+  "title": "Soumbedioune Fish Market",
+  "publisher": "LensCulture",
+  "url": "https://www.lensculture.com/projects/1918511-soumbediounea-fish-market",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-wikipedia-lido": {
+  "title": "Lido Beach, Mogadishu",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lido_Beach,_Mogadishu",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "t2c-jordantimes-lido": {
+  "title": "Far from the bombs: Somalis relax on floating restaurant",
+  "publisher": "Jordan Times",
+  "url": "https://www.jordantimes.com/news/region/far-bombs-somalis-relax-floating-restaurant",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-wikipedia-bakaara": {
+  "title": "Bakaara Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bakaara_Market",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "t2c-davidsbeenhere-kejetia": {
+  "title": "West Africa's biggest market: Ghana street food at Kejetia Market",
+  "publisher": "Davidsbeenhere",
+  "url": "https://davidsbeenhere.com/2021/04/27/video-west-africas-biggest-market-ghana-street-food-at-kejetia-market-kumasi-ghana",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-wanderlog-kejetia": {
+  "title": "Kejetia Market",
+  "publisher": "Wanderlog",
+  "url": "https://app.wanderlog.com/place/details/90828",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-lonelyplanet-cnc": {
+  "title": "National Cultural Centre",
+  "publisher": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/points-of-interest/national-cultural-centre/1300616",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-indonesiatravel-ucok": {
+  "title": "Durian Ucok Medan",
+  "publisher": "Indonesia Travel",
+  "url": "https://www.indonesia.travel/sg/en/travel-ideas/gastronomy/durian-ucok-medan",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t2c-gnfi-kopi-apek": {
+  "title": "Mencicipi Kenikmatan Kopi Apek, Kedai Legendaris dari Kota Medan",
+  "publisher": "Good News From Indonesia",
+  "url": "https://www.goodnewsfromindonesia.id/2023/11/01/mencicipi-kenikmatan-kopi-apek-kedai-legendaris-dari-kota-medan",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-africanews-soumbala": {
+  "title": "Podcast: cooking with flavour powerhouse soumbala in Burkina Faso",
+  "publisher": "Africanews",
+  "url": "https://www.africanews.com/2023/07/27/podcast-cooking-with-soumbala-in-burkina-faso",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-ird-rood-woko": {
+  "title": "BAGADR93: document on Ouagadougou markets",
+  "publisher": "IRD",
+  "url": "https://beep.ird.fr/collect/depgeo/index/assoc/BAGADR93/BAGADR93.pdf",
+  "kind": "scholarly",
+  "verified": "search"
+ },
+ "t2c-burkina24-bangr": {
+  "title": "Parc urbain Bangr-Weogo : un ambitieux programme pour redonner vie au poumon vert de Ouagadougou",
+  "publisher": "Burkina24",
+  "url": "https://burkina24.com/2026/08/18/parc-urbain-bangr-weogo-un-ambitieux-programme-pour-redonner-vie-au-poumon-vert-de-ouagadougou/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-lorenzigo-mercado": {
+  "title": "Mercado Central de Fortaleza: Honest Shopping Guide",
+  "publisher": "LorenziGo",
+  "url": "https://lorenzigo.com/mercado-central-fortaleza-shopping-guide/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-opovo-mercados": {
+  "title": "Mercados públicos de Fortaleza proporcionam vivência cultural na cidade",
+  "publisher": "O Povo",
+  "url": "https://www.opovo.com.br/noticias/fortaleza/2022/08/03/mercados-publicos-de-fortaleza-proporcionam-vivencia-cultural-na-cidade.html",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-opovo-castanha": {
+  "title": "Do caju ao prato: castanha atrai o paladar com diferentes versões",
+  "publisher": "O Povo",
+  "url": "https://mais.opovo.com.br/jornal/vidaearte/2023/07/07/do-caju-ao-prato-castanha-atrai-o-paladar-com-diferentes-versoes.html",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-elpais-alameda": {
+  "title": "Alameda de los sentidos: por qué una plaza de mercado es un hit turístico de Cali",
+  "publisher": "El País Cali",
+  "url": "https://www.elpais.com.co/cultura/alameda-de-los-sentidos-por-que-una-plaza-de-mercado-es-un-hit-turistico-de-cali.html",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-cali-jardin": {
+  "title": "Jardín Botánico de Cali, un nuevo atractivo natural",
+  "publisher": "Alcaldía de Santiago de Cali",
+  "url": "https://www.cali.gov.co/turismo/publicaciones/178038/jardin-botanico-de-cali-un-nuevo-atractivo-natural-en-la-sucursal-del-cielo/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t2c-avygeo-algiers": {
+  "title": "Things to do in Algiers",
+  "publisher": "Avygeo",
+  "url": "https://www.avygeo.com/en/guide/africa/algeria/83-algiers",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-arrivalguides-hamma": {
+  "title": "Botanical Garden Hamma",
+  "publisher": "Arrivalguides",
+  "url": "https://www.arrivalguides.com/en/Travelguide/ALGIERS/doandsee/botanical-garden-hamma-92358",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-livetheworld-taza": {
+  "title": "Taza Bazaar",
+  "publisher": "LiveTheWorld",
+  "url": "https://livetheworld.com/activities/azerbaijan/taza-bazaar",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-azerbaijantravel-yashil": {
+  "title": "Baku's Yashil Bazaar: a world of aromas",
+  "publisher": "Azerbaijan Tourism Board",
+  "url": "https://azerbaijan.travel/bakus-yashil-bazaar",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t2c-worldtravelconnector-eustachio": {
+  "title": "Savouring coffee in Sant'Eustachio Il Caffè",
+  "publisher": "World Travel Connector",
+  "url": "https://www.worldtravelconnector.com/sant-eustachio-il-caffe-rome-italy/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-greenme-roseto": {
+  "title": "A Roma c'è un posto magico dove ammirare oltre mille varietà di rose profumate",
+  "publisher": "greenMe",
+  "url": "https://www.greenme.it/?p=549856",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-turismoroma-roseto": {
+  "title": "Roseto Comunale",
+  "publisher": "Turismo Roma",
+  "url": "https://turismoroma.it/it/luoghi/roseto-comunale",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t2c-wanderlog-bazaar-reza": {
+  "title": "Bazaar Reza",
+  "publisher": "Wanderlog",
+  "url": "https://wanderlog.com/place/details/4685549/bazaar-reza",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-culturetrip-mashhad": {
+  "title": "All you need to know about Mashhad, the holy city of Iran",
+  "publisher": "Culture Trip",
+  "url": "https://theculturetrip.com/middle-east/iran/articles/all-you-need-to-know-about-mashhad-the-holy-city-of-iran",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-memoireonline-poisson": {
+  "title": "Analyse de la variation des prix des poissons commercialisés dans les centres urbains",
+  "publisher": "Mémoire Online",
+  "url": "https://www.memoireonline.com/07/15/9181/m_Analyse-de-la-variation-des-prix-des-poissons-produits-et-commercialises-dans-les-centres-urbains-d21.html",
+  "kind": "scholarly",
+  "verified": "search"
+ },
+ "t2c-acp-zoo": {
+  "title": "Haut-Katanga : le jardin zoologique de Lubumbashi plaide pour la protection de son patrimoine naturel",
+  "publisher": "Agence Congolaise de Presse",
+  "url": "https://acp.cd/science-sante-environnement/haut-katanga-le-jardin-zoologique-de-lubumbashi-plaide-pour-la-protection-de-son-patrimoine-naturel/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-lonelyplanet-lusaka-market": {
+  "title": "Lusaka City Market",
+  "publisher": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/zambia/lusaka/attractions/lusaka-city-market/a/poi-sig/440350/355717",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-culturetrip-lusaka": {
+  "title": "The best markets in Lusaka",
+  "publisher": "Culture Trip",
+  "url": "https://theculturetrip.com/africa/zambia/articles/the-best-markets-in-lusaka",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-zambiatourism-lusaka": {
+  "title": "What to do in Lusaka",
+  "publisher": "Zambia Tourism",
+  "url": "https://www.zambiatourism.com/activities/lusaka/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-inmobiliario-mella": {
+  "title": "Avenida Mella 505: where the capital learned to negotiate, eat, believe and survive",
+  "publisher": "Inmobiliario.do",
+  "url": "https://inmobiliario.do/en/avenida-mella-505-where-the-capital-learned-to-negotiate-eat-believe-and-survive/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-culturetrip-sd": {
+  "title": "The five best markets in Santo Domingo",
+  "publisher": "Culture Trip",
+  "url": "https://theculturetrip.com/caribbean/dominican-republic/articles/the-five-best-markets-in-santo-domingo",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-takeyourbackpack-akodessawa": {
+  "title": "Akodésséwa Fetish Market guide",
+  "publisher": "Take Your Backpack",
+  "url": "https://www.takeyourbackpack.com/backpacking-in-togo/visit-akodessewa-fetish-market/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-audiala-lome": {
+  "title": "Lomé, Togo: travel guide",
+  "publisher": "Audiala",
+  "url": "https://audiala.com/en/togo/lome",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-oncuba-malecon": {
+  "title": "Havana Malecón: essential threshold of the sea",
+  "publisher": "OnCuba News",
+  "url": "https://oncubanews.com/en/chronicles/havana-malecon-essential-threshold-sea/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-oncuba-perfume": {
+  "title": "Perfuming tradition",
+  "publisher": "OnCuba News",
+  "url": "https://oncubanews.com/en/magazine-articles/perfuming-tradition/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-fodors-1791": {
+  "title": "Habana 1791 Aromas Coloniales",
+  "publisher": "Fodor's",
+  "url": "https://fodors.fodors.com/world/caribbean/cuba/havana/things-to-do/shopping/reviews/habana-1791-aromas-coloniales-129959500",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-hoydia-mercado-norte": {
+  "title": "Un recorrido por todo lo que hay para comer en el Mercado Norte",
+  "publisher": "Hoy Día Córdoba",
+  "url": "https://hoydia.com.ar/gastronomia/un-recorrido-por-todo-lo-que-hay-para-comer-en-el-mercado-norte",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-cadena3-mercado-norte": {
+  "title": "El Mercado Norte, un lugar emblemático para visitar en Córdoba",
+  "publisher": "Cadena 3",
+  "url": "https://www.cadena3.com/noticia/edicion-2023/el-mercado-norte-un-lugar-emblematico-para-visitar-en-cordoba_350437",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-newlines-aleppo": {
+  "title": "Life returns to Aleppo's old town",
+  "publisher": "New Lines Magazine",
+  "url": "https://newlinesmag.com/spotlight/life-returns-to-aleppos-old-town/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-national-aleppo-soap": {
+  "title": "Aleppo's soap makers",
+  "publisher": "The National",
+  "url": "https://thenationalnews.com/arts-culture/2024/03/22/soap-makers-aleppo-syria",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-ajnet-mosul-forests": {
+  "title": "غابات الموصل.. قبلة العراقيين للسياحة والترفيه",
+  "publisher": "Al Jazeera Net",
+  "url": "https://www.ajnet.me/news/2018/10/28/%d8%ba%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d9%88%d8%b5%d9%84-%d9%82%d8%a8%d9%84%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82%d9%8a%d9%8a%d9%86-%d9%84%d9%84%d8%b3%d9%8a%d8%a7%d8%ad%d8%a9",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-mosuleye-recovery": {
+  "title": "Mosul recovery: artisans, herbalists, textile traders and bakers are back to Old Mosul",
+  "publisher": "Mosul Eye",
+  "url": "https://mosul-eye.org/2019/01/10/mosul-recovery-artisans-herbalist-textile-traders-and-bakers-are-back-to-old-mosul/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-afar-stviateur": {
+  "title": "St-Viateur Bagel",
+  "publisher": "AFAR",
+  "url": "https://www.afar.com/places/st-viateur-bagel-montreal",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-airbnbdk-jeantalon": {
+  "title": "Things to do: fruit and vegetable market (Marché Jean-Talon)",
+  "publisher": "Airbnb",
+  "url": "https://www.airbnb.dk/things-to-do/places/20211",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-austriainfo-naschmarkt": {
+  "title": "Naschmarkt",
+  "publisher": "Austrian National Tourist Office",
+  "url": "https://www.austria.info/en-gb/locations/naschmarkt/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t2c-wieninfo-prater": {
+  "title": "Green Prater",
+  "publisher": "Vienna Tourist Board",
+  "url": "https://www.wien.info/en/see-do/prater/green-prater-347284",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t2c-kathmandupost-morning": {
+  "title": "The morning air",
+  "publisher": "The Kathmandu Post",
+  "url": "https://kathmandupost.com/miscellaneous/2017/12/02/the-morning-air",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-koryo-boudhanath": {
+  "title": "Boudhanath Stupa travel guide",
+  "publisher": "Koryo Group",
+  "url": "https://koryogroup.com/travel-guide/boudhanath-stupa-nepal-travel-guide",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-adventurecollection-boudha": {
+  "title": "A Buddhist Boudhanath glow",
+  "publisher": "Adventure Collection",
+  "url": "https://www.adventurecollection.com/buddhist-boudhanath-glow/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-lonelyplanet-asan": {
+  "title": "Asan Tole",
+  "publisher": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/points-of-interest/asan-tole/386803",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-visittashkent-chorsu": {
+  "title": "Chorsu Bazaar",
+  "publisher": "Visit Tashkent",
+  "url": "https://visittashkent.uz/places/attractions/chorsu-bazaar",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-atlasobscura-plov": {
+  "title": "Central Asian Plov Center",
+  "publisher": "Atlas Obscura",
+  "url": "https://atlasobscura.com/places/central-asian-plov-center",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-thisisathens-evripidou": {
+  "title": "Athens Central Market and Evripidou Street",
+  "publisher": "This is Athens",
+  "url": "https://www.thisisathens.org/shopping/athens-central-market-evripidou-street",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t2c-discovergreece-market": {
+  "title": "The central market of Athens",
+  "publisher": "Discover Greece",
+  "url": "https://www.discovergreece.com/travel-ideas/cover-story/central-market-athens",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-afar-manteigaria": {
+  "title": "Manteigaria",
+  "publisher": "AFAR",
+  "url": "https://www.afar.com/places/manteigaria",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-culturetrip-lisbon-markets": {
+  "title": "The 19 best markets in Lisbon",
+  "publisher": "Culture Trip",
+  "url": "https://theculturetrip.com/europe/portugal/lisbon/articles/the-best-markets-in-lisbon",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t2c-cali-alameda": {
+  "title": "Los sabores de la icónica galería Alameda",
+  "publisher": "Alcaldía de Santiago de Cali",
+  "url": "https://www.cali.gov.co/publicaciones/180019/los-sabores-de-la-iconica-galeria-alameda/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t2c-primicias-panama": {
+  "title": "La calle Panamá, nuevo Rincón Mágico",
+  "publisher": "Primicias",
+  "url": "https://primicias.ec/guayaquil/calle-panama-rincon-magico-puente-historia-potencial-centro-82894",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-elcomercio-mercados": {
+  "title": "Recorriendo los mercados de Quito",
+  "publisher": "El Comercio",
+  "url": "https://www.elcomercio.com/tendencias/turismo/recorriendo-mercados-quito.html",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-wikipedia-liuhe": {
+  "title": "Liuhe Night Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Liuhe_Night_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t2c-primicias-flores": {
+  "title": "San Valentín en Guayaquil: mercado de flores",
+  "publisher": "Primicias",
+  "url": "https://www.primicias.ec/guayaquil/san-valentin-guayaquil-mercado-flores-ramos-precios-horario-extendido-feriado-115792/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t2c-lonelyplanet-jardin-sd": {
+  "title": "Jardín Botánico Nacional",
+  "publisher": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/dominican-republic/santo-domingo/attractions/jardin-botanico-nacional/a/poi-sig/1182235/358037",
+  "kind": "travel",
+  "verified": "search"
+ }
+}

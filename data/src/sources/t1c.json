@@ -1,0 +1,681 @@
+{
+ "t1c-wikipedia-san-telmo": {
+  "title": "San Telmo, Buenos Aires",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/San_Telmo,_Buenos_Aires",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-baturismo-san-telmo": {
+  "title": "San Telmo market",
+  "publisher": "Buenos Aires Tourism",
+  "url": "https://turismo.buenosaires.gob.ar/en/otros-establecimientos/san-telmo-market",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1c-baturismo-tortoni": {
+  "title": "Café Tortoni",
+  "publisher": "Buenos Aires Tourism",
+  "url": "https://turismo.buenosaires.gob.ar/en/gastronomico/caf%C3%A9-tortoni",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1c-canal26-tortoni": {
+  "title": "Es el café más antiguo de Buenos Aires y continúa sirviendo chocolate con churros",
+  "publisher": "Canal 26",
+  "url": "https://www.canal26.com/historia/2026/01/28/es-el-cafe-mas-antiguo-de-buenos-aires-y-continua-con-sirviendo-chocolate-con-churros-un-ritual-que-fascina-a-turistas/",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2026
+ },
+ "t1c-vice-mataderos": {
+  "title": "Argentina's cowboy fair (Mataderos)",
+  "publisher": "VICE Munchies",
+  "url": "https://munchies.vice.com/articles/foamy-platform-shoes-are-all-the-rage-at-argentinas-cowboy-fair/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1c-baturismo-mataderos": {
+  "title": "Feria de Mataderos",
+  "publisher": "Buenos Aires Tourism",
+  "url": "https://turismo.buenosaires.gob.ar/en/atractivo/feria-de-mataderos",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1c-nomado-rosedal": {
+  "title": "El Rosedal de Palermo",
+  "publisher": "Nomado",
+  "url": "https://www.nomadotravel.app/en/attractions/el-rosedal-de-palermo",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1c-wikipedia-corrientes": {
+  "title": "Corrientes Avenue",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Corrientes_Avenue",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-baturismo-corrientes": {
+  "title": "Calle Corrientes",
+  "publisher": "Buenos Aires Tourism",
+  "url": "https://turismo.buenosaires.gob.ar/en/otros-establecimientos/calle-corrientes",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1c-wikipedia-japanese-gardens": {
+  "title": "Buenos Aires Japanese Gardens",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Buenos_Aires_Japanese_Gardens",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-litreactor-strand": {
+  "title": "Indie bookstore spotlight: The Strand",
+  "publisher": "LitReactor",
+  "url": "https://litreactor.com/columns/indie-bookstore-spotlight-the-strand-new-york-city/",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2012
+ },
+ "t1c-nysun-strand": {
+  "title": "Strand, a city institution, is reaching out and up",
+  "publisher": "The New York Sun",
+  "url": "https://www.nysun.com/article/business-strand-a-city-institution-is-reaching-out-and-up",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1c-ftbf-katz": {
+  "title": "Katz's Deli NYC",
+  "publisher": "Free Tours by Foot",
+  "url": "https://freetoursbyfoot.com/katzs-deli-nyc/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1c-bbg-fragrance": {
+  "title": "Fragrance Garden audio description tour",
+  "publisher": "Brooklyn Botanic Garden",
+  "url": "https://www.bbg.org/visit/fragrance_garden_audio_description",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1c-bbg-cherries": {
+  "title": "Flowering Cherry Collection",
+  "publisher": "Brooklyn Botanic Garden",
+  "url": "https://bbg.org/collections/cherry_stages",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1c-bbg-lilacs": {
+  "title": "Lilac Collection",
+  "publisher": "Brooklyn Botanic Garden",
+  "url": "https://www.bbg.org/collections/gardens/lilac_collection",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1c-wikipedia-chelsea-market": {
+  "title": "Chelsea Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Chelsea_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-sideways-amys": {
+  "title": "Amy's Bread",
+  "publisher": "Sideways",
+  "url": "https://sideways.nyc/discover/1IU0A0xHovs7y0TLwghxFO/amys-bread",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1c-tastingtable-coney": {
+  "title": "Coney Island food and drink guide",
+  "publisher": "Tasting Table",
+  "url": "https://tastingtable.com/dine/new-york-city/Coney-Island-Food-and-Drink-Guide-2014",
+  "kind": "travel",
+  "verified": "search",
+  "year": 2014
+ },
+ "t1c-wikipedia-coney": {
+  "title": "Coney Island",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Coney_Island",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-bloomberg-flower-district": {
+  "title": "New York's Flower District is dying",
+  "publisher": "Bloomberg",
+  "url": "https://www.bloomberg.com/news/features/2018-08-14/new-york-s-flower-district-is-dying",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2018
+ },
+ "t1c-wikipedia-dafen": {
+  "title": "Dafen Village",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Dafen_Village",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-wikipedia-lianhuashan": {
+  "title": "Lianhuashan Park",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lianhuashan_Park",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-chinadaily-lianhuashan": {
+  "title": "Lianhuashan Park",
+  "publisher": "China Daily",
+  "url": "https://govt.chinadaily.com.cn/s/201901/09/WS5c358e7c498e27e33802ac8c/lianhuashan-park.html",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1c-nomado-shenzhen-bay": {
+  "title": "Shenzhen Bay Park: free waterfront walk guide",
+  "publisher": "Nomado",
+  "url": "https://www.nomadotravel.app/en/attractions/shenzhen-bay-park",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1c-wikipedia-shenzhen-bay": {
+  "title": "Shenzhen Bay Park",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Shenzhen_Bay_Park",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-wikipedia-fairylake": {
+  "title": "Fairylake Botanical Garden",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Fairy_Lake_Botanical_Garden",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-trip-hongfa": {
+  "title": "Hongfa Temple guide",
+  "publisher": "Trip.com",
+  "url": "https://au.trip.com/travel-guide/shenzhen/hongfa-temple-10521332/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1c-wikipedia-dongmen": {
+  "title": "Dongmen, Shenzhen",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Dongmen,_Shenzhen",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-trip-dongmen": {
+  "title": "Dongmen Old Street",
+  "publisher": "Trip.com",
+  "url": "https://ca.trip.com/travel-guide/shenzhen/dongmen-pedestrian-street-10558976/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1c-trip-gankeng": {
+  "title": "Gankeng Hakka Town",
+  "publisher": "Trip.com",
+  "url": "https://nz.trip.com/travel-guide/attraction/shenzhen/gankeng-hakka-town-22663446?curr=TRY",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1c-longgang-gankeng": {
+  "title": "Gankeng Hakka Town",
+  "publisher": "Longgang District Government",
+  "url": "https://www.lg.gov.cn/english/travel/attractions/content/post_1738916.html",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1c-wikipedia-kr-market": {
+  "title": "K R Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/KR_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-somethingcurated-kr": {
+  "title": "A trip to Bangalore's historic flower market",
+  "publisher": "Something Curated",
+  "url": "https://somethingcurated.com/2022/09/28/a-trip-to-bangalores-historic-flower-market/",
+  "kind": "travel",
+  "verified": "search",
+  "year": 2022
+ },
+ "t1c-timeout-kr": {
+  "title": "KR Market flower lanes",
+  "publisher": "Time Out",
+  "url": "https://www.timeout.com/bengaluru/things-to-do/kr-flower-market",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1c-deccanherald-lalbagh": {
+  "title": "A scented dawn awaits joggers, walkers at Lalbagh",
+  "publisher": "Deccan Herald",
+  "url": "https://www.deccanherald.com/india/karnataka/bengaluru/a-scented-dawn-awaits-joggers-walkers-at-lalbagh-727253.html",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1c-incredibleindia-lalbagh": {
+  "title": "Lalbagh",
+  "publisher": "Incredible India",
+  "url": "https://www.incredibleindia.gov.in/en/karnataka/bengaluru/lalbagh",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1c-wikipedia-gandhi-bazaar": {
+  "title": "Gandhi Bazaar",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Gandhi_Bazaar",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-lbb-vvpuram": {
+  "title": "Must-try dishes at VV Puram food street",
+  "publisher": "LBB",
+  "url": "https://lbb.in/bangalore/what-to-eat-at-vv-puram",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1c-deccanherald-ksdl": {
+  "title": "Soap since 1916: Mysore Sandal Soap",
+  "publisher": "Deccan Herald",
+  "url": "https://www.deccanherald.com/specials/daily-soap-since-1916-mysore-sandal-soap-sandalwood-karnataka-soap-bengaluru-sandalwood-fragrance-3317182",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1c-lonelyplanet-filter-coffee": {
+  "title": "South Indian filter coffee",
+  "publisher": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/articles/south-indian-filter-coffee",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1c-tripoto-mtr": {
+  "title": "A little about MTR",
+  "publisher": "Tripoto",
+  "url": "https://www.tripoto.com/trip/must-visit-in-bangalore-mavalli-tiffin-room-mtr-58bd573711762",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1c-japantimes-tsuruhashi": {
+  "title": "Big taste treats await in Osaka's little Korea",
+  "publisher": "The Japan Times",
+  "url": "https://japantimes.co.jp/life/2001/05/20/food/big-taste-treats-await-in-osakas-little-korea",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2001
+ },
+ "t1c-wikipedia-tsuruhashi": {
+  "title": "Ikuno-ku (Tsuruhashi)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Tsuruhashi",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-japantravel-kuromon": {
+  "title": "Kuromon Ichiba Market",
+  "publisher": "Japan National Tourism Organization",
+  "url": "https://www.japan.travel/en/spot/1103/",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1c-timeout-dotonbori": {
+  "title": "Takoyaki Juhachiban Dotonbori",
+  "publisher": "Time Out",
+  "url": "https://www.timeout.com/osaka/restaurants/takoyaki-juhachiban-dotonbori",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1c-byfood-dotonbori": {
+  "title": "Dotonbori, Osaka",
+  "publisher": "byFood",
+  "url": "https://www.byfood.com/es/blog/osaka/dotonbori-osaka",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1c-mlit-shitennoji": {
+  "title": "Shitennoji Temple",
+  "publisher": "Japan Tourism Agency",
+  "url": "https://www.mlit.go.jp/tagengo-db/en/R4-00628.html",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1c-japanguide-ume": {
+  "title": "Japanese plum (ume) blossoms",
+  "publisher": "japan-guide.com",
+  "url": "https://www.japan-guide.com/e/e2013.html",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1c-japantimes-nakanoshima": {
+  "title": "A green oasis in the Osaka urban desert",
+  "publisher": "The Japan Times",
+  "url": "https://japantimes.co.jp/life/2001/06/14/environment/a-green-oasis-in-the-osaka-urban-desert",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2001
+ },
+ "t1c-wikipedia-balogun": {
+  "title": "Balogun Market",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Balogun_Market",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-googlearts-balogun": {
+  "title": "Spices for sale at Balogun Market",
+  "publisher": "Google Arts & Culture",
+  "url": "https://artsandculture.google.com/asset/spices-for-sale-at-balogun-market/8wHs5a52ZTiP5Q",
+  "kind": "reference",
+  "verified": "search"
+ },
+ "t1c-wikipedia-lekki": {
+  "title": "Lekki Conservation Centre",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lekki_Conservation_Centre",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-businessday-mile12": {
+  "title": "Mile 12 market: preferred destination for Lagos wholesalers, retailers",
+  "publisher": "BusinessDay",
+  "url": "https://archive.businessday.ng/features/article/mile-12-market-preferred-destination-for-lagos-wholesalers-retailers/",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1c-atlasobscura-nike": {
+  "title": "Nike Centre for Art and Culture",
+  "publisher": "Atlas Obscura",
+  "url": "https://atlasobscura.com/places/nike-centre-for-art-and-culture",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1c-discoverlagos-tarkwa": {
+  "title": "The serenity of Tarkwa Bay Beach",
+  "publisher": "Discover Lagos",
+  "url": "https://www.discoverlagos.ng/post/the-serenity-of-tarkwa-bay-beach-how-to-plan-a-perfect-island-escape",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1c-wikipedia-tarkwa": {
+  "title": "Tarkwa Bay Beach",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Tarkwa_Bay_Beach",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-discoverlagos-elegushi": {
+  "title": "Elegushi Royal Beach",
+  "publisher": "Discover Lagos",
+  "url": "https://www.discoverlagos.ng/post/elegushi-royal-beach-the-ultimate-weekend-destination-for-fun-and-sun",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1c-wikipedia-elegushi": {
+  "title": "Elegushi Beach",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Elegushi_Beach",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-beverlypress-farmers": {
+  "title": "Something's brewing at Farmers Market",
+  "publisher": "Beverly Press",
+  "url": "https://beverlypress.com/2023/08/somethings-brewing-at-farmers-market/",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2023
+ },
+ "t1c-discoverla-farmers": {
+  "title": "The Original Farmers Market: the story of an L.A. icon",
+  "publisher": "Discover Los Angeles",
+  "url": "https://www.discoverlosangeles.com/things-to-do/the-original-farmers-market-the-story-of-an-la-icon",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1c-sdreader-labrea": {
+  "title": "Travel: Los Angeles, Rancho La Brea",
+  "publisher": "San Diego Reader",
+  "url": "https://www.sandiegoreader.com/news/2009/jun/16/travel-los-angeles-california-rancho-la-brea/?page=all",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2009
+ },
+ "t1c-yahoo-labrea": {
+  "title": "La Brea Tar Pits transports visitors to the prehistoric past",
+  "publisher": "Yahoo News",
+  "url": "https://news.yahoo.com/la-brea-tar-pits-transports-150036964.html",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1c-wikipedia-la-flower": {
+  "title": "Los Angeles Flower District",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Los_Angeles_Flower_District",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-timeout-la-flower": {
+  "title": "Original L.A. Flower Market",
+  "publisher": "Time Out",
+  "url": "https://www.timeout.com/los-angeles/things-to-do/original-la-flower-market",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1c-kcrw-griffith": {
+  "title": "The nose knows: Griffith Park scent saunters",
+  "publisher": "KCRW",
+  "url": "https://kcrw.com/news/shows/greater-la/electric-cars-john-densmore-nature-smells/scent-saunters",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1c-hotelerwin-venice": {
+  "title": "Venice Beach Boardwalk guide",
+  "publisher": "Hotel Erwin",
+  "url": "https://www.hotelerwin.com/things-to-do/venice-beach-boardwalk-guide/",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1c-laparks-rose": {
+  "title": "Exposition Park Rose Garden",
+  "publisher": "Los Angeles Recreation and Parks",
+  "url": "https://recreation.parks.lacity.gov/node/957",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1c-wikipedia-koyambedu": {
+  "title": "Koyambedu Wholesale Market Complex",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Koyambedu_Wholesale_Market_Complex",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-fodors-chennai-flowers": {
+  "title": "It's worth waking up at 3 a.m. to experience Chennai's flower markets",
+  "publisher": "Fodor's",
+  "url": "https://www.fodors.com/world/asia/india/experiences/news/wake-up-early-to-experience-chennais-bustling-flower-market",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1c-wikipedia-marina": {
+  "title": "Marina Beach",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Marina_Beach",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-onmanorama-marina": {
+  "title": "A pulsating evening at Chennai's Marina Beach",
+  "publisher": "Onmanorama",
+  "url": "https://onmanorama.com/travel/beyond-kerala/2018/08/25/pulsating-evening-chennai-marina-beach.html",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2018
+ },
+ "t1c-wikipedia-kapaleeshwarar": {
+  "title": "Kapaleeshwarar Temple",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kapaleeshwarar_Temple",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-incredibleindia-kapali": {
+  "title": "Kapaleeswarar Temple",
+  "publisher": "Incredible India",
+  "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/kapaleeswarar-temple",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1c-wikipedia-kasimedu": {
+  "title": "Kasimedu",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kasimedu",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-thewire-kasimedu": {
+  "title": "For Kasimedu's women, selling fish is more than just a livelihood",
+  "publisher": "The Wire",
+  "url": "https://thewire.in/women/kasimedu-chennai-fish-women-boats",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1c-tsadyar-newsletter": {
+  "title": "Adyar Newsletter, May 2008",
+  "publisher": "Theosophical Society Adyar",
+  "url": "https://www.ts-adyar.org/sites/default/files/2024-01/Adyar%20NewsletterMay%202008.pdf",
+  "kind": "official",
+  "verified": "search",
+  "year": 2008
+ },
+ "t1c-wikipedia-semmozhi": {
+  "title": "Semmozhi Poonga",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Semmozhi_Poonga",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-mediacongo-kinsuka": {
+  "title": "Kinshasa: la précarité des pêcheurs, risque pour les écosystèmes",
+  "publisher": "Media Congo",
+  "url": "https://www.mediacongo.net/article-actualite-53677_kinshasa_la_precarite_des_pecheurs_risque_pour_les_ecosystemes.html",
+  "kind": "journalism",
+  "verified": "search"
+ },
+ "t1c-acp-liboke": {
+  "title": "Kinshasa: hausse de 40% du prix de « Liboke » à Kinsuka",
+  "publisher": "Agence Congolaise de Presse",
+  "url": "https://acp.cd/business/kinshasa-hausse-de-40-du-prix-de-liboke-a-kinsuka/",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2026
+ },
+ "t1c-wikipedia-masina": {
+  "title": "Masina, Kinshasa",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Masina,_Kinshasa",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-actualite-jardin": {
+  "title": "Kinshasa: quand le jardin botanique devient un lieu de culte",
+  "publisher": "Actualite.cd",
+  "url": "https://actualite.cd/2025/06/25/kinshasa-quand-le-jardin-botanique-devient-un-lieu-de-culte",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2025
+ },
+ "t1c-wikipedia-aba": {
+  "title": "Académie des Beaux-Arts (Kinshasa)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Acad%C3%A9mie_des_Beaux-Arts_(Kinshasa)",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-acp-aba": {
+  "title": "Les piliers de travail de l'ABA présentés à la ministre de l'ESU",
+  "publisher": "Agence Congolaise de Presse",
+  "url": "https://acp.cd/culture/les-piliers-de-travail-de-laba-presentes-a-la-ministre-de-lesu/",
+  "kind": "journalism",
+  "verified": "search",
+  "year": 2024
+ },
+ "t1c-wikipedia-lola": {
+  "title": "Lola ya Bonobo",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lola_ya_Bonobo",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-wikipedia-bralima": {
+  "title": "Bralima",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bralima",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-visitbogota-paloquemao": {
+  "title": "Paloquemao local market",
+  "publisher": "Visit Bogotá",
+  "url": "https://visitbogota.co/en/what-to-do-in-bogota/gastronomy/paloquemao-local-market",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1c-afar-puertafalsa": {
+  "title": "La Puerta Falsa",
+  "publisher": "AFAR",
+  "url": "https://www.afar.com/places/la-puerta-falsa-bogota",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1c-bogotagov-jardin": {
+  "title": "Catorce razones para visitar el Jardín Botánico de Bogotá",
+  "publisher": "Alcaldía de Bogotá",
+  "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/catorce-razones-para-visitar-el-jardin-botanico-de-bogota",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1c-wikipedia-jbb": {
+  "title": "Bogotá Botanical Garden",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bogot%C3%A1_Botanical_Garden",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-kimkim-monserrate": {
+  "title": "Top 5 short treks in Colombia",
+  "publisher": "Kimkim",
+  "url": "https://www.kimkim.com/c/top-5-short-treks-in-colombia",
+  "kind": "travel",
+  "verified": "search"
+ },
+ "t1c-wikipedia-monserrate": {
+  "title": "Monserrate",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Monserrate",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-wikipedia-chorro": {
+  "title": "Chorro de Quevedo",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Chorro_de_Quevedo",
+  "kind": "reference",
+  "verified": "page"
+ },
+ "t1c-bogotagov-chicha": {
+  "title": "Reina nacional de la chicha tiene su imperio en el Chorro de Quevedo",
+  "publisher": "Alcaldía de Bogotá",
+  "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/angela-alarcon-la-reina-nacional-de-la-chicha-esta-en-la-candelaria",
+  "kind": "official",
+  "verified": "search"
+ },
+ "t1c-wikipedia-usaquen": {
+  "title": "Usaquén",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Usaqu%C3%A9n",
+  "kind": "reference",
+  "verified": "page"
+ }
+}

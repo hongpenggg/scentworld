@@ -17,9 +17,9 @@
     "budget": "node scripts/budget.mjs"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.13.0",
+    "@axe-core/playwright": "4.14.1",
     "@eslint/js": "10.0.1",
-    "@playwright/test": "1.63.0",
+    "@playwright/test": "1.66.1",
     "esbuild": "0.28.2",
     "eslint": "10.17.0",
     "globals": "17.15.1",
